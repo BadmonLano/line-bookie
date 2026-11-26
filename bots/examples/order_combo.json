@@ -1,0 +1,13 @@
+{
+  "id": "example-combo-001",
+  "type": "order",
+  "combo": true,
+  "side": "yes",
+  "legs": [
+    {"ticker": "KXNBAGAME-EXAMPLE-HOME", "side": "yes"},
+    {"ticker": "KXNBATOTAL-EXAMPLE-O220", "side": "yes"}
+  ],
+  "limit_price_cents": 31,
+  "count": 1,
+  "reason": "EXAMPLE ONLY. Same-game legs use the sim's joint_p, never multiplied probabilities."
+}

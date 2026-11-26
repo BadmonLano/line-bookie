@@ -1,0 +1,9 @@
+{
+ "on": true,
+ "w": {"h2h": 0.2, "lineup": 0.25, "agree": 0.3, "spread": 0.25},
+ "fade_below": "p25",
+ "min_history": 15,
+ "fallback_fade": 0.45,
+ "h2h_full": 4,
+ "note": "per-game confidence 0..1 (sc_confidence.py). Parts: H2H sample, lineup certainty (confirmed / predicted, doubtful starters), sim vs coach agreement, model spread (sim vs coached vs market). Fade threshold is adaptive: the 25th percentile of the last confidences logged in logs\\confidence.jsonl (fallback_fade until min_history games). Weights are re-tunable from graded results."
+}

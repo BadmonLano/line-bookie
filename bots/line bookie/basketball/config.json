@@ -1,0 +1,50 @@
+{
+  "updater": {
+    "enabled": true
+  },
+  "auto_runs": {
+    "enabled": false,
+    "hours_ahead": 3,
+    "sims": 1000,
+    "send_to_agent": false
+  },
+  "coach": {
+    "sides": "coin_flip",
+    "grok_spec": "xai:grok",
+    "gork_spec": "xai:gork",
+    "coached_dials_mc_extra": false
+  },
+  "coach_brief": "single",
+  "fatigue": {
+    "load": false,
+    "q4": false,
+    "meter": true,
+    "_note": "bb_load 2026-10-19: load/q4 hurt backtest -> off; meter display on"
+  },
+  "data_sources": {
+    "running": false
+  },
+  "injury_risk": {
+    "in_game": false
+  },
+  "gaps": {
+    "continuity": false,
+    "coach_change": false,
+    "refs": true,
+    "_note": "bb_gaps 2026-10-20: refs on (Brier rs2526 .2107->.2105); continuity + coach_change hurt backtest -> off"
+  },
+  "coach_matchup": {
+    "home": {
+      "provider": "xai",
+      "model": "grok-4.7",
+      "persona": "grok"
+    },
+    "away": {
+      "provider": "xai",
+      "model": "grok-4.7",
+      "persona": "gork"
+    },
+    "timeout_call_seconds": 120,
+    "_note": "2026-11-12 owner: per-side coach identity (providers.coach_matchup). home/away = default seating (Grok seat home); coach.sides coin_flip may swap them. Swap provider/model/persona to try Bedrock Claude/Nova once coach_brief.call_model has that transport."
+  }
+}

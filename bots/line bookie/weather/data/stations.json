@@ -1,0 +1,763 @@
+{
+ "built": "2026-10-19T14:23:17",
+ "n_series": 48,
+ "stations": {
+  "ATL": {
+   "cli": "CLIATL",
+   "series_high": [
+    "KXHIGHTATL"
+   ],
+   "series_low": [
+    "KXLOWTATL"
+   ],
+   "rules_example": "If the maximum temperature recorded at Atlanta (CLIATL) for Oct 20, 2026, is greater than 79\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTATL",
+    "KXLOWTATL"
+   ],
+   "icao": "KATL",
+   "verified": true,
+   "name": "Atlanta, Hartsfield - Jackson Atlanta International Airport",
+   "lon": -84.42694,
+   "lat": 33.64028,
+   "elev_m": 313.0,
+   "tz": "America/New_York",
+   "iem_cli_name": "ATLANTA INTL ARPT",
+   "wfo": "FFC",
+   "iem_cli_days_last_year": 362,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "ATL"
+  },
+  "AUS": {
+   "cli": "CLIAUS",
+   "series_high": [
+    "KXHIGHAUS"
+   ],
+   "series_low": [
+    "KXLOWTAUS"
+   ],
+   "rules_example": "If the maximum temperature recorded at Austin (CLIAUS) for Oct 20, 2026, is greater than 88\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHAUS",
+    "KXLOWTAUS"
+   ],
+   "icao": "KAUS",
+   "verified": true,
+   "name": "Austin-Bergstrom International Airport",
+   "lon": -97.67987,
+   "lat": 30.18304,
+   "elev_m": 148.1,
+   "tz": "America/Chicago",
+   "iem_cli_name": "Austin Bergstrom",
+   "wfo": "EWX",
+   "iem_cli_days_last_year": 365,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "AUS"
+  },
+  "BOS": {
+   "cli": "CLIBOS",
+   "series_high": [
+    "KXHIGHTBOS"
+   ],
+   "series_low": [
+    "KXLOWTBOS"
+   ],
+   "rules_example": "If the minimum temperature recorded at Boston (CLIBOS) for Oct 20, 2026, is greater than 49\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTBOS",
+    "KXHIGHTBOS"
+   ],
+   "icao": "KBOS",
+   "verified": true,
+   "name": "Boston, Logan International Airport",
+   "lon": -71.01056,
+   "lat": 42.36056,
+   "elev_m": 6.1,
+   "tz": "America/New_York",
+   "iem_cli_name": "BOSTON/LOGAN INTL",
+   "wfo": "BOX",
+   "iem_cli_days_last_year": 363,
+   "coast_km": 1,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "BOS"
+  },
+  "DCA": {
+   "cli": "CLIDCA",
+   "series_high": [
+    "KXHIGHTDC"
+   ],
+   "series_low": [
+    "KXLOWTDC"
+   ],
+   "rules_example": "If the minimum temperature recorded at Washington DC (CLIDCA) for Oct 20, 2026, is greater than 51\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTDC",
+    "KXHIGHTDC"
+   ],
+   "icao": "KDCA",
+   "verified": true,
+   "name": "Washington/Reagan National Airport, DC",
+   "lon": -77.03417,
+   "lat": 38.84833,
+   "elev_m": 4.0,
+   "tz": "America/New_York",
+   "iem_cli_name": "WASHINGTON/NATIONAL",
+   "wfo": "LWX",
+   "iem_cli_days_last_year": 365,
+   "coast_km": 150,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "DCA"
+  },
+  "DEN": {
+   "cli": "CLIDEN",
+   "series_high": [
+    "KXHIGHDEN"
+   ],
+   "series_low": [
+    "KXLOWTDEN"
+   ],
+   "rules_example": "If the minimum temperature recorded at Denver (CLIDEN) for Oct 20, 2026, is greater than 47\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTDEN",
+    "KXHIGHDEN"
+   ],
+   "icao": "KDEN",
+   "verified": true,
+   "name": "Denver, Denver International Airport",
+   "lon": -104.65622,
+   "lat": 39.84658,
+   "elev_m": 1647.1,
+   "tz": "America/Denver",
+   "iem_cli_name": "DENVER INTNL ARPT",
+   "wfo": "BOU",
+   "iem_cli_days_last_year": 365,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "DEN"
+  },
+  "DFW": {
+   "cli": "CLIDFW",
+   "series_high": [
+    "KXHIGHTDAL"
+   ],
+   "series_low": [
+    "KXLOWTDAL"
+   ],
+   "rules_example": "If the maximum temperature recorded at Dallas (CLIDFW) for Oct 20, 2026, is greater than 84\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTDAL",
+    "KXLOWTDAL"
+   ],
+   "icao": "KDFW",
+   "verified": true,
+   "name": "Dallas/Fort Worth International Airport",
+   "lon": -97.02196,
+   "lat": 32.89743,
+   "elev_m": 164.9,
+   "tz": "America/Chicago",
+   "iem_cli_name": "DALLAS/FT WORTH",
+   "wfo": "FWD",
+   "iem_cli_days_last_year": 361,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "DFW"
+  },
+  "EWR": {
+   "cli": "CLIEWR",
+   "series_high": [
+    "KXHIGHTEWR"
+   ],
+   "series_low": [
+    "KXLOWTEWR"
+   ],
+   "rules_example": "If the maximum temperature recorded at Newark (CLIEWR) for Oct 20, 2026, is greater than 72\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTEWR",
+    "KXLOWTEWR"
+   ],
+   "icao": "KEWR",
+   "verified": true,
+   "name": "Newark, Newark International Airport",
+   "lon": -74.16944,
+   "lat": 40.6825,
+   "elev_m": 4.9,
+   "tz": "America/New_York",
+   "iem_cli_name": "NEWARK INTL AIRPORT",
+   "wfo": "OKX",
+   "iem_cli_days_last_year": 363,
+   "coast_km": 12,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "EWR"
+  },
+  "HOU": {
+   "cli": "CLIHOU",
+   "series_high": [
+    "KXHIGHTHOU"
+   ],
+   "series_low": [
+    "KXLOWTHOU"
+   ],
+   "rules_example": "If the minimum temperature recorded at Houston (CLIHOU) for Oct 20, 2026, is greater than 62\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTHOU",
+    "KXHIGHTHOU"
+   ],
+   "icao": "KHOU",
+   "verified": true,
+   "name": "Houston, Houston Hobby Airport",
+   "lon": -95.2825,
+   "lat": 29.6375,
+   "elev_m": 14.0,
+   "tz": "America/Chicago",
+   "iem_cli_name": "HOUSTON/HOBBY AIRPORT",
+   "wfo": "HGX",
+   "iem_cli_days_last_year": 363,
+   "coast_km": 50,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "HOU"
+  },
+  "LAS": {
+   "cli": "CLILAS",
+   "series_high": [
+    "KXHIGHTLV"
+   ],
+   "series_low": [
+    "KXLOWTLV"
+   ],
+   "rules_example": "If the minimum temperature recorded at Las Vegas (CLILAS) for Oct 20, 2026, is greater than 65\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTLV",
+    "KXHIGHTLV"
+   ],
+   "icao": "KLAS",
+   "verified": true,
+   "name": "Harry Reid International Airport",
+   "lon": -115.1634,
+   "lat": 36.07188,
+   "elev_m": 664.5,
+   "tz": "America/Los_Angeles",
+   "iem_cli_name": "LAS VEGAS/MCCARRAN",
+   "wfo": "VEF",
+   "iem_cli_days_last_year": 363,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "LAS"
+  },
+  "LAX": {
+   "cli": "CLILAX",
+   "series_high": [
+    "KXHIGHLAX"
+   ],
+   "series_low": [
+    "KXLOWTLAX"
+   ],
+   "rules_example": "If the minimum temperature recorded at Los Angeles (CLILAX) for Oct 20, 2026, is greater than 64\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTLAX",
+    "KXHIGHLAX"
+   ],
+   "icao": "KLAX",
+   "verified": true,
+   "name": "Los Angeles, Los Angeles International Airport",
+   "lon": -118.38889,
+   "lat": 33.93806,
+   "elev_m": 38.1,
+   "tz": "America/Los_Angeles",
+   "iem_cli_name": "LOS ANGELES INTL",
+   "wfo": "LOX",
+   "iem_cli_days_last_year": 363,
+   "coast_km": 3,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "LAX"
+  },
+  "MDW": {
+   "cli": "CLIMDW",
+   "series_high": [
+    "KXHIGHCHI"
+   ],
+   "series_low": [
+    "KXLOWTCHI"
+   ],
+   "rules_example": "If the minimum temperature recorded at Chicago (CLIMDW) for Oct 20, 2026, is greater than 49\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTCHI",
+    "KXHIGHCHI"
+   ],
+   "icao": "KMDW",
+   "verified": true,
+   "name": "Chicago, Chicago Midway Airport",
+   "lon": -87.75528,
+   "lat": 41.78417,
+   "elev_m": 188.1,
+   "tz": "America/Chicago",
+   "iem_cli_name": "CHICAGO",
+   "wfo": "LOT",
+   "iem_cli_days_last_year": 365,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "MDW"
+  },
+  "MIA": {
+   "cli": "CLIMIA",
+   "series_high": [
+    "KXHIGHMIA"
+   ],
+   "series_low": [
+    "KXLOWTMIA"
+   ],
+   "rules_example": "If the maximum temperature recorded at Miami (CLIMIA) for Oct 20, 2026, is greater than 88\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHMIA",
+    "KXLOWTMIA"
+   ],
+   "icao": "KMIA",
+   "verified": true,
+   "name": "Miami, Miami International Airport",
+   "lon": -80.31639,
+   "lat": 25.79056,
+   "elev_m": 3.0,
+   "tz": "America/New_York",
+   "iem_cli_name": "MIAMI INTL AIRPORT",
+   "wfo": "MFL",
+   "iem_cli_days_last_year": 363,
+   "coast_km": 12,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "MIA"
+  },
+  "MSP": {
+   "cli": "CLIMSP",
+   "series_high": [
+    "KXHIGHTMIN"
+   ],
+   "series_low": [
+    "KXLOWTMIN"
+   ],
+   "rules_example": "If the minimum temperature recorded at Minneapolis (CLIMSP) for Oct 20, 2026, is greater than 47\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTMIN",
+    "KXHIGHTMIN"
+   ],
+   "icao": "KMSP",
+   "verified": true,
+   "name": "Minneapolis, Minneapolis-St. Paul International Airport",
+   "lon": -93.22889,
+   "lat": 44.88306,
+   "elev_m": 256.0,
+   "tz": "America/Chicago",
+   "iem_cli_name": "MINNEAPOLIS",
+   "wfo": "MPX",
+   "iem_cli_days_last_year": 365,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "MSP"
+  },
+  "MSY": {
+   "cli": "CLIMSY",
+   "series_high": [
+    "KXHIGHTNOLA"
+   ],
+   "series_low": [
+    "KXLOWTNOLA"
+   ],
+   "rules_example": "If the maximum temperature recorded at New Orleans (CLIMSY) for Oct 20, 2026, is greater than 84\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTNOLA",
+    "KXLOWTNOLA"
+   ],
+   "icao": "KMSY",
+   "verified": true,
+   "name": "New Orleans, New Orleans International Airport",
+   "lon": -90.25083,
+   "lat": 29.99278,
+   "elev_m": 0.9,
+   "tz": "America/Chicago",
+   "iem_cli_name": "NEW ORLEANS",
+   "wfo": "LIX",
+   "iem_cli_days_last_year": 364,
+   "coast_km": 60,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "MSY"
+  },
+  "NYC": {
+   "cli": "CLINYC",
+   "series_high": [
+    "KXHIGHNY"
+   ],
+   "series_low": [
+    "KXLOWTNYC"
+   ],
+   "rules_example": "If the maximum temperature recorded at New York City (CLINYC) for Oct 20, 2026, is greater than 72\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHNY",
+    "KXLOWTNYC"
+   ],
+   "icao": "KNYC",
+   "verified": true,
+   "name": "New York City, Central Park",
+   "lon": -73.96667,
+   "lat": 40.78333,
+   "elev_m": 46.9,
+   "tz": "America/New_York",
+   "iem_cli_name": "NEW YORK CITY",
+   "wfo": "OKX",
+   "iem_cli_days_last_year": 363,
+   "coast_km": 10,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "NYC"
+  },
+  "OKC": {
+   "cli": "CLIOKC",
+   "series_high": [
+    "KXHIGHTOKC"
+   ],
+   "series_low": [
+    "KXLOWTOKC"
+   ],
+   "rules_example": "If the maximum temperature recorded at Oklahoma City (CLIOKC) for Oct 20, 2026, is greater than 77\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTOKC",
+    "KXLOWTOKC"
+   ],
+   "icao": "KOKC",
+   "verified": true,
+   "name": "Oklahoma City, Will Rogers World Airport",
+   "lon": -97.60028,
+   "lat": 35.38861,
+   "elev_m": 394.1,
+   "tz": "America/Chicago",
+   "iem_cli_name": "OKLAHOMA CITY(AWOS)",
+   "wfo": "OUN",
+   "iem_cli_days_last_year": 362,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "OKC"
+  },
+  "PHL": {
+   "cli": "CLIPHL",
+   "series_high": [
+    "KXHIGHPHIL"
+   ],
+   "series_low": [
+    "KXLOWTPHIL"
+   ],
+   "rules_example": "If the maximum temperature recorded at Philadelphia (CLIPHL) for Oct 20, 2026, is greater than 73\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHPHIL",
+    "KXLOWTPHIL"
+   ],
+   "icao": "KPHL",
+   "verified": true,
+   "name": "Philadelphia, Philadelphia International Airport",
+   "lon": -75.22678,
+   "lat": 39.87327,
+   "elev_m": 2.1,
+   "tz": "America/New_York",
+   "iem_cli_name": "PHILADELPHIA INTL",
+   "wfo": "PHI",
+   "iem_cli_days_last_year": 365,
+   "coast_km": 80,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "PHL"
+  },
+  "PHX": {
+   "cli": "CLIPHX",
+   "series_high": [
+    "KXHIGHTPHX"
+   ],
+   "series_low": [
+    "KXLOWTPHX"
+   ],
+   "rules_example": "If the maximum temperature recorded at Phoenix (CLIPHX) for Oct 20, 2026, is greater than 95\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTPHX",
+    "KXLOWTPHX"
+   ],
+   "icao": "KPHX",
+   "verified": true,
+   "name": "Phoenix, Phoenix Sky Harbor International Airport",
+   "lon": -112.003465,
+   "lat": 33.427799,
+   "elev_m": 339.9,
+   "tz": "America/Phoenix",
+   "iem_cli_name": "PHOENIX/SKY HARBOR",
+   "wfo": "PSR",
+   "iem_cli_days_last_year": 365,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "PHX"
+  },
+  "SAN": {
+   "cli": "CLISAN",
+   "series_high": [
+    "KXHIGHTSAN"
+   ],
+   "series_low": [
+    "KXLOWTSAN"
+   ],
+   "rules_example": "If the maximum temperature recorded at San Diego (CLISAN) for Oct 20, 2026, is greater than 83\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTSAN",
+    "KXLOWTSAN"
+   ],
+   "icao": "KSAN",
+   "verified": true,
+   "name": "San Diego International Airport",
+   "lon": -117.18306,
+   "lat": 32.73361,
+   "elev_m": 4.0,
+   "tz": "America/Los_Angeles",
+   "iem_cli_name": "SAN DIEGO/LINDBERG",
+   "wfo": "SGX",
+   "iem_cli_days_last_year": 365,
+   "coast_km": 1,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "SAN"
+  },
+  "SAT": {
+   "cli": "CLISAT",
+   "series_high": [
+    "KXHIGHTSATX"
+   ],
+   "series_low": [
+    "KXLOWTSATX"
+   ],
+   "rules_example": "If the minimum temperature recorded at San Antonio (CLISAT) for Oct 20, 2026, is greater than 62\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXLOWTSATX",
+    "KXHIGHTSATX"
+   ],
+   "icao": "KSAT",
+   "verified": true,
+   "name": "San Antonio, San Antonio International Airport",
+   "lon": -98.46361,
+   "lat": 29.53278,
+   "elev_m": 246.0,
+   "tz": "America/Chicago",
+   "iem_cli_name": "SAN ANTONIO INTL",
+   "wfo": "EWX",
+   "iem_cli_days_last_year": 365,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "SAT"
+  },
+  "SDF": {
+   "cli": "CLISDF",
+   "series_high": [
+    "KXHIGHTSDF"
+   ],
+   "series_low": [
+    "KXLOWTSDF"
+   ],
+   "rules_example": "If the maximum temperature recorded at Louisville (CLISDF) for Oct 20, 2026, is greater than 75\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTSDF",
+    "KXLOWTSDF"
+   ],
+   "icao": "KSDF",
+   "verified": true,
+   "name": "Louisville Muhammad Ali International Airport",
+   "lon": -85.7365,
+   "lat": 38.17406,
+   "elev_m": 152.4,
+   "tz": "America/Kentucky/Louisville",
+   "iem_cli_name": "LOUISVILLE/STANDIFO",
+   "wfo": "LMK",
+   "iem_cli_days_last_year": 363,
+   "coast_km": null,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "SDF"
+  },
+  "SEA": {
+   "cli": "CLISEA",
+   "series_high": [
+    "KXHIGHTSEA"
+   ],
+   "series_low": [
+    "KXLOWTSEA"
+   ],
+   "rules_example": "If the maximum temperature recorded at Seattle (CLISEA) for Oct 20, 2026, is greater than 66\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTSEA",
+    "KXLOWTSEA"
+   ],
+   "icao": "KSEA",
+   "verified": true,
+   "name": "Seattle, Seattle-Tacoma International Airport",
+   "lon": -122.31361,
+   "lat": 47.44472,
+   "elev_m": 130.1,
+   "tz": "America/Los_Angeles",
+   "iem_cli_name": "SEATTLE-TACOMA INTL",
+   "wfo": "SEW",
+   "iem_cli_days_last_year": 363,
+   "coast_km": 20,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "SEA"
+  },
+  "SFO": {
+   "cli": "CLISFO",
+   "series_high": [
+    "KXHIGHTSFO"
+   ],
+   "series_low": [
+    "KXLOWTSFO"
+   ],
+   "rules_example": "If the maximum temperature recorded at San Francisco (CLISFO) for Oct 20, 2026, is greater than 71\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTSFO",
+    "KXLOWTSFO"
+   ],
+   "icao": "KSFO",
+   "verified": true,
+   "name": "San Francisco, San Francisco International Airport",
+   "lon": -122.36558,
+   "lat": 37.61961,
+   "elev_m": 3.0,
+   "tz": "America/Los_Angeles",
+   "iem_cli_name": "SAN FRANCISCO INTL",
+   "wfo": "MTR",
+   "iem_cli_days_last_year": 361,
+   "coast_km": 1,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "SFO"
+  },
+  "TTN": {
+   "cli": "CLITTN",
+   "series_high": [
+    "KXHIGHTTTN"
+   ],
+   "series_low": [
+    "KXLOWTTTN"
+   ],
+   "rules_example": "If the maximum temperature recorded at Trenton (CLITTN) for Oct 20, 2026, is greater than 73\u00b0 fahrenheit according to The Weather Company, then the market resolves to Yes.",
+   "settlement_source": [
+    "https://weather.com/kalshi"
+   ],
+   "live_series": [
+    "KXHIGHTTTN",
+    "KXLOWTTTN"
+   ],
+   "icao": "KTTN",
+   "verified": true,
+   "name": "Trenton-Mercer Airport",
+   "lon": -74.81639,
+   "lat": 40.27639,
+   "elev_m": 64.0,
+   "tz": "America/New_York",
+   "iem_cli_name": "TRENTON/MERCER CO.",
+   "wfo": "PHI",
+   "iem_cli_days_last_year": 364,
+   "coast_km": 60,
+   "day_rule": "NWS CLI climate day = midnight-midnight local STANDARD time (1am-1am during DST); whole degF; final (non-preliminary) value",
+   "asos_iem": "TTN"
+  }
+ },
+ "unverified": [
+  {
+   "series": "KXHIGHUS",
+   "why": "rules text lacks CLI code / kind",
+   "rules": "If the highest temperature recorded in the United States for October 20, 2023 as reported by the National Weather Service, is greater than 108\u00b0, then the market resolves to Yes."
+  },
+  {
+   "series": "KXHIGHTEHAM",
+   "why": "rules text lacks CLI code / kind",
+   "rules": "If the maximum temperature recorded at EHAM in Amsterdam for Aug 20, 2026 is at least 22\u00b0 Degrees Celsius according to The Weather Company, then the market resolves to Yes."
+  },
+  {
+   "series": "KXHIGHTVHHH",
+   "why": "rules text lacks CLI code / kind",
+   "rules": "If the maximum temperature recorded at VHHH in Hong Kong for Aug 19, 2026 is at least 33\u00b0 Degrees Celsius according to The Weather Company, then the market resolves to Yes."
+  },
+  {
+   "series": "KXHIGHTZSPD",
+   "why": "rules text lacks CLI code / kind",
+   "rules": "If the maximum temperature recorded at ZSPD in Shanghai for Aug 19, 2026 is at least 33\u00b0 Degrees Celsius according to The Weather Company, then the market resolves to Yes."
+  },
+  {
+   "series": "KXHIGHTLFPG",
+   "why": "rules text lacks CLI code / kind",
+   "rules": "If the maximum temperature recorded at LFPG in Paris for Aug 20, 2026 is at least 27\u00b0 Degrees Celsius according to The Weather Company, then the market resolves to Yes."
+  },
+  {
+   "series": "KXHIGHTEGLL",
+   "why": "rules text lacks CLI code / kind",
+   "rules": "If the maximum temperature recorded at EGLL in London for Aug 19, 2026 is at least 26\u00b0 Degrees Celsius according to The Weather Company, then the market resolves to Yes."
+  }
+ ],
+ "notes": [
+  "Kalshi rules name The Weather Company as publisher of the NWS CLI value (weather.com/kalshi); value = station's NWS daily climate report max/min.",
+  "KXHIGHTSDF/KXLOWTSDF = Louisville (CLISDF), despite a series title saying SATX/SDX.",
+  "Austin = Bergstrom (KAUS), not Camp Mabry."
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "on": true,
+ "out_words": ["out", "suspend", "injured reserve", "season", "surgery", "acl", "fracture", "broken", "rupture", "long-term", "unknown"],
+ "play_words": ["day-to-day", "day to day", "doubtful", "questionable", "probable", "knock", "fitness test", "50-50", "game-time", "75%", "50%", "25%", "active"],
+ "news_out_override": true,
+ "note": "hard availability filter runs first (sc_availability.py). Actually out or suspended = removed from XI, bench, props. Day-to-day / doubtful / questionable is NOT a skip: they stay in and sc_injury's injury type + status sets the chance to play. Unknown injury = out. news_out_override keeps the older rule that a news-only 'Out' who started the last match plays at 75%."
+}

@@ -1,0 +1,9 @@
+{
+  "id": "example-single-dry-001",
+  "type": "order",
+  "dry_run": true,
+  "legs": [{"ticker": "KXNBAGAME-EXAMPLE-HOME", "side": "yes"}],
+  "limit_price_cents": 54,
+  "count": 2,
+  "reason": "EXAMPLE ONLY. Sim 61% vs ask 54c; edge 7c. dry_run validates and never writes."
+}

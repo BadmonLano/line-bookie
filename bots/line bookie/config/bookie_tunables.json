@@ -1,0 +1,322 @@
+{
+ "agent_execution_enabled": {
+  "value": true,
+  "type": "bool",
+  "note": "Public build: agent tickets are ALWAYS parked for your confirmation (python line_bookie.py confirm). This switch is a kill switch on top: true (default) lets a ticket you confirmed be sent; false refuses even confirmed agent tickets."
+ },
+ "default_count": {
+  "value": 1,
+  "min": 1,
+  "max": 100000,
+  "type": "int",
+  "note": "weather BET packets: contracts"
+ },
+ "max_qty_per_order": {
+  "value": null,
+  "min": 1,
+  "max": 100000,
+  "type": "int",
+  "note": "blank = no cap (fat-finger guard only)"
+ },
+ "min_edge_c": {
+  "value": null,
+  "min": 0,
+  "max": 50,
+  "type": "int",
+  "note": "packets: min edge after fees, cents"
+ },
+ "price_lo_c": {
+  "value": null,
+  "min": 1,
+  "max": 99,
+  "type": "int",
+  "note": "packets: ignore prices below"
+ },
+ "price_hi_c": {
+  "value": null,
+  "min": 1,
+  "max": 99,
+  "type": "int",
+  "note": "packets: ignore prices above"
+ },
+ "packet_lead_min": {
+  "value": 60,
+  "min": 0,
+  "max": 1440,
+  "type": "int",
+  "note": "minutes before start to build packets"
+ },
+ "coach_provider": {
+  "value": "auto",
+  "choices": [
+   "auto",
+   "grok",
+   "ollama",
+   "off"
+  ],
+  "type": "choice",
+  "note": "auto (default) = live coach when an xAI/Grok key or OLLAMA_URL is configured, offline heuristic coach otherwise. grok = Grok primary, Ollama fallback"
+ },
+ "married_coaches": {
+  "value": true,
+  "type": "bool",
+  "note": "sports only (weather is coachless)"
+ },
+ "memory_games_kept": {
+  "value": 20,
+  "min": 5,
+  "max": 200,
+  "type": "int",
+  "note": "married coach ledger window"
+ },
+ "lane_nba": {
+  "value": true,
+  "type": "bool",
+  "note": "lane on/off"
+ },
+ "lane_soccer": {
+  "value": true,
+  "type": "bool",
+  "note": "lane on/off"
+ },
+ "lane_weather": {
+  "value": true,
+  "type": "bool",
+  "note": "weather lane on/off (no coaches). Ships ON as a labeled example lane: packets are tagged EXAMPLE LANE; every ticket still waits for your confirmation"
+ },
+ "comms_paths": {
+  "value": "config\\comms.json",
+  "type": "choice",
+  "choices": [
+   "config\\comms.json"
+  ],
+  "note": "per-bot comms lanes (inbox/orders/done/relay)"
+ },
+ "cadence_enabled": {
+  "value": true,
+  "type": "bool",
+  "note": "per-game scheduler fires (on by default; it only builds packets and parks agent tickets for your confirmation); off = it idles"
+ },
+ "cadence_whole_slate": {
+  "value": false,
+  "type": "bool",
+  "note": "stress test: every game on today's slate gets the cadence even without favorites (turn off once favorites are picked)"
+ },
+ "stake_min_usd": {
+  "value": 0.5,
+  "min": 0.5,
+  "max": 1000,
+  "type": "float",
+  "note": "Your stake zone: min $ per bet (single or combo; cost = count x limit price)"
+ },
+ "stake_max_usd": {
+  "value": 10,
+  "min": 1,
+  "max": 1000,
+  "type": "int",
+  "note": "Your stake zone: max $ per bet (single or combo; cost = count x limit price)"
+ },
+ "rfq_weekly_cap": {
+  "value": 200,
+  "note": "max combo creates + RFQs per ISO week via order_intake quote (Kalshi hard cap 5000)"
+ },
+ "depth_edge_c": {
+  "value": 3,
+  "note": "order-book depth fetched for markets where sim beats ask by this many cents"
+ },
+ "depth_max_markets": {
+  "value": 60,
+  "note": "max order books fetched per packet"
+ },
+ "soccer_packet_lead_minutes": {
+  "value": 75,
+  "note": "soccer packet T-minus (2026-10-29: 45->75 so the chair decides before kick; sims open T-105; lineup step still re-sims on confirmed XI until T-5). NBA stays packet_lead_min"
+ },
+ "lineup_resim_min_minutes": {
+  "value": 12,
+  "note": "lineup step re-sims on a material lineup change only if at least this many minutes to tip; else packet_update with conflicts"
+ },
+ "coach_mode_enabled": {
+  "value": true,
+  "type": "bool",
+  "note": "coached game on/off (on by default). coach_provider auto = live Grok vs Gork when XAI_API_KEY (or OLLAMA_URL) is set, offline heuristic coach otherwise. off = packets show the sim only"
+ },
+ "slate_packet_lead_minutes": {
+  "value": 120,
+  "type": "int",
+  "min": 0,
+  "max": 600,
+  "note": "slate packet this many min before the slate's first game"
+ },
+ "leg_pool_min_edge_c": {
+  "value": 8,
+  "type": "int",
+  "min": 0,
+  "max": 50,
+  "note": "leg pool: min sim edge (c) for a leg to enter"
+ },
+ "leg_pool_per_game": {
+  "value": 12,
+  "type": "int",
+  "min": 1,
+  "max": 50,
+  "note": "leg pool: max legs per game"
+ },
+ "max_tickets_per_idea": {
+  "value": 3,
+  "type": "int",
+  "min": 1,
+  "max": 10,
+  "note": "intake rejects a 4th ticket sharing a leg (same day)"
+ },
+ "active_hours": {
+  "value": "",
+  "note": "Loop active hours, ET, 'HH:MM-HH:MM' (wraps midnight ok, e.g. 06:00-02:00). Blank = 24/7. Outside it the loop stays up but fires nothing."
+ },
+ "nba_hold_mode": {
+  "value": "dynamic",
+  "type": "choice",
+  "choices": [
+   "dynamic",
+   "flat"
+  ],
+  "note": "NBA-night hold on non-NBA bets. dynamic = scales with tonight's slate and releases as games tip; flat = risk_limits.json nba_night_reserve_pct value (0.40)"
+ },
+ "nba_hold_per_game_pct": {
+  "value": 0.06,
+  "type": "float",
+  "min": 0,
+  "max": 0.5,
+  "note": "bankroll share held per NBA game not yet tipped"
+ },
+ "nba_hold_per_packet_pct": {
+  "value": 0.03,
+  "type": "float",
+  "min": 0,
+  "max": 0.5,
+  "note": "extra share per untipped game that already has a sim packet"
+ },
+ "nba_hold_min_pct": {
+  "value": 0.1,
+  "type": "float",
+  "min": 0,
+  "max": 1,
+  "note": "floor while any game is still to tip (0 once all have tipped)"
+ },
+ "nba_hold_max_pct": {
+  "value": 0.45,
+  "type": "float",
+  "min": 0,
+  "max": 1,
+  "note": "cap on big slates"
+ },
+ "lottery_combo_min_legs": {
+  "value": 10,
+  "note": "Kalshi lottery combo min legs (public default 10)"
+ },
+ "lottery_combo_max_legs": {
+  "value": 15,
+  "note": "Kalshi lottery combo max legs (public default 15)"
+ },
+ "lottery_lane": {
+  "value": "off",
+  "choices": [
+   "off",
+   "bot_tiny",
+   "separate"
+  ],
+  "type": "choice",
+  "note": "Lottery lane. off (public default) = no lottery tickets. bot_tiny = tiny Kalshi lottery combos (10-15 legs), each still needs your confirmation. separate = lottery uses its own accounting lane."
+ },
+ "regular_combo_min_legs": {
+  "value": 2,
+  "type": "int",
+  "min": 2,
+  "max": 30,
+  "note": "Kalshi regular (non-lottery) combo min legs (2026-10-30, 2). leg_pool.regular_range()"
+ },
+ "regular_combo_max_legs": {
+  "value": 6,
+  "type": "int",
+  "min": 2,
+  "max": 30,
+  "note": "Kalshi regular (non-lottery) combo max legs (public default 6)"
+ },
+ "readiness_team_data_max_age_h": {
+  "value": 60,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Hard packet readiness window in hours. Missing source/as_of or stale/future evidence blocks; no file-mtime fallback."
+ },
+ "readiness_injury_max_age_h": {
+  "value": 6,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Hard packet readiness window in hours. Missing source/as_of or stale/future evidence blocks; no file-mtime fallback."
+ },
+ "readiness_lineup_max_age_h": {
+  "value": 24,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Hard packet readiness window in hours. Missing source/as_of or stale/future evidence blocks; no file-mtime fallback."
+ },
+ "readiness_weather_forecast_max_age_h": {
+  "value": 6,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Hard packet readiness window in hours. Missing source/as_of or stale/future evidence blocks; no file-mtime fallback."
+ },
+ "readiness_weather_obs_max_age_h": {
+  "value": 1.5,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Hard packet readiness window in hours. Missing source/as_of or stale/future evidence blocks; no file-mtime fallback."
+ },
+ "readiness_schedule_max_age_h": {
+  "value": 36,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Hard freshness for captured current-season input; frozen prior-season training data is exempt."
+ },
+ "readiness_model_data_max_age_h": {
+  "value": 60,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Hard freshness for captured current-season input; frozen prior-season training data is exempt."
+ },
+ "readiness_understat_current_max_age_h": {
+  "value": 72,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Hard freshness for captured current-season input; frozen prior-season training data is exempt."
+ },
+ "readiness_model_squad_max_age_h": {
+  "value": 60,
+  "type": "float",
+  "min": 0.01,
+  "max": 720,
+  "note": "Maximum age in hours for an actively loaded soccer squad_current model roster; a new team file cannot renew an old model squad."
+ },
+ "cadence_warmup_min": {
+  "value": 180,
+  "min": 30,
+  "max": 1440,
+  "type": "int",
+  "note": "cadence: injury/lineup warm-up this many min before start"
+ },
+ "cadence_recheck_min": {
+  "value": 90,
+  "min": 15,
+  "max": 600,
+  "type": "int",
+  "note": "cadence: injury recheck + sims this many min before start"
+ }
+}

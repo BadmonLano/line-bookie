@@ -1,0 +1,12 @@
+{
+ "_note": "Basketball coach/sim knobs (sport-specific coach logic). Basketball only. Thresholds are starting points; bb_confidence.grade() adapts weights, h2h decay and the fade cut from graded games.",
+ "hard_filter": {"enabled": true, "remove": ["out", "suspended"], "day_to_day_is_skip": false},
+ "h2h": {"enabled": true, "decay": 0.6, "decay_bounds": [0.35, 0.85], "max_meetings": 8, "max_age_days": 800,
+         "older_season_mult": 0.7, "min_graded_to_adapt": 10},
+ "confidence": {"enabled": true,
+   "weights": {"injury_news": 1.0, "h2h_sample": 0.6, "agreement": 1.0, "variance": 1.0, "minutes": 0.8, "market": 0.6},
+   "weight_bounds": [0.5, 1.5], "fade_below_default": 45, "fade_floor": 35, "fade_pctile": 0.25,
+   "min_logged_for_pctile": 20, "min_graded_to_adapt": 15},
+ "recency": {"enabled": true, "last_n": 8, "w": 0.15, "cap": 0.04, "k_games": 6,
+             "_note": "modest last-N nudge on usg/reb/tas; the owner prefers matchup history, so this stays small"}
+}

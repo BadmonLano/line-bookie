@@ -1,0 +1,21 @@
+{
+ "on": true,
+ "beta": 0.5,
+ "decay": 0.6,
+ "latest_boost": 1.5,
+ "shrink_k": 3.0,
+ "formation_boost": 1.5,
+ "venue_boost": 1.25,
+ "overlap_floor": 0.35,
+ "cap": 1.15,
+ "x_share": 1.0,
+ "s_share": 0.5,
+ "keep_total": true,
+ "pseudo": 0.5,
+ "max_meetings": 8,
+ "hist_seasons": 3,
+ "prior_matches": 10.0,
+ "prior_player_w": 0.7,
+ "note": "head-to-head layer (sc_h2h.py). Meetings weighted most-recent-first (decay^rank, latest x latest_boost), same formation pairing x formation_boost, same venue x venue_boost; shrunk by n_eff/(n_eff+shrink_k) and by tonight's XI overlap with the players who started those meetings. prior_matches / prior_player_w = how much history outweighs the new season (sc_model). Env SC_H2H=0/1 and SC_H2H_KNOBS override for backtests. Turn off: on=false.",
+ "backtest": "2026-10-30, 404 games, 200 sims (C:\\tmp\\bt2627*): keep_total=true best. vs no-H2H: goal bias +0.245 -> +0.237, MAE 1.409 -> 1.413, o2.5 Brier .2341 -> .2347, 1X2 LL .9724 -> .9662, 1X2 Brier .5786 -> .5744, 1X2 accuracy 52.7% -> 53.7%. keep_total=false: bias +0.257, o2.5 Brier .2355. prior_matches 14 / prior_player_w 0.85 (history heavier): worse on all (bias +0.273, LL .9785), so kept at 10 / 0.7."
+}

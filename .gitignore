@@ -1,0 +1,92 @@
+# secrets / local config
+.env
+bots/.env
+*.env
+!.env.example
+!bots/.env.example
+*.pem
+*.key
+setup.json
+
+# owner runtime (folders ship empty with .gitkeep)
+/bot_logs/
+bots/bot_logs/*
+bots/json_relay/*
+bots/tuner/*
+!bots/tuner/tune history/
+bots/tuner/tune history/*
+inbox/*
+inbox_results/**
+!inbox_results/**/
+owner_commands/*
+/archive/
+HEARTBEAT.md
+HEARTBEAT.md.tmp
+owner_inbox/*
+owner_inbox_archive/
+rules/*
+!rules/rules.example.md
+learnings/*
+!learnings/README.md
+!learnings/LEARNINGS.template.md
+!learnings/nightly_self_eval.automation.md
+
+# Line Bookie runtime: comms, logs, state, packets, cards, ledgers
+bots/line bookie/comms/**
+!bots/line bookie/comms/**/
+bots/line bookie/logs/*
+bots/line bookie/state/*
+bots/line bookie/teams/*
+bots/line bookie/diag/
+bots/line bookie/owner_inbox/
+*.jsonl
+*.log
+*.lock
+
+# sport data, caches and packets (users sync their own)
+bots/line bookie/basketball/data/*
+!bots/line bookie/basketball/data/teams/
+bots/line bookie/basketball/data/teams/*
+!bots/line bookie/basketball/data/teams/_TEAMS_CONFIG.json
+bots/line bookie/basketball/cache/*
+bots/line bookie/basketball/logs/*
+bots/line bookie/basketball/packets/*
+bots/line bookie/basketball/diag/
+bots/line bookie/soccer/data/*
+bots/line bookie/soccer/cache/*
+bots/line bookie/soccer/logs/*
+bots/line bookie/soccer/packets/*
+bots/line bookie/soccer/diag/
+bots/line bookie/soccer/shadow/
+bots/line bookie/weather/cache/*
+bots/line bookie/weather/logs/*
+bots/line bookie/weather/diag/*
+bots/line bookie/weather/shadow/
+bots/line bookie/weather/packets/
+
+# python / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# backups / internal notes (never ship)
+*.bak
+*.bak_*
+*.last-good
+backups/
+**/backups/
+_archive/
+docs/LAUNCH_NOTES.md
+
+# folder placeholders ship (keep last so it wins)
+!**/.gitkeep

@@ -1,0 +1,62 @@
+{
+ "about": "Engine knobs the autopsy/tuner may change, each with hard bounds and a max step per change. Only `value` is ever written by micro\\tune.py (guarded: bounds, step, calibration, backtest, auto-rollback). Overrides.json and roster data are not here and are never auto-tuned.",
+ "version": 1,
+ "knobs": {
+  "k_scale": {
+   "value": 1.0,
+   "default": 1.0,
+   "min": 0.95,
+   "max": 1.05,
+   "max_step": 0.01,
+   "what": "scales the on-court scoring constant K (league totals, both teams)",
+   "target": "oncourt.K_EMPIRICAL x"
+  },
+  "home_court_pts": {
+   "value": 2.3,
+   "default": 2.6,
+   "min": 1.5,
+   "max": 3.5,
+   "max_step": 0.3,
+   "what": "home edge in points (split +/- across the teams)",
+   "target": "jgame.HOME_COURT_PTS"
+  },
+  "bonus_ft_carve": {
+   "value": 0.15,
+   "default": 0.15,
+   "min": 0.1,
+   "max": 0.2,
+   "max_step": 0.01,
+   "what": "share of shooting-foul FTs moved to penalty-bonus trips",
+   "target": "jgame.BONUS_FT_CARVE"
+  },
+  "fatigue_scale": {
+   "value": 1.0,
+   "default": 1.0,
+   "min": 0.5,
+   "max": 1.5,
+   "max_step": 0.1,
+   "what": "scales travel / time-zone / 4-in-6 / altitude fatigue",
+   "target": "fatigue.SCALE"
+  },
+  "style_scale": {
+   "value": 1.0,
+   "default": 1.0,
+   "min": 0.0,
+   "max": 1.5,
+   "max_step": 0.1,
+   "what": "scales the style matchup nudges (transition pace, size, mix tilt)",
+   "target": "style.SCALE"
+  },
+  "role_weight": {
+   "value": 0.5,
+   "default": 0.5,
+   "min": 0.3,
+   "max": 0.7,
+   "max_step": 0.05,
+   "what": "max weight of last-5-game minutes in rotation targets",
+   "target": "roster_adjust.ROLE_W_MAX"
+  }
+ },
+ "updated_at": "2026-10-25T07:23:51-04:00",
+ "last_change": "20261025_072351_hc_only_20261025b"
+}

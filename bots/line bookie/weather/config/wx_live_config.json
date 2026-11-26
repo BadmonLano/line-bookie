@@ -1,0 +1,106 @@
+{
+ "cities": [
+  "ATL",
+  "AUS",
+  "BOS",
+  "DCA",
+  "DEN",
+  "DFW",
+  "EWR",
+  "HOU",
+  "LAS",
+  "LAX",
+  "MDW",
+  "MIA",
+  "MSP",
+  "MSY",
+  "NYC",
+  "OKC",
+  "PHL",
+  "PHX",
+  "SAN",
+  "SAT",
+  "SDF",
+  "SEA",
+  "SFO",
+  "TTN"
+ ],
+ "kinds": [
+  "high",
+  "low"
+ ],
+ "interval_min": 5,
+ "margin": 0.05,
+ "high_hours": [
+  9,
+  23
+ ],
+ "low_hours": [
+  0,
+  23
+ ],
+ "train_days": 1100,
+ "refit_hours": 12,
+ "reflag_minutes": 60,
+ "reflag_edge_jump": 0.03,
+ "min_price": 0.02,
+ "max_price": 0.98,
+ "use_curve": true,
+ "blend_w": 0.15,
+ "flag_from_hour": 14,
+ "net_slots": [
+  {
+   "st": "PHX",
+   "kind": "high",
+   "hour": 10
+  },
+  {
+   "st": "PHX",
+   "kind": "high",
+   "hour": 13
+  },
+  {
+   "st": "SEA",
+   "kind": "high",
+   "hour": 10
+  },
+  {
+   "st": "ATL",
+   "kind": "high",
+   "hour": 13
+  },
+  {
+   "st": "NYC",
+   "kind": "high",
+   "hour": 16
+  },
+  {
+   "st": "MSY",
+   "kind": "high",
+   "hour": 13
+  },
+  {
+   "st": "HOU",
+   "kind": "high",
+   "hour": 13
+  },
+  {
+   "st": "OKC",
+   "kind": "high",
+   "hour": 16
+  },
+  {
+   "st": "MSP",
+   "kind": "high",
+   "hour": 13
+  },
+  {
+   "st": "LAS",
+   "kind": "high",
+   "hour": 13
+  }
+ ],
+ "net_margin": 0.05,
+ "deliver_inbox": false,
+ "net_cadence_min": null
+}

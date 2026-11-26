@@ -1,0 +1,414 @@
+{
+ "updated": "2026-11-12T20:50:00.076779-05:00",
+ "note": "sc_calib fit vs blended targets (prior season + this season, w = n/(n+150)); goal_scale +0.05 via guarded tuner first (MLS refused by guard); bundesliga home_adv set 0.96 (fit overshot home wins) | 2026-10-18 q6: sot/card/red scaled to the faster in-season blend (n/(n+40)) | 2026-10-30 goal recal (The owner ok): adaptive per-league factor 1+w*bias/sim_goals, w=n/(n+40), step-guarded; backtest 404 games/200 sims kept for bundesliga, ligue_1, serie_a only (epl/la_liga mixed -> unchanged; mls no backtest games -> unchanged). Bias +0.237->+0.169, MAE 1.413->1.397, o2.5 Brier .2347->.2302, 1X2 LL .9662->.9612, Brier .5744->.5718, acc 53.7%->53.0%. Ongoing drift handled by sc_autopsy goal_scale proposals.",
+ "leagues": {
+  "epl": {
+   "xg_scale": {
+    "value": 0.9715,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "goal_scale": {
+    "value": 1.0287,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "home_adv": {
+    "value": 1.1874,
+    "min": 0.4,
+    "max": 1.8,
+    "step": 0.1
+   },
+   "shot_scale": {
+    "value": 0.9599,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "sot_scale": {
+    "value": 0.965,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "corner_scale": {
+    "value": 0.9588,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "foul_scale": {
+    "value": 0.9866,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "card_scale": {
+    "value": 1.0147,
+    "min": 0.6,
+    "max": 1.6,
+    "step": 0.08
+   },
+   "red_scale": {
+    "value": 0.5825,
+    "min": 0.4,
+    "max": 2.2,
+    "step": 0.15
+   },
+   "draw_pull": {
+    "value": -0.0226,
+    "min": -0.3,
+    "max": 0.5,
+    "step": 0.05
+   },
+   "stoppage": {
+    "value": 1.0,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   }
+  },
+  "la_liga": {
+   "xg_scale": {
+    "value": 0.9492,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "goal_scale": {
+    "value": 1.0165,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "home_adv": {
+    "value": 1.3202,
+    "min": 0.4,
+    "max": 1.8,
+    "step": 0.1
+   },
+   "shot_scale": {
+    "value": 0.9523,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "sot_scale": {
+    "value": 0.9393,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "corner_scale": {
+    "value": 0.9763,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "foul_scale": {
+    "value": 0.9946,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "card_scale": {
+    "value": 0.9973,
+    "min": 0.6,
+    "max": 1.6,
+    "step": 0.08
+   },
+   "red_scale": {
+    "value": 0.9845,
+    "min": 0.4,
+    "max": 2.2,
+    "step": 0.15
+   },
+   "draw_pull": {
+    "value": -0.2191,
+    "min": -0.3,
+    "max": 0.5,
+    "step": 0.05
+   },
+   "stoppage": {
+    "value": 1.0,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   }
+  },
+  "bundesliga": {
+   "xg_scale": {
+    "value": 0.9682,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "goal_scale": {
+    "value": 1.015,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "home_adv": {
+    "value": 0.96,
+    "min": 0.4,
+    "max": 1.8,
+    "step": 0.1
+   },
+   "shot_scale": {
+    "value": 0.9599,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "sot_scale": {
+    "value": 0.9567,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "corner_scale": {
+    "value": 0.9598,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "foul_scale": {
+    "value": 0.986,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "card_scale": {
+    "value": 0.9706,
+    "min": 0.6,
+    "max": 1.6,
+    "step": 0.08
+   },
+   "red_scale": {
+    "value": 0.7601,
+    "min": 0.4,
+    "max": 2.2,
+    "step": 0.15
+   },
+   "draw_pull": {
+    "value": 0.0176,
+    "min": -0.3,
+    "max": 0.5,
+    "step": 0.05
+   },
+   "stoppage": {
+    "value": 1.0,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   }
+  },
+  "ligue_1": {
+   "xg_scale": {
+    "value": 0.9371,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "goal_scale": {
+    "value": 1.0763,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "home_adv": {
+    "value": 1.0961,
+    "min": 0.4,
+    "max": 1.8,
+    "step": 0.1
+   },
+   "shot_scale": {
+    "value": 0.9445,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "sot_scale": {
+    "value": 0.9359,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "corner_scale": {
+    "value": 0.9527,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "foul_scale": {
+    "value": 0.9799,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "card_scale": {
+    "value": 0.9476,
+    "min": 0.6,
+    "max": 1.6,
+    "step": 0.08
+   },
+   "red_scale": {
+    "value": 0.9999,
+    "min": 0.4,
+    "max": 2.2,
+    "step": 0.15
+   },
+   "draw_pull": {
+    "value": -0.2647,
+    "min": -0.3,
+    "max": 0.5,
+    "step": 0.05
+   },
+   "stoppage": {
+    "value": 1.0,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   }
+  },
+  "mls": {
+   "xg_scale": {
+    "value": 0.9438,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "goal_scale": {
+    "value": 1.0,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "home_adv": {
+    "value": 1.0398,
+    "min": 0.4,
+    "max": 1.8,
+    "step": 0.1
+   },
+   "shot_scale": {
+    "value": 0.9475,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "sot_scale": {
+    "value": 0.9302,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "corner_scale": {
+    "value": 0.9508,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "foul_scale": {
+    "value": 0.9847,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "card_scale": {
+    "value": 0.988,
+    "min": 0.6,
+    "max": 1.6,
+    "step": 0.08
+   },
+   "red_scale": {
+    "value": 0.6724,
+    "min": 0.4,
+    "max": 2.2,
+    "step": 0.15
+   },
+   "draw_pull": {
+    "value": -0.1135,
+    "min": -0.3,
+    "max": 0.5,
+    "step": 0.05
+   },
+   "stoppage": {
+    "value": 1.0,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   }
+  },
+  "serie_a": {
+   "xg_scale": {
+    "value": 0.9658,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "goal_scale": {
+    "value": 1.1137,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "home_adv": {
+    "value": 0.6598,
+    "min": 0.4,
+    "max": 1.8,
+    "step": 0.1
+   },
+   "shot_scale": {
+    "value": 0.953,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "sot_scale": {
+    "value": 1.0007,
+    "min": 0.75,
+    "max": 1.3,
+    "step": 0.05
+   },
+   "corner_scale": {
+    "value": 0.9565,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "foul_scale": {
+    "value": 0.9814,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   },
+   "card_scale": {
+    "value": 0.9627,
+    "min": 0.6,
+    "max": 1.6,
+    "step": 0.08
+   },
+   "red_scale": {
+    "value": 0.874,
+    "min": 0.4,
+    "max": 2.2,
+    "step": 0.15
+   },
+   "draw_pull": {
+    "value": -0.2445,
+    "min": -0.3,
+    "max": 0.5,
+    "step": 0.05
+   },
+   "stoppage": {
+    "value": 1.0,
+    "min": 0.7,
+    "max": 1.4,
+    "step": 0.05
+   }
+  }
+ }
+}

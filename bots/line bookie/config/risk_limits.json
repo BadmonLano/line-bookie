@@ -1,0 +1,172 @@
+{
+ "_readme": "Line Bookie hard risk limits (2026-10-28). Enforced in order_intake.py on every order (single or combo), read fresh on every order: edit and save, no restart. 'enabled' per rule turns that rule on/off. Percent values are fractions of bankroll (0.05 = 5%). Bankroll = cash + cost of open positions. See config\\RISK_LIMITS.md.",
+ "master_enabled": {
+  "value": true,
+  "type": "bool",
+  "note": "false = every risk rule below is skipped (stake zone + exposure cap in bookie_tunables still apply)"
+ },
+ "kelly_sizing": {
+  "enabled": true,
+  "kelly_fraction": 0.25,
+  "note": "stake <= kelly_fraction x full Kelly x bankroll; full Kelly = (p_model - price)/(1 - price). Needs p_model (or edge) on the request"
+ },
+ "max_bet_pct_bankroll": {
+  "enabled": true,
+  "value": 0.05,
+  "note": "one bet's stake <= this share of bankroll",
+  "adaptive": {
+   "enabled": true,
+   "min_pct": 0.03,
+   "max_pct": 0.08,
+   "min_results": 5,
+   "floor_at_min_stake": true,
+   "note": "pct = base(value) x results factor (0.7+0.6*7-day win rate) x edge factor, clamped min..max; bankroll-scaled caps floored at stake_limits.min_stake"
+  }
+ },
+ "stake_limits": {
+  "enabled": true,
+  "min_stake": 0.5,
+  "max_stake": 10,
+  "note": "hard $ floor/ceiling per bet; if the Kelly/pct cap falls below min_stake the bet is refused (edge too small to size)"
+ },
+ "daily_risk_cap_pct": {
+  "enabled": true,
+  "value": 0.35,
+  "note": "today's buys (fills + resting) + this bet <= this share of the day-start bankroll",
+  "bot_orders_only": "only orders the bot placed (logs\\kalshi orders/agent_exec) count; manual bets still show in account reads and learn mode"
+ },
+ "max_open_positions": {
+  "enabled": true,
+  "value": 16,
+  "note": "max distinct tickers held or resting; adding to one already held does not count as new"
+ },
+ "min_edge": {
+  "enabled": true,
+  "min_edge_after_fees_pts": 8,
+  "price_floor_cents": 15,
+  "low_price_edge_pts": 10,
+  "low_price_requires_live_source": true,
+  "note": "price >= price_floor_cents: edge after fees >= min_edge_after_fees_pts. Between min_price_cents and price_floor_cents: >= low_price_edge_pts AND a live source in 'sources' (a source flagged live:true or named with 'live'). Edge = p_model x 100 - price - fee (fee = 7 x P x (1-P) cents), or the request's edge_pts/edge_c if no p_model 2026-10-30: when adaptive.enabled, the bar comes from adaptive_edge.py instead of the 8/10 step; min_edge_after_fees_pts/low_price_edge_pts are the fallback if it errors. The 5-15c live-source rule still applies.",
+  "adaptive": {
+   "enabled": true,
+   "floor_pts": 5.0,
+   "ceiling_pts": 20.0,
+   "mid_pts": 8.0,
+   "low_price_bonus_pts": 4.0,
+   "low_price_scale_c": 10.0,
+   "similar_price_window_c": 20,
+   "sim_track_prior_n": 15,
+   "sim_track_min_n": 8,
+   "history_cap_pts": 5.0,
+   "sim_track_max_pts": 4.0,
+   "sim_track_min_pts": -2.0,
+   "disagree_free_pts": 15.0,
+   "disagree_slope": 0.15,
+   "disagree_max_pts": 4.0,
+   "all_books_against_pts": 2.0,
+   "line_move_slope": 0.25,
+   "line_move_max_pts": 3.0,
+   "type_prior_n": 10,
+   "type_scale": 8.0,
+   "type_max_pts": 3.0,
+   "type_window_days": 30,
+   "feedback_prior_n": 20,
+   "feedback_scale": 6.0,
+   "feedback_max_pts": 3.0,
+   "feedback_step_per_night": 1.0,
+   "feedback_window_days": 14,
+   "combo_leg_pts": 0.5,
+   "combo_free_legs": 2,
+   "combo_leg_max_pts": 3.0,
+   "note": "adaptive min edge (adaptive_edge.py). need = clamp(floor_pts, ceiling_pts, price_base + sim_track + disagreement + line_move + bet_type + feedback + combo_legs). enabled false = the static 8/10 bar above. Feedback moves <= feedback_step_per_night per night (rebuilt at night close). Greenlit orders (greenlit:{by:the owner,ref,quote}) log an override instead of a refusal."
+  }
+ },
+ "min_price": {
+  "enabled": true,
+  "min_price_cents": 5,
+  "lottery_per_day": 1,
+  "lottery_max_pct_of_daily_cap": 0.05,
+  "note": "no bets under min_price_cents, except up to lottery_per_day long shots a day, each staking <= lottery_max_pct_of_daily_cap of today's risk budget (and still passing min_edge at low_price_edge_pts). Set lottery_per_day 0 to ban them Weather has its own floor in weather_orders (min_price_c 5, lottery_per_day 0)."
+ },
+ "one_bracket_per_city": {
+  "enabled": true,
+  "series_prefixes": [
+   "KXHIGH",
+   "KXLOW",
+   "KXRAIN",
+   "KXSNOW",
+   "KXTEMP"
+  ],
+  "note": "weather: one market per event (city+date). A 2nd bracket in the same city/day is refused"
+ },
+ "no_self_hedge": {
+  "enabled": true,
+  "note": "refuse the opposite side of a ticker we hold, and NO on a market whose event we hold YES in (and vice versa)"
+ },
+ "no_losing_theme": {
+  "enabled": true,
+  "loss_streak": 2,
+  "note": "theme = request 'theme' or the series (ticker prefix before first '-', city stripped for weather). If today's settlements in that theme are >= loss_streak losses with no win, refuse more"
+ },
+ "nba_night_reserve_pct": {
+  "enabled": true,
+  "value": 0.4,
+  "nba_night": "auto",
+  "note": "on NBA nights a non-NBA bet may not take cash below this share of bankroll. nba_night: auto (in-season Oct 20-Jun 20) | true | false"
+ },
+ "daily_stop_loss_pct": {
+  "enabled": true,
+  "value": 0.2,
+  "note": "if bankroll is down this share from the day-start bankroll (state\\risk_day.json), no more bets today"
+ },
+ "fail_closed": {
+  "value": true,
+  "type": "bool",
+  "note": "if the account can't be read, refuse (true) or skip the account-based rules (false)"
+ },
+ "weather_orders": {
+  "enabled": true,
+  "series_prefixes": [
+   "KXHIGH",
+   "KXLOW"
+  ],
+  "require_p_model": true,
+  "p_source_field": "sim_p",
+  "require_packet_match": true,
+  "packet_max_age_h": 12,
+  "max_adjust_pp": 10,
+  "adjust_tolerance_pp": 0.5,
+  "adjust_requires_reason": true,
+  "prob_clip": [
+   0.02,
+   0.98
+  ],
+  "min_price_c": 5,
+  "lottery_per_day": 0,
+  "max_cities_per_day": 3,
+  "no_weather_combos": true,
+  "live_obs_required": "always",
+  "live_obs_max_age_min": 90,
+  "low_price_c": 15,
+  "obs_extrapolation_gate": {
+   "enabled": true,
+   "before_local_hour": 14,
+   "models": [
+    "HRRR",
+    "NBM"
+   ]
+  },
+  "note": "Weather orders (KXHIGH*/KXLOW*): p_model must be the latest packet's sim_p for that bracket (NO side = 1 - sim_p), chair may move it at most max_adjust_pp with p_adjust_reason; edge_c without p_model refused. No bets under min_price_c, lottery_per_day 0. One bracket per city/day (one_bracket_per_city) + no_self_hedge stay on; max_cities_per_day distinct cities per climate day. Probabilities clipped to prob_clip before edge. live_obs_required: always|low_price|off -> order needs live_obs {station, value_f, at} no older than live_obs_max_age_min. obs_extrapolation_gate: before before_local_hour station-local, a case that leans on obs pace (ahead/behind NWS) needs model_check {model HRRR|NBM, value_f, run, agrees:true}."
+ },
+ "learn_mode": {
+  "enabled": true,
+  "min_graded": 5,
+  "prior_n": 10,
+  "w_min": 0.25,
+  "w_max": 1.75,
+  "edge_max_pts": 2.0,
+  "edge_scale": 6.0,
+  "scan_lookback_h": 48,
+  "note": "learn mode (learn.py). Records the owner's own manual bets + teach notes, grades them, distills outcome-weighted rules into state/owner_approach.md. Never places bets. edge_max_pts bounds the learned_from_owner adaptive-edge component (also inside history_cap_pts)."
+ }
+}

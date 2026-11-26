@@ -1,0 +1,50 @@
+{
+ "built": "2026-10-17T22:35:30.418078-04:00",
+ "matches": 1624,
+ "errors": 0,
+ "buckets": {
+  "normal": {
+   "n": 1333,
+   "raw": 1.0,
+   "shrunk": 1.0,
+   "goals_pm": 2.886
+  },
+  "heavy rain": {
+   "n": 22,
+   "raw": 1.031,
+   "shrunk": 1.008,
+   "goals_pm": 3.0
+  },
+  "wind": {
+   "n": 37,
+   "raw": 0.793,
+   "shrunk": 0.95,
+   "goals_pm": 2.216
+  },
+  "rain": {
+   "n": 86,
+   "raw": 1.037,
+   "shrunk": 1.022,
+   "goals_pm": 2.965
+  },
+  "heat": {
+   "n": 110,
+   "raw": 1.102,
+   "shrunk": 1.05,
+   "goals_pm": 3.245
+  },
+  "cold": {
+   "n": 31,
+   "raw": 1.013,
+   "shrunk": 1.005,
+   "goals_pm": 3.129
+  },
+  "snow": {
+   "n": 5,
+   "raw": 1.724,
+   "shrunk": 1.05,
+   "goals_pm": 5.0
+  }
+ },
+ "note": "Open-Meteo archive at each open-air ground, last season; goal ratio vs 'normal' weather, shrunk k=60, cap +-5%"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "example-single-001",
+  "type": "order",
+  "legs": [{"ticker": "KXNBAGAME-EXAMPLE-HOME", "side": "yes"}],
+  "limit_price_cents": 54,
+  "count": 2,
+  "min_edge_c": 4,
+  "reason": "EXAMPLE ONLY. Parks in comms/pending as awaiting_confirmation; nothing is sent until you confirm it."
+}

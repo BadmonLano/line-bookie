@@ -1,0 +1,11 @@
+{
+ "on": true,
+ "k": 0.6,
+ "t": 0.25,
+ "cap": 1.25,
+ "mid_w": 0.5,
+ "xi_w": 1.0,
+ "shot_share": 0.6,
+ "lead_esc": 0.15,
+ "note": "attack-vs-defence+midfield mismatch boost + leader escalation. Backtest 404 games (5 leagues) improved bias/MAE/Brier/LL overall and in lopsided games. Turn off: on=false."
+}

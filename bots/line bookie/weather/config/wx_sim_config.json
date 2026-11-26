@@ -1,0 +1,897 @@
+{
+ "_readme": "Weather sim knobs (2026-10-29). Read by micro\\wx_packets.py on every packet build (edit + save, no restart). 2026-10-29 calibration: blend_weights, hrrr_ramp, sigma_calibration + sigma_table, obs_weight, market_anchor, recalibration.",
+ "bias_window_days": 21,
+ "bias_min_days": 7,
+ "bias_shrink": 0.5,
+ "bias_note": "Per city + per model: bias = mean(raw model forecast lead-1 minus CLI) over the last bias_window_days. Each model is corrected by its own bias (models without a record, e.g. HRRR/NWS, use the city mean). Replaces the old flat half-strength warm shift. bias_shrink scales the correction (1.0 = full). Default 0.5 = the strength the old flat shift was backtested at; on Oct 28 a full PHX correction (+3F) landed ~2F too warm.",
+ "sigma_floor_pre_peak_f": 2.0,
+ "pre_peak_hours": 3,
+ "sigma_floor_late_f": 1.5,
+ "late_local_hour": 14,
+ "sigma_floor_note": "sigma >= sigma_floor_pre_peak_f while the extreme is pre_peak_hours+ away; >= sigma_floor_late_f otherwise (incl. after late_local_hour local). Applies to the day sigma and the rest-of-day sigma.",
+ "prob_clip": [
+  0.02,
+  0.98
+ ],
+ "brier_log": true,
+ "blend_weights": {
+  "ncep_nbm_conus": 0.25,
+  "gfs_hrrr": 0.15,
+  "nws": 0.2,
+  "gfs_seamless": 0.1,
+  "ecmwf_ifs025": 0.15,
+  "icon_seamless": 0.08,
+  "gem_seamless": 0.07
+ },
+ "hrrr_ramp": {
+  "max_weight": 0.3,
+  "full_within_hours": 12,
+  "zero_beyond_hours": 36,
+  "nbm_min_share": 0.25,
+  "note": "HRRR is a short-range model: its blend weight ramps from 0 (36h+ before the extreme) up to max_weight (12h or less). NBM keeps at least nbm_min_share of the blend when present. Others rescale."
+ },
+ "sigma_calibration": {
+  "enabled": true,
+  "inflate": 1.0,
+  "sigma_min_f": 2.0,
+  "spread_k": 0.3,
+  "spread_adj_min": 0.85,
+  "spread_adj_max": 1.3,
+  "default_sd_f": {
+   "lead1": 2.6,
+   "lead2": 3.1
+  },
+  "d0_decay_ref_hours": 12,
+  "d0_min_frac": 0.7,
+  "note": "Calibrated spread (2026-10-29). Base sigma = sigma_table[city][kind][lead] (historical SD of blend minus CLI over 365 days, fit by micro\\wx_calibrate.py --write; lead1 = same-day, lead2 = day-before) x inflate x model-spread adj (1 + spread_k*(today's model spread/typical - 1), clamped to spread_adj_min..max). Same day: x max(d0_min_frac, sqrt(hrs_to_extreme/d0_decay_ref_hours)), capped at 1. Never under sigma_min_f while the extreme is 3h+ away. enabled=false = old formula."
+ },
+ "obs_weight": {
+  "gap_decay_hours": 4.0,
+  "gap_max_f": 4.0,
+  "rest_sigma_min_frac": 0.7,
+  "note": "Morning-reading anchor: the rest-of-day forecast is shifted by (latest reading - model at this hour) x exp(-hours_to_extreme/gap_decay_hours), capped at gap_max_f. A 7 AM anomaly 8h before the high counts ~14%; 1h before ~78%. Rest-of-day sigma >= rest_sigma_min_frac x day sigma. obs_jitter_f = uniform sensor bump on the observed max/min (F, sign flips for lows); obs_sensor_sd_f = extra normal noise (replay: wider made Brier worse, kept 0). 2026-10-30: obs_jitter_f [0,0.6]->[0,0.1]: so_far extremes now come from METAR T-group/6h groups (already sensor-exact; whole-C 5-min obs are bounded in obs_today), so a 0.6F low-side bump double-counted (HOU 66.9F 6h min gave 34% on 65-66). Replay Oct 28-29: Brier 0.0683->0.0656, 10c+ boards 93->76.",
+  "obs_jitter_f": [
+   0.0,
+   0.1
+  ],
+  "obs_sensor_sd_f": 0.0
+ },
+ "sigma_table": {
+  "ATL": {
+   "high": {
+    "lead1": {
+     "sd": 2.4,
+     "mae": 2.07,
+     "bias": -1.12,
+     "mstd": 1.62,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 2.89,
+     "mae": 2.38,
+     "bias": -1.03,
+     "mstd": 1.98,
+     "n": 364
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 1.67,
+     "mae": 1.39,
+     "bias": -0.56,
+     "mstd": 1.6,
+     "n": 363
+    },
+    "lead2": {
+     "sd": 1.81,
+     "mae": 1.47,
+     "bias": -0.36,
+     "mstd": 2.15,
+     "n": 363
+    }
+   }
+  },
+  "AUS": {
+   "high": {
+    "lead1": {
+     "sd": 2.25,
+     "mae": 1.85,
+     "bias": -0.78,
+     "mstd": 1.57,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.53,
+     "mae": 1.95,
+     "bias": -0.62,
+     "mstd": 1.88,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 3.37,
+     "mae": 2.95,
+     "bias": 1.51,
+     "mstd": 1.59,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 3.81,
+     "mae": 3.28,
+     "bias": 1.6,
+     "mstd": 1.99,
+     "n": 365
+    }
+   }
+  },
+  "BOS": {
+   "high": {
+    "lead1": {
+     "sd": 2.46,
+     "mae": 1.98,
+     "bias": -0.65,
+     "mstd": 1.82,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 3.02,
+     "mae": 2.34,
+     "bias": -0.87,
+     "mstd": 1.95,
+     "n": 364
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.21,
+     "mae": 1.67,
+     "bias": -0.39,
+     "mstd": 1.84,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 2.31,
+     "mae": 1.72,
+     "bias": -0.21,
+     "mstd": 2.11,
+     "n": 364
+    }
+   }
+  },
+  "DCA": {
+   "high": {
+    "lead1": {
+     "sd": 2.66,
+     "mae": 2.11,
+     "bias": -0.4,
+     "mstd": 1.68,
+     "n": 360
+    },
+    "lead2": {
+     "sd": 3.19,
+     "mae": 2.48,
+     "bias": -0.42,
+     "mstd": 1.8,
+     "n": 360
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.29,
+     "mae": 1.71,
+     "bias": -0.27,
+     "mstd": 1.72,
+     "n": 360
+    },
+    "lead2": {
+     "sd": 2.46,
+     "mae": 1.87,
+     "bias": -0.19,
+     "mstd": 2.2,
+     "n": 360
+    }
+   }
+  },
+  "DEN": {
+   "high": {
+    "lead1": {
+     "sd": 2.45,
+     "mae": 1.91,
+     "bias": -0.58,
+     "mstd": 1.5,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.79,
+     "mae": 2.24,
+     "bias": -0.7,
+     "mstd": 1.72,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 3.27,
+     "mae": 2.95,
+     "bias": 1.66,
+     "mstd": 2.4,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 3.53,
+     "mae": 3.15,
+     "bias": 1.87,
+     "mstd": 2.71,
+     "n": 365
+    }
+   }
+  },
+  "DFW": {
+   "high": {
+    "lead1": {
+     "sd": 2.36,
+     "mae": 1.87,
+     "bias": -0.69,
+     "mstd": 1.45,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.8,
+     "mae": 2.14,
+     "bias": -0.57,
+     "mstd": 1.83,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 1.93,
+     "mae": 1.47,
+     "bias": 0.37,
+     "mstd": 1.9,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.31,
+     "mae": 1.88,
+     "bias": 0.85,
+     "mstd": 2.5,
+     "n": 365
+    }
+   }
+  },
+  "EWR": {
+   "high": {
+    "lead1": {
+     "sd": 2.51,
+     "mae": 1.94,
+     "bias": -0.83,
+     "mstd": 1.9,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.98,
+     "mae": 2.37,
+     "bias": -1.03,
+     "mstd": 1.85,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.1,
+     "mae": 1.6,
+     "bias": -0.07,
+     "mstd": 2.12,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.38,
+     "mae": 1.81,
+     "bias": 0.08,
+     "mstd": 2.72,
+     "n": 365
+    }
+   }
+  },
+  "HOU": {
+   "high": {
+    "lead1": {
+     "sd": 2.17,
+     "mae": 1.64,
+     "bias": -0.57,
+     "mstd": 1.64,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 2.37,
+     "mae": 1.87,
+     "bias": -0.59,
+     "mstd": 1.8,
+     "n": 364
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 1.97,
+     "mae": 1.52,
+     "bias": 0.01,
+     "mstd": 1.75,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 2.23,
+     "mae": 1.74,
+     "bias": 0.17,
+     "mstd": 1.93,
+     "n": 364
+    }
+   }
+  },
+  "LAS": {
+   "high": {
+    "lead1": {
+     "sd": 1.55,
+     "mae": 1.2,
+     "bias": -0.51,
+     "mstd": 1.46,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 1.76,
+     "mae": 1.46,
+     "bias": -0.69,
+     "mstd": 1.32,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.2,
+     "mae": 1.98,
+     "bias": -1.05,
+     "mstd": 4.72,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.33,
+     "mae": 1.91,
+     "bias": -0.62,
+     "mstd": 5.38,
+     "n": 365
+    }
+   }
+  },
+  "LAX": {
+   "high": {
+    "lead1": {
+     "sd": 2.84,
+     "mae": 2.21,
+     "bias": 0.18,
+     "mstd": 3.42,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 3.39,
+     "mae": 2.58,
+     "bias": 0.26,
+     "mstd": 3.34,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 1.55,
+     "mae": 1.38,
+     "bias": -0.79,
+     "mstd": 3.66,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 1.73,
+     "mae": 1.35,
+     "bias": -0.16,
+     "mstd": 4.67,
+     "n": 365
+    }
+   }
+  },
+  "MDW": {
+   "high": {
+    "lead1": {
+     "sd": 2.19,
+     "mae": 1.74,
+     "bias": -0.49,
+     "mstd": 1.88,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.79,
+     "mae": 2.24,
+     "bias": -0.67,
+     "mstd": 1.93,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.11,
+     "mae": 1.61,
+     "bias": -0.13,
+     "mstd": 1.84,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.59,
+     "mae": 1.97,
+     "bias": 0.05,
+     "mstd": 2.49,
+     "n": 365
+    }
+   }
+  },
+  "MIA": {
+   "high": {
+    "lead1": {
+     "sd": 1.49,
+     "mae": 1.43,
+     "bias": -1.08,
+     "mstd": 1.43,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 1.64,
+     "mae": 1.53,
+     "bias": -0.96,
+     "mstd": 1.69,
+     "n": 364
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 1.9,
+     "mae": 1.49,
+     "bias": -0.22,
+     "mstd": 2.04,
+     "n": 362
+    },
+    "lead2": {
+     "sd": 2.03,
+     "mae": 1.55,
+     "bias": 0.31,
+     "mstd": 2.67,
+     "n": 362
+    }
+   }
+  },
+  "MSP": {
+   "high": {
+    "lead1": {
+     "sd": 2.45,
+     "mae": 1.96,
+     "bias": -0.57,
+     "mstd": 1.76,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.94,
+     "mae": 2.41,
+     "bias": -0.67,
+     "mstd": 2.16,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.13,
+     "mae": 1.68,
+     "bias": -0.23,
+     "mstd": 1.95,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.53,
+     "mae": 1.95,
+     "bias": -0.1,
+     "mstd": 2.62,
+     "n": 365
+    }
+   }
+  },
+  "MSY": {
+   "high": {
+    "lead1": {
+     "sd": 2.01,
+     "mae": 1.6,
+     "bias": -0.62,
+     "mstd": 1.51,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.32,
+     "mae": 1.76,
+     "bias": -0.48,
+     "mstd": 1.89,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.17,
+     "mae": 1.71,
+     "bias": 0.7,
+     "mstd": 1.59,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.37,
+     "mae": 1.89,
+     "bias": 0.75,
+     "mstd": 1.66,
+     "n": 365
+    }
+   }
+  },
+  "NYC": {
+   "high": {
+    "lead1": {
+     "sd": 2.33,
+     "mae": 1.78,
+     "bias": -0.21,
+     "mstd": 1.75,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.7,
+     "mae": 2.04,
+     "bias": -0.38,
+     "mstd": 1.99,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.49,
+     "mae": 1.89,
+     "bias": -0.49,
+     "mstd": 2.39,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.8,
+     "mae": 2.06,
+     "bias": -0.27,
+     "mstd": 2.58,
+     "n": 365
+    }
+   }
+  },
+  "OKC": {
+   "high": {
+    "lead1": {
+     "sd": 2.54,
+     "mae": 2.0,
+     "bias": -0.61,
+     "mstd": 1.58,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 3.14,
+     "mae": 2.43,
+     "bias": -0.63,
+     "mstd": 2.13,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.68,
+     "mae": 2.44,
+     "bias": 1.31,
+     "mstd": 1.87,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.92,
+     "mae": 2.65,
+     "bias": 1.52,
+     "mstd": 2.33,
+     "n": 365
+    }
+   }
+  },
+  "PHL": {
+   "high": {
+    "lead1": {
+     "sd": 2.28,
+     "mae": 2.05,
+     "bias": -1.13,
+     "mstd": 1.68,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.77,
+     "mae": 2.36,
+     "bias": -1.05,
+     "mstd": 1.67,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.2,
+     "mae": 1.74,
+     "bias": -0.72,
+     "mstd": 1.85,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.32,
+     "mae": 1.79,
+     "bias": -0.57,
+     "mstd": 2.15,
+     "n": 365
+    }
+   }
+  },
+  "PHX": {
+   "high": {
+    "lead1": {
+     "sd": 1.76,
+     "mae": 1.44,
+     "bias": -0.87,
+     "mstd": 1.28,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 1.87,
+     "mae": 1.64,
+     "bias": -1.03,
+     "mstd": 1.36,
+     "n": 364
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.19,
+     "mae": 1.89,
+     "bias": -1.05,
+     "mstd": 5.38,
+     "n": 363
+    },
+    "lead2": {
+     "sd": 2.31,
+     "mae": 1.65,
+     "bias": -0.2,
+     "mstd": 6.73,
+     "n": 363
+    }
+   }
+  },
+  "SAN": {
+   "high": {
+    "lead1": {
+     "sd": 2.36,
+     "mae": 1.84,
+     "bias": 0.22,
+     "mstd": 3.56,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 2.85,
+     "mae": 2.17,
+     "bias": 0.23,
+     "mstd": 3.52,
+     "n": 364
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.34,
+     "mae": 1.8,
+     "bias": -0.1,
+     "mstd": 2.93,
+     "n": 364
+    },
+    "lead2": {
+     "sd": 2.57,
+     "mae": 1.96,
+     "bias": 0.38,
+     "mstd": 3.67,
+     "n": 364
+    }
+   }
+  },
+  "SAT": {
+   "high": {
+    "lead1": {
+     "sd": 2.27,
+     "mae": 1.77,
+     "bias": -0.44,
+     "mstd": 1.5,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.51,
+     "mae": 1.94,
+     "bias": -0.42,
+     "mstd": 1.76,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.5,
+     "mae": 1.96,
+     "bias": 0.14,
+     "mstd": 1.89,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.96,
+     "mae": 2.37,
+     "bias": 0.43,
+     "mstd": 1.88,
+     "n": 365
+    }
+   }
+  },
+  "SDF": {
+   "high": {
+    "lead1": {
+     "sd": 2.44,
+     "mae": 1.89,
+     "bias": -0.5,
+     "mstd": 2.06,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 3.02,
+     "mae": 2.3,
+     "bias": -0.69,
+     "mstd": 1.83,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.23,
+     "mae": 1.67,
+     "bias": -0.01,
+     "mstd": 1.65,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.47,
+     "mae": 1.89,
+     "bias": -0.08,
+     "mstd": 2.72,
+     "n": 365
+    }
+   }
+  },
+  "SEA": {
+   "high": {
+    "lead1": {
+     "sd": 2.13,
+     "mae": 1.7,
+     "bias": -0.63,
+     "mstd": 1.65,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.37,
+     "mae": 1.87,
+     "bias": -0.65,
+     "mstd": 1.85,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 1.57,
+     "mae": 1.19,
+     "bias": 0.12,
+     "mstd": 1.43,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 1.65,
+     "mae": 1.27,
+     "bias": -0.01,
+     "mstd": 2.0,
+     "n": 365
+    }
+   }
+  },
+  "SFO": {
+   "high": {
+    "lead1": {
+     "sd": 2.94,
+     "mae": 2.35,
+     "bias": -0.42,
+     "mstd": 2.26,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 3.42,
+     "mae": 2.71,
+     "bias": -0.01,
+     "mstd": 3.25,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 1.57,
+     "mae": 1.22,
+     "bias": 0.06,
+     "mstd": 1.92,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 1.86,
+     "mae": 1.47,
+     "bias": 0.47,
+     "mstd": 2.08,
+     "n": 365
+    }
+   }
+  },
+  "TTN": {
+   "high": {
+    "lead1": {
+     "sd": 2.16,
+     "mae": 1.72,
+     "bias": -0.26,
+     "mstd": 1.54,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.59,
+     "mae": 2.01,
+     "bias": -0.35,
+     "mstd": 1.67,
+     "n": 365
+    }
+   },
+   "low": {
+    "lead1": {
+     "sd": 2.27,
+     "mae": 1.8,
+     "bias": 0.45,
+     "mstd": 1.72,
+     "n": 365
+    },
+    "lead2": {
+     "sd": 2.54,
+     "mae": 2.04,
+     "bias": 0.6,
+     "mstd": 1.95,
+     "n": 365
+    }
+   }
+  }
+ },
+ "market_anchor": {
+  "sim_weight": 0.2,
+  "max_spread_c": 10,
+  "note": "sim_p = sim_weight x sim + (1 - sim_weight) x Kalshi mid, only on a two-sided book with spread <= max_spread_c. 1.0 = sim alone. Replay Oct 28-29 (162 boards): 0.4 cut median best edge 18.8c -> 8c and Brier 0.0812 -> 0.0683; the market's center missed by 1.0F vs the sim's 1.3F. sim_only_p in each line keeps the raw sim. 2026-10-30 10:15 chair: 0.4->0.3 (autopsy brier_vs_market sim .0443 vs mkt .0234 + edges_not_holding 21/25; replay 223 boards Brier .0694->.0684). 2026-10-31 10:18 chair: 0.3->0.2 (autopsy brier_vs_market 36 rows sim .0434 vs mkt .0228 + edges_not_holding 21/25; floor 0.2 reached)."
+ },
+ "recalibration": {
+  "enabled": true,
+  "window_days": 14,
+  "min_samples": 6,
+  "brier_gap_max": 0.01,
+  "z_abs": 2.0,
+  "z_rate_max": 0.12,
+  "z_tight_rate_max": 0.6,
+  "city_bias_max_f": 1.5,
+  "divergence_p": 0.15,
+  "min_divergences": 10,
+  "edge_fail_rate_max": 0.6,
+  "note": "Autopsy packets carry a 'recalibration' block built from logs\\wx_brier.jsonl over window_days. Triggers: sim Brier worse than market Brier by > brier_gap_max; share of misses beyond z_abs sigma > z_rate_max (too tight) or share under 0.5 sigma > z_tight_rate_max (too wide); this city's mean miss beyond +-city_bias_max_f; on brackets where sim and market differed by >= divergence_p, market closer more than edge_fail_rate_max of the time. Each check names the knobs to move and the evidence."
+ },
+ "sigma_table_fitted": "2026-10-29"
+}

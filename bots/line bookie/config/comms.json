@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "root": "comms",
+  "lanes": {
+    "inbox": {
+      "dir": "comms\\inbox",
+      "dir_note": "bot -> agent: packets (game packages, tuning packets). Agent reads *.json"
+    },
+    "orders": {
+      "dir": "comms\\orders",
+      "dir_note": "agent -> bot: order requests <id>.json. Public build: parked in comms\\pending until you confirm each one"
+    },
+    "done": {
+      "dir": "comms\\done",
+      "dir_note": "processed/archived: done\\packets (agent moves finished packets), done\\orders (bookie archives requests), done\\failed"
+    },
+    "relay": {
+      "dir": "comms\\relay",
+      "dir_note": "bot -> anyone (agent, phone app, other bots): receipts + events"
+    },
+    "pending": {
+      "dir": "comms\\pending",
+      "dir_note": "public build: agent tickets waiting for your confirmation (python line_bookie.py confirm)"
+    }
+  },
+  "naming": {
+    "packet": "line_bookie - <lane>_<AWAY>_at|v_<HOME>_<stamp>.json",
+    "receipt": "receipt_<id>.json",
+    "event": "event_<step>_<key>_<stamp>.json"
+  },
+  "write_rule": "write <name>.tmp then atomic rename to *.json; watchers glob *.json only",
+  "legacy_order_inbox": "inbox\\bookie_orders (optional legacy read)"
+}
