@@ -1,0 +1,123 @@
+{
+  "name": "Caris LeVert",
+  "slug": "caris_levert",
+  "espn_player_id": null,
+  "nba_player_id": 1627747,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.584145+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.178,
+      "ts_pct": 0.518,
+      "efg_pct": 0.494,
+      "ast_pct": 0.202,
+      "reb_pct": 0.047,
+      "oreb_pct": 0.018,
+      "dreb_pct": 0.074,
+      "pie": 0.081,
+      "off_rating": 108.6,
+      "def_rating": 107.7,
+      "net_rating": 0.8,
+      "pace": 101.1,
+      "tov_pct": 12.3
+    },
+    "averages": {
+      "gp": 60,
+      "min": 19.2,
+      "pts": 7.4,
+      "reb": 2.0,
+      "ast": 2.7,
+      "fga": 6.5,
+      "fgm": 2.7,
+      "tpa": 3.0,
+      "tpm": 1.0,
+      "fta": 1.4,
+      "ftm": 1.0,
+      "tov": 1.4,
+      "stl": 0.9,
+      "blk": 0.7
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 19.2,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with pistons"
+        },
+        "fga": {
+          "mean": 6.5,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with pistons"
+        },
+        "tpa": {
+          "mean": 3.0,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with pistons"
+        },
+        "pts": {
+          "mean": 7.4,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with pistons"
+        },
+        "reb": {
+          "mean": 2.0,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with pistons"
+        },
+        "ast": {
+          "mean": 2.7,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with pistons"
+        },
+        "tpm": {
+          "mean": 1.0,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with pistons"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612765 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.584145+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.584145+00:00",
+  "season_team_abbr": "DET",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "pistons",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:40.764467+00:00"
+  }
+}

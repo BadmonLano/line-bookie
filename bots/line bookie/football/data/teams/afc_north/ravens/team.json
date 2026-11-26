@@ -1,0 +1,322 @@
+{
+ "team_key": "ravens",
+ "display_name": "Baltimore Ravens",
+ "abbrev": "BAL",
+ "espn_team_id": "33",
+ "conference": "AFC",
+ "division": "AFC North",
+ "division_key": "afc_north",
+ "location": "Baltimore",
+ "roster_size": 79,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872659",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Baltimore Ravens at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "41",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872938",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "New Orleans Saints at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "24",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872960",
+   "week": 3,
+   "date_utc": "2026-09-27T20:25Z",
+   "name": "Baltimore Ravens at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Maracan\u00e3 Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "34",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872973",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Tennessee Titans at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "18",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872993",
+   "week": 5,
+   "date_utc": "2026-10-12T00:20Z",
+   "name": "Baltimore Ravens at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "30",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872997",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Baltimore Ravens at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "10",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873012",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Cincinnati Bengals at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "35",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873026",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Baltimore Ravens at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873037",
+   "week": 9,
+   "date_utc": "2026-11-06T01:15Z",
+   "name": "Jacksonville Jaguars at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873065",
+   "week": 10,
+   "date_utc": "2026-11-17T01:15Z",
+   "name": "Los Angeles Chargers at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873068",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Baltimore Ravens at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873085",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "Baltimore Ravens at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873116",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Tampa Bay Buccaneers at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873128",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Baltimore Ravens at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873149",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "Cleveland Browns at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873156",
+   "week": 17,
+   "date_utc": "2027-01-01T01:15Z",
+   "name": "Baltimore Ravens at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873183",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Pittsburgh Steelers at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

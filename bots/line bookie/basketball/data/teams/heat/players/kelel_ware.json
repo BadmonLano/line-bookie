@@ -1,0 +1,123 @@
+{
+  "name": "Kel'el Ware",
+  "slug": "kelel_ware",
+  "espn_player_id": null,
+  "nba_player_id": 1642276,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.443145+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.174,
+      "ts_pct": 0.616,
+      "efg_pct": 0.601,
+      "ast_pct": 0.046,
+      "reb_pct": 0.18,
+      "oreb_pct": 0.113,
+      "dreb_pct": 0.247,
+      "pie": 0.137,
+      "off_rating": 113.1,
+      "def_rating": 114.1,
+      "net_rating": -1.0,
+      "pace": 105.48,
+      "tov_pct": 7.7
+    },
+    "averages": {
+      "gp": 77,
+      "min": 22.1,
+      "pts": 11.1,
+      "reb": 9.0,
+      "ast": 0.7,
+      "fga": 8.4,
+      "fgm": 4.5,
+      "tpa": 3.0,
+      "tpm": 1.2,
+      "fta": 1.2,
+      "ftm": 0.9,
+      "tov": 0.8,
+      "stl": 0.8,
+      "blk": 1.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 22.1,
+          "std": null,
+          "n": 77,
+          "source": "2025-26 stint with heat"
+        },
+        "fga": {
+          "mean": 8.4,
+          "std": null,
+          "n": 77,
+          "source": "2025-26 stint with heat"
+        },
+        "tpa": {
+          "mean": 3.0,
+          "std": null,
+          "n": 77,
+          "source": "2025-26 stint with heat"
+        },
+        "pts": {
+          "mean": 11.1,
+          "std": null,
+          "n": 77,
+          "source": "2025-26 stint with heat"
+        },
+        "reb": {
+          "mean": 9.0,
+          "std": null,
+          "n": 77,
+          "source": "2025-26 stint with heat"
+        },
+        "ast": {
+          "mean": 0.7,
+          "std": null,
+          "n": 77,
+          "source": "2025-26 stint with heat"
+        },
+        "tpm": {
+          "mean": 1.2,
+          "std": null,
+          "n": 77,
+          "source": "2025-26 stint with heat"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612748 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.443145+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.443145+00:00",
+  "season_team_abbr": "MIA",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "heat",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:43.867513+00:00"
+  }
+}

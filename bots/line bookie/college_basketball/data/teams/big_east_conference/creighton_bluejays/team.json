@@ -1,0 +1,581 @@
+{
+ "team_key": "creighton_bluejays",
+ "display_name": "Creighton Bluejays",
+ "abbrev": "CREI",
+ "espn_team_id": "156",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "Creighton",
+ "roster_size": 15,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401909490",
+   "week": null,
+   "date_utc": "2026-11-03T01:00Z",
+   "name": "Kansas City Roos at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "140",
+   "away": "KC",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909491",
+   "week": null,
+   "date_utc": "2026-11-06T01:00Z",
+   "name": "Le Moyne Dolphins at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2330",
+   "away": "LEM",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909492",
+   "week": null,
+   "date_utc": "2026-11-11T02:00Z",
+   "name": "Creighton Bluejays at Kansas State Wildcats",
+   "home_id": "2306",
+   "home": "KSU",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Bramlage Coliseum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401909493",
+   "week": null,
+   "date_utc": "2026-11-15T20:00Z",
+   "name": "Creighton Bluejays at Iowa Hawkeyes",
+   "home_id": "2294",
+   "home": "IOWA",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Casey's Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401909494",
+   "week": null,
+   "date_utc": "2026-11-19T02:00Z",
+   "name": "Bethune-Cookman Wildcats at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2065",
+   "away": "BCU",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401909495",
+   "week": null,
+   "date_utc": "2026-11-24T22:30Z",
+   "name": "Michigan Wolverines at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "T-Mobile Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909496",
+   "week": null,
+   "date_utc": "2026-12-02T01:00Z",
+   "name": "Oral Roberts Golden Eagles at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "198",
+   "away": "ORU",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909497",
+   "week": null,
+   "date_utc": "2026-12-05T18:00Z",
+   "name": "Nebraska Cornhuskers at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401909498",
+   "week": null,
+   "date_utc": "2026-12-13T03:00Z",
+   "name": "Gonzaga Bulldogs at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2250",
+   "away": "GONZ",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401909499",
+   "week": null,
+   "date_utc": "2026-12-16T01:00Z",
+   "name": "Mount St. Mary's Mountaineers at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "116",
+   "away": "MSM",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920572",
+   "week": null,
+   "date_utc": "2026-12-20T01:00Z",
+   "name": "Villanova Wildcats at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920574",
+   "week": null,
+   "date_utc": "2026-12-23T01:30Z",
+   "name": "Creighton Bluejays at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920582",
+   "week": null,
+   "date_utc": "2026-12-31T22:00Z",
+   "name": "Marquette Golden Eagles at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920586",
+   "week": null,
+   "date_utc": "2027-01-03T19:00Z",
+   "name": "UConn Huskies at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401920590",
+   "week": null,
+   "date_utc": "2027-01-06T23:00Z",
+   "name": "Creighton Bluejays at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920596",
+   "week": null,
+   "date_utc": "2027-01-09T17:00Z",
+   "name": "Creighton Bluejays at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920603",
+   "week": null,
+   "date_utc": "2027-01-14T02:00Z",
+   "name": "DePaul Blue Demons at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920607",
+   "week": null,
+   "date_utc": "2027-01-16T20:30Z",
+   "name": "St. John's Red Storm at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920612",
+   "week": null,
+   "date_utc": "2027-01-21T00:00Z",
+   "name": "Creighton Bluejays at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920621",
+   "week": null,
+   "date_utc": "2027-01-28T00:00Z",
+   "name": "Creighton Bluejays at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920626",
+   "week": null,
+   "date_utc": "2027-01-30T20:30Z",
+   "name": "Georgetown Hoyas at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920630",
+   "week": null,
+   "date_utc": "2027-02-04T02:00Z",
+   "name": "Providence Friars at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920637",
+   "week": null,
+   "date_utc": "2027-02-07T21:30Z",
+   "name": "Creighton Bluejays at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920641",
+   "week": null,
+   "date_utc": "2027-02-10T23:30Z",
+   "name": "Creighton Bluejays at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920648",
+   "week": null,
+   "date_utc": "2027-02-14T20:00Z",
+   "name": "Seton Hall Pirates at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920650",
+   "week": null,
+   "date_utc": "2027-02-18T01:30Z",
+   "name": "Creighton Bluejays at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920663",
+   "week": null,
+   "date_utc": "2027-02-25T01:30Z",
+   "name": "Xavier Musketeers at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920666",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "Creighton Bluejays at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920671",
+   "week": null,
+   "date_utc": "2027-03-03T02:30Z",
+   "name": "Butler Bulldogs at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920675",
+   "week": null,
+   "date_utc": "2027-03-07T01:00Z",
+   "name": "Creighton Bluejays at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

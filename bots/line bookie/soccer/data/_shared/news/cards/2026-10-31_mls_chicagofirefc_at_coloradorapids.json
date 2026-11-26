@@ -1,0 +1,321 @@
+{
+ "fixture": {
+  "event_id": "761923",
+  "league": "mls",
+  "code": "usa.1",
+  "tip": "2026-11-01T01:30:00+00:00",
+  "hours_to_tip": 0.11,
+  "et_date": "2026-10-31",
+  "home": "Colorado Rapids",
+  "away": "Chicago Fire FC",
+  "home_id": "184",
+  "away_id": "182"
+ },
+ "generated_at": "2026-10-31T21:24:49-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "MLS lists Robin Lod out with a lower-body injury, and Chicago says he is not available for selection in Colorado.",
+   "players": [
+    "Robin Lod"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 28.4,
+    "window_h": 30.1,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.chicagofirefc.com/news/matchday-chicago-fire-fc-faces-colorado-rapids-in-last-road-match-of-regular-season",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "MLS lists Sam Rogers out with a lower-body injury, and Chicago says he is not available for selection in Colorado.",
+   "players": [
+    "Sam Rogers"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 28.4,
+    "window_h": 30.1,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.chicagofirefc.com/news/matchday-chicago-fire-fc-faces-colorado-rapids-in-last-road-match-of-regular-season",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "MLS lists Reggie Cannon, Youssef Maziz and Ibrahim Sadiq out with leg injuries and Zack Steffen out with a shoulder injury.",
+   "players": [
+    "Reggie Cannon",
+    "Youssef Maziz",
+    "Ibrahim Sadiq",
+    "Zack Steffen"
+   ],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 28.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "MLS lists Josh Atencio and Kosi Thompson suspended and out, with Atencio out for yellow-card accumulation and Thompson out after a red card.",
+   "players": [
+    "Josh Atencio",
+    "Kosi Thompson"
+   ],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 28.4,
+    "window_h": 30.1,
+    "sources": 3,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://x.com/BurgundyWave/status/2116285025054548332",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.squawka.com/us/mls/mls-injuries-and-suspensions/",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "lineup",
+   "status": "verified",
+   "claim": "Colorado's confirmed XI is Hansen; Rosenberry, Williams, Holding, Navarro; Whittaker, Ojediran, Frederick; Aaronson, Yapi and Minoungou, with a short bench.",
+   "players": [
+    "Nicolas Hansen",
+    "Keegan Rosenberry",
+    "Loïc Williams",
+    "Rob Holding",
+    "Miguel Navarro",
+    "Morgan Whittaker",
+    "Hamzat Ojediran",
+    "Wayne Frederick",
+    "Paxten Aaronson",
+    "Darren Yapi",
+    "Georgi Minoungou"
+   ],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-11-01T00:31:31+00:00",
+   "verify": {
+    "age_h": 0.9,
+    "window_h": 20.1,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://x.com/BurgundyWave/status/2116690922754974162",
+     "tier": "reported"
+    },
+    {
+     "url": "https://x.com/RMSoccerJournal/status/2116689559258124368",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "Chicago, already in the playoffs, can clinch the Eastern fourth seed and first-round home field with a win and a Charlotte loss or draw, while Philip Zinckernagel needs one goal or assist to reach the club's top 10 in goal contributions.",
+   "players": [
+    "Philip Zinckernagel"
+   ],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-30T19:39:00+00:00",
+   "verify": {
+    "age_h": 29.7,
+    "window_h": 720.1,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://ontapsportsnet.com/fire/preview-chicago-fire-fc-at-colorado-rapids",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.chicagofirefc.com/news/matchday-chicago-fire-fc-faces-colorado-rapids-in-last-road-match-of-regular-season",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "congestion",
+   "status": "verified",
+   "claim": "Both clubs are on a short turnaround after Wednesday matches, Colorado drawing 2-2 at San Jose and Chicago drawing 2-2 with Orlando.",
+   "players": [],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-29T03:30:00+00:00",
+   "verify": {
+    "age_h": 69.9,
+    "window_h": 168.1,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.chicagofirefc.com/news/match-recap-chicago-fire-fc-earns-2-2-draw-against-orlando-city-sc-in-soldier-field-season-finale",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.coloradorapids.com/news/preview-rapids-look-to-clinch-playoffspot-on-fan-appreciation-night-in-colorado",
+     "tier": "reported"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "kind": "status",
+   "status": "unverified",
+   "claim": "Mbekezeli Mbokazi and Dje D'Avilla return from yellow-card suspensions and both start, Mbokazi at center back and D'Avilla in midfield.",
+   "players": [
+    "Mbekezeli Mbokazi",
+    "Dje D'Avilla"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T06:00:00+00:00",
+   "verify": {
+    "age_h": 19.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.chicagofirefc.com/news/matchday-chicago-fire-fc-faces-colorado-rapids-in-last-road-match-of-regular-season",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  },
+  {
+   "kind": "lineup",
+   "status": "unverified",
+   "claim": "Gregg Berhalter made six changes from Wednesday, starting Jonathan Bamba, Johan Gómez, Philip Zinckernagel and Maren Haile-Selassie, with Robert Lewandowski on the bench.",
+   "players": [
+    "Jonathan Bamba",
+    "Johan Gómez",
+    "Philip Zinckernagel",
+    "Maren Haile-Selassie",
+    "Robert Lewandowski"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T06:00:00+00:00",
+   "verify": {
+    "age_h": 19.4,
+    "window_h": 20.1,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.chicagofirefc.com/news/matchday-chicago-fire-fc-faces-colorado-rapids-in-last-road-match-of-regular-season",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  },
+  {
+   "kind": "role",
+   "status": "unverified",
+   "claim": "Colorado's confirmed XI starts captain Keegan Rosenberry at right back in place of suspended Kosi Thompson.",
+   "players": [
+    "Keegan Rosenberry"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-11-01T00:36:56+00:00",
+   "verify": {
+    "age_h": 0.8,
+    "window_h": 72.1,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://x.com/BurgundyWave/status/2116285025054548332",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  },
+  {
+   "kind": "motivation",
+   "status": "unverified",
+   "claim": "Colorado can clinch an MLS Cup Playoff berth with a win and help, or even a draw in some scenarios, on Fan Appreciation Night in its final home match.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-30T16:00:00+00:00",
+   "verify": {
+    "age_h": 33.4,
+    "window_h": 720.1,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.coloradorapids.com/news/preview-rapids-look-to-clinch-playoffspot-on-fan-appreciation-night-in-colorado",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  }
+ ],
+ "stale_count": 9
+}

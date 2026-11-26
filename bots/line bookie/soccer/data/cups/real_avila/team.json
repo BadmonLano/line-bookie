@@ -1,0 +1,788 @@
+{
+ "team_key": "real_avila",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Real Ávila",
+ "abbrev": "AVI",
+ "espn_team_id": "22439",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Álvaro Cortés",
+   "slug": "alvaro_cortes",
+   "espn_player_id": "300377",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Klavs Lauva",
+   "slug": "klavs_lauva",
+   "espn_player_id": "342923",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Parsa Baghersad",
+   "slug": "parsa_baghersad",
+   "espn_player_id": "3138610",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Óscar De Frutos",
+   "slug": "oscar_de_frutos",
+   "espn_player_id": "303964",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Del Amo",
+   "slug": "jesus_del_amo",
+   "espn_player_id": "331731",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Asier Grande",
+   "slug": "asier_grande",
+   "espn_player_id": "353463",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Luengo",
+   "slug": "carlos_luengo",
+   "espn_player_id": "411590",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Khalifa Fall",
+   "slug": "khalifa_fall",
+   "espn_player_id": "413519",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Boubacar Bonfing Diallo",
+   "slug": "boubacar_bonfing_diallo",
+   "espn_player_id": "3126315",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Muñiz García",
+   "slug": "alejandro_muniz_garcia",
+   "espn_player_id": "3138572",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fernando Díaz",
+   "slug": "fernando_diaz",
+   "espn_player_id": "127323",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Sarmiento",
+   "slug": "jorge_sarmiento",
+   "espn_player_id": "375682",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adilson Fernandes",
+   "slug": "adilson_fernandes",
+   "espn_player_id": "394871",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel De La Peña",
+   "slug": "miguel_de_la_pena",
+   "espn_player_id": "394901",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bless Aniekan",
+   "slug": "bless_aniekan",
+   "espn_player_id": "397426",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nico Toca",
+   "slug": "nico_toca",
+   "espn_player_id": "406393",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mouhamed Ndiaye Sarr",
+   "slug": "mouhamed_ndiaye_sarr",
+   "espn_player_id": "3138609",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gahyeong Joo",
+   "slug": "gahyeong_joo",
+   "espn_player_id": "3139378",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Forcen",
+   "slug": "luis_forcen",
+   "espn_player_id": "265994",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego González",
+   "slug": "diego_gonzalez",
+   "espn_player_id": "300164",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Darius Fustos",
+   "slug": "darius_fustos",
+   "espn_player_id": "353710",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mamadou Sarr",
+   "slug": "mamadou_sarr",
+   "espn_player_id": "355433",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Antonio Molina",
+   "slug": "antonio_molina",
+   "espn_player_id": "379189",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bassirou Lo",
+   "slug": "bassirou_lo",
+   "espn_player_id": "395680",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guillermo Castrillejo Manso",
+   "slug": "guillermo_castrillejo_manso",
+   "espn_player_id": "3131034",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Oier Kortazar Eskauriaza",
+   "slug": "oier_kortazar_eskauriaza",
+   "espn_player_id": "3133806",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Millán Coutiño",
+   "slug": "alejandro_millan_coutino",
+   "espn_player_id": "3138611",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joao Vitor De Oliveira",
+   "slug": "joao_vitor_de_oliveira",
+   "espn_player_id": "3142334",
+   "current_team": "real_avila",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Álvaro Cortés",
+   "position": "G"
+  },
+  {
+   "name": "Klavs Lauva",
+   "position": "G"
+  },
+  {
+   "name": "Parsa Baghersad",
+   "position": "G"
+  },
+  {
+   "name": "Óscar De Frutos",
+   "position": "D"
+  },
+  {
+   "name": "Jesús Del Amo",
+   "position": "D"
+  },
+  {
+   "name": "Asier Grande",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Luengo",
+   "position": "D"
+  },
+  {
+   "name": "Khalifa Fall",
+   "position": "D"
+  },
+  {
+   "name": "Boubacar Bonfing Diallo",
+   "position": "D"
+  },
+  {
+   "name": "Alejandro Muñiz García",
+   "position": "D"
+  },
+  {
+   "name": "Fernando Díaz",
+   "position": "M"
+  },
+  {
+   "name": "Jorge Sarmiento",
+   "position": "M"
+  },
+  {
+   "name": "Adilson Fernandes",
+   "position": "M"
+  },
+  {
+   "name": "Miguel De La Peña",
+   "position": "M"
+  },
+  {
+   "name": "Bless Aniekan",
+   "position": "M"
+  },
+  {
+   "name": "Nico Toca",
+   "position": "M"
+  },
+  {
+   "name": "Mouhamed Ndiaye Sarr",
+   "position": "M"
+  },
+  {
+   "name": "Gahyeong Joo",
+   "position": "M"
+  },
+  {
+   "name": "Luis Forcen",
+   "position": "F"
+  },
+  {
+   "name": "Diego González",
+   "position": "F"
+  },
+  {
+   "name": "Darius Fustos",
+   "position": "F"
+  },
+  {
+   "name": "Mamadou Sarr",
+   "position": "F"
+  },
+  {
+   "name": "Antonio Molina",
+   "position": "F"
+  },
+  {
+   "name": "Bassirou Lo",
+   "position": "F"
+  },
+  {
+   "name": "Guillermo Castrillejo Manso",
+   "position": "F"
+  },
+  {
+   "name": "Oier Kortazar Eskauriaza",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Millán Coutiño",
+   "position": "F"
+  },
+  {
+   "name": "Joao Vitor De Oliveira",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4514,
+  "def": 2.2151,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WL",
+  "name": "Real Ávila",
+  "built": "2026-10-26T17:19:00.029683-04:00"
+ },
+ "key_players": [
+  "Óscar De Frutos",
+  "Jesús Del Amo",
+  "Asier Grande"
+ ],
+ "keeper": "Álvaro Cortés",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:19:01.178926-04:00"
+}

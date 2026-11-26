@@ -1,0 +1,626 @@
+{
+ "team_key": "avranches",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Avranches",
+ "abbrev": "AVR",
+ "espn_team_id": "9017",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Anthony Beuve",
+   "slug": "anthony_beuve",
+   "espn_player_id": "133316",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Keny Bertheaume",
+   "slug": "keny_bertheaume",
+   "espn_player_id": "356504",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Emeric Dudouit",
+   "slug": "emeric_dudouit",
+   "espn_player_id": "166668",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bryan Djile Nokoue",
+   "slug": "bryan_djile_nokoue",
+   "espn_player_id": "324741",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aly-Enzo Hamon",
+   "slug": "aly_enzo_hamon",
+   "espn_player_id": "405173",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Paul Terrien",
+   "slug": "paul_terrien",
+   "espn_player_id": "415890",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sasha Delestre",
+   "slug": "sasha_delestre",
+   "espn_player_id": "415893",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ethan Cloarec",
+   "slug": "ethan_cloarec",
+   "espn_player_id": "3132084",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Charles Boateng",
+   "slug": "charles_boateng",
+   "espn_player_id": "114628",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jessy Pi",
+   "slug": "jessy_pi",
+   "espn_player_id": "191943",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noah Françoise",
+   "slug": "noah_francoise",
+   "espn_player_id": "333229",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loïs Martins",
+   "slug": "lois_martins",
+   "espn_player_id": "369854",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Killian Gesmier",
+   "slug": "killian_gesmier",
+   "espn_player_id": "415887",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hereba Savane",
+   "slug": "hereba_savane",
+   "espn_player_id": "3117131",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Carl Cottereau",
+   "slug": "carl_cottereau",
+   "espn_player_id": "3143268",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anas Lamrabette",
+   "slug": "anas_lamrabette",
+   "espn_player_id": "356239",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noah Adekalom",
+   "slug": "noah_adekalom",
+   "espn_player_id": "384850",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mehdi Moujetzky",
+   "slug": "mehdi_moujetzky",
+   "espn_player_id": "397785",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ali Dicko",
+   "slug": "ali_dicko",
+   "espn_player_id": "415883",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kenny Herbin",
+   "slug": "kenny_herbin",
+   "espn_player_id": "417614",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ibrahima Doucouré",
+   "slug": "ibrahima_doucoure",
+   "espn_player_id": "3116620",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Zacharie Iscaye",
+   "slug": "zacharie_iscaye",
+   "espn_player_id": "3132083",
+   "current_team": "avranches",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Anthony Beuve",
+   "position": "G"
+  },
+  {
+   "name": "Keny Bertheaume",
+   "position": "G"
+  },
+  {
+   "name": "Emeric Dudouit",
+   "position": "D"
+  },
+  {
+   "name": "Bryan Djile Nokoue",
+   "position": "D"
+  },
+  {
+   "name": "Aly-Enzo Hamon",
+   "position": "D"
+  },
+  {
+   "name": "Paul Terrien",
+   "position": "D"
+  },
+  {
+   "name": "Sasha Delestre",
+   "position": "D"
+  },
+  {
+   "name": "Ethan Cloarec",
+   "position": "D"
+  },
+  {
+   "name": "Charles Boateng",
+   "position": "M"
+  },
+  {
+   "name": "Jessy Pi",
+   "position": "M"
+  },
+  {
+   "name": "Noah Françoise",
+   "position": "M"
+  },
+  {
+   "name": "Loïs Martins",
+   "position": "M"
+  },
+  {
+   "name": "Killian Gesmier",
+   "position": "M"
+  },
+  {
+   "name": "Hereba Savane",
+   "position": "M"
+  },
+  {
+   "name": "Carl Cottereau",
+   "position": "M"
+  },
+  {
+   "name": "Anas Lamrabette",
+   "position": "F"
+  },
+  {
+   "name": "Noah Adekalom",
+   "position": "F"
+  },
+  {
+   "name": "Mehdi Moujetzky",
+   "position": "F"
+  },
+  {
+   "name": "Ali Dicko",
+   "position": "F"
+  },
+  {
+   "name": "Kenny Herbin",
+   "position": "F"
+  },
+  {
+   "name": "Ibrahima Doucouré",
+   "position": "F"
+  },
+  {
+   "name": "Zacharie Iscaye",
+   "position": "F"
+  }
+ ],
+ "roster_size": 22,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.445,
+  "def": 2.247,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "DL",
+  "name": "Avranches",
+  "built": "2026-11-12T19:02:24.443289-05:00"
+ },
+ "key_players": [
+  "Emeric Dudouit",
+  "Bryan Djile Nokoue",
+  "Aly-Enzo Hamon"
+ ],
+ "keeper": "Anthony Beuve",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:02:25.520849-05:00"
+}

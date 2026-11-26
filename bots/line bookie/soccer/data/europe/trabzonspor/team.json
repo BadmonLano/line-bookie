@@ -1,0 +1,1270 @@
+{
+ "team_key": "trabzonspor",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Trabzonspor",
+ "abbrev": "TRAB",
+ "espn_team_id": "997",
+ "espn_slug": "tur.trabzonspor",
+ "domestic_league": "tur.1",
+ "domestic_league_name": "Turkish Super Lig",
+ "comps": [
+  "UECL"
+ ],
+ "squad": [
+  {
+   "name": "Ahmet Yildirim",
+   "slug": "ahmet_yildirim",
+   "espn_player_id": "31006",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "André Onana",
+   "slug": "andre_onana",
+   "espn_player_id": "215340",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "24",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 8.0,
+    "saves": 47.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Onuralp Çevikkan",
+   "slug": "onuralp_cevikkan",
+   "espn_player_id": "365027",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Erol Çolak",
+   "slug": "erol_colak",
+   "espn_player_id": "403336",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "96",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Stefan Savic",
+   "slug": "stefan_savic",
+   "espn_player_id": "150541",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 8.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Mustafa Eskihellac",
+   "slug": "mustafa_eskihellac",
+   "espn_player_id": "270325",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 8.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Cenk Özkacar",
+   "slug": "cenk_ozkacar",
+   "espn_player_id": "301348",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "39",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Samet Akaydin",
+   "slug": "samet_akaydin",
+   "espn_player_id": "322807",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Arsenii Batahov",
+   "slug": "arsenii_batahov",
+   "espn_player_id": "326671",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Sidny Lopes Cabral",
+   "slug": "sidny_lopes_cabral",
+   "espn_player_id": "332394",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "55",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Wagner Pina",
+   "slug": "wagner_pina",
+   "espn_player_id": "365810",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Chibuike Nwaiwu",
+   "slug": "chibuike_nwaiwu",
+   "espn_player_id": "391744",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 9.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Mustafa Kuzey Akçay",
+   "slug": "mustafa_kuzey_akcay",
+   "espn_player_id": "3112088",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "81",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Okay Yokuslu",
+   "slug": "okay_yokuslu",
+   "espn_player_id": "169512",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Fabinho",
+   "slug": "fabinho",
+   "espn_player_id": "176287",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Ozan Tufan",
+   "slug": "ozan_tufan",
+   "espn_player_id": "177084",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 7.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Ruslan Malinovskyi",
+   "slug": "ruslan_malinovskyi",
+   "espn_player_id": "208789",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Batista Mendy",
+   "slug": "batista_mendy",
+   "espn_player_id": "265917",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Aral Simsir",
+   "slug": "aral_simsir",
+   "espn_player_id": "303000",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "58",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 8.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Benjamin Bouchouari",
+   "slug": "benjamin_bouchouari",
+   "espn_player_id": "304683",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Ernest Muçi",
+   "slug": "ernest_muci",
+   "espn_player_id": "305542",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 6.0,
+    "shots": 28.0,
+    "shots_on_target": 12.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Melih Kabasakal",
+   "slug": "melih_kabasakal",
+   "espn_player_id": "305565",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "57",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 1.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Tim Jabol-Folcarelli",
+   "slug": "tim_jabol_folcarelli",
+   "espn_player_id": "315227",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Yigithan Çubukcu",
+   "slug": "yigithan_cubukcu",
+   "espn_player_id": "403175",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "82",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Oguzhan Ertem",
+   "slug": "oguzhan_ertem",
+   "espn_player_id": "417813",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Mohamed Salah",
+   "slug": "mohamed_salah",
+   "espn_player_id": "173896",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 9.0,
+    "assists": 3.0,
+    "shots": 32.0,
+    "shots_on_target": 16.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Paul Onuachu",
+   "slug": "paul_onuachu",
+   "espn_player_id": "221738",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 16.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Mehmet Umut Nayir",
+   "slug": "mehmet_umut_nayir",
+   "espn_player_id": "224357",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Cihan Canak",
+   "slug": "cihan_canak",
+   "espn_player_id": "321113",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "61",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Metehan Mimaroglu",
+   "slug": "metehan_mimaroglu",
+   "espn_player_id": "323056",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Franculino Djú",
+   "slug": "franculino_dju",
+   "espn_player_id": "364585",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 2.0,
+    "shots": 12.0,
+    "shots_on_target": 9.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Ali Habesoglu",
+   "slug": "ali_habesoglu",
+   "espn_player_id": "410523",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "99",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Noah Saviolo",
+   "slug": "noah_saviolo",
+   "espn_player_id": "410817",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "70",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 9.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Ahmet Cemi̇L Güren",
+   "slug": "ahmet_cemil_guren",
+   "espn_player_id": "3143993",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "89",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  },
+  {
+   "name": "Hakan Yılmaz",
+   "slug": "hakan_ylmaz",
+   "espn_player_id": "5325770",
+   "current_team": "trabzonspor",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "92",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_tur.1",
+    "season_display": "2026-27 Turkish Super Lig"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ahmet Yildirim",
+   "position": "G"
+  },
+  {
+   "name": "André Onana",
+   "position": "G"
+  },
+  {
+   "name": "Onuralp Çevikkan",
+   "position": "G"
+  },
+  {
+   "name": "Erol Çolak",
+   "position": "G"
+  },
+  {
+   "name": "Stefan Savic",
+   "position": "D"
+  },
+  {
+   "name": "Mustafa Eskihellac",
+   "position": "D"
+  },
+  {
+   "name": "Cenk Özkacar",
+   "position": "D"
+  },
+  {
+   "name": "Samet Akaydin",
+   "position": "D"
+  },
+  {
+   "name": "Arsenii Batahov",
+   "position": "D"
+  },
+  {
+   "name": "Sidny Lopes Cabral",
+   "position": "D"
+  },
+  {
+   "name": "Wagner Pina",
+   "position": "D"
+  },
+  {
+   "name": "Chibuike Nwaiwu",
+   "position": "D"
+  },
+  {
+   "name": "Mustafa Kuzey Akçay",
+   "position": "D"
+  },
+  {
+   "name": "Okay Yokuslu",
+   "position": "M"
+  },
+  {
+   "name": "Fabinho",
+   "position": "M"
+  },
+  {
+   "name": "Ozan Tufan",
+   "position": "M"
+  },
+  {
+   "name": "Ruslan Malinovskyi",
+   "position": "M"
+  },
+  {
+   "name": "Batista Mendy",
+   "position": "M"
+  },
+  {
+   "name": "Aral Simsir",
+   "position": "M"
+  },
+  {
+   "name": "Benjamin Bouchouari",
+   "position": "M"
+  },
+  {
+   "name": "Ernest Muçi",
+   "position": "M"
+  },
+  {
+   "name": "Melih Kabasakal",
+   "position": "M"
+  },
+  {
+   "name": "Tim Jabol-Folcarelli",
+   "position": "M"
+  },
+  {
+   "name": "Yigithan Çubukcu",
+   "position": "M"
+  },
+  {
+   "name": "Oguzhan Ertem",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Salah",
+   "position": "F"
+  },
+  {
+   "name": "Paul Onuachu",
+   "position": "F"
+  },
+  {
+   "name": "Mehmet Umut Nayir",
+   "position": "F"
+  },
+  {
+   "name": "Cihan Canak",
+   "position": "F"
+  },
+  {
+   "name": "Metehan Mimaroglu",
+   "position": "F"
+  },
+  {
+   "name": "Franculino Djú",
+   "position": "F"
+  },
+  {
+   "name": "Ali Habesoglu",
+   "position": "F"
+  },
+  {
+   "name": "Noah Saviolo",
+   "position": "F"
+  },
+  {
+   "name": "Ahmet Cemi̇L Güren",
+   "position": "F"
+  },
+  {
+   "name": "Hakan Yılmaz",
+   "position": "F"
+  }
+ ],
+ "roster_size": 35,
+ "roster_source": "tur.1",
+ "key_players": [
+  "Mohamed Salah",
+  "Ernest Muçi",
+  "Franculino Djú"
+ ],
+ "keeper": "André Onana",
+ "venue": {
+  "stadium": "Papara Park",
+  "city": "Trabzon",
+  "country": "Türkiye",
+  "lat": 41.005,
+  "lon": 39.727,
+  "tz": "Europe/Istanbul",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule tur.1"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:42.287289+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

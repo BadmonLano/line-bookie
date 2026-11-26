@@ -1,0 +1,572 @@
+{
+ "team_key": "wimborne_town",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Wimborne Town",
+ "abbrev": "WIM",
+ "espn_team_id": "133370",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Kai Crampton",
+   "slug": "kai_crampton",
+   "espn_player_id": "387990",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cameron Christopher Plain",
+   "slug": "cameron_christopher_plain",
+   "espn_player_id": "3145384",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ben Rodwell",
+   "slug": "ben_rodwell",
+   "espn_player_id": "3145389",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Samuel Roberts",
+   "slug": "samuel_roberts",
+   "espn_player_id": "203932",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jackson King",
+   "slug": "jackson_king",
+   "espn_player_id": "3130312",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Owen Roundell-Price",
+   "slug": "owen_roundell_price",
+   "espn_player_id": "3145387",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Billy Walker",
+   "slug": "billy_walker",
+   "espn_player_id": "3145390",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tyler Edmondson",
+   "slug": "tyler_edmondson",
+   "espn_player_id": "5323027",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cameron Sullivan",
+   "slug": "cameron_sullivan",
+   "espn_player_id": "377123",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ángel Francisco Díaz Villa",
+   "slug": "angel_francisco_diaz_villa",
+   "espn_player_id": "3094856",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Wooding",
+   "slug": "charlie_wooding",
+   "espn_player_id": "3107238",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Harvey Wright",
+   "slug": "harvey_wright",
+   "espn_player_id": "3107243",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cameron Munn",
+   "slug": "cameron_munn",
+   "espn_player_id": "3145381",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joshua Lewis A. Carmichael",
+   "slug": "joshua_lewis_a_carmichael",
+   "espn_player_id": "3145383",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joshua Joseph Brian Mcquoid",
+   "slug": "joshua_joseph_brian_mcquoid",
+   "espn_player_id": "3145393",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Seung-Woo Yang",
+   "slug": "seung_woo_yang",
+   "espn_player_id": "3145395",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Finley Jude Toghill",
+   "slug": "finley_jude_toghill",
+   "espn_player_id": "5323246",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Lewis Williams",
+   "slug": "lewis_williams",
+   "espn_player_id": "155639",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joe Smith",
+   "slug": "joe_smith",
+   "espn_player_id": "367669",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Francisco Bustamante Macaire",
+   "slug": "max_francisco_bustamante_macaire",
+   "espn_player_id": "3145386",
+   "current_team": "wimborne_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Kai Crampton",
+   "position": "G"
+  },
+  {
+   "name": "Cameron Christopher Plain",
+   "position": "G"
+  },
+  {
+   "name": "Ben Rodwell",
+   "position": "G"
+  },
+  {
+   "name": "Samuel Roberts",
+   "position": "D"
+  },
+  {
+   "name": "Jackson King",
+   "position": "D"
+  },
+  {
+   "name": "Owen Roundell-Price",
+   "position": "D"
+  },
+  {
+   "name": "Billy Walker",
+   "position": "D"
+  },
+  {
+   "name": "Tyler Edmondson",
+   "position": "D"
+  },
+  {
+   "name": "Cameron Sullivan",
+   "position": "M"
+  },
+  {
+   "name": "Ángel Francisco Díaz Villa",
+   "position": "M"
+  },
+  {
+   "name": "Charlie Wooding",
+   "position": "M"
+  },
+  {
+   "name": "Harvey Wright",
+   "position": "M"
+  },
+  {
+   "name": "Cameron Munn",
+   "position": "M"
+  },
+  {
+   "name": "Joshua Lewis A. Carmichael",
+   "position": "M"
+  },
+  {
+   "name": "Joshua Joseph Brian Mcquoid",
+   "position": "M"
+  },
+  {
+   "name": "Seung-Woo Yang",
+   "position": "M"
+  },
+  {
+   "name": "Finley Jude Toghill",
+   "position": "M"
+  },
+  {
+   "name": "Lewis Williams",
+   "position": "F"
+  },
+  {
+   "name": "Joe Smith",
+   "position": "F"
+  },
+  {
+   "name": "Max Francisco Bustamante Macaire",
+   "position": "F"
+  }
+ ],
+ "roster_size": 20,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Wimborne Town",
+  "built": "2026-10-26T17:21:48.937831-04:00"
+ },
+ "key_players": [
+  "Samuel Roberts",
+  "Jackson King",
+  "Owen Roundell-Price"
+ ],
+ "keeper": "Kai Crampton",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:21:50.604409-04:00"
+}

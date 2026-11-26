@@ -1,0 +1,652 @@
+{
+ "game": {
+  "event_id": "401909898",
+  "home": "pelicans",
+  "away": "hawks",
+  "tip_et": "2026-10-31T19:00-04:00",
+  "hours_to_tip": 0.09
+ },
+ "generated_at": "2026-10-31T18:54:39-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "f45fa88a315e",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dejounte Murray"
+   ],
+   "teams": [
+    "pelicans"
+   ],
+   "claim": "Dejounte Murray Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T21:24:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Dejounte Murray": "pelicans"
+   },
+   "verify": {
+    "age_h": 1.5,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a0f86c85bae8",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Yves Missi"
+   ],
+   "teams": [
+    "pelicans"
+   ],
+   "claim": "Yves Missi Out",
+   "also": [
+    "Yves Missi is out against the Hawks with a left knee contusion and bone bruise and will miss a fourth straight game."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:42:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Yves Missi": "pelicans"
+   },
+   "verify": {
+    "age_h": 25.2,
+    "window_h": 30.1,
+    "sources": 4,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://pelicans.com/news/gameday-update-hawks-at-pelicans-10-31-2026",
+     "via": "grok",
+     "tier": "reported",
+     "key": "pelicans.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_05_45PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://x.com/RodWalkerNola/status/2116587985420579161",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/RodWalkerNola"
+    }
+   ]
+  },
+  {
+   "id": "338586882489",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jordan Poole"
+   ],
+   "teams": [
+    "pelicans"
+   ],
+   "claim": "Jordan Poole Out",
+   "also": [
+    "Jordan Poole is out against the Hawks with a left ankle sprain and will miss a second straight game."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-30T21:42:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Jordan Poole": "pelicans"
+   },
+   "verify": {
+    "age_h": 25.2,
+    "window_h": 30.1,
+    "sources": 4,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://pelicans.com/news/gameday-update-hawks-at-pelicans-10-31-2026",
+     "via": "grok",
+     "tier": "reported",
+     "key": "pelicans.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_05_45PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://x.com/RodWalkerNola/status/2116587985420579161",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/RodWalkerNola"
+    }
+   ]
+  },
+  {
+   "id": "0f25d14cb8c2",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dejounte Murray"
+   ],
+   "teams": [
+    "hawks",
+    "pelicans"
+   ],
+   "claim": "Dejounte Murray: Ruled out Saturday",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T06:25:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Dejounte Murray": "pelicans"
+   },
+   "verify": {
+    "age_h": 16.5,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "ff06cead09d2",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Mouhamed Gueye"
+   ],
+   "teams": [
+    "hawks"
+   ],
+   "claim": "Mouhamed Gueye is out against the Pelicans with a left foot fracture.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T23:36:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Mouhamed Gueye": "hawks"
+   },
+   "verify": {
+    "age_h": 23.3,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.si.com/nba/hawks/onsi/atlanta-hawks-injury-report-latest-updates-ahead-of-game-seven-vs-new-orleans-01m67a1zapph",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_05_45PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://pelicans.com/news/gameday-update-hawks-at-pelicans-10-31-2026",
+     "via": "grok",
+     "tier": "reported",
+     "key": "pelicans.com"
+    }
+   ]
+  },
+  {
+   "id": "4ee4fd50aec1",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Henri Veesaar"
+   ],
+   "teams": [
+    "hawks"
+   ],
+   "claim": "Henri Veesaar is out for the season with a torn right ACL and will not play against the Pelicans.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T23:36:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Henri Veesaar": "hawks"
+   },
+   "verify": {
+    "age_h": 23.3,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.si.com/nba/hawks/onsi/atlanta-hawks-injury-report-latest-updates-ahead-of-game-seven-vs-new-orleans-01m67a1zapph",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_05_45PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "a801ac21e1c9",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "CJ McCollum"
+   ],
+   "teams": [
+    "hawks"
+   ],
+   "claim": "CJ McCollum makes his first return to the Smoothie King Center since being traded away from the Pelicans in the summer of 2025.",
+   "also": [],
+   "status_word": "available",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:46:40+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "CJ McCollum": "hawks"
+   },
+   "verify": {
+    "age_h": 4.1,
+    "window_h": 720.1,
+    "sources": 3,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/RodWalkerNola/status/2116602774590788074",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/RodWalkerNola"
+    },
+    {
+     "url": "https://www.nola.com/sports/pelicans/pelicans-host-hawks-hoping-to-build-on-1st-first-win-as-jeremiah-fears-sets-the/article_dbdc29a8-4305-4434-8077-9b977b518723.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nola.com"
+    },
+    {
+     "url": "https://pelicans.com/news/gameday-update-hawks-at-pelicans-10-31-2026",
+     "via": "grok",
+     "tier": "reported",
+     "key": "pelicans.com"
+    }
+   ]
+  },
+  {
+   "id": "77639f7566d2",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Aday Mara",
+    "Isaiah Hartenstein",
+    "Jeremiah Fears",
+    "Tari Eason"
+   ],
+   "teams": [
+    "pelicans",
+    "rockets",
+    "thunder"
+   ],
+   "claim": "Saturday's fantasy basketball adds, NBA bets to make: Look to OKC's frontcourt",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:10:03+00:00",
+   "games": [
+    "401909898",
+    "401909902"
+   ],
+   "player_teams": {
+    "Aday Mara": "thunder",
+    "Isaiah Hartenstein": "thunder",
+    "Jeremiah Fears": "pelicans",
+    "Tari Eason": "rockets"
+   },
+   "verify": {
+    "age_h": 6.7,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50336329/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "967a3ef20df2",
+   "kind": "role",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Herbert Jones",
+    "Jeremiah Fears"
+   ],
+   "teams": [
+    "pelicans"
+   ],
+   "claim": "Jeremiah Fears and Herbert Jones started and produced in Thursday's win with Dejounte Murray and Jordan Poole out, and both are in line for expanded roles again Saturday.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T16:52:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Herbert Jones": "pelicans",
+    "Jeremiah Fears": "pelicans"
+   },
+   "verify": {
+    "age_h": 6.0,
+    "window_h": 72.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://pelicans.com/news/gameday-update-hawks-at-pelicans-10-31-2026",
+     "via": "grok",
+     "tier": "reported",
+     "key": "pelicans.com"
+    },
+    {
+     "url": "https://www.nola.com/sports/pelicans/pelicans-host-hawks-hoping-to-build-on-1st-first-win-as-jeremiah-fears-sets-the/article_dbdc29a8-4305-4434-8077-9b977b518723.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nola.com"
+    }
+   ]
+  },
+  {
+   "id": "9ebc1a555f3e",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dejounte Murray"
+   ],
+   "teams": [
+    "pelicans"
+   ],
+   "claim": "Dejounte Murray is out against the Hawks for personal reasons, as the Pelicans gave him another game to rest after the birth of his son.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "ast",
+   "published": "2026-10-31T21:16:49+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Dejounte Murray": "pelicans"
+   },
+   "verify": {
+    "age_h": 1.6,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/RodWalkerNola/status/2116640562287898734",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/RodWalkerNola"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_05_45PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://www.nba.com/player/1627749/dejounte-murray",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    }
+   ]
+  },
+  {
+   "id": "a3b643ddd71b",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jock Landale"
+   ],
+   "teams": [
+    "hawks"
+   ],
+   "claim": "Jock Landale is available against the Pelicans despite a nasal fracture.",
+   "also": [],
+   "status_word": "available",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T23:36:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Jock Landale": "hawks"
+   },
+   "verify": {
+    "age_h": 23.3,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.si.com/nba/hawks/onsi/atlanta-hawks-injury-report-latest-updates-ahead-of-game-seven-vs-new-orleans-01m67a1zapph",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_05_45PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://pelicans.com/news/gameday-update-hawks-at-pelicans-10-31-2026",
+     "via": "grok",
+     "tier": "reported",
+     "key": "pelicans.com"
+    }
+   ]
+  },
+  {
+   "id": "41ebe3475eeb",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "kings",
+    "pelicans",
+    "thunder"
+   ],
+   "claim": "A trade? More cost-cutting? Where OKC could be headed this season",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:26:56+00:00",
+   "games": [
+    "401909898",
+    "401909899",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 21.5,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50322550/thunder-trade-jalen-williams-cason-wallace",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "2f15d372e766",
+   "kind": "lineup",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Karlo Matkovic"
+   ],
+   "teams": [
+    "pelicans"
+   ],
+   "claim": "Karlo Matkovic has been starting at center while Yves Missi is out, including Thursday's win over Sacramento.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T16:52:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Karlo Matkovic": "pelicans"
+   },
+   "verify": {
+    "age_h": 6.0,
+    "window_h": 20.1,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://pelicans.com/news/gameday-update-hawks-at-pelicans-10-31-2026",
+     "via": "grok",
+     "tier": "reported",
+     "key": "pelicans.com"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 3,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

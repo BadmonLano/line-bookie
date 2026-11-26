@@ -1,0 +1,324 @@
+{
+ "team_key": "bills",
+ "display_name": "Buffalo Bills",
+ "abbrev": "BUF",
+ "espn_team_id": "2",
+ "conference": "AFC",
+ "division": "AFC East",
+ "division_key": "afc_east",
+ "location": "Buffalo",
+ "roster_size": 74,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872660",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Buffalo Bills at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "36",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872932",
+   "week": 2,
+   "date_utc": "2026-09-18T00:15Z",
+   "name": "Detroit Lions at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "41",
+   "away_score": "31",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401872953",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Los Angeles Chargers at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "16",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872971",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "New England Patriots at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "29",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872994",
+   "week": 5,
+   "date_utc": "2026-10-13T00:15Z",
+   "name": "Buffalo Bills at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "34",
+   "away_score": "37",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873005",
+   "week": 6,
+   "date_utc": "2026-10-18T20:25Z",
+   "name": "Buffalo Bills at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "33",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873026",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Baltimore Ravens at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873051",
+   "week": 9,
+   "date_utc": "2026-11-10T01:15Z",
+   "name": "Buffalo Bills at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873054",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Buffalo Bills at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873070",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Miami Dolphins at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873082",
+   "week": 12,
+   "date_utc": "2026-11-27T01:20Z",
+   "name": "Kansas City Chiefs at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873105",
+   "week": 13,
+   "date_utc": "2026-12-06T21:25Z",
+   "name": "Buffalo Bills at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873122",
+   "week": 14,
+   "date_utc": "2026-12-14T01:20Z",
+   "name": "Buffalo Bills at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873126",
+   "week": 15,
+   "date_utc": "2026-12-20T01:20Z",
+   "name": "Chicago Bears at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873142",
+   "week": 16,
+   "date_utc": "2026-12-25T21:30Z",
+   "name": "Buffalo Bills at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401873161",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Buffalo Bills at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873181",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "New York Jets at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,1633 @@
+{
+ "team_key": "red_wings",
+ "display_name": "Detroit Red Wings",
+ "abbrev": "DET",
+ "espn_team_id": "5",
+ "conference": "Eastern Conference",
+ "division": "Atlantic Division",
+ "division_key": "atlantic_division",
+ "location": "Detroit",
+ "roster_size": 27,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891803",
+   "week": null,
+   "date_utc": "2026-10-02T22:30Z",
+   "name": "New York Rangers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "2",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892442",
+   "week": null,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Winnipeg Jets at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892450",
+   "week": null,
+   "date_utc": "2026-10-06T23:00Z",
+   "name": "Ottawa Senators at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892465",
+   "week": null,
+   "date_utc": "2026-10-09T23:00Z",
+   "name": "Seattle Kraken at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892473",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Detroit Red Wings at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892488",
+   "week": null,
+   "date_utc": "2026-10-13T22:00Z",
+   "name": "New Jersey Devils at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892508",
+   "week": null,
+   "date_utc": "2026-10-15T23:30Z",
+   "name": "Philadelphia Flyers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892525",
+   "week": null,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "San Jose Sharks at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892547",
+   "week": null,
+   "date_utc": "2026-10-21T01:40Z",
+   "name": "Detroit Red Wings at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892563",
+   "week": null,
+   "date_utc": "2026-10-23T02:00Z",
+   "name": "Detroit Red Wings at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892576",
+   "week": null,
+   "date_utc": "2026-10-25T02:00Z",
+   "name": "Detroit Red Wings at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892584",
+   "week": null,
+   "date_utc": "2026-10-27T01:30Z",
+   "name": "Detroit Red Wings at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892600",
+   "week": null,
+   "date_utc": "2026-10-29T23:30Z",
+   "name": "Chicago Blackhawks at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892615",
+   "week": null,
+   "date_utc": "2026-10-31T17:00Z",
+   "name": "St. Louis Blues at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892630",
+   "week": null,
+   "date_utc": "2026-11-03T00:00Z",
+   "name": "Detroit Red Wings at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892635",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Detroit Red Wings at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892649",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Vegas Golden Knights at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892671",
+   "week": null,
+   "date_utc": "2026-11-08T02:00Z",
+   "name": "Detroit Red Wings at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892687",
+   "week": null,
+   "date_utc": "2026-11-11T01:00Z",
+   "name": "Detroit Red Wings at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892699",
+   "week": null,
+   "date_utc": "2026-11-13T00:30Z",
+   "name": "Detroit Red Wings at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892712",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Detroit Red Wings at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892739",
+   "week": null,
+   "date_utc": "2026-11-19T00:30Z",
+   "name": "Boston Bruins at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892762",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "New York Islanders at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892789",
+   "week": null,
+   "date_utc": "2026-11-26T00:30Z",
+   "name": "Vancouver Canucks at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892802",
+   "week": null,
+   "date_utc": "2026-11-27T20:00Z",
+   "name": "Detroit Red Wings at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892812",
+   "week": null,
+   "date_utc": "2026-11-29T00:00Z",
+   "name": "Nashville Predators at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892831",
+   "week": null,
+   "date_utc": "2026-12-02T00:00Z",
+   "name": "Calgary Flames at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401892845",
+   "week": null,
+   "date_utc": "2026-12-04T00:00Z",
+   "name": "Colorado Avalanche at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports",
+    "KTVD-TV (My20)"
+   ]
+  },
+  {
+   "event_id": "401892859",
+   "week": null,
+   "date_utc": "2026-12-05T18:00Z",
+   "name": "Detroit Red Wings at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401892891",
+   "week": null,
+   "date_utc": "2026-12-10T00:00Z",
+   "name": "Detroit Red Wings at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892905",
+   "week": null,
+   "date_utc": "2026-12-12T00:00Z",
+   "name": "New York Rangers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892916",
+   "week": null,
+   "date_utc": "2026-12-13T00:00Z",
+   "name": "Florida Panthers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892933",
+   "week": null,
+   "date_utc": "2026-12-16T00:30Z",
+   "name": "Los Angeles Kings at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892950",
+   "week": null,
+   "date_utc": "2026-12-18T00:00Z",
+   "name": "Detroit Red Wings at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401892956",
+   "week": null,
+   "date_utc": "2026-12-19T00:00Z",
+   "name": "Detroit Red Wings at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401892971",
+   "week": null,
+   "date_utc": "2026-12-20T22:00Z",
+   "name": "Tampa Bay Lightning at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892988",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "Toronto Maple Leafs at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893000",
+   "week": null,
+   "date_utc": "2026-12-27T00:00Z",
+   "name": "Detroit Red Wings at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893013",
+   "week": null,
+   "date_utc": "2026-12-29T00:00Z",
+   "name": "Detroit Red Wings at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893022",
+   "week": null,
+   "date_utc": "2026-12-30T00:00Z",
+   "name": "Detroit Red Wings at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893036",
+   "week": null,
+   "date_utc": "2026-12-31T19:00Z",
+   "name": "Carolina Hurricanes at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401893047",
+   "week": null,
+   "date_utc": "2027-01-02T20:30Z",
+   "name": "Edmonton Oilers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893069",
+   "week": null,
+   "date_utc": "2027-01-05T01:00Z",
+   "name": "Detroit Red Wings at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893086",
+   "week": null,
+   "date_utc": "2027-01-08T00:00Z",
+   "name": "Utah Mammoth at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893107",
+   "week": null,
+   "date_utc": "2027-01-10T00:00Z",
+   "name": "Boston Bruins at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893132",
+   "week": null,
+   "date_utc": "2027-01-14T02:00Z",
+   "name": "Detroit Red Wings at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893158",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Detroit Red Wings at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893164",
+   "week": null,
+   "date_utc": "2027-01-17T22:00Z",
+   "name": "Minnesota Wild at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893178",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Anaheim Ducks at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893198",
+   "week": null,
+   "date_utc": "2027-01-22T02:00Z",
+   "name": "Detroit Red Wings at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893204",
+   "week": null,
+   "date_utc": "2027-01-23T17:30Z",
+   "name": "Tampa Bay Lightning at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893222",
+   "week": null,
+   "date_utc": "2027-01-26T00:00Z",
+   "name": "Pittsburgh Penguins at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893238",
+   "week": null,
+   "date_utc": "2027-01-28T00:30Z",
+   "name": "Toronto Maple Leafs at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893253",
+   "week": null,
+   "date_utc": "2027-01-30T00:00Z",
+   "name": "Florida Panthers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893265",
+   "week": null,
+   "date_utc": "2027-01-31T00:00Z",
+   "name": "Detroit Red Wings at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893292",
+   "week": null,
+   "date_utc": "2027-02-10T03:00Z",
+   "name": "Detroit Red Wings at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893298",
+   "week": null,
+   "date_utc": "2027-02-12T03:00Z",
+   "name": "Detroit Red Wings at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893306",
+   "week": null,
+   "date_utc": "2027-02-13T21:00Z",
+   "name": "Detroit Red Wings at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893329",
+   "week": null,
+   "date_utc": "2027-02-16T03:00Z",
+   "name": "Detroit Red Wings at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893344",
+   "week": null,
+   "date_utc": "2027-02-19T00:00Z",
+   "name": "Montreal Canadiens at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893354",
+   "week": null,
+   "date_utc": "2027-02-20T00:00Z",
+   "name": "Detroit Red Wings at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893369",
+   "week": null,
+   "date_utc": "2027-02-21T20:30Z",
+   "name": "Buffalo Sabres at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893382",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "Detroit Red Wings at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893395",
+   "week": null,
+   "date_utc": "2027-02-26T00:00Z",
+   "name": "Detroit Red Wings at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893410",
+   "week": null,
+   "date_utc": "2027-02-27T17:30Z",
+   "name": "Detroit Red Wings at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893427",
+   "week": null,
+   "date_utc": "2027-03-02T00:00Z",
+   "name": "Detroit Red Wings at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893450",
+   "week": null,
+   "date_utc": "2027-03-04T23:00Z",
+   "name": "New Jersey Devils at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893466",
+   "week": null,
+   "date_utc": "2027-03-07T00:00Z",
+   "name": "Dallas Stars at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893490",
+   "week": null,
+   "date_utc": "2027-03-10T01:00Z",
+   "name": "Detroit Red Wings at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893508",
+   "week": null,
+   "date_utc": "2027-03-13T00:00Z",
+   "name": "Buffalo Sabres at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893525",
+   "week": null,
+   "date_utc": "2027-03-14T18:00Z",
+   "name": "Detroit Red Wings at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893540",
+   "week": null,
+   "date_utc": "2027-03-16T23:00Z",
+   "name": "Detroit Red Wings at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893554",
+   "week": null,
+   "date_utc": "2027-03-18T23:00Z",
+   "name": "Columbus Blue Jackets at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893566",
+   "week": null,
+   "date_utc": "2027-03-20T16:30Z",
+   "name": "Montreal Canadiens at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893590",
+   "week": null,
+   "date_utc": "2027-03-23T23:00Z",
+   "name": "Detroit Red Wings at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893600",
+   "week": null,
+   "date_utc": "2027-03-24T23:30Z",
+   "name": "Washington Capitals at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893628",
+   "week": null,
+   "date_utc": "2027-03-27T23:30Z",
+   "name": "Detroit Red Wings at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893633",
+   "week": null,
+   "date_utc": "2027-03-28T22:00Z",
+   "name": "Detroit Red Wings at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893640",
+   "week": null,
+   "date_utc": "2027-03-30T23:00Z",
+   "name": "Ottawa Senators at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893663",
+   "week": null,
+   "date_utc": "2027-04-02T23:00Z",
+   "name": "Carolina Hurricanes at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401893683",
+   "week": null,
+   "date_utc": "2027-04-04T19:00Z",
+   "name": "Detroit Red Wings at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893696",
+   "week": null,
+   "date_utc": "2027-04-06T23:30Z",
+   "name": "Detroit Red Wings at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893716",
+   "week": null,
+   "date_utc": "2027-04-09T23:00Z",
+   "name": "Pittsburgh Penguins at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893724",
+   "week": null,
+   "date_utc": "2027-04-10T22:00Z",
+   "name": "Detroit Red Wings at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

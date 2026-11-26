@@ -1,0 +1,707 @@
+{
+ "team_key": "as_cannes",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "AS Cannes",
+ "abbrev": "ASC",
+ "espn_team_id": "21306",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Quentin Beunardeau",
+   "slug": "quentin_beunardeau",
+   "espn_player_id": "172842",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Fabio Vanni",
+   "slug": "fabio_vanni",
+   "espn_player_id": "306547",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aboubaka Dosso",
+   "slug": "aboubaka_dosso",
+   "espn_player_id": "405264",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sébastien Corchia",
+   "slug": "sebastien_corchia",
+   "espn_player_id": "132056",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Houssen Abderrahmane",
+   "slug": "houssen_abderrahmane",
+   "espn_player_id": "247015",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gregoire Pineau",
+   "slug": "gregoire_pineau",
+   "espn_player_id": "262502",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Leandro Morante",
+   "slug": "leandro_morante",
+   "espn_player_id": "293333",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cédric Makutungu",
+   "slug": "cedric_makutungu",
+   "espn_player_id": "315212",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loup Gueho",
+   "slug": "loup_gueho",
+   "espn_player_id": "331090",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yanis Hadjem",
+   "slug": "yanis_hadjem",
+   "espn_player_id": "386383",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loghan Varela Cabral",
+   "slug": "loghan_varela_cabral",
+   "espn_player_id": "3131127",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cheikh N'Doye",
+   "slug": "cheikh_n_doye",
+   "espn_player_id": "191109",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 40,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cédric Goncalves",
+   "slug": "cedric_goncalves",
+   "espn_player_id": "207142",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loup Hervieu",
+   "slug": "loup_hervieu",
+   "espn_player_id": "305663",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Almike Moussa N'diaye",
+   "slug": "almike_moussa_n_diaye",
+   "espn_player_id": "308724",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Oumar Sidibé",
+   "slug": "oumar_sidibe",
+   "espn_player_id": "331070",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ahmed Majid",
+   "slug": "ahmed_majid",
+   "espn_player_id": "357257",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Caumont",
+   "slug": "enzo_caumont",
+   "espn_player_id": "363162",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Julien Lopez",
+   "slug": "julien_lopez",
+   "espn_player_id": "174872",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alan Kerouedan",
+   "slug": "alan_kerouedan",
+   "espn_player_id": "266283",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Malhory Noc",
+   "slug": "malhory_noc",
+   "espn_player_id": "315216",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Raphael Gerbeaud",
+   "slug": "raphael_gerbeaud",
+   "espn_player_id": "355332",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "George Morgan",
+   "slug": "george_morgan",
+   "espn_player_id": "377608",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Brice Oggad",
+   "slug": "brice_oggad",
+   "espn_player_id": "378001",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Christ-Samuel Manassé Dié",
+   "slug": "christ_samuel_manasse_die",
+   "espn_player_id": "3112439",
+   "current_team": "as_cannes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Quentin Beunardeau",
+   "position": "G"
+  },
+  {
+   "name": "Fabio Vanni",
+   "position": "G"
+  },
+  {
+   "name": "Aboubaka Dosso",
+   "position": "G"
+  },
+  {
+   "name": "Sébastien Corchia",
+   "position": "D"
+  },
+  {
+   "name": "Houssen Abderrahmane",
+   "position": "D"
+  },
+  {
+   "name": "Gregoire Pineau",
+   "position": "D"
+  },
+  {
+   "name": "Leandro Morante",
+   "position": "D"
+  },
+  {
+   "name": "Cédric Makutungu",
+   "position": "D"
+  },
+  {
+   "name": "Loup Gueho",
+   "position": "D"
+  },
+  {
+   "name": "Yanis Hadjem",
+   "position": "D"
+  },
+  {
+   "name": "Loghan Varela Cabral",
+   "position": "D"
+  },
+  {
+   "name": "Cheikh N'Doye",
+   "position": "M"
+  },
+  {
+   "name": "Cédric Goncalves",
+   "position": "M"
+  },
+  {
+   "name": "Loup Hervieu",
+   "position": "M"
+  },
+  {
+   "name": "Almike Moussa N'diaye",
+   "position": "M"
+  },
+  {
+   "name": "Oumar Sidibé",
+   "position": "M"
+  },
+  {
+   "name": "Ahmed Majid",
+   "position": "M"
+  },
+  {
+   "name": "Enzo Caumont",
+   "position": "M"
+  },
+  {
+   "name": "Julien Lopez",
+   "position": "F"
+  },
+  {
+   "name": "Alan Kerouedan",
+   "position": "F"
+  },
+  {
+   "name": "Malhory Noc",
+   "position": "F"
+  },
+  {
+   "name": "Raphael Gerbeaud",
+   "position": "F"
+  },
+  {
+   "name": "George Morgan",
+   "position": "F"
+  },
+  {
+   "name": "Brice Oggad",
+   "position": "F"
+  },
+  {
+   "name": "Christ-Samuel Manassé Dié",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.423,
+  "def": 2.3643,
+  "source": "tier prior (tier 5) + 4 results",
+  "form": "WWWL",
+  "name": "AS Cannes",
+  "built": "2026-11-12T19:05:55.054027-05:00"
+ },
+ "key_players": [
+  "Sébastien Corchia",
+  "Houssen Abderrahmane",
+  "Gregoire Pineau"
+ ],
+ "keeper": "Quentin Beunardeau",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:05:56.487948-05:00"
+}

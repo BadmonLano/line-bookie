@@ -1,0 +1,926 @@
+{
+  "name": "Jalen Duren",
+  "slug": "jalen_duren",
+  "espn_player_id": "4433621",
+  "current_team": "pistons",
+  "position": "C",
+  "jersey": "0",
+  "height": "6' 10\"",
+  "weight": "250 lbs",
+  "age": 22,
+  "reach": null,
+  "first_tracked": "2026-07-26T02:38:45.137340+00:00",
+  "last_roster_confirm": "2026-11-12T23:53:50.202713+00:00",
+  "injury_status": "Out",
+  "role": "starter",
+  "season_stats": {
+    "source": "computed_from_gamelog",
+    "season_year": 2027,
+    "season_display": "2026-27",
+    "gp": 2,
+    "teams_last_season": [
+      "DET"
+    ],
+    "multi_team": false,
+    "averages": {
+      "gp": 2,
+      "min": 19.0,
+      "pts": 13.0,
+      "reb": 7.5,
+      "ast": 2.0,
+      "stl": 1.0,
+      "blk": 1.0,
+      "tov": 1.0,
+      "pf": 1.0,
+      "fgm": 5.0,
+      "fga": 8.5,
+      "fg_pct": 58.8,
+      "tpm": 0.0,
+      "tpa": 0.0,
+      "tp_pct": null,
+      "ftm": 3.0,
+      "fta": 3.5,
+      "ft_pct": 85.7
+    },
+    "derived": {
+      "distributions": {
+        "pts": {
+          "mean": 13,
+          "n": 2,
+          "min": 4,
+          "max": 22,
+          "std": 9.0
+        },
+        "reb": {
+          "mean": 7.5,
+          "n": 2,
+          "min": 6,
+          "max": 9,
+          "std": 1.5
+        },
+        "ast": {
+          "mean": 2,
+          "n": 2,
+          "min": 1,
+          "max": 3,
+          "std": 1.0
+        },
+        "tpm": {
+          "mean": 0,
+          "n": 2,
+          "min": 0,
+          "max": 0,
+          "std": 0.0
+        },
+        "stl": {
+          "mean": 1,
+          "n": 2,
+          "min": 1,
+          "max": 1,
+          "std": 0.0
+        },
+        "blk": {
+          "mean": 1,
+          "n": 2,
+          "min": 1,
+          "max": 1,
+          "std": 0.0
+        },
+        "min": {
+          "mean": 19,
+          "n": 2,
+          "min": 10,
+          "max": 28,
+          "std": 9.0
+        },
+        "fga": {
+          "mean": 8.5,
+          "n": 2,
+          "min": 4,
+          "max": 13,
+          "std": 4.5
+        },
+        "tpa": {
+          "mean": 0,
+          "n": 2,
+          "min": 0,
+          "max": 0,
+          "std": 0.0
+        }
+      },
+      "ft_rate": 0.412,
+      "ast_to_ratio": 2.0,
+      "home_split": {
+        "pts": 22.0,
+        "reb": 9.0,
+        "ast": 1.0,
+        "tpm": 0.0,
+        "min": 28.0,
+        "gp": 1
+      },
+      "road_split": {
+        "pts": 4.0,
+        "reb": 6.0,
+        "ast": 3.0,
+        "tpm": 0.0,
+        "min": 10.0,
+        "gp": 1
+      }
+    },
+    "espn_reported": {
+      "gp": 2,
+      "gs": 2,
+      "min": 19,
+      "fgm": 5,
+      "fga": 8.5,
+      "fg_pct": 58.8,
+      "tpm": 0,
+      "tpa": 0,
+      "tp_pct": 0,
+      "ftm": 3,
+      "fta": 3.5,
+      "ft_pct": 85.7,
+      "oreb": 2,
+      "dreb": 5.5,
+      "reb": 7.5,
+      "ast": 2,
+      "blk": 1,
+      "stl": 1,
+      "pf": 1,
+      "tov": 1,
+      "pts": 13
+    },
+    "history": [
+      {
+        "season_year": 2023,
+        "season_display": "2022-23",
+        "gp": 67,
+        "min": 24.9,
+        "pts": 9.1,
+        "reb": 8.9,
+        "ast": 1.1
+      },
+      {
+        "season_year": 2024,
+        "season_display": "2023-24",
+        "gp": 61,
+        "min": 29.1,
+        "pts": 13.8,
+        "reb": 11.6,
+        "ast": 2.4
+      },
+      {
+        "season_year": 2025,
+        "season_display": "2024-25",
+        "gp": 78,
+        "min": 26.1,
+        "pts": 11.8,
+        "reb": 10.3,
+        "ast": 2.7
+      },
+      {
+        "season_year": 2026,
+        "season_display": "2025-26",
+        "gp": 70,
+        "min": 28.2,
+        "pts": 19.5,
+        "reb": 10.5,
+        "ast": 2
+      },
+      {
+        "season_year": 2027,
+        "season_display": "2026-27",
+        "gp": 2,
+        "min": 19,
+        "pts": 13,
+        "reb": 7.5,
+        "ast": 2
+      }
+    ],
+    "advanced": {
+      "usg_pct": 0.221,
+      "ts_pct": 0.647,
+      "efg_pct": 0.588,
+      "ast_pct": 0.154,
+      "reb_pct": 0.195,
+      "oreb_pct": 0.121,
+      "dreb_pct": 0.25,
+      "tov_pct": 8.0,
+      "pie": 0.172,
+      "off_rating": 135.4,
+      "def_rating": 119.0,
+      "net_rating": 16.3,
+      "pace": 104.43
+    },
+    "shooting": {
+      "zones": {
+        "Restricted Area": {
+          "fgm": 2.5,
+          "fga": 4.0,
+          "fg_pct": 0.625
+        },
+        "In The Paint (Non-RA)": {
+          "fgm": 2.5,
+          "fga": 4.5,
+          "fg_pct": 0.556
+        },
+        "Mid-Range": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Left Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Right Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Above the Break 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Backcourt": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        }
+      },
+      "catch_shoot": {
+        "fgm": 0.0,
+        "fga": 0.0,
+        "fg_pct": null,
+        "fg3m": null,
+        "fg3a": null,
+        "efg_pct": null,
+        "pts": 0.0
+      },
+      "pull_up": {
+        "fgm": 0.0,
+        "fga": 1.0,
+        "fg_pct": 0.0,
+        "fg3m": null,
+        "fg3a": null,
+        "efg_pct": 0.0,
+        "pts": 0.0
+      },
+      "season": "2026-27"
+    },
+    "clutch": {
+      "gp": 1,
+      "min": 0.4,
+      "pts": 0.0,
+      "fg_pct": 0.0,
+      "fg3_pct": 0.0,
+      "ft_pct": 0.0,
+      "fga": 0.0,
+      "plus_minus": 4.0
+    },
+    "advanced_season": "2026-27"
+  },
+  "game_logs": [
+    {
+      "event_id": "401909088",
+      "date": "2026-10-20",
+      "team": "DET",
+      "opponent": "BOS",
+      "opponent_name": "Boston Celtics",
+      "home_away": "home",
+      "result": "W",
+      "score": "121-113",
+      "min": 28,
+      "fgm": 8,
+      "fga": 13,
+      "fg_pct": 61.5,
+      "tpm": 0,
+      "tpa": 0,
+      "tp_pct": 0,
+      "ftm": 6,
+      "fta": 7,
+      "ft_pct": 85.7,
+      "reb": 9,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1,
+      "pf": 2,
+      "tov": 1,
+      "pts": 22
+    },
+    {
+      "event_id": "401909847",
+      "date": "2026-10-24",
+      "team": "DET",
+      "opponent": "MIA",
+      "opponent_name": "Miami Heat",
+      "home_away": "away",
+      "result": "W",
+      "score": "128-111",
+      "min": 10,
+      "fgm": 2,
+      "fga": 4,
+      "fg_pct": 50,
+      "tpm": 0,
+      "tpa": 0,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 6,
+      "ast": 3,
+      "blk": 1,
+      "stl": 1,
+      "pf": 0,
+      "tov": 1,
+      "pts": 4
+    }
+  ],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [
+      {
+        "play_type": "Cut",
+        "freq": 0.201,
+        "ppp": 1.374,
+        "percentile": 0.639,
+        "poss_pg": 3.2
+      },
+      {
+        "play_type": "OffRebound",
+        "freq": 0.164,
+        "ppp": 1.268,
+        "percentile": 0.76,
+        "poss_pg": 2.6
+      },
+      {
+        "play_type": "PRRollman",
+        "freq": 0.153,
+        "ppp": 1.449,
+        "percentile": 0.918,
+        "poss_pg": 2.5
+      },
+      {
+        "play_type": "Transition",
+        "freq": 0.13,
+        "ppp": 1.282,
+        "percentile": 0.806,
+        "poss_pg": 2.1
+      },
+      {
+        "play_type": "Postup",
+        "freq": 0.097,
+        "ppp": 1.217,
+        "percentile": 0.885,
+        "poss_pg": 1.6
+      },
+      {
+        "play_type": "Isolation",
+        "freq": 0.085,
+        "ppp": 1.054,
+        "percentile": 0.841,
+        "poss_pg": 1.4
+      },
+      {
+        "play_type": "Misc",
+        "freq": 0.071,
+        "ppp": 0.416,
+        "percentile": 0.353,
+        "poss_pg": 1.1
+      },
+      {
+        "play_type": "Spotup",
+        "freq": 0.061,
+        "ppp": 1.303,
+        "percentile": 0.947,
+        "poss_pg": 1.0
+      },
+      {
+        "play_type": "PRBallHandler",
+        "freq": 0.028,
+        "ppp": 1.0,
+        "percentile": 0.84,
+        "poss_pg": 0.5
+      }
+    ],
+    "gameplan_notes": [],
+    "matchup_notes": [],
+    "play_types": {
+      "Transition": {
+        "poss_pct": 0.13,
+        "ppp": 1.282,
+        "percentile": 0.806,
+        "fg_pct": 0.728,
+        "efg_pct": 0.728,
+        "poss": 2.1,
+        "pts": 2.7,
+        "gp": 68
+      },
+      "Isolation": {
+        "poss_pct": 0.085,
+        "ppp": 1.054,
+        "percentile": 0.841,
+        "fg_pct": 0.472,
+        "efg_pct": 0.472,
+        "poss": 1.4,
+        "pts": 1.4,
+        "gp": 68
+      },
+      "PRBallHandler": {
+        "poss_pct": 0.028,
+        "ppp": 1.0,
+        "percentile": 0.84,
+        "fg_pct": 0.55,
+        "efg_pct": 0.55,
+        "poss": 0.5,
+        "pts": 0.5,
+        "gp": 68
+      },
+      "PRRollman": {
+        "poss_pct": 0.153,
+        "ppp": 1.449,
+        "percentile": 0.918,
+        "fg_pct": 0.757,
+        "efg_pct": 0.757,
+        "poss": 2.5,
+        "pts": 3.6,
+        "gp": 68
+      },
+      "Postup": {
+        "poss_pct": 0.097,
+        "ppp": 1.217,
+        "percentile": 0.885,
+        "fg_pct": 0.539,
+        "efg_pct": 0.539,
+        "poss": 1.6,
+        "pts": 1.9,
+        "gp": 68
+      },
+      "Spotup": {
+        "poss_pct": 0.061,
+        "ppp": 1.303,
+        "percentile": 0.947,
+        "fg_pct": 0.622,
+        "efg_pct": 0.622,
+        "poss": 1.0,
+        "pts": 1.3,
+        "gp": 68
+      },
+      "Cut": {
+        "poss_pct": 0.201,
+        "ppp": 1.374,
+        "percentile": 0.639,
+        "fg_pct": 0.69,
+        "efg_pct": 0.69,
+        "poss": 3.2,
+        "pts": 4.4,
+        "gp": 68
+      },
+      "OffRebound": {
+        "poss_pct": 0.164,
+        "ppp": 1.268,
+        "percentile": 0.76,
+        "fg_pct": 0.626,
+        "efg_pct": 0.626,
+        "poss": 2.6,
+        "pts": 3.3,
+        "gp": 68
+      },
+      "Misc": {
+        "poss_pct": 0.071,
+        "ppp": 0.416,
+        "percentile": 0.353,
+        "fg_pct": 0.8,
+        "efg_pct": 0.8,
+        "poss": 1.1,
+        "pts": 0.5,
+        "gp": 68
+      }
+    },
+    "primary_playtypes": [
+      {
+        "play_type": "Cut",
+        "poss_pct": 0.201
+      },
+      {
+        "play_type": "OffRebound",
+        "poss_pct": 0.164
+      },
+      {
+        "play_type": "PRRollman",
+        "poss_pct": 0.153
+      }
+    ],
+    "defense_play_types": {
+      "Isolation": {
+        "poss_pct": 0.073,
+        "ppp": 0.613,
+        "percentile": 0.957,
+        "fg_pct": 0.255,
+        "efg_pct": 0.304,
+        "poss": 0.9,
+        "pts": 0.6,
+        "gp": 67
+      },
+      "PRBallHandler": {
+        "poss_pct": 0.504,
+        "ppp": 0.71,
+        "percentile": 0.971,
+        "fg_pct": 0.346,
+        "efg_pct": 0.383,
+        "poss": 6.4,
+        "pts": 4.5,
+        "gp": 67
+      },
+      "PRRollman": {
+        "poss_pct": 0.147,
+        "ppp": 1.184,
+        "percentile": 0.387,
+        "fg_pct": 0.62,
+        "efg_pct": 0.679,
+        "poss": 1.9,
+        "pts": 2.2,
+        "gp": 67
+      },
+      "Postup": {
+        "poss_pct": 0.019,
+        "ppp": 0.688,
+        "percentile": 0.939,
+        "fg_pct": 0.286,
+        "efg_pct": 0.286,
+        "poss": 0.2,
+        "pts": 0.2,
+        "gp": 67
+      },
+      "Spotup": {
+        "poss_pct": 0.196,
+        "ppp": 1.126,
+        "percentile": 0.282,
+        "fg_pct": 0.409,
+        "efg_pct": 0.578,
+        "poss": 2.5,
+        "pts": 2.8,
+        "gp": 67
+      },
+      "OffScreen": {
+        "poss_pct": 0.018,
+        "ppp": 1.333,
+        "percentile": 0.112,
+        "fg_pct": 0.462,
+        "efg_pct": 0.654,
+        "poss": 0.2,
+        "pts": 0.3,
+        "gp": 67
+      }
+    },
+    "primary_defense": [
+      {
+        "play_type": "PRBallHandler",
+        "poss_pct": 0.504
+      },
+      {
+        "play_type": "Spotup",
+        "poss_pct": 0.196
+      },
+      {
+        "play_type": "PRRollman",
+        "poss_pct": 0.147
+      }
+    ],
+    "synergy_season": "2025-26",
+    "tendencies_source": "nba_synergy_play_types 2025-26",
+    "tendencies_built_at": "2026-10-17T20:09:00.594201+00:00"
+  },
+  "stats_last_backfilled": "2026-11-12T23:32:35.155534+00:00",
+  "nba_player_id": 1631105,
+  "synergy_last_updated": "2026-07-26T02:50:30.209585+00:00",
+  "on_off_last_updated": "2026-07-26T02:56:21.298894+00:00",
+  "advanced_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "clutch_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "shooting_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "matchup_history": [
+    {
+      "defender": "Onyeka Okongwu",
+      "defender_id": 1630168,
+      "gp": 4,
+      "matchup_min": "24:44",
+      "poss": 131.6,
+      "pts": 34,
+      "fgm": 13,
+      "fga": 20,
+      "fg_pct": 0.65,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 2,
+      "tov": 5
+    },
+    {
+      "defender": "Wendell Carter Jr.",
+      "defender_id": 1628976,
+      "gp": 4,
+      "matchup_min": "21:43",
+      "poss": 112.7,
+      "pts": 13,
+      "fgm": 5,
+      "fga": 12,
+      "fg_pct": 0.417,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 4,
+      "tov": 5
+    },
+    {
+      "defender": "Nic Claxton",
+      "defender_id": 1629651,
+      "gp": 4,
+      "matchup_min": "17:25",
+      "poss": 88.3,
+      "pts": 26,
+      "fgm": 11,
+      "fga": 16,
+      "fg_pct": 0.688,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 2,
+      "tov": 1
+    },
+    {
+      "defender": "Neemias Queta",
+      "defender_id": 1629674,
+      "gp": 3,
+      "matchup_min": "18:46",
+      "poss": 88.0,
+      "pts": 20,
+      "fgm": 9,
+      "fga": 18,
+      "fg_pct": 0.5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 0,
+      "tov": 5
+    },
+    {
+      "defender": "Alex Sarr",
+      "defender_id": 1642259,
+      "gp": 3,
+      "matchup_min": "15:26",
+      "poss": 85.9,
+      "pts": 22,
+      "fgm": 7,
+      "fga": 15,
+      "fg_pct": 0.467,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 1,
+      "tov": 1
+    },
+    {
+      "defender": "Jarrett Allen",
+      "defender_id": 1628386,
+      "gp": 3,
+      "matchup_min": "14:28",
+      "poss": 81.2,
+      "pts": 21,
+      "fgm": 7,
+      "fga": 12,
+      "fg_pct": 0.583,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 5,
+      "tov": 1
+    },
+    {
+      "defender": "Rudy Gobert",
+      "defender_id": 203497,
+      "gp": 2,
+      "matchup_min": "14:54",
+      "poss": 77.5,
+      "pts": 16,
+      "fgm": 5,
+      "fga": 10,
+      "fg_pct": 0.5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 5,
+      "tov": 7
+    },
+    {
+      "defender": "Isaiah Jackson",
+      "defender_id": 1630543,
+      "gp": 3,
+      "matchup_min": "15:43",
+      "poss": 76.3,
+      "pts": 21,
+      "fgm": 8,
+      "fga": 14,
+      "fg_pct": 0.571,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 3,
+      "tov": 2
+    },
+    {
+      "defender": "Jericho Sims",
+      "defender_id": 1630579,
+      "gp": 4,
+      "matchup_min": "15:34",
+      "poss": 74.7,
+      "pts": 12,
+      "fgm": 5,
+      "fga": 6,
+      "fg_pct": 0.833,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 5,
+      "tov": 3
+    },
+    {
+      "defender": "Jakob Poeltl",
+      "defender_id": 1627751,
+      "gp": 2,
+      "matchup_min": "13:18",
+      "poss": 72.2,
+      "pts": 22,
+      "fgm": 9,
+      "fga": 12,
+      "fg_pct": 0.75,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 3,
+      "tov": 3
+    },
+    {
+      "defender": "Andre Drummond",
+      "defender_id": 203083,
+      "gp": 2,
+      "matchup_min": "14:17",
+      "poss": 72.2,
+      "pts": 16,
+      "fgm": 7,
+      "fga": 8,
+      "fg_pct": 0.875,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 4,
+      "tov": 0
+    },
+    {
+      "defender": "Goga Bitadze",
+      "defender_id": 1629048,
+      "gp": 3,
+      "matchup_min": "12:03",
+      "poss": 63.1,
+      "pts": 14,
+      "fgm": 4,
+      "fga": 4,
+      "fg_pct": 1.0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 2,
+      "tov": 2
+    },
+    {
+      "defender": "Mark Williams",
+      "defender_id": 1631109,
+      "gp": 2,
+      "matchup_min": "12:46",
+      "poss": 63.1,
+      "pts": 26,
+      "fgm": 12,
+      "fga": 17,
+      "fg_pct": 0.706,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 2,
+      "tov": 1
+    },
+    {
+      "defender": "Victor Wembanyama",
+      "defender_id": 1641705,
+      "gp": 2,
+      "matchup_min": "12:21",
+      "poss": 62.6,
+      "pts": 17,
+      "fgm": 7,
+      "fga": 12,
+      "fg_pct": 0.583,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 3,
+      "tov": 2
+    },
+    {
+      "defender": "Myles Turner",
+      "defender_id": 1626167,
+      "gp": 3,
+      "matchup_min": "10:27",
+      "poss": 55.7,
+      "pts": 19,
+      "fgm": 8,
+      "fga": 13,
+      "fg_pct": 0.615,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 4,
+      "tov": 1
+    },
+    {
+      "defender": "Jock Landale",
+      "defender_id": 1629111,
+      "gp": 2,
+      "matchup_min": "11:26",
+      "poss": 55.3,
+      "pts": 10,
+      "fgm": 5,
+      "fga": 8,
+      "fg_pct": 0.625,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 2,
+      "tov": 1
+    },
+    {
+      "defender": "Deandre Ayton",
+      "defender_id": 1629028,
+      "gp": 2,
+      "matchup_min": "10:25",
+      "poss": 54.5,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 4,
+      "fg_pct": 1.0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 1,
+      "tov": 2
+    },
+    {
+      "defender": "Bam Adebayo",
+      "defender_id": 1628389,
+      "gp": 2,
+      "matchup_min": "9:17",
+      "poss": 48.2,
+      "pts": 14,
+      "fgm": 7,
+      "fga": 11,
+      "fg_pct": 0.636,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 0,
+      "tov": 1
+    },
+    {
+      "defender": "Ryan Kalkbrenner",
+      "defender_id": 1641750,
+      "gp": 3,
+      "matchup_min": "9:10",
+      "poss": 46.6,
+      "pts": 16,
+      "fgm": 7,
+      "fga": 13,
+      "fg_pct": 0.538,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 2,
+      "tov": 0
+    },
+    {
+      "defender": "Moussa Diabat\u00e9",
+      "defender_id": 1631217,
+      "gp": 3,
+      "matchup_min": "8:58",
+      "poss": 46.5,
+      "pts": 15,
+      "fgm": 7,
+      "fga": 11,
+      "fg_pct": 0.636,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 2,
+      "tov": 3
+    }
+  ],
+  "matchups_last_updated": "2026-07-26T03:14:14.089134+00:00",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "roster_status": "active",
+  "on_current_roster": true,
+  "roster_move": null,
+  "roster_absence": null,
+  "injury_detail": {
+    "status": "Out",
+    "type": "out",
+    "detail": "Strain",
+    "location": "Leg",
+    "return_date": "2026-11-24",
+    "comment": "Duren (hamstring) has begun on-court activity and will be re-evaluated in two weeks, Hunter Patterson of The Athletic reports.",
+    "as_of": "2026-11-08T16:05Z"
+  }
+}

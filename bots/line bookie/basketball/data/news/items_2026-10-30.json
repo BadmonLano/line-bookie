@@ -1,0 +1,4828 @@
+{
+ "updated": "2026-10-30T22:57:53-04:00",
+ "pass": "regular",
+ "counts": {
+  "verified": 84,
+  "unverified": 0,
+  "stale": 31
+ },
+ "runs": 47,
+ "extra": {
+  "grok_calls": 0,
+  "grok_tool_usage": {},
+  "errors": []
+ },
+ "items": [
+  {
+   "id": "12e8d9e1d790",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Chet Holmgren",
+    "Jalen Williams"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Thunder's Chet Holmgren out 8-10 weeks due to patellar tendon tear",
+   "also": [
+    "Thunder say Holmgren out 8-10 weeks after knee procedure",
+    "Thunder injury woes grow; Chet Holmgren out 8-10 weeks for knee treatment"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:00:02+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Cason Wallace": "thunder",
+    "Chet Holmgren": "thunder",
+    "Jalen Williams": "thunder"
+   },
+   "verify": {
+    "age_h": 1.0,
+    "window_h": 51.5,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50332283/thunder-say-chet-holmgren-8-10-weeks-due-knee",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/articles/thunder-injury-woes-grow-chet-015001831.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "2dc8a85d1ded",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Without injured Brown, 76ers outlast Knicks in NBA Cup Group Play",
+   "also": [
+    "76ers star Brown to miss Friday's NBA Cup game vs. Knicks",
+    "76ers&#39; Jaylen Brown out for Friday&#39;s game vs. Knicks with left patellar tendinopathy",
+    "Brown out with left knee injury for Sixers vs. Knicks"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:48:07+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 0.2,
+    "window_h": 49.0,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50331446/76ers-jaylen-brown-friday-nba-cup-game",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/nba/article/76ers-jaylen-brown-out-for-fridays-game-vs-knicks-with-left-patellar-tendinopathy-220037719.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "ba65d02f6249",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ja Morant"
+   ],
+   "teams": [
+    "grizzlies",
+    "trailblazers"
+   ],
+   "claim": "Ja Morant out at least 4 weeks with hamstring strain suffered against Grizzlies",
+   "also": [
+    "Trail Blazers' Ja Morant exits first game vs. Grizzlies with hamstring injury",
+    "Morant, hurt against Grizzlies, to miss at least four weeks"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:00:02+00:00",
+   "games": [
+    "401909896",
+    "401909899"
+   ],
+   "player_teams": {
+    "Ja Morant": "trailblazers"
+   },
+   "verify": {
+    "age_h": 1.0,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50329588/ja-morant-least-four-weeks-injury-vs-grizzlies",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "fa6632b2e18f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jose Alvarado"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Knicks' Jose Alvarado (ankle) to miss fourth straight vs. 76ers",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T01:22:15+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jose Alvarado": "knicks"
+   },
+   "verify": {
+    "age_h": 25.6,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50323505/knicks-jose-alvarado-ankle-injury-76ers",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "8a08e8dde4bc",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kon Knueppel"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Kon Knueppel Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:12:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Kon Knueppel": "hornets"
+   },
+   "verify": {
+    "age_h": 11.8,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "3deca015fe31",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylon Tyson"
+   ],
+   "teams": [
+    "cavaliers"
+   ],
+   "claim": "Jaylon Tyson Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:52:00+00:00",
+   "games": [
+    "401909900"
+   ],
+   "player_teams": {
+    "Jaylon Tyson": "cavaliers"
+   },
+   "verify": {
+    "age_h": 6.1,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "0a0874ceb43d",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Meleek Thomas"
+   ],
+   "teams": [
+    "cavaliers"
+   ],
+   "claim": "Meleek Thomas Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:51:00+00:00",
+   "games": [
+    "401909900"
+   ],
+   "player_teams": {
+    "Meleek Thomas": "cavaliers"
+   },
+   "verify": {
+    "age_h": 6.1,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6f2df6cff735",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alperen Sengun"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Alperen Sengun Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:39:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Alperen Sengun": "rockets"
+   },
+   "verify": {
+    "age_h": 4.3,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "81058aacf984",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Reed Sheppard"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Reed Sheppard Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:19:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Reed Sheppard": "rockets"
+   },
+   "verify": {
+    "age_h": 7.6,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "57b4593f5e41",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Scotty Pippen Jr."
+   ],
+   "teams": [
+    "grizzlies"
+   ],
+   "claim": "Scotty Pippen Jr. Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:35:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Scotty Pippen Jr.": "grizzlies"
+   },
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "527a45b3f39b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ty Jerome"
+   ],
+   "teams": [
+    "grizzlies"
+   ],
+   "claim": "Ty Jerome Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:29:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Ty Jerome": "grizzlies"
+   },
+   "verify": {
+    "age_h": 4.5,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "21ac6c7bdd22",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Quinten Post"
+   ],
+   "teams": [
+    "grizzlies"
+   ],
+   "claim": "Quinten Post Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:23:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Quinten Post": "grizzlies"
+   },
+   "verify": {
+    "age_h": 4.6,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e8bd2b19ba9f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Edwards"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Anthony Edwards Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T18:33:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Anthony Edwards": "timberwolves"
+   },
+   "verify": {
+    "age_h": 32.4,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a0f86c85bae8",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Yves Missi"
+   ],
+   "teams": [
+    "pelicans"
+   ],
+   "claim": "Yves Missi Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:32:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Yves Missi": "pelicans"
+   },
+   "verify": {
+    "age_h": 5.4,
+    "window_h": 50.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "338586882489",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jordan Poole"
+   ],
+   "teams": [
+    "pelicans"
+   ],
+   "claim": "Jordan Poole Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:25:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Jordan Poole": "pelicans"
+   },
+   "verify": {
+    "age_h": 5.5,
+    "window_h": 50.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "54ba4298db83",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Cason Wallace Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:16:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Cason Wallace": "thunder"
+   },
+   "verify": {
+    "age_h": 1.7,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "91441f8a183e",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Chet Holmgren"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Chet Holmgren Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:02:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder"
+   },
+   "verify": {
+    "age_h": 1.9,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a7d85445d752",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Williams"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Jalen Williams Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T23:41:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Jalen Williams": "thunder"
+   },
+   "verify": {
+    "age_h": 51.3,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6c77e959a0f8",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Jaylen Brown Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:50:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 5.1,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d88900916189",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jabari Walker"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Jabari Walker Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T21:34:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jabari Walker": "sixers"
+   },
+   "verify": {
+    "age_h": 29.4,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e2674ff4a95a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Robert Williams III"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Robert Williams III Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T23:11:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Robert Williams III": "trailblazers"
+   },
+   "verify": {
+    "age_h": 3.8,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "fae7f5dd882e",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Chris Youngblood"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Chris Youngblood Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T23:09:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Chris Youngblood": "trailblazers"
+   },
+   "verify": {
+    "age_h": 3.8,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85d40d3e779b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ja Morant"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Ja Morant Out",
+   "also": [
+    "Ja Morant injury: Trail Blazers star expected to miss at least four weeks with hamstring strain",
+    "Ja Morant out multiple weeks in latest early-season NBA injury crusher",
+    "Portland&#39;s Ja Morant to miss at least a month with left hamstring strain"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:36:45+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Ja Morant": "trailblazers"
+   },
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 46.0,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/ja-morant-injury-trail-blazers-star-miss-at-least-four-weeks-hamstring-strain/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/articles/ja-morant-multiple-weeks-latest-223645941.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "4357f3b9744a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tobias Harris"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Tobias Harris Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:44:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Tobias Harris": "spurs"
+   },
+   "verify": {
+    "age_h": 5.2,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a303e1fb0f82",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Lauri Markkanen"
+   ],
+   "teams": [
+    "jazz"
+   ],
+   "claim": "Lauri Markkanen Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T23:13:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Lauri Markkanen": "jazz"
+   },
+   "verify": {
+    "age_h": 3.7,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "124e104fc1b3",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Thunder's $500 million problem: Execs on what they could -- and should -- do",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:00:14+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.0,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50322550/thunder-trade-jalen-williams-cason-wallace",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d26ac9d9ccb1",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "mavericks",
+    "rockets"
+   ],
+   "claim": "Mavericks vs Rockets Preview and Injury Report: Oh it’s you again",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T23:00:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 4.0,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/mavericks-vs-rockets-preview-injury-230000935.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "9cfaac91b22c",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown",
+    "Joel Embiid",
+    "LeBron James"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Jaylen Brown downgraded to OUT, LeBron, Embiid not listed for Sixers-Knicks Cup matchup",
+   "also": [],
+   "status_word": "questionable",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:51:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers",
+    "LeBron James": "sixers",
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 5.1,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jaylen-brown-questionable-lebron-embiid-213811478.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "f0f52364beaa",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Moussa Diabate"
+   ],
+   "teams": [
+    "cavaliers",
+    "hornets",
+    "wizards"
+   ],
+   "claim": "Wizards vs. Hornets Dicussion",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:41:14+00:00",
+   "games": [
+    "401909897",
+    "401909900"
+   ],
+   "player_teams": {
+    "Moussa Diabate": "hornets"
+   },
+   "verify": {
+    "age_h": 5.3,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/wizards-vs-hornets-dicussion-214114834.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "2a2062fbd453",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Knicks vs. 76ers prediction, odds, betting preview, start time: NBA picks, best bets for Friday, Oct. 30",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:10:38+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 4.8,
+    "window_h": 39.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/knicks-vs-76ers-prediction-odds-betting-preview-start-time-nba-picks-best-bets-friday-oct-30/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "e55b8fb3a105",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Chet Holmgren"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Thunder&#39;s Chet Holmgren undergoes treatment for patellar tendon tear, out 8-10 weeks",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:37:39+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder"
+   },
+   "verify": {
+    "age_h": 1.3,
+    "window_h": 41.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/thunders-chet-holmgren-undergoes-treatment-013739698.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "e19f314f70f9",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "grizzlies",
+    "trailblazers"
+   ],
+   "claim": "Grizzlies & Blazers Impress Early, Trick or Treat + 2026 WNBA Finals Game 6 Takeaways",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:31:36+00:00",
+   "games": [
+    "401909896",
+    "401909899"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 9.4,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/nba/article/grizzlies--blazers-impress-early-trick-or-treat--2026-wnba-finals-game-6-takeaways-173136999.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fdf895343e91",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "kings"
+   ],
+   "claim": "Despite 0-5 start, Kings coach Doug Christie reportedly not on hot seat",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:52:11+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 10.1,
+    "window_h": 41.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/despite-0-5-start-kings-165211634.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "8c999eb78c78",
+   "kind": "manager",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Source: Fever hires Blazers' Sheri Sam as assistant GM",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:02:38+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.9,
+    "window_h": 352.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/wnba/story/_/id/50329901/source-fever-hires-blazers-sheri-sam-assistant-gm",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d6d13e568d58",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Darius Garland",
+    "Derrick Jones Jr",
+    "Jaden McDaniels",
+    "LaMelo Ball",
+    "Rudy Gobert"
+   ],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "LA Clippers vs. Minnesota Timberwolves: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:44:34+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Jaden McDaniels": "timberwolves",
+    "Rudy Gobert": "timberwolves",
+    "Derrick Jones Jr": "clippers",
+    "LaMelo Ball": "timberwolves",
+    "Darius Garland": "clippers"
+   },
+   "verify": {
+    "age_h": 0.2,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50332874/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:53:35+00:00",
+   "games": [
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 0.1,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "afbaec3e35c7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Karl-Anthony Towns",
+    "LeBron James",
+    "Tyrese Maxey",
+    "VJ Edgecombe"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Maxey, LeBron propel 76ers over Knicks in NBA Cup thriller",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:26:07+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers",
+    "Tyrese Maxey": "sixers",
+    "VJ Edgecombe": "sixers",
+    "Karl-Anthony Towns": "knicks"
+   },
+   "verify": {
+    "age_h": 0.5,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50332718/maxey-lebron-propel-76ers-knicks-nba-cup-thriller",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e67e0876acaa",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "LeBron James",
+    "Tyrese Maxey"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "LeBron James scores 20 points to help 76ers beat champion Knicks for 2nd time this season, 98-93",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:15:48+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Tyrese Maxey": "sixers",
+    "LeBron James": "sixers"
+   },
+   "verify": {
+    "age_h": 0.7,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909280",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "75ccf7825887",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Davis",
+    "Brandon Miller"
+   ],
+   "teams": [
+    "hornets",
+    "wizards"
+   ],
+   "claim": "Charlotte Hornets vs. Washington Wizards: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:47:36+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Anthony Davis": "wizards",
+    "Brandon Miller": "hornets"
+   },
+   "verify": {
+    "age_h": 0.2,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50332492/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b132c431015f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "AJ Dybantsa",
+    "Trae Young"
+   ],
+   "teams": [
+    "hornets",
+    "wizards"
+   ],
+   "claim": "AJ Dybantsa sharp in his home debut as the Wizards smother Charlotte 95-79",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:40:47+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "AJ Dybantsa": "wizards",
+    "Trae Young": "wizards"
+   },
+   "verify": {
+    "age_h": 1.3,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909277",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "13c1b7bab870",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dillon Brooks",
+    "Ja'Kobe Walter",
+    "Paul Reed",
+    "Terrence Shannon Jr"
+   ],
+   "teams": [
+    "pistons",
+    "raptors",
+    "suns",
+    "timberwolves"
+   ],
+   "claim": "Friday's fantasy basketball adds and bets to make in the NBA",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:03:01+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Terrence Shannon Jr": "timberwolves",
+    "Dillon Brooks": "suns",
+    "Ja'Kobe Walter": "raptors",
+    "Paul Reed": "pistons"
+   },
+   "verify": {
+    "age_h": 9.9,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50324957/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "5291e80ffaa6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kevin Durant"
+   ],
+   "teams": [
+    "rockets",
+    "thunder"
+   ],
+   "claim": "Kevin Durant reflects on his eight seasons with the Oklahoma City Thunder",
+   "also": [
+    "An exclusive with Kevin Durant: On his time in OKC, his legacy and the Thunder's 2025 title"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:00:14+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Kevin Durant": "rockets"
+   },
+   "verify": {
+    "age_h": 12.0,
+    "window_h": 57.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50308763/kevin-durant-oklahoma-city-thunder-reflection",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "43a83085d07d",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "jazz",
+    "trailblazers"
+   ],
+   "claim": "Jazz take on the Trail Blazers on 3-game skid",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T06:02:49+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 20.9,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909896",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "dfbd8bf4c811",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "grizzlies",
+    "kings"
+   ],
+   "claim": "Grizzlies play the Kings on 5-game win streak",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T06:02:48+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 20.9,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909899",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "3a0ebe517285",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "hawks",
+    "pelicans"
+   ],
+   "claim": "New Orleans and Atlanta to meet in cross-conference matchup",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T06:02:47+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 20.9,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909898",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "9f6b21503638",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "cavaliers"
+   ],
+   "claim": "Cleveland plays Milwaukee for conference showdown",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T06:02:46+00:00",
+   "games": [
+    "401909900"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 20.9,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909900",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "095bfeb199ba",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cameron Boozer"
+   ],
+   "teams": [
+    "grizzlies",
+    "trailblazers"
+   ],
+   "claim": "Boozer posts first career triple-double in Grizzlies win over Blazers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T04:59:47+00:00",
+   "games": [
+    "401909896",
+    "401909899"
+   ],
+   "player_teams": {
+    "Cameron Boozer": "grizzlies"
+   },
+   "verify": {
+    "age_h": 22.0,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909895",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "7d36b2da49be",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cameron Boozer",
+    "Isaiah Stewart",
+    "Ja Morant",
+    "Jerami Grant",
+    "Toumani Camara",
+    "Zach Edey"
+   ],
+   "teams": [
+    "grizzlies",
+    "trailblazers"
+   ],
+   "claim": "Cam Boozer shines as Grizzlies move to 5-0",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T04:53:46+00:00",
+   "games": [
+    "401909896",
+    "401909899"
+   ],
+   "player_teams": {
+    "Toumani Camara": "trailblazers",
+    "Ja Morant": "trailblazers",
+    "Isaiah Stewart": "grizzlies",
+    "Zach Edey": "grizzlies",
+    "Jerami Grant": "grizzlies",
+    "Cameron Boozer": "grizzlies"
+   },
+   "verify": {
+    "age_h": 22.1,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50325289/cam-boozer-shines-grizzlies-move-5-0",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "7a6ce97ad763",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Donovan Mitchell",
+    "James Harden",
+    "Nickeil Alexander-Walker",
+    "Onyeka Okongwu"
+   ],
+   "teams": [
+    "cavaliers",
+    "hawks"
+   ],
+   "claim": "Cleveland Cavaliers vs. Atlanta Hawks: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T02:57:45+00:00",
+   "games": [
+    "401909898",
+    "401909900"
+   ],
+   "player_teams": {
+    "Donovan Mitchell": "cavaliers",
+    "Onyeka Okongwu": "hawks",
+    "Nickeil Alexander-Walker": "hawks",
+    "James Harden": "cavaliers"
+   },
+   "verify": {
+    "age_h": 24.0,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50324587/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "831ed7826538",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Onyeka Okongwu"
+   ],
+   "teams": [
+    "cavaliers",
+    "hawks"
+   ],
+   "claim": "Onyeka Okongwu has 29 points and 12 rebounds as Hawks beat Cavs 114-111 to snap skid",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T02:45:47+00:00",
+   "games": [
+    "401909898",
+    "401909900"
+   ],
+   "player_teams": {
+    "Onyeka Okongwu": "hawks"
+   },
+   "verify": {
+    "age_h": 24.2,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909893",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "5e198d77bf84",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jeremiah Fears"
+   ],
+   "teams": [
+    "kings",
+    "pelicans"
+   ],
+   "claim": "Jeremiah Fears leads Pelicans past Kings for first win of the season",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T02:43:47+00:00",
+   "games": [
+    "401909898",
+    "401909899"
+   ],
+   "player_teams": {
+    "Jeremiah Fears": "pelicans"
+   },
+   "verify": {
+    "age_h": 24.2,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909894",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4c7beeccba8b",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Darius Acuff Jr",
+    "De'Andre Hunter",
+    "Jeremiah Fears",
+    "Karlo Matkovic",
+    "Precious Achiuwa"
+   ],
+   "teams": [
+    "kings",
+    "pelicans"
+   ],
+   "claim": "Sacramento Kings vs. New Orleans Pelicans: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T02:39:51+00:00",
+   "games": [
+    "401909898",
+    "401909899"
+   ],
+   "player_teams": {
+    "Precious Achiuwa": "kings",
+    "Jeremiah Fears": "pelicans",
+    "Karlo Matkovic": "pelicans",
+    "Darius Acuff Jr": "kings",
+    "De'Andre Hunter": "kings"
+   },
+   "verify": {
+    "age_h": 24.3,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50324469/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "49be713cdb26",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Edwards"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Timberwolves' Anthony Edwards undergoes successful knee scope",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T19:21:19+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Anthony Edwards": "timberwolves"
+   },
+   "verify": {
+    "age_h": 31.6,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50320717/timberwolves-anthony-edwards-undergoes-successful-knee-scope",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "779035c6b0e5",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cedric Coward",
+    "Deni Avdija",
+    "Domantas Sabonis",
+    "Evan Mobley",
+    "Jrue Holiday",
+    "Peyton Watson",
+    "Toumani Camara"
+   ],
+   "teams": [
+    "cavaliers",
+    "grizzlies",
+    "kings",
+    "trailblazers"
+   ],
+   "claim": "Thursday's fantasy basketball adds and bets to make in the NBA",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T17:06:24+00:00",
+   "games": [
+    "401909896",
+    "401909899",
+    "401909900"
+   ],
+   "player_teams": {
+    "Toumani Camara": "trailblazers",
+    "Cedric Coward": "grizzlies",
+    "Domantas Sabonis": "kings",
+    "Evan Mobley": "cavaliers",
+    "Peyton Watson": "cavaliers",
+    "Deni Avdija": "trailblazers",
+    "Jrue Holiday": "trailblazers"
+   },
+   "verify": {
+    "age_h": 33.9,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50289500/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1f808c83657e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Giannis Antetokounmpo",
+    "Jalen Williams",
+    "Jimmy Butler III",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "grizzlies",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "spurs",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season NBA overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T20:10:00+00:00",
+   "games": [
+    "401909896",
+    "401909897",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {
+    "Giannis Antetokounmpo": "heat",
+    "Cason Wallace": "thunder",
+    "Jimmy Butler III": "warriors",
+    "Walker Kessler": "lakers",
+    "Jalen Williams": "thunder"
+   },
+   "verify": {
+    "age_h": 30.8,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d634e6198b9a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alex Sarr",
+    "Bam Adebayo",
+    "Jabari Smith Jr",
+    "Jaylen Brown",
+    "Joel Embiid",
+    "LeBron James",
+    "Nikola Vucevic",
+    "Tyrese Maxey"
+   ],
+   "teams": [
+    "heat",
+    "magic",
+    "rockets",
+    "sixers",
+    "wizards"
+   ],
+   "claim": "Fantasy basketball: Seven preseason assumptions already being challenged",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T10:43:57+00:00",
+   "games": [
+    "401909897",
+    "401909902"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers",
+    "Alex Sarr": "wizards",
+    "Nikola Vucevic": "magic",
+    "LeBron James": "sixers",
+    "Bam Adebayo": "heat",
+    "Tyrese Maxey": "sixers",
+    "Jaylen Brown": "sixers",
+    "Jabari Smith Jr": "rockets"
+   },
+   "verify": {
+    "age_h": 40.2,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50312576/fantasy-basketball-preseason-assumptions-being-challenged",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "35954f2764b6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "Timberwolves host Clippers Friday for NBA Cup group stage matchup",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T07:03:46+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 43.9,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909284",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "437c7f3b7658",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "hornets",
+    "wizards"
+   ],
+   "claim": "Hornets visit Wizards Friday in NBA Cup group stage",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T06:02:55+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 44.9,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909277",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a1d58d8506f4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:49:02+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.1,
+    "window_h": 57.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "24f64d2799a7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cooper Flagg",
+    "Kyrie Irving"
+   ],
+   "teams": [
+    "mavericks",
+    "thunder"
+   ],
+   "claim": "The Kyrie Irving-Cooper Flagg partnership is a 'fun puzzle' for the new-look Mavs",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T17:55:51+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Cooper Flagg": "mavericks",
+    "Kyrie Irving": "mavericks"
+   },
+   "verify": {
+    "age_h": 57.0,
+    "window_h": 57.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50298824/kyrie-irving-cooper-flagg-dallas-mavericks-new-line",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "33eeba8b8da6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Use BetMGM bonus code CBSSPORTS to land $1,500 bonus bets for 76ers-Knicks, NBA, Baylor-UCF, college football",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:32:43+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-land-1500-bonus-bets-for-76ers-knicks-nba-baylor-ucf-college-football/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "faef921c8b7f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Use DraftKings promo code to get $200 bonus, free NBA League Pass for Knicks-76ers, NBA, UCF-Baylor on Friday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:26:36+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 4.5,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-free-nba-league-pass-knicks-76ers-nba-ucf-baylor-friday/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "60df5a36ebd3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "lakers",
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Knicks at 76ers, Lakers at Warriors, UCF vs. Baylor and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:42:50+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 4.2,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-knicks-at-76ers-lakers-at-warriors-ucf-vs-baylor-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "6bf9554428d7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "sixers",
+    "timberwolves"
+   ],
+   "claim": "NBA's five biggest X-Factors for 2026-27 season: Hopes hinge on Joel Embiid, LaMelo Ball and others",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:25:51+00:00",
+   "games": [
+    "401909897",
+    "401909901"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers",
+    "LaMelo Ball": "timberwolves"
+   },
+   "verify": {
+    "age_h": 10.5,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/nba-five-biggest-x-factors-2026-27-season-joel-embiid-lamelo-ball/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "3daf7bdd751c",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ja Morant"
+   ],
+   "teams": [
+    "grizzlies",
+    "trailblazers"
+   ],
+   "claim": "Grizzlies vs. Trail Blazers NBA picks: Portland's Ja Morant could get payback in battle of unbeaten teams",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T00:30:54+00:00",
+   "games": [
+    "401909896",
+    "401909899"
+   ],
+   "player_teams": {
+    "Ja Morant": "trailblazers"
+   },
+   "verify": {
+    "age_h": 26.4,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/grizzlies-vs-trail-blazers-nba-picks-portlands-ja-morant-could-get-payback-in-battle-of-unbeaten-teams/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "abd575a72ec1",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "kings",
+    "pelicans"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Panthers vs. Packers, Kings vs. Pelicans and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T19:30:53+00:00",
+   "games": [
+    "401909898",
+    "401909899"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 31.4,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-panthers-vs-packers-kings-vs-pelicans-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "d507f6a250b4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Victor Wembanyama"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Victor Wembanyama on 60 Minutes: Spurs star explains why 'villain' label didn't bother him during NBA Finals",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T17:43:29+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Victor Wembanyama": "spurs"
+   },
+   "verify": {
+    "age_h": 33.2,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/victor-wembanyama-60-minutes-interview-villain-label-nba-finals/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "8f238a8018f6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "2026 NBA odds, picks, predictions, best bets, player props: Experts, model backing 76ers on Wednesday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T22:13:32+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 52.7,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/2026-nba-odds-picks-predictions-best-bets-player-props-experts-model-backing-76ers-on-wednesday/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "2355938f210e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "mavericks",
+    "thunder"
+   ],
+   "claim": "Thunder vs. Mavericks NBA picks: Will short-handed Oklahoma City fall from ranks of unbeatens Wednesday?",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T21:26:39+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 53.5,
+    "window_h": 57.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/thunder-vs-mavericks-nba-picks-will-short-handed-oklahoma-city-fall-from-ranks-of-unbeatens-wednesday/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "a50a9270b776",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Knicks unable to overcome rough first half in 98-93 loss to 76ers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:24:20+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 0.6,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/knicks-unable-overcome-rough-first-022420367.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "57f2ed5fcf73",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "NBA Cup 2026: Defending champ Knicks fall to Sixers, again, in first night of play",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:07:17+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 0.8,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/nba/article/nba-cup-2026-defending-champ-knicks-fall-to-sixers-again-in-first-night-of-play-020717025.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "3de21e9a57b0",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Our first impressions of the 2026/27 Spurs",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T00:30:51+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.4,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/first-impressions-2026-27-spurs-003051662.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "6de18a0828a8",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alperen Sengun"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Rockets and Mavs do it again, but for real this time",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T23:48:56+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Alperen Sengun": "rockets"
+   },
+   "verify": {
+    "age_h": 3.1,
+    "window_h": 57.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/rockets-mavs-again-real-time-234856615.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "8218c12338b4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "NBA Cup winners, losers, live analysis: 76ers edge Knicks in group of death",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:30:52+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/nba-cup-live-scores-schedule-223052459.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "b8733e9d7f3a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Where to watch tonight’s Knicks vs. 76ers game for free: Time, livestream",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:30:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.5,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/where-watch-tonight-knicks-vs-193000950.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "70a6970be42f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid"
+   ],
+   "teams": [
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Yahoo Perfect 5: Building around Luka Dončić, Joel Embiid and two Warriors&#39; value plays for Friday&#39;s slate",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:22:33+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 9.6,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-building-around-luka-doncic-joel-embiid-and-two-warriors-value-plays-for-fridays-slate-172233225.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "52f74875f462",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "Game Preview #6: Wolves vs. Clippers Game Thread",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:00:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 10.0,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/game-preview-6-wolves-vs-170000155.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "4d91247267db",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kevin Durant"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Kevin Durant doesn’t need to be “The Guy” every night for Rockets to succeed",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:40:55+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Kevin Durant": "rockets"
+   },
+   "verify": {
+    "age_h": 10.3,
+    "window_h": 57.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/kevin-durant-doesn-t-guy-164055028.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "5287a4b032b2",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cooper Flagg"
+   ],
+   "teams": [
+    "mavericks",
+    "rockets"
+   ],
+   "claim": "Cooper Flagg: Logs another full stat line Friday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T11:48:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Cooper Flagg": "mavericks"
+   },
+   "verify": {
+    "age_h": 15.2,
+    "window_h": 57.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "c679fe5cc08d",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Darius Garland"
+   ],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "Darius Garland: Paces LAC in blowout loss",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T11:29:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Darius Garland": "clippers"
+   },
+   "verify": {
+    "age_h": 15.5,
+    "window_h": 57.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "c1a307bd085b",
+   "kind": "signing",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Jalen Williams",
+    "Ochai Agbaji"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Sources: Thunder signing Agbaji to fill roster after Williams, Wallace injuries",
+   "also": [
+    "Sources: OKC signing Agbaji to fill roster after Williams, Wallace injuries"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:00:02+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Cason Wallace": "thunder",
+    "Ochai Agbaji": "thunder",
+    "Jalen Williams": "thunder"
+   },
+   "verify": {
+    "age_h": 1.0,
+    "window_h": 525.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50329298/sources-thunder-signing-ochai-agbaji-fill-open-roster-spot",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "41ebe3475eeb",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "kings",
+    "pelicans",
+    "thunder"
+   ],
+   "claim": "A trade? More cost-cutting? Where OKC could be headed this season",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:26:56+00:00",
+   "games": [
+    "401909898",
+    "401909899",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 1.5,
+    "window_h": 524.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50322550/thunder-trade-jalen-williams-cason-wallace",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2544cd4143d6",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Jaylen Brown insists he never demanded Celtics trade, pushes back on 'false allegations' from Brian Scalabrine",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T14:01:59+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 36.9,
+    "window_h": 523.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jaylen-brown-never-demanded-celtics-trade-false-allegations-brian-scalabrine/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "5242ed622876",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Five ways the NBA's injury outbreak could impact trade season: OKC has work to do, Rockets are in control",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T13:51:12+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 37.1,
+    "window_h": 525.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/five-ways-nba-injury-outbreak-impact-trade-season-thunder-rockets/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "a43f07087354",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Mouhamed Gueye"
+   ],
+   "teams": [
+    "hawks"
+   ],
+   "claim": "Mouhamed Gueye Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-19T19:38:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Mouhamed Gueye": "hawks"
+   },
+   "verify": {
+    "age_h": 271.3,
+    "window_h": 50.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e54e4309f165",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Henri Veesaar"
+   ],
+   "teams": [
+    "hawks"
+   ],
+   "claim": "Henri Veesaar Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-09-21T19:50:00+00:00",
+   "games": [
+    "401909898"
+   ],
+   "player_teams": {
+    "Henri Veesaar": "hawks"
+   },
+   "verify": {
+    "age_h": 943.1,
+    "window_h": 50.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "998f763a0936",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Coby White"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Coby White Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T22:41:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Coby White": "hornets"
+   },
+   "verify": {
+    "age_h": 100.3,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "10963d44129d",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Grant Williams"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Grant Williams Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T22:34:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Grant Williams": "hornets"
+   },
+   "verify": {
+    "age_h": 100.4,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "715199d3fbb6",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Kylan Boswell"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Kylan Boswell Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-20T20:55:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Kylan Boswell": "hornets"
+   },
+   "verify": {
+    "age_h": 246.0,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "7d19cf5d1bbe",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Steven Adams"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Steven Adams Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T22:52:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Steven Adams": "rockets"
+   },
+   "verify": {
+    "age_h": 100.1,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "06c67f395ced",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Donte DiVincenzo"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Donte DiVincenzo Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-05T20:53:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Donte DiVincenzo": "timberwolves"
+   },
+   "verify": {
+    "age_h": 606.1,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "f5362791667b",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Alex Caruso"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Alex Caruso Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T18:06:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Alex Caruso": "thunder"
+   },
+   "verify": {
+    "age_h": 56.9,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "badfe9809a4e",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Thomas Sorber"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Thomas Sorber Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T21:43:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Thomas Sorber": "thunder"
+   },
+   "verify": {
+    "age_h": 77.2,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "5f5840fd018a",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Nikola Topic"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Nikola Topic Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T21:38:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Nikola Topic": "thunder"
+   },
+   "verify": {
+    "age_h": 77.3,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e52e7365e7da",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Tacko Fall"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Tacko Fall Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T21:10:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Tacko Fall": "sixers"
+   },
+   "verify": {
+    "age_h": 77.8,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "9309d8ba1dc1",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Dominick Barlow"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Dominick Barlow Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-19T21:07:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Dominick Barlow": "sixers"
+   },
+   "verify": {
+    "age_h": 269.8,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b25abf0a8404",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Ariel Hukporti"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Ariel Hukporti Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-06T19:17:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Ariel Hukporti": "sixers"
+   },
+   "verify": {
+    "age_h": 583.7,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a3061f5f18bd",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Shaedon Sharpe"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Shaedon Sharpe Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-08-24T20:23:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Shaedon Sharpe": "trailblazers"
+   },
+   "verify": {
+    "age_h": 1614.6,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e2709d37bb44",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Dylan Cardwell"
+   ],
+   "teams": [
+    "kings"
+   ],
+   "claim": "Dylan Cardwell Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T22:09:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Dylan Cardwell": "kings"
+   },
+   "verify": {
+    "age_h": 100.8,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d9798f9d3731",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Maxime Raynaud"
+   ],
+   "teams": [
+    "kings"
+   ],
+   "claim": "Maxime Raynaud Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T22:07:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Maxime Raynaud": "kings"
+   },
+   "verify": {
+    "age_h": 100.8,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "dd83a2106045",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Keegan Murray"
+   ],
+   "teams": [
+    "kings"
+   ],
+   "claim": "Keegan Murray Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T22:01:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Keegan Murray": "kings"
+   },
+   "verify": {
+    "age_h": 100.9,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a070e3360b1e",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Ben Simmons"
+   ],
+   "teams": [
+    "kings"
+   ],
+   "claim": "Ben Simmons Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-21T04:22:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Ben Simmons": "kings"
+   },
+   "verify": {
+    "age_h": 238.6,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "7833bacab9c6",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jayden Quaintance"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Jayden Quaintance Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-05T21:43:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Jayden Quaintance": "spurs"
+   },
+   "verify": {
+    "age_h": 605.2,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2a1bf95f6f5c",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jaren Jackson Jr."
+   ],
+   "teams": [
+    "jazz"
+   ],
+   "claim": "Jaren Jackson Jr. Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T19:25:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Jaren Jackson Jr.": "jazz"
+   },
+   "verify": {
+    "age_h": 79.5,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b3884ded15e2",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Trey Alexander"
+   ],
+   "teams": [
+    "jazz"
+   ],
+   "claim": "Trey Alexander Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-24T23:18:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Trey Alexander": "jazz"
+   },
+   "verify": {
+    "age_h": 147.7,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "973c8b4dddde",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jusuf Nurkic"
+   ],
+   "teams": [
+    "jazz"
+   ],
+   "claim": "Jusuf Nurkic Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-07T23:07:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Jusuf Nurkic": "jazz"
+   },
+   "verify": {
+    "age_h": 555.8,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "3f04a31cc736",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "NBA rumors: Injury-plagued Thunder eyeing player 'they've already had,' and one surging star makes most sense",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T21:37:54+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 53.3,
+    "window_h": 51.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/thunder-injuries-trade-targets-nba-rumors/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "3fb4e887a1fd",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Anthony Edwards",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "How can Timberwolves survive Anthony Edwards' absence? LaMelo Ball must level up, but there's another key",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T01:50:50+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Anthony Edwards": "timberwolves"
+   },
+   "verify": {
+    "age_h": 73.1,
+    "window_h": 51.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/anthony-edwards-injury-update-timetable-timberwolves-lamelo-ball/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "66fd67cfc1bd",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jaren Jackson Jr.",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "jazz",
+    "lakers"
+   ],
+   "claim": "Jazz big man Jaren Jackson Jr. (knee) out at least six weeks, which stings even more after Walker Kessler move",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T22:21:21+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Walker Kessler": "lakers",
+    "Jaren Jackson Jr.": "jazz"
+   },
+   "verify": {
+    "age_h": 76.6,
+    "window_h": 46.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jaren-jackson-jr-injury-update-timeline-utah-jazz-lauri-markkanen/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "c2800334dacf",
+   "kind": "lineup",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [],
+   "teams": [
+    "pacers",
+    "sixers"
+   ],
+   "claim": "76ers vs. Pacers prediction, odds, betting preview, start time: NBA picks, best bets on Wednesday, Oct. 28",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T21:49:29+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 53.1,
+    "window_h": 39.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/76ers-vs-pacers-prediction-odds-betting-preview-start-time-nba-picks-best-bets-on-wednesday-oct-28/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "5bdd2a7a1675",
+   "kind": "lineup",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [],
+   "teams": [
+    "heat",
+    "rockets",
+    "thunder"
+   ],
+   "claim": "NBA Power Rankings: Rockets take over No. 1 spot with sublime start, Heat take huge tumble",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T13:08:10+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 61.8,
+    "window_h": 41.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/nba-power-rankings-rockets-no-1-spot-heat-tumble-oct-28/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "eca3f1ddb697",
+   "kind": "pregame",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [],
+   "teams": [
+    "jazz",
+    "spurs"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Brewers vs. Rays World Series Game 5, Spurs vs. Jazz and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T19:34:50+00:00",
+   "games": [
+    "401909896",
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 55.4,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-brewers-vs-rays-world-series-game-5-spurs-vs-jazz-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "eb4c13204586",
+   "kind": "pregame",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "LeBron James"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "NBA player props, odds, picks: LeBron James among best bets for Wednesday, Oct. 28",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T16:48:11+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers"
+   },
+   "verify": {
+    "age_h": 58.2,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/nba-player-props-odds-picks-lebron-james-among-best-bets-for-wednesday-oct-28/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "e584624a1a17",
+   "kind": "pregame",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Hornets to retire the jersey of Muggsy Bogues, the shortest player in NBA history",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T19:33:53+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 79.4,
+    "window_h": 55.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/hornets-retire-jersey-muggsy-bogues-shortest-player-nba-history/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "adb409aa41e2",
+   "kind": "pregame",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [],
+   "teams": [
+    "lakers",
+    "trailblazers"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Brewers at Rays World Series Game 4, Blazers at Lakers and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T19:30:52+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 79.4,
+    "window_h": 52.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-brewers-at-rays-world-series-game-4-blazers-at-lakers-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ]
+}

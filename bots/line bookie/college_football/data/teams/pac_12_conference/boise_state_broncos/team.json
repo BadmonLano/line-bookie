@@ -1,0 +1,226 @@
+{
+ "team_key": "boise_state_broncos",
+ "display_name": "Boise State Broncos",
+ "abbrev": "BOIS",
+ "espn_team_id": "68",
+ "conference": "Pac-12 Conference",
+ "conference_key": "pac_12_conference",
+ "location": "Boise State",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401858433",
+   "week": 1,
+   "date_utc": "2026-09-05T19:30Z",
+   "name": "Boise State Broncos at Oregon Ducks",
+   "home_id": "2483",
+   "home": "ORE",
+   "away_id": "68",
+   "away": "BOIS",
+   "venue": "Autzen Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "34",
+   "away_score": "27",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401860881",
+   "week": 2,
+   "date_utc": "2026-09-12T22:00Z",
+   "name": "Memphis Tigers at Boise State Broncos",
+   "home_id": "68",
+   "home": "BOIS",
+   "away_id": "235",
+   "away": "MEM",
+   "venue": "Albertsons Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "38",
+   "away_score": "20",
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401860885",
+   "week": 3,
+   "date_utc": "2026-09-20T02:00Z",
+   "name": "South Dakota Coyotes at Boise State Broncos",
+   "home_id": "68",
+   "home": "BOIS",
+   "away_id": "233",
+   "away": "SDAK",
+   "venue": "Albertsons Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "38",
+   "away_score": "24",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401860897",
+   "week": 4,
+   "date_utc": "2026-09-26T19:30Z",
+   "name": "Boise State Broncos at Western Michigan Broncos",
+   "home_id": "2711",
+   "home": "WMU",
+   "away_id": "68",
+   "away": "BOIS",
+   "venue": "Waldo Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "32",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401860898",
+   "week": 5,
+   "date_utc": "2026-10-03T23:30Z",
+   "name": "Utah State Aggies at Boise State Broncos",
+   "home_id": "68",
+   "home": "BOIS",
+   "away_id": "328",
+   "away": "USU",
+   "venue": "Albertsons Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "37",
+   "away_score": "18",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401860901",
+   "week": 6,
+   "date_utc": "2026-10-11T02:30Z",
+   "name": "Boise State Broncos at Fresno State Bulldogs",
+   "home_id": "278",
+   "home": "FRES",
+   "away_id": "68",
+   "away": "BOIS",
+   "venue": "Valley Children's Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "38",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401860907",
+   "week": 8,
+   "date_utc": "2026-10-24T22:00Z",
+   "name": "Boise State Broncos at Washington State Cougars",
+   "home_id": "265",
+   "home": "WSU",
+   "away_id": "68",
+   "away": "BOIS",
+   "venue": "Martin Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "31",
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401860908",
+   "week": 9,
+   "date_utc": "2026-11-01T02:00Z",
+   "name": "Texas State Bobcats at Boise State Broncos",
+   "home_id": "68",
+   "home": "BOIS",
+   "away_id": "326",
+   "away": "TXST",
+   "venue": "Albertsons Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401860911",
+   "week": 10,
+   "date_utc": "2026-11-07T23:00Z",
+   "name": "Boise State Broncos at Colorado State Rams",
+   "home_id": "36",
+   "home": "CSU",
+   "away_id": "68",
+   "away": "BOIS",
+   "venue": "Canvas Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401860914",
+   "week": 11,
+   "date_utc": "2026-11-14T23:00Z",
+   "name": "Oregon State Beavers at Boise State Broncos",
+   "home_id": "68",
+   "home": "BOIS",
+   "away_id": "204",
+   "away": "ORST",
+   "venue": "Albertsons Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401860925",
+   "week": 12,
+   "date_utc": "2026-11-22T02:30Z",
+   "name": "San Diego State Aztecs at Boise State Broncos",
+   "home_id": "68",
+   "home": "BOIS",
+   "away_id": "21",
+   "away": "SDSU",
+   "venue": "Albertsons Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "USA Net"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

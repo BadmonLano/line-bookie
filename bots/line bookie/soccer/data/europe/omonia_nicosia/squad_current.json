@@ -1,0 +1,621 @@
+{
+ "built": "2026-10-23T18:13:35.855500-04:00",
+ "source": "team.json squad (cyp.1) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Fabiano",
+   "slug": "fabiano",
+   "espn_player_id": "165085",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "40",
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Pantelis Michael",
+   "slug": "pantelis_michael",
+   "espn_player_id": "388489",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "78",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Moses Odubajo",
+   "slug": "moses_odubajo",
+   "espn_player_id": "152474",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Jure Balkovec",
+   "slug": "jure_balkovec",
+   "espn_player_id": "188962",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Stefan Simic",
+   "slug": "stefan_simic",
+   "espn_player_id": "192453",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Senou Coulibaly",
+   "slug": "senou_coulibaly",
+   "espn_player_id": "274954",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 5.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Fotios Kitsos",
+   "slug": "fotios_kitsos",
+   "espn_player_id": "310834",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Christos Konstantinidis",
+   "slug": "christos_konstantinidis",
+   "espn_player_id": "408050",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Ewandro",
+   "slug": "ewandro",
+   "espn_player_id": "199675",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 7.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Carel Eiting",
+   "slug": "carel_eiting",
+   "espn_player_id": "238920",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Mateo Maric",
+   "slug": "mateo_maric",
+   "espn_player_id": "275269",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Mateusz Musialowski",
+   "slug": "mateusz_musialowski",
+   "espn_player_id": "326231",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Panagiotis Andreou",
+   "slug": "panagiotis_andreou",
+   "espn_player_id": "366462",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "74",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Gavrili Psilogenis",
+   "slug": "gavrili_psilogenis",
+   "espn_player_id": "408526",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "83",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Muamer Tankovic",
+   "slug": "muamer_tankovic",
+   "espn_player_id": "162424",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 6.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Mihlali Mayambela",
+   "slug": "mihlali_mayambela",
+   "espn_player_id": "235500",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Angelos Neophytou",
+   "slug": "angelos_neophytou",
+   "espn_player_id": "365315",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "85",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Vladimiros Savva",
+   "slug": "vladimiros_savva",
+   "espn_player_id": "409757",
+   "current_team": "omonia_nicosia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "87",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Francis Uzoho",
+   "id": "194669",
+   "pos": "G",
+   "why": "ESPN current team 132827 is not a club we hold"
+  },
+  {
+   "name": "Charalambos Kyriakides",
+   "id": "305499",
+   "pos": "G",
+   "why": "ESPN current team is europe/pafos (not listed there)"
+  },
+  {
+   "name": "Giannis Masouras",
+   "id": "243189",
+   "pos": "D",
+   "why": "owned by cups/1_fc_nurnberg (ESPN current team)"
+  },
+  {
+   "name": "Nikolas Panagiotou",
+   "id": "276403",
+   "pos": "D",
+   "why": "ESPN current team 153 is not a club we hold"
+  },
+  {
+   "name": "Alpha Dionkou",
+   "id": "279136",
+   "pos": "D",
+   "why": "owned by europe/nk_celje (ESPN current team)"
+  },
+  {
+   "name": "Saad Agouzoul",
+   "id": "299908",
+   "pos": "D",
+   "why": "ESPN current team 272 is not a club we hold"
+  },
+  {
+   "name": "Anastasios Chatzigiovanis",
+   "id": "248784",
+   "pos": "M",
+   "why": "owned by europe/ofi_crete (ESPN current team)"
+  },
+  {
+   "name": "Novica Erakovic",
+   "id": "258573",
+   "pos": "M",
+   "why": "ESPN current team 21942 is not a club we hold"
+  },
+  {
+   "name": "Ioannis Kousoulos",
+   "id": "279962",
+   "pos": "M",
+   "why": "ESPN current team 21969 is not a club we hold"
+  },
+  {
+   "name": "Stevan Jovetic",
+   "id": "119612",
+   "pos": "F",
+   "why": "ESPN current team 8357 is not a club we hold"
+  },
+  {
+   "name": "Ryan Mmaee",
+   "id": "219646",
+   "pos": "F",
+   "why": "ESPN current team 216 is not a club we hold"
+  },
+  {
+   "name": "Willy Semedo",
+   "id": "271675",
+   "pos": "M",
+   "why": "ESPN current team 132695 is not a club we hold"
+  },
+  {
+   "name": "Evangelos Andreou",
+   "id": "323214",
+   "pos": "F",
+   "why": "ESPN current team 525 is not a club we hold"
+  },
+  {
+   "name": "Chrysis Evangelou",
+   "id": "408525",
+   "pos": "F",
+   "why": "ESPN current team 132990 is not a club we hold"
+  },
+  {
+   "name": "Andreas Christou",
+   "id": "366929",
+   "pos": "D",
+   "why": "ESPN current team 131460 is not a club we hold"
+  },
+  {
+   "name": "Konstantinos Panagi",
+   "id": "173114",
+   "pos": "G",
+   "why": "ESPN current team 2550 is not a club we hold"
+  }
+ ],
+ "added": [],
+ "owner_enforced": "2026-11-10T01:13:26.373355-05:00"
+}

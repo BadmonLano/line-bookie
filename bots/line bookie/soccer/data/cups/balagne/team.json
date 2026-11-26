@@ -1,0 +1,599 @@
+{
+ "team_key": "balagne",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Balagne",
+ "abbrev": "BAL",
+ "espn_team_id": "134128",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Ilam Djailane",
+   "slug": "ilam_djailane",
+   "espn_player_id": "3096862",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Paul-André Guerin",
+   "slug": "paul_andre_guerin",
+   "espn_player_id": "5328532",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noé Dos Santos Pinheiro",
+   "slug": "noe_dos_santos_pinheiro",
+   "espn_player_id": "5328665",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Soufian Akanni",
+   "slug": "soufian_akanni",
+   "espn_player_id": "5328511",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Simon Ramet",
+   "slug": "simon_ramet",
+   "espn_player_id": "5328515",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Antoine Coquant",
+   "slug": "antoine_coquant",
+   "espn_player_id": "5328516",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Julien Chevalier",
+   "slug": "julien_chevalier",
+   "espn_player_id": "5328522",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jérémy De Bessa",
+   "slug": "jeremy_de_bessa",
+   "espn_player_id": "5328524",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Demory",
+   "slug": "hugo_demory",
+   "espn_player_id": "5328525",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yassine Mohamed",
+   "slug": "yassine_mohamed",
+   "espn_player_id": "5328529",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Rémy Duterte",
+   "slug": "remy_duterte",
+   "espn_player_id": "5328530",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sekhene Siby",
+   "slug": "sekhene_siby",
+   "espn_player_id": "5328507",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Ben Allel",
+   "slug": "mohamed_ben_allel",
+   "espn_player_id": "5328508",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Salah Ben Khay",
+   "slug": "salah_ben_khay",
+   "espn_player_id": "5328510",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Erwan Le Sech",
+   "slug": "erwan_le_sech",
+   "espn_player_id": "5328513",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Flavio Dos Santos Pinheiro",
+   "slug": "flavio_dos_santos_pinheiro",
+   "espn_player_id": "5328514",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valère Pollet",
+   "slug": "valere_pollet",
+   "espn_player_id": "5328517",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yaniss Imamali",
+   "slug": "yaniss_imamali",
+   "espn_player_id": "5328518",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Arthur Vallon",
+   "slug": "arthur_vallon",
+   "espn_player_id": "5328520",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bastien Brunet",
+   "slug": "bastien_brunet",
+   "espn_player_id": "5328527",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Fernández",
+   "slug": "mohamed_fernandez",
+   "espn_player_id": "5328521",
+   "current_team": "balagne",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ilam Djailane",
+   "position": "G"
+  },
+  {
+   "name": "Paul-André Guerin",
+   "position": "G"
+  },
+  {
+   "name": "Noé Dos Santos Pinheiro",
+   "position": "G"
+  },
+  {
+   "name": "Soufian Akanni",
+   "position": "D"
+  },
+  {
+   "name": "Simon Ramet",
+   "position": "D"
+  },
+  {
+   "name": "Antoine Coquant",
+   "position": "D"
+  },
+  {
+   "name": "Julien Chevalier",
+   "position": "D"
+  },
+  {
+   "name": "Jérémy De Bessa",
+   "position": "D"
+  },
+  {
+   "name": "Hugo Demory",
+   "position": "D"
+  },
+  {
+   "name": "Yassine Mohamed",
+   "position": "D"
+  },
+  {
+   "name": "Rémy Duterte",
+   "position": "D"
+  },
+  {
+   "name": "Sekhene Siby",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Ben Allel",
+   "position": "M"
+  },
+  {
+   "name": "Salah Ben Khay",
+   "position": "M"
+  },
+  {
+   "name": "Erwan Le Sech",
+   "position": "M"
+  },
+  {
+   "name": "Flavio Dos Santos Pinheiro",
+   "position": "M"
+  },
+  {
+   "name": "Valère Pollet",
+   "position": "M"
+  },
+  {
+   "name": "Yaniss Imamali",
+   "position": "M"
+  },
+  {
+   "name": "Arthur Vallon",
+   "position": "M"
+  },
+  {
+   "name": "Bastien Brunet",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Fernández",
+   "position": "F"
+  }
+ ],
+ "roster_size": 21,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Balagne",
+  "built": "2026-11-12T19:00:55.241367-05:00"
+ },
+ "key_players": [
+  "Soufian Akanni",
+  "Simon Ramet",
+  "Antoine Coquant"
+ ],
+ "keeper": "Ilam Djailane",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:00:56.312995-05:00"
+}

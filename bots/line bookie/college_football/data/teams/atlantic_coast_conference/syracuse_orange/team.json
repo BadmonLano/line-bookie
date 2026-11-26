@@ -1,0 +1,240 @@
+{
+ "team_key": "syracuse_orange",
+ "display_name": "Syracuse Orange",
+ "abbrev": "SYR",
+ "espn_team_id": "183",
+ "conference": "Atlantic Coast Conference",
+ "conference_key": "atlantic_coast_conference",
+ "location": "Syracuse",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401858208",
+   "week": 1,
+   "date_utc": "2026-09-05T16:00Z",
+   "name": "New Hampshire Wildcats at Syracuse Orange",
+   "home_id": "183",
+   "home": "SYR",
+   "away_id": "160",
+   "away": "UNH",
+   "venue": "JMA Wireless Dome",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "66",
+   "away_score": "3",
+   "broadcast": [
+    "ACC Network",
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401858216",
+   "week": 2,
+   "date_utc": "2026-09-12T19:30Z",
+   "name": "California Golden Bears at Syracuse Orange",
+   "home_id": "183",
+   "home": "SYR",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "JMA Wireless Dome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "18",
+   "away_score": "21",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858225",
+   "week": 3,
+   "date_utc": "2026-09-17T23:30Z",
+   "name": "Syracuse Orange at Pittsburgh Panthers",
+   "home_id": "221",
+   "home": "PITT",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "13",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401858252",
+   "week": 5,
+   "date_utc": "2026-10-03T16:00Z",
+   "name": "Syracuse Orange at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Pratt & Whitney Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "41",
+   "away_score": "42",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401858258",
+   "week": 6,
+   "date_utc": "2026-10-10T23:30Z",
+   "name": "Syracuse Orange at Virginia Cavaliers",
+   "home_id": "258",
+   "home": "UVA",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Scott Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "25",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858265",
+   "week": 7,
+   "date_utc": "2026-10-17T23:30Z",
+   "name": "Louisville Cardinals at Syracuse Orange",
+   "home_id": "183",
+   "home": "SYR",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "JMA Wireless Dome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "34",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858275",
+   "week": 8,
+   "date_utc": "2026-10-24T23:30Z",
+   "name": "Syracuse Orange at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Kenan Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "31",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858278",
+   "week": 9,
+   "date_utc": "2026-10-31T16:00Z",
+   "name": "SMU Mustangs at Syracuse Orange",
+   "home_id": "183",
+   "home": "SYR",
+   "away_id": "2567",
+   "away": "SMU",
+   "venue": "JMA Wireless Dome",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401858285",
+   "week": 10,
+   "date_utc": "2026-11-07T17:00Z",
+   "name": "Clemson Tigers at Syracuse Orange",
+   "home_id": "183",
+   "home": "SYR",
+   "away_id": "228",
+   "away": "CLEM",
+   "venue": "JMA Wireless Dome",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401858300",
+   "week": 11,
+   "date_utc": "2026-11-14T05:00Z",
+   "name": "Syracuse Orange at NC State Wolfpack",
+   "home_id": "152",
+   "home": "NCSU",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Carter-Finley Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401858309",
+   "week": 12,
+   "date_utc": "2026-11-21T05:00Z",
+   "name": "Syracuse Orange at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Alumni Stadium (Chestnut Hill, MA)",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401858314",
+   "week": 13,
+   "date_utc": "2026-11-28T05:00Z",
+   "name": "Notre Dame Fighting Irish at Syracuse Orange",
+   "home_id": "183",
+   "home": "SYR",
+   "away_id": "87",
+   "away": "ND",
+   "venue": "JMA Wireless Dome",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

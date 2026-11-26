@@ -1,0 +1,815 @@
+{
+ "team_key": "valenciennes",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Valenciennes",
+ "abbrev": "VAFC",
+ "espn_team_id": "6732",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Jean Louchet",
+   "slug": "jean_louchet",
+   "espn_player_id": "241296",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Justin Lacombe",
+   "slug": "justin_lacombe",
+   "espn_player_id": "366946",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "40",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mandionka Lelo",
+   "slug": "mandionka_lelo",
+   "espn_player_id": "5327255",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bryan Passi",
+   "slug": "bryan_passi",
+   "espn_player_id": "251562",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Christopher Rocchia",
+   "slug": "christopher_rocchia",
+   "espn_player_id": "268799",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdelwahed Wahib",
+   "slug": "abdelwahed_wahib",
+   "espn_player_id": "310174",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Derrick Abu",
+   "slug": "derrick_abu",
+   "espn_player_id": "345760",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Paulin Goprou",
+   "slug": "paulin_goprou",
+   "espn_player_id": "397323",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maël Zogba",
+   "slug": "mael_zogba",
+   "espn_player_id": "397831",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noam Blé",
+   "slug": "noam_ble",
+   "espn_player_id": "415984",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nolann Bourichon",
+   "slug": "nolann_bourichon",
+   "espn_player_id": "3109316",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abou Meite",
+   "slug": "abou_meite",
+   "espn_player_id": "3109318",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Dayann Linyon",
+   "slug": "dayann_linyon",
+   "espn_player_id": "3124083",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Vincent Marcel",
+   "slug": "vincent_marcel",
+   "espn_player_id": "240437",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mabrouk Rouai",
+   "slug": "mabrouk_rouai",
+   "espn_player_id": "307065",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samir Belloumou",
+   "slug": "samir_belloumou",
+   "espn_player_id": "386385",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Issa Tounkara",
+   "slug": "issa_tounkara",
+   "espn_player_id": "404374",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Luka Boiteau",
+   "slug": "luka_boiteau",
+   "espn_player_id": "408573",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kaïs Lesueur",
+   "slug": "kais_lesueur",
+   "espn_player_id": "413854",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thibault Maréchal",
+   "slug": "thibault_marechal",
+   "espn_player_id": "3109315",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Daou Kader Diomandé",
+   "slug": "daou_kader_diomande",
+   "espn_player_id": "3109317",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Louis Jacques Christ Fouble",
+   "slug": "louis_jacques_christ_fouble",
+   "espn_player_id": "5330811",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gaetan Courtet",
+   "slug": "gaetan_courtet",
+   "espn_player_id": "155924",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Charles Abi",
+   "slug": "charles_abi",
+   "espn_player_id": "283971",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Zaid Amir",
+   "slug": "zaid_amir",
+   "espn_player_id": "341733",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Junior Ndiaye",
+   "slug": "junior_ndiaye",
+   "espn_player_id": "380089",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kylian Kouakou",
+   "slug": "kylian_kouakou",
+   "espn_player_id": "402454",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Assue Rayane Jean Christophe Ekra",
+   "slug": "assue_rayane_jean_christophe_ekra",
+   "espn_player_id": "3109314",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Célestin Emmanuel Nyemb",
+   "slug": "celestin_emmanuel_nyemb",
+   "espn_player_id": "3109321",
+   "current_team": "valenciennes",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Jean Louchet",
+   "position": "G"
+  },
+  {
+   "name": "Justin Lacombe",
+   "position": "G"
+  },
+  {
+   "name": "Mandionka Lelo",
+   "position": "G"
+  },
+  {
+   "name": "Bryan Passi",
+   "position": "D"
+  },
+  {
+   "name": "Christopher Rocchia",
+   "position": "D"
+  },
+  {
+   "name": "Abdelwahed Wahib",
+   "position": "D"
+  },
+  {
+   "name": "Derrick Abu",
+   "position": "D"
+  },
+  {
+   "name": "Paulin Goprou",
+   "position": "D"
+  },
+  {
+   "name": "Maël Zogba",
+   "position": "D"
+  },
+  {
+   "name": "Noam Blé",
+   "position": "D"
+  },
+  {
+   "name": "Nolann Bourichon",
+   "position": "D"
+  },
+  {
+   "name": "Abou Meite",
+   "position": "D"
+  },
+  {
+   "name": "Dayann Linyon",
+   "position": "D"
+  },
+  {
+   "name": "Vincent Marcel",
+   "position": "M"
+  },
+  {
+   "name": "Mabrouk Rouai",
+   "position": "M"
+  },
+  {
+   "name": "Samir Belloumou",
+   "position": "M"
+  },
+  {
+   "name": "Issa Tounkara",
+   "position": "M"
+  },
+  {
+   "name": "Luka Boiteau",
+   "position": "M"
+  },
+  {
+   "name": "Kaïs Lesueur",
+   "position": "M"
+  },
+  {
+   "name": "Thibault Maréchal",
+   "position": "M"
+  },
+  {
+   "name": "Daou Kader Diomandé",
+   "position": "M"
+  },
+  {
+   "name": "Louis Jacques Christ Fouble",
+   "position": "M"
+  },
+  {
+   "name": "Gaetan Courtet",
+   "position": "F"
+  },
+  {
+   "name": "Charles Abi",
+   "position": "F"
+  },
+  {
+   "name": "Zaid Amir",
+   "position": "F"
+  },
+  {
+   "name": "Junior Ndiaye",
+   "position": "F"
+  },
+  {
+   "name": "Kylian Kouakou",
+   "position": "F"
+  },
+  {
+   "name": "Assue Rayane Jean Christophe Ekra",
+   "position": "F"
+  },
+  {
+   "name": "Célestin Emmanuel Nyemb",
+   "position": "F"
+  }
+ ],
+ "roster_size": 29,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4816,
+  "def": 2.0763,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "D",
+  "name": "Valenciennes",
+  "built": "2026-11-12T19:00:48.458230-05:00"
+ },
+ "key_players": [
+  "Bryan Passi",
+  "Christopher Rocchia",
+  "Abdelwahed Wahib"
+ ],
+ "keeper": "Jean Louchet",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:00:49.507314-05:00"
+}

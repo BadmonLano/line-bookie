@@ -1,0 +1,788 @@
+{
+ "team_key": "sc_toulon",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "SC Toulon",
+ "abbrev": "SCT",
+ "espn_team_id": "132785",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Mathias Hyvernat",
+   "slug": "mathias_hyvernat",
+   "espn_player_id": "5329868",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Christopher Dilo",
+   "slug": "christopher_dilo",
+   "espn_player_id": "5329870",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Baptiste Guyot",
+   "slug": "baptiste_guyot",
+   "espn_player_id": "315224",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nomena Andriantiana",
+   "slug": "nomena_andriantiana",
+   "espn_player_id": "330733",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mehrez Belkhechine",
+   "slug": "mehrez_belkhechine",
+   "espn_player_id": "5329858",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lorenzo Vinci",
+   "slug": "lorenzo_vinci",
+   "espn_player_id": "5329860",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Francis Ngombo",
+   "slug": "francis_ngombo",
+   "espn_player_id": "5329862",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Naïm Ighbane",
+   "slug": "naim_ighbane",
+   "espn_player_id": "5329863",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Andreas Bertin",
+   "slug": "andreas_bertin",
+   "espn_player_id": "5329864",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anthony Ouasfane",
+   "slug": "anthony_ouasfane",
+   "espn_player_id": "5329865",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxime Allione",
+   "slug": "maxime_allione",
+   "espn_player_id": "5329867",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Isaac Diouf",
+   "slug": "isaac_diouf",
+   "espn_player_id": "5329876",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Christian Gyeboaho Amoah",
+   "slug": "christian_gyeboaho_amoah",
+   "espn_player_id": "5329857",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kyan Sadani",
+   "slug": "kyan_sadani",
+   "espn_player_id": "5329866",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lenny Heggan",
+   "slug": "lenny_heggan",
+   "espn_player_id": "5329873",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "David Cafimipon Gomis",
+   "slug": "david_cafimipon_gomis",
+   "espn_player_id": "5329874",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ikrame Abdallah",
+   "slug": "ikrame_abdallah",
+   "espn_player_id": "5329875",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mariu Reymond",
+   "slug": "mariu_reymond",
+   "espn_player_id": "5329877",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdeldjalil Bouameur",
+   "slug": "abdeldjalil_bouameur",
+   "espn_player_id": "5329878",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youness Diatta",
+   "slug": "youness_diatta",
+   "espn_player_id": "5329879",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Rayan El Braz",
+   "slug": "rayan_el_braz",
+   "espn_player_id": "5330669",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Christian Nsundi",
+   "slug": "christian_nsundi",
+   "espn_player_id": "299770",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gil Lawson",
+   "slug": "gil_lawson",
+   "espn_player_id": "397655",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ilyas Zouaoui",
+   "slug": "ilyas_zouaoui",
+   "espn_player_id": "5329859",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Oumarou Magassa",
+   "slug": "oumarou_magassa",
+   "espn_player_id": "5329861",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ibrahima Ryan Bakayoko",
+   "slug": "ibrahima_ryan_bakayoko",
+   "espn_player_id": "5329869",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youba Dramé",
+   "slug": "youba_drame",
+   "espn_player_id": "5329871",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anthony Payet",
+   "slug": "anthony_payet",
+   "espn_player_id": "5329872",
+   "current_team": "sc_toulon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Mathias Hyvernat",
+   "position": "G"
+  },
+  {
+   "name": "Christopher Dilo",
+   "position": "G"
+  },
+  {
+   "name": "Baptiste Guyot",
+   "position": "D"
+  },
+  {
+   "name": "Nomena Andriantiana",
+   "position": "D"
+  },
+  {
+   "name": "Mehrez Belkhechine",
+   "position": "D"
+  },
+  {
+   "name": "Lorenzo Vinci",
+   "position": "D"
+  },
+  {
+   "name": "Francis Ngombo",
+   "position": "D"
+  },
+  {
+   "name": "Naïm Ighbane",
+   "position": "D"
+  },
+  {
+   "name": "Andreas Bertin",
+   "position": "D"
+  },
+  {
+   "name": "Anthony Ouasfane",
+   "position": "D"
+  },
+  {
+   "name": "Maxime Allione",
+   "position": "D"
+  },
+  {
+   "name": "Isaac Diouf",
+   "position": "D"
+  },
+  {
+   "name": "Christian Gyeboaho Amoah",
+   "position": "M"
+  },
+  {
+   "name": "Kyan Sadani",
+   "position": "M"
+  },
+  {
+   "name": "Lenny Heggan",
+   "position": "M"
+  },
+  {
+   "name": "David Cafimipon Gomis",
+   "position": "M"
+  },
+  {
+   "name": "Ikrame Abdallah",
+   "position": "M"
+  },
+  {
+   "name": "Mariu Reymond",
+   "position": "M"
+  },
+  {
+   "name": "Abdeldjalil Bouameur",
+   "position": "M"
+  },
+  {
+   "name": "Youness Diatta",
+   "position": "M"
+  },
+  {
+   "name": "Rayan El Braz",
+   "position": "M"
+  },
+  {
+   "name": "Christian Nsundi",
+   "position": "F"
+  },
+  {
+   "name": "Gil Lawson",
+   "position": "F"
+  },
+  {
+   "name": "Ilyas Zouaoui",
+   "position": "F"
+  },
+  {
+   "name": "Oumarou Magassa",
+   "position": "F"
+  },
+  {
+   "name": "Ibrahima Ryan Bakayoko",
+   "position": "F"
+  },
+  {
+   "name": "Youba Dramé",
+   "position": "F"
+  },
+  {
+   "name": "Anthony Payet",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "SC Toulon",
+  "built": "2026-11-12T19:05:26.167836-05:00"
+ },
+ "key_players": [
+  "Baptiste Guyot",
+  "Nomena Andriantiana",
+  "Mehrez Belkhechine"
+ ],
+ "keeper": "Mathias Hyvernat",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:05:27.291996-05:00"
+}

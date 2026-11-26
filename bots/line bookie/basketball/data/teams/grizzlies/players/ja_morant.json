@@ -1,0 +1,123 @@
+{
+  "name": "Ja Morant",
+  "slug": "ja_morant",
+  "espn_player_id": null,
+  "nba_player_id": 1629630,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.425143+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.305,
+      "ts_pct": 0.521,
+      "efg_pct": 0.441,
+      "ast_pct": 0.447,
+      "reb_pct": 0.053,
+      "oreb_pct": 0.013,
+      "dreb_pct": 0.096,
+      "pie": 0.128,
+      "off_rating": 109.5,
+      "def_rating": 113.9,
+      "net_rating": -4.4,
+      "pace": 106.6,
+      "tov_pct": 11.7
+    },
+    "averages": {
+      "gp": 20,
+      "min": 28.4,
+      "pts": 19.5,
+      "reb": 3.3,
+      "ast": 8.1,
+      "fga": 16.1,
+      "fgm": 6.6,
+      "tpa": 4.3,
+      "tpm": 1.0,
+      "fta": 5.9,
+      "ftm": 5.3,
+      "tov": 3.6,
+      "stl": 1.0,
+      "blk": 0.3
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 28.4,
+          "std": null,
+          "n": 20,
+          "source": "2025-26 stint with grizzlies"
+        },
+        "fga": {
+          "mean": 16.1,
+          "std": null,
+          "n": 20,
+          "source": "2025-26 stint with grizzlies"
+        },
+        "tpa": {
+          "mean": 4.3,
+          "std": null,
+          "n": 20,
+          "source": "2025-26 stint with grizzlies"
+        },
+        "pts": {
+          "mean": 19.5,
+          "std": null,
+          "n": 20,
+          "source": "2025-26 stint with grizzlies"
+        },
+        "reb": {
+          "mean": 3.3,
+          "std": null,
+          "n": 20,
+          "source": "2025-26 stint with grizzlies"
+        },
+        "ast": {
+          "mean": 8.1,
+          "std": null,
+          "n": 20,
+          "source": "2025-26 stint with grizzlies"
+        },
+        "tpm": {
+          "mean": 1.0,
+          "std": null,
+          "n": 20,
+          "source": "2025-26 stint with grizzlies"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612763 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.425143+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.425143+00:00",
+  "season_team_abbr": "MEM",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "grizzlies",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:43.391508+00:00"
+  }
+}

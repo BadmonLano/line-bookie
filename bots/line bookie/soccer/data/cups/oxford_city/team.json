@@ -1,0 +1,788 @@
+{
+ "team_key": "oxford_city",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Oxford City",
+ "abbrev": "OXC",
+ "espn_team_id": "4489",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Jon Maxted",
+   "slug": "jon_maxted",
+   "espn_player_id": "157856",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Treml",
+   "slug": "max_treml",
+   "espn_player_id": "3101207",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Darnell Johnson",
+   "slug": "darnell_johnson",
+   "espn_player_id": "243646",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ludwig Francillette",
+   "slug": "ludwig_francillette",
+   "espn_player_id": "296880",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Deago Nelson",
+   "slug": "deago_nelson",
+   "espn_player_id": "388833",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Keegan Bloom",
+   "slug": "keegan_bloom",
+   "espn_player_id": "3100846",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Geneiro Dicaprio Maragh",
+   "slug": "geneiro_dicaprio_maragh",
+   "espn_player_id": "3101203",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Byron Wilson",
+   "slug": "byron_wilson",
+   "espn_player_id": "3101204",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Caleb Moir",
+   "slug": "caleb_moir",
+   "espn_player_id": "3101206",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Evan Humphries",
+   "slug": "evan_humphries",
+   "espn_player_id": "3116518",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Ashby",
+   "slug": "josh_ashby",
+   "espn_player_id": "196095",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ellis Brown",
+   "slug": "ellis_brown",
+   "espn_player_id": "206147",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Canice Carroll",
+   "slug": "canice_carroll",
+   "espn_player_id": "228151",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Scott Pollock",
+   "slug": "scott_pollock",
+   "espn_player_id": "281342",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Dejan Tetek",
+   "slug": "dejan_tetek",
+   "espn_player_id": "306862",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Brayden Joshua Harvey Daniel",
+   "slug": "brayden_joshua_harvey_daniel",
+   "espn_player_id": "3101208",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tyrae Njogu",
+   "slug": "tyrae_njogu",
+   "espn_player_id": "3124600",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Aydin Kadir Nicholas Ulas",
+   "slug": "aydin_kadir_nicholas_ulas",
+   "espn_player_id": "3128345",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Matt Taylor",
+   "slug": "matt_taylor",
+   "espn_player_id": "11595",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Fernando Forestieri",
+   "slug": "fernando_forestieri",
+   "espn_player_id": "92108",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ewan Clark",
+   "slug": "ewan_clark",
+   "espn_player_id": "105401",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Alfie Potter",
+   "slug": "alfie_potter",
+   "espn_player_id": "111556",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tyrone Marsh",
+   "slug": "tyrone_marsh",
+   "espn_player_id": "233298",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Zac McEachran",
+   "slug": "zac_mceachran",
+   "espn_player_id": "267272",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Dillon De Silva",
+   "slug": "dillon_de_silva",
+   "espn_player_id": "311043",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Smith",
+   "slug": "max_smith",
+   "espn_player_id": "394851",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Briar Bateman",
+   "slug": "briar_bateman",
+   "espn_player_id": "417615",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kauan Bitencourt De Oliveira",
+   "slug": "kauan_bitencourt_de_oliveira",
+   "espn_player_id": "3101202",
+   "current_team": "oxford_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Jon Maxted",
+   "position": "G"
+  },
+  {
+   "name": "Max Treml",
+   "position": "G"
+  },
+  {
+   "name": "Darnell Johnson",
+   "position": "D"
+  },
+  {
+   "name": "Ludwig Francillette",
+   "position": "D"
+  },
+  {
+   "name": "Deago Nelson",
+   "position": "D"
+  },
+  {
+   "name": "Keegan Bloom",
+   "position": "D"
+  },
+  {
+   "name": "Geneiro Dicaprio Maragh",
+   "position": "D"
+  },
+  {
+   "name": "Byron Wilson",
+   "position": "D"
+  },
+  {
+   "name": "Caleb Moir",
+   "position": "D"
+  },
+  {
+   "name": "Evan Humphries",
+   "position": "D"
+  },
+  {
+   "name": "Josh Ashby",
+   "position": "M"
+  },
+  {
+   "name": "Ellis Brown",
+   "position": "M"
+  },
+  {
+   "name": "Canice Carroll",
+   "position": "M"
+  },
+  {
+   "name": "Scott Pollock",
+   "position": "M"
+  },
+  {
+   "name": "Dejan Tetek",
+   "position": "M"
+  },
+  {
+   "name": "Brayden Joshua Harvey Daniel",
+   "position": "M"
+  },
+  {
+   "name": "Tyrae Njogu",
+   "position": "M"
+  },
+  {
+   "name": "Aydin Kadir Nicholas Ulas",
+   "position": "M"
+  },
+  {
+   "name": "Matt Taylor",
+   "position": "F"
+  },
+  {
+   "name": "Fernando Forestieri",
+   "position": "F"
+  },
+  {
+   "name": "Ewan Clark",
+   "position": "F"
+  },
+  {
+   "name": "Alfie Potter",
+   "position": "F"
+  },
+  {
+   "name": "Tyrone Marsh",
+   "position": "F"
+  },
+  {
+   "name": "Zac McEachran",
+   "position": "F"
+  },
+  {
+   "name": "Dillon De Silva",
+   "position": "F"
+  },
+  {
+   "name": "Max Smith",
+   "position": "F"
+  },
+  {
+   "name": "Briar Bateman",
+   "position": "F"
+  },
+  {
+   "name": "Kauan Bitencourt De Oliveira",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Oxford City",
+  "built": "2026-10-26T17:19:12.335958-04:00"
+ },
+ "key_players": [
+  "Darnell Johnson",
+  "Ludwig Francillette",
+  "Deago Nelson"
+ ],
+ "keeper": "Jon Maxted",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:19:15.617493-04:00"
+}

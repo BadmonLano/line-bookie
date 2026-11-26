@@ -1,0 +1,680 @@
+{
+ "team_key": "fc_halifax_town",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "FC Halifax Town",
+ "abbrev": "HAL",
+ "espn_team_id": "312",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "True Grant",
+   "slug": "true_grant",
+   "espn_player_id": "351892",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "33",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kobe Mathers",
+   "slug": "kobe_mathers",
+   "espn_player_id": "5326026",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Shaun Hobson",
+   "slug": "shaun_hobson",
+   "espn_player_id": "252081",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Dylan Crowe",
+   "slug": "dylan_crowe",
+   "espn_player_id": "308568",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Bardell",
+   "slug": "max_bardell",
+   "espn_player_id": "312532",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Deniche Hill",
+   "slug": "deniche_hill",
+   "espn_player_id": "341947",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Mackenzie Maltby",
+   "slug": "mackenzie_maltby",
+   "espn_player_id": "380186",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tristan Gill",
+   "slug": "tristan_gill",
+   "espn_player_id": "407549",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Theo Wainman",
+   "slug": "theo_wainman",
+   "espn_player_id": "3140145",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Owen Bray",
+   "slug": "owen_bray",
+   "espn_player_id": "307137",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tommy Mcdermott",
+   "slug": "tommy_mcdermott",
+   "espn_player_id": "333425",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cody Johnson",
+   "slug": "cody_johnson",
+   "espn_player_id": "347284",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tayt-Lemar Trusty",
+   "slug": "tayt_lemar_trusty",
+   "espn_player_id": "351861",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Will Flint",
+   "slug": "will_flint",
+   "espn_player_id": "354039",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Zak Gilsenan",
+   "slug": "zak_gilsenan",
+   "espn_player_id": "367449",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cruz Allen",
+   "slug": "cruz_allen",
+   "espn_player_id": "374134",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Raheem Conte",
+   "slug": "raheem_conte",
+   "espn_player_id": "379453",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Will Hugill",
+   "slug": "will_hugill",
+   "espn_player_id": "390066",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Amari Morgan-Smith",
+   "slug": "amari_morgan_smith",
+   "espn_player_id": "119099",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ben Tollitt",
+   "slug": "ben_tollitt",
+   "espn_player_id": "223895",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Conor Carty",
+   "slug": "conor_carty",
+   "espn_player_id": "307952",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Connor Douglas",
+   "slug": "connor_douglas",
+   "espn_player_id": "358261",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "David Kawa",
+   "slug": "david_kawa",
+   "espn_player_id": "408609",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Aj Warburton",
+   "slug": "aj_warburton",
+   "espn_player_id": "408615",
+   "current_team": "fc_halifax_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "True Grant",
+   "position": "G"
+  },
+  {
+   "name": "Kobe Mathers",
+   "position": "G"
+  },
+  {
+   "name": "Shaun Hobson",
+   "position": "D"
+  },
+  {
+   "name": "Dylan Crowe",
+   "position": "D"
+  },
+  {
+   "name": "Max Bardell",
+   "position": "D"
+  },
+  {
+   "name": "Deniche Hill",
+   "position": "D"
+  },
+  {
+   "name": "Mackenzie Maltby",
+   "position": "D"
+  },
+  {
+   "name": "Tristan Gill",
+   "position": "D"
+  },
+  {
+   "name": "Theo Wainman",
+   "position": "D"
+  },
+  {
+   "name": "Owen Bray",
+   "position": "M"
+  },
+  {
+   "name": "Tommy Mcdermott",
+   "position": "M"
+  },
+  {
+   "name": "Cody Johnson",
+   "position": "M"
+  },
+  {
+   "name": "Tayt-Lemar Trusty",
+   "position": "M"
+  },
+  {
+   "name": "Will Flint",
+   "position": "M"
+  },
+  {
+   "name": "Zak Gilsenan",
+   "position": "M"
+  },
+  {
+   "name": "Cruz Allen",
+   "position": "M"
+  },
+  {
+   "name": "Raheem Conte",
+   "position": "M"
+  },
+  {
+   "name": "Will Hugill",
+   "position": "M"
+  },
+  {
+   "name": "Amari Morgan-Smith",
+   "position": "F"
+  },
+  {
+   "name": "Ben Tollitt",
+   "position": "F"
+  },
+  {
+   "name": "Conor Carty",
+   "position": "F"
+  },
+  {
+   "name": "Connor Douglas",
+   "position": "F"
+  },
+  {
+   "name": "David Kawa",
+   "position": "F"
+  },
+  {
+   "name": "Aj Warburton",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4772,
+  "def": 2.0955,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "FC Halifax Town",
+  "built": "2026-10-26T17:20:07.296365-04:00"
+ },
+ "key_players": [
+  "Shaun Hobson",
+  "Dylan Crowe",
+  "Max Bardell"
+ ],
+ "keeper": "True Grant",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:08.903433-04:00"
+}

@@ -1,0 +1,532 @@
+{
+ "game": {
+  "event_id": "401909297",
+  "home": "magic",
+  "away": "bucks",
+  "tip_et": "2026-11-13T19:00-05:00",
+  "hours_to_tip": 17.02
+ },
+ "generated_at": "2026-11-13T01:58:47-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "c5717076f1c0",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tristan da Silva"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Tristan da Silva Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T22:07:00+00:00",
+   "games": [
+    "401909297"
+   ],
+   "player_teams": {
+    "Tristan da Silva": "magic"
+   },
+   "verify": {
+    "age_h": 8.9,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "31eb16f63dfa",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jamal Cain"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Jamal Cain Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T22:04:00+00:00",
+   "games": [
+    "401909297"
+   ],
+   "player_teams": {
+    "Jamal Cain": "magic"
+   },
+   "verify": {
+    "age_h": 8.9,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e4fc3545c0aa",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Suggs"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Jalen Suggs Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T22:03:00+00:00",
+   "games": [
+    "401909297"
+   ],
+   "player_teams": {
+    "Jalen Suggs": "magic"
+   },
+   "verify": {
+    "age_h": 8.9,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b24f31fe3e7f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "lakers"
+   ],
+   "claim": "Lakers&#39; Luka Dončić &#39;feeling good&#39; after injury scare, per report",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T05:33:18+00:00",
+   "games": [
+    "401909297"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 1.4,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lakers-luka-don-feeling-good-053318688.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "116a61e2465e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Amen Thompson",
+    "Andrew Nembhard",
+    "Anthony Black",
+    "Ayo Dosunmu",
+    "Darius Acuff Jr",
+    "Davion Mitchell",
+    "Evan Mobley",
+    "Franz Wagner",
+    "Jalen Green",
+    "Kel'el Ware",
+    "Kyshawn George",
+    "Matas Buzelis",
+    "Norman Powell",
+    "Paul George",
+    "Precious Achiuwa",
+    "Rudy Gobert",
+    "Ty Jerome",
+    "Victor Wembanyama",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "grizzlies",
+    "heat",
+    "kings",
+    "magic",
+    "pacers",
+    "rockets",
+    "spurs",
+    "suns",
+    "timberwolves",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "Expert fantasy hoops roundtable: Is Wemby No. 1? Plus early surprises and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T13:38:46+00:00",
+   "games": [
+    "401909296",
+    "401909297",
+    "401909298",
+    "401909299",
+    "401909300",
+    "401909301",
+    "401909302",
+    "401909303"
+   ],
+   "player_teams": {
+    "Ayo Dosunmu": "timberwolves",
+    "Victor Wembanyama": "spurs",
+    "Kyshawn George": "wizards",
+    "Franz Wagner": "magic",
+    "Precious Achiuwa": "kings",
+    "Andrew Nembhard": "pacers",
+    "Paul George": "celtics",
+    "Yaxel Lendeborg": "warriors",
+    "Kel'el Ware": "bucks",
+    "Matas Buzelis": "bulls",
+    "Ty Jerome": "grizzlies",
+    "Rudy Gobert": "timberwolves",
+    "Davion Mitchell": "heat",
+    "Amen Thompson": "rockets",
+    "Norman Powell": "bulls",
+    "Darius Acuff Jr": "kings",
+    "Anthony Black": "magic",
+    "Jalen Green": "suns",
+    "Evan Mobley": "cavaliers"
+   },
+   "verify": {
+    "age_h": 17.3,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50456190/fantasy-basketball-early-season-takeaways-nba",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "df571c79d40e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "magic"
+   ],
+   "claim": "Magic and Bucks meet Friday in NBA Cup group stage",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T07:04:42+00:00",
+   "games": [
+    "401909297"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 23.9,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909297",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2f4448acee17",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Franz Wagner"
+   ],
+   "teams": [
+    "jazz",
+    "magic"
+   ],
+   "claim": "Franz Wagner scores 38, helps Magic send Jazz to their 10th straight loss",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T04:46:35+00:00",
+   "games": [
+    "401909297",
+    "401909301"
+   ],
+   "player_teams": {
+    "Franz Wagner": "magic"
+   },
+   "verify": {
+    "age_h": 26.2,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909973",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "8a7565574626",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Black",
+    "Darryn Peterson",
+    "Desmond Bane",
+    "Franz Wagner",
+    "Wendell Carter Jr"
+   ],
+   "teams": [
+    "jazz",
+    "magic"
+   ],
+   "claim": "Orlando Magic vs. Utah Jazz: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T04:44:43+00:00",
+   "games": [
+    "401909297",
+    "401909301"
+   ],
+   "player_teams": {
+    "Desmond Bane": "magic",
+    "Franz Wagner": "magic",
+    "Darryn Peterson": "jazz",
+    "Wendell Carter Jr": "magic",
+    "Anthony Black": "magic"
+   },
+   "verify": {
+    "age_h": 26.2,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50458698/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "548f57499f93",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Austin Reaves",
+    "Luka Doncic",
+    "Tyler Herro",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "bucks",
+    "lakers"
+   ],
+   "claim": "Los Angeles Lakers vs. Milwaukee Bucks: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T03:51:31+00:00",
+   "games": [
+    "401909297"
+   ],
+   "player_teams": {
+    "Austin Reaves": "lakers",
+    "Walker Kessler": "lakers",
+    "Luka Doncic": "lakers",
+    "Tyler Herro": "bucks"
+   },
+   "verify": {
+    "age_h": 27.1,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50458449/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "187531588753",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Austin Reaves",
+    "Luka Doncic",
+    "Sandro Mamukelashvili"
+   ],
+   "teams": [
+    "bucks",
+    "lakers"
+   ],
+   "claim": "Doncic, Mamukelashvili and Reaves lead Lakers past Bucks 123-112 for 7th straight win",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T03:48:35+00:00",
+   "games": [
+    "401909297"
+   ],
+   "player_teams": {
+    "Austin Reaves": "lakers",
+    "Sandro Mamukelashvili": "lakers",
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 27.2,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909971",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "53f4c8a8367a",
+   "kind": "signing",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Sandro Mamukelashvili"
+   ],
+   "teams": [
+    "bucks",
+    "lakers"
+   ],
+   "claim": "Sandro Mamukelashvili threw a jab at the Bucks after helping Lakers to win",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T20:14:21+00:00",
+   "games": [
+    "401909297"
+   ],
+   "player_teams": {
+    "Sandro Mamukelashvili": "lakers"
+   },
+   "verify": {
+    "age_h": 10.7,
+    "window_h": 521.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/sandro-mamukelashvili-threw-jab-bucks-201421033.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 4,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

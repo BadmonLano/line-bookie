@@ -1,0 +1,402 @@
+{
+ "game": {
+  "event_id": "401909303",
+  "home": "kings",
+  "away": "trailblazers",
+  "tip_et": "2026-11-13T22:00-05:00",
+  "hours_to_tip": 20.02
+ },
+ "generated_at": "2026-11-13T01:58:47-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "bfcc26b08576",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Chris Youngblood"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Chris Youngblood Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T01:06:00+00:00",
+   "games": [
+    "401909303"
+   ],
+   "player_teams": {
+    "Chris Youngblood": "trailblazers"
+   },
+   "verify": {
+    "age_h": 5.9,
+    "window_h": 50.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d4dc0d083ec1",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Vit Krejci"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Vit Krejci Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T19:56:00+00:00",
+   "games": [
+    "401909303"
+   ],
+   "player_teams": {
+    "Vit Krejci": "trailblazers"
+   },
+   "verify": {
+    "age_h": 35.0,
+    "window_h": 50.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "0cf7533c3f8f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Precious Achiuwa"
+   ],
+   "teams": [
+    "kings"
+   ],
+   "claim": "Precious Achiuwa Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T00:22:00+00:00",
+   "games": [
+    "401909303"
+   ],
+   "player_teams": {
+    "Precious Achiuwa": "kings"
+   },
+   "verify": {
+    "age_h": 6.6,
+    "window_h": 50.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "116a61e2465e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Amen Thompson",
+    "Andrew Nembhard",
+    "Anthony Black",
+    "Ayo Dosunmu",
+    "Darius Acuff Jr",
+    "Davion Mitchell",
+    "Evan Mobley",
+    "Franz Wagner",
+    "Jalen Green",
+    "Kel'el Ware",
+    "Kyshawn George",
+    "Matas Buzelis",
+    "Norman Powell",
+    "Paul George",
+    "Precious Achiuwa",
+    "Rudy Gobert",
+    "Ty Jerome",
+    "Victor Wembanyama",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "grizzlies",
+    "heat",
+    "kings",
+    "magic",
+    "pacers",
+    "rockets",
+    "spurs",
+    "suns",
+    "timberwolves",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "Expert fantasy hoops roundtable: Is Wemby No. 1? Plus early surprises and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T13:38:46+00:00",
+   "games": [
+    "401909296",
+    "401909297",
+    "401909298",
+    "401909299",
+    "401909300",
+    "401909301",
+    "401909302",
+    "401909303"
+   ],
+   "player_teams": {
+    "Ayo Dosunmu": "timberwolves",
+    "Victor Wembanyama": "spurs",
+    "Kyshawn George": "wizards",
+    "Franz Wagner": "magic",
+    "Precious Achiuwa": "kings",
+    "Andrew Nembhard": "pacers",
+    "Paul George": "celtics",
+    "Yaxel Lendeborg": "warriors",
+    "Kel'el Ware": "bucks",
+    "Matas Buzelis": "bulls",
+    "Ty Jerome": "grizzlies",
+    "Rudy Gobert": "timberwolves",
+    "Davion Mitchell": "heat",
+    "Amen Thompson": "rockets",
+    "Norman Powell": "bulls",
+    "Darius Acuff Jr": "kings",
+    "Anthony Black": "magic",
+    "Jalen Green": "suns",
+    "Evan Mobley": "cavaliers"
+   },
+   "verify": {
+    "age_h": 17.3,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50456190/fantasy-basketball-early-season-takeaways-nba",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c2476ede349a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "kings",
+    "trailblazers"
+   ],
+   "claim": "Kings and Trail Blazers meet Friday in NBA Cup group stage",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T07:04:37+00:00",
+   "games": [
+    "401909303"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 23.9,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909303",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "753d16bb9aa6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Damian Lillard",
+    "Deni Avdija"
+   ],
+   "teams": [
+    "thunder",
+    "trailblazers"
+   ],
+   "claim": "Trail Blazers sweep the Thunder with a 118-108 win",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T05:55:35+00:00",
+   "games": [
+    "401909303",
+    "401909304"
+   ],
+   "player_teams": {
+    "Damian Lillard": "trailblazers",
+    "Deni Avdija": "trailblazers"
+   },
+   "verify": {
+    "age_h": 25.1,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909975",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a04d18c58b75",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Deni Avdija",
+    "Isaiah Hartenstein",
+    "Shai Gilgeous-Alexander"
+   ],
+   "teams": [
+    "thunder",
+    "trailblazers"
+   ],
+   "claim": "Oklahoma City Thunder vs. Portland Trail Blazers: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T05:40:57+00:00",
+   "games": [
+    "401909303",
+    "401909304"
+   ],
+   "player_teams": {
+    "Shai Gilgeous-Alexander": "thunder",
+    "Deni Avdija": "trailblazers",
+    "Isaiah Hartenstein": "thunder"
+   },
+   "verify": {
+    "age_h": 25.3,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50459273/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "bb4dfcef194c",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Nique Clifford"
+   ],
+   "teams": [
+    "kings",
+    "thunder"
+   ],
+   "claim": "Thunder trade grades: OKC swipes promising young wing Nique Clifford from the rebuilding Kings",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-08T19:33:51+00:00",
+   "games": [
+    "401909303",
+    "401909304"
+   ],
+   "player_teams": {
+    "Nique Clifford": "thunder"
+   },
+   "verify": {
+    "age_h": 107.4,
+    "window_h": 524.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/thunder-trade-grades-nique-clifford-kings/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 5,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

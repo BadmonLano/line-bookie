@@ -1,0 +1,320 @@
+{
+  "name": "Skal Labissiere",
+  "slug": "skal_labissiere",
+  "espn_player_id": "3936296",
+  "current_team": null,
+  "position": "C",
+  "jersey": "17",
+  "height": "6' 10\"",
+  "weight": "235 lbs",
+  "age": 30,
+  "reach": null,
+  "first_tracked": "2026-10-17T22:17:17.078522+00:00",
+  "last_roster_confirm": "2026-10-17T22:35:31.915818+00:00",
+  "injury_status": "Active",
+  "role": "bench",
+  "season_stats": {
+    "source": "computed_from_gamelog",
+    "season_year": 2026,
+    "season_display": "2025-26",
+    "gp": 3,
+    "teams_last_season": [
+      "WSH"
+    ],
+    "multi_team": false,
+    "averages": {
+      "gp": 3,
+      "min": 12.7,
+      "pts": 4.3,
+      "reb": 3.0,
+      "ast": 1.0,
+      "stl": 0.7,
+      "blk": 0.3,
+      "tov": 0.3,
+      "pf": 1.0,
+      "fgm": 2.0,
+      "fga": 3.3,
+      "fg_pct": 60.0,
+      "tpm": 0.3,
+      "tpa": 1.7,
+      "tp_pct": 20.0,
+      "ftm": 0.0,
+      "fta": 0.0,
+      "ft_pct": null
+    },
+    "derived": {
+      "distributions": {
+        "pts": {
+          "mean": 4.33,
+          "n": 3,
+          "min": 0,
+          "max": 13,
+          "std": 6.13
+        },
+        "reb": {
+          "mean": 3,
+          "n": 3,
+          "min": 1,
+          "max": 7,
+          "std": 2.83
+        },
+        "ast": {
+          "mean": 1,
+          "n": 3,
+          "min": 0,
+          "max": 2,
+          "std": 0.82
+        },
+        "tpm": {
+          "mean": 0.33,
+          "n": 3,
+          "min": 0,
+          "max": 1,
+          "std": 0.47
+        },
+        "stl": {
+          "mean": 0.67,
+          "n": 3,
+          "min": 0,
+          "max": 2,
+          "std": 0.94
+        },
+        "blk": {
+          "mean": 0.33,
+          "n": 3,
+          "min": 0,
+          "max": 1,
+          "std": 0.47
+        },
+        "min": {
+          "mean": 12.67,
+          "n": 3,
+          "min": 4,
+          "max": 27,
+          "std": 10.21
+        },
+        "fga": {
+          "mean": 3.33,
+          "n": 3,
+          "min": 1,
+          "max": 8,
+          "std": 3.3
+        },
+        "tpa": {
+          "mean": 1.67,
+          "n": 3,
+          "min": 1,
+          "max": 3,
+          "std": 0.94
+        }
+      },
+      "ft_rate": 0.0,
+      "ast_to_ratio": 3.0,
+      "home_split": {
+        "pts": 4.3,
+        "reb": 3.0,
+        "ast": 1.0,
+        "tpm": 0.3,
+        "min": 12.7,
+        "gp": 3
+      },
+      "road_split": null
+    },
+    "espn_reported": {
+      "gp": 3,
+      "gs": 0,
+      "min": 12.7,
+      "fgm": 2,
+      "fga": 3.3,
+      "fg_pct": 60,
+      "tpm": 0.3,
+      "tpa": 1.7,
+      "tp_pct": 20,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0.3,
+      "stl": 0.7,
+      "pf": 1,
+      "tov": 0.3,
+      "pts": 4.3
+    },
+    "history": [
+      {
+        "season_year": 2017,
+        "season_display": "2016-17",
+        "gp": 33,
+        "min": 18.5,
+        "pts": 8.8,
+        "reb": 4.9,
+        "ast": 0.8
+      },
+      {
+        "season_year": 2018,
+        "season_display": "2017-18",
+        "gp": 60,
+        "min": 20.7,
+        "pts": 8.7,
+        "reb": 4.8,
+        "ast": 1.2
+      },
+      {
+        "season_year": 2019,
+        "season_display": "2018-19",
+        "gp": 13,
+        "min": 8.7,
+        "pts": 2.8,
+        "reb": 1.8,
+        "ast": 0.5
+      },
+      {
+        "season_year": 2019,
+        "season_display": "2018-19",
+        "gp": 9,
+        "min": 7,
+        "pts": 3.4,
+        "reb": 2.1,
+        "ast": 0.6
+      },
+      {
+        "season_year": 2019,
+        "season_display": "2018-19",
+        "gp": 22,
+        "min": 8,
+        "pts": 3,
+        "reb": 2,
+        "ast": 0.5
+      },
+      {
+        "season_year": 2020,
+        "season_display": "2019-20",
+        "gp": 33,
+        "min": 17.2,
+        "pts": 5.8,
+        "reb": 5.1,
+        "ast": 1.3
+      },
+      {
+        "season_year": 2025,
+        "season_display": "2024-25",
+        "gp": 4,
+        "min": 3,
+        "pts": 1.3,
+        "reb": 0.8,
+        "ast": 0.3
+      },
+      {
+        "season_year": 2026,
+        "season_display": "2025-26",
+        "gp": 3,
+        "min": 12.7,
+        "pts": 4.3,
+        "reb": 3,
+        "ast": 1
+      }
+    ]
+  },
+  "game_logs": [
+    {
+      "event_id": "401810519",
+      "date": "2026-01-28",
+      "team": "WSH",
+      "opponent": "POR",
+      "opponent_name": "Portland Trail Blazers",
+      "home_away": "home",
+      "result": "W",
+      "score": "115-111",
+      "min": 4,
+      "fgm": 0,
+      "fga": 1,
+      "fg_pct": 0,
+      "tpm": 0,
+      "tpa": 1,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0,
+      "pf": 1,
+      "tov": 0,
+      "pts": 0
+    },
+    {
+      "event_id": "401810562",
+      "date": "2026-02-01",
+      "team": "WSH",
+      "opponent": "SAC",
+      "opponent_name": "Sacramento Kings",
+      "home_away": "home",
+      "result": "W",
+      "score": "116-112",
+      "min": 27,
+      "fgm": 6,
+      "fga": 8,
+      "fg_pct": 75,
+      "tpm": 1,
+      "tpa": 3,
+      "tp_pct": 33.3,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 7,
+      "ast": 2,
+      "blk": 1,
+      "stl": 2,
+      "pf": 2,
+      "tov": 1,
+      "pts": 13
+    },
+    {
+      "event_id": "401810573",
+      "date": "2026-02-04",
+      "team": "WSH",
+      "opponent": "NY",
+      "opponent_name": "New York Knicks",
+      "home_away": "home",
+      "result": "L",
+      "score": "132-101",
+      "min": 7,
+      "fgm": 0,
+      "fga": 1,
+      "fg_pct": 0,
+      "tpm": 0,
+      "tpa": 1,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0,
+      "pf": 0,
+      "tov": 0,
+      "pts": 0
+    }
+  ],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "wizards",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-10-20T12:30:46.621786+00:00"
+  },
+  "injury_detail": null,
+  "stats_last_backfilled": "2026-10-17T22:35:56.957055+00:00"
+}

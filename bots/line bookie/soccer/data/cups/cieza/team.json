@@ -1,0 +1,626 @@
+{
+ "team_key": "cieza",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Cieza",
+ "abbrev": "CIE",
+ "espn_team_id": "131466",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Ángel De La Calzada",
+   "slug": "angel_de_la_calzada",
+   "espn_player_id": "196348",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Buenaventura Gómez Espadas",
+   "slug": "buenaventura_gomez_espadas",
+   "espn_player_id": "3103950",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eduardo Luna Cano",
+   "slug": "eduardo_luna_cano",
+   "espn_player_id": "300364",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Antón Quindimil",
+   "slug": "anton_quindimil",
+   "espn_player_id": "307513",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ebuka Nwenyi",
+   "slug": "ebuka_nwenyi",
+   "espn_player_id": "311829",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Vicente Agulló",
+   "slug": "vicente_agullo",
+   "espn_player_id": "334813",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Guerrero Pérez",
+   "slug": "david_guerrero_perez",
+   "espn_player_id": "367941",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Aguirre",
+   "slug": "adrian_aguirre",
+   "espn_player_id": "413121",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rafa Ortiz",
+   "slug": "rafa_ortiz",
+   "espn_player_id": "413170",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Vera",
+   "slug": "javier_vera",
+   "espn_player_id": "298911",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Domingo Pujante",
+   "slug": "domingo_pujante",
+   "espn_player_id": "300282",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Rabadán",
+   "slug": "david_rabadan",
+   "espn_player_id": "303348",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Younous Tassembedo",
+   "slug": "younous_tassembedo",
+   "espn_player_id": "332004",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aitor Hidalgo",
+   "slug": "aitor_hidalgo",
+   "espn_player_id": "375402",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo Bernal",
+   "slug": "hugo_bernal",
+   "espn_player_id": "413162",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Saúl Gracia Almansa",
+   "slug": "saul_gracia_almansa",
+   "espn_player_id": "3135843",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Carlos Fernández",
+   "slug": "juan_carlos_fernandez",
+   "espn_player_id": "300338",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Castroviejo",
+   "slug": "alex_castroviejo",
+   "espn_player_id": "325966",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Dawda",
+   "slug": "dawda",
+   "espn_player_id": "354281",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Rodríguez",
+   "slug": "diego_rodriguez",
+   "espn_player_id": "413633",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nil Calderó Soteres",
+   "slug": "nil_caldero_soteres",
+   "espn_player_id": "3132509",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marçal Casadevall Sánchez",
+   "slug": "marcal_casadevall_sanchez",
+   "espn_player_id": "3135842",
+   "current_team": "cieza",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ángel De La Calzada",
+   "position": "G"
+  },
+  {
+   "name": "Buenaventura Gómez Espadas",
+   "position": "G"
+  },
+  {
+   "name": "Eduardo Luna Cano",
+   "position": "D"
+  },
+  {
+   "name": "Antón Quindimil",
+   "position": "D"
+  },
+  {
+   "name": "Ebuka Nwenyi",
+   "position": "D"
+  },
+  {
+   "name": "Vicente Agulló",
+   "position": "D"
+  },
+  {
+   "name": "David Guerrero Pérez",
+   "position": "D"
+  },
+  {
+   "name": "Adrián Aguirre",
+   "position": "D"
+  },
+  {
+   "name": "Rafa Ortiz",
+   "position": "D"
+  },
+  {
+   "name": "Javier Vera",
+   "position": "M"
+  },
+  {
+   "name": "Domingo Pujante",
+   "position": "M"
+  },
+  {
+   "name": "David Rabadán",
+   "position": "M"
+  },
+  {
+   "name": "Younous Tassembedo",
+   "position": "M"
+  },
+  {
+   "name": "Aitor Hidalgo",
+   "position": "M"
+  },
+  {
+   "name": "Hugo Bernal",
+   "position": "M"
+  },
+  {
+   "name": "Saúl Gracia Almansa",
+   "position": "M"
+  },
+  {
+   "name": "Juan Carlos Fernández",
+   "position": "F"
+  },
+  {
+   "name": "Álex Castroviejo",
+   "position": "F"
+  },
+  {
+   "name": "Dawda",
+   "position": "F"
+  },
+  {
+   "name": "Diego Rodríguez",
+   "position": "F"
+  },
+  {
+   "name": "Nil Calderó Soteres",
+   "position": "F"
+  },
+  {
+   "name": "Marçal Casadevall Sánchez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 22,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4527,
+  "def": 2.2089,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WL",
+  "name": "Cieza",
+  "built": "2026-10-26T17:18:01.284879-04:00"
+ },
+ "key_players": [
+  "Eduardo Luna Cano",
+  "Antón Quindimil",
+  "Ebuka Nwenyi"
+ ],
+ "keeper": "Ángel De La Calzada",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:02.411421-04:00"
+}

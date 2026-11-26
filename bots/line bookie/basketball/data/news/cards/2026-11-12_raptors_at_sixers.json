@@ -1,0 +1,1459 @@
+{
+ "game": {
+  "event_id": "401909976",
+  "home": "sixers",
+  "away": "raptors",
+  "tip_et": "2026-11-12T19:00-05:00",
+  "hours_to_tip": 0.14
+ },
+ "generated_at": "2026-11-12T18:53:33-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "8f7a15ca7ae3",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "The Raptors are on the second night of a back-to-back after a 98-93 home loss to the Celtics on Wednesday.",
+   "also": [],
+   "status_word": null,
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-11-12T13:30:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 10.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.nba.com/sixers/news/sixers-vs-raptors-game-preview-injury-report-and-how-to-watch-11-12-2026",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    }
+   ]
+  },
+  {
+   "id": "46d38a329666",
+   "kind": "feud",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown",
+    "Jayson Tatum"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Celtics vs. 76ers NBA picks: Jayson Tatum, Jaylen Brown could have big nights in first grudge game of season",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-10T23:40:32+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Jayson Tatum": "celtics",
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 48.2,
+    "window_h": 336.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/celtics-vs-76ers-nba-picks-jayson-tatum-jaylen-brown-could-have-big-nights-in-first-grudge-game-of-season/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "f4ab09beb085",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid",
+    "LeBron James"
+   ],
+   "teams": [
+    "raptors",
+    "sixers"
+   ],
+   "claim": "76ers Joel Embiid (foot) questionable, LeBron James (back) out vs. Raptors",
+   "also": [
+    "76ers Embiid (foot) questionable, LeBron (back) out vs. Raptors",
+    "LeBron James sitting out 76ers&#39; matchup vs. Raptors  due to back management; Joel Embiid available after being questionable to play",
+    "Embiid and James listed as questionable for Sixers vs. Raptors"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T23:43:47+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers",
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 0.1,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50463008/76ers-joel-embiid-lebron-james-questionable-vs-raptors",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/nba/article/lebron-james-sitting-out-76ers-matchup-vs-raptors-due-to-back-management-joel-embiid-available-after-being-questionable-to-play-234316640.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "690178ca3681",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "LeBron James"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "LeBron James Out",
+   "also": [
+    "LeBron James ruled out for 76ers game against Toronto with low back management",
+    "LeBron James is out with low back/sciatica management, his first missed game since Oct. 31 after being downgraded from questionable."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-11-12T19:13:07+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers"
+   },
+   "verify": {
+    "age_h": 4.6,
+    "window_h": 30.1,
+    "sources": 4,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/articles/lebron-james-ruled-76ers-game-191307432.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    },
+    {
+     "url": "https://www.nba.com/sixers/news/sixers-vs-raptors-game-preview-injury-report-and-how-to-watch-11-12-2026",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "4e41041d74c8",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dominick Barlow"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Dominick Barlow Out",
+   "also": [
+    "Dominick Barlow is out with a low back stress reaction and has no timetable to return."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T16:37:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Dominick Barlow": "sixers"
+   },
+   "verify": {
+    "age_h": 7.2,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.nba.com/sixers/news/sixers-vs-raptors-game-preview-injury-report-and-how-to-watch-11-12-2026",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "b9603f50686d",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Adem Bona"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Adem Bona Out",
+   "also": [
+    "Adem Bona is out with a cervical spine sprain and will be re-evaluated in about one week."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T16:36:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Adem Bona": "sixers"
+   },
+   "verify": {
+    "age_h": 7.3,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.nba.com/sixers/news/sixers-vs-raptors-game-preview-injury-report-and-how-to-watch-11-12-2026",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    },
+    {
+     "url": "https://clutchpoints.com/nba/philadelphia-76ers/injuries",
+     "via": "grok",
+     "tier": "reported",
+     "key": "clutchpoints.com"
+    }
+   ]
+  },
+  {
+   "id": "3612b8f1542a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Trayce Jackson-Davis"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Trayce Jackson-Davis Out",
+   "also": [
+    "Trayce Jackson-Davis is out with an illness and is missing both ends of Toronto's back-to-back."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T18:09:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Trayce Jackson-Davis": "raptors"
+   },
+   "verify": {
+    "age_h": 5.7,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.nba.com/sixers/news/sixers-vs-raptors-game-preview-injury-report-and-how-to-watch-11-12-2026",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "4a6fecad134a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Scottie Barnes"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Scottie Barnes Out",
+   "also": [
+    "Scottie Barnes is out for Thursday's game against the 76ers with a left groin strain, his fourth consecutive missed game."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-11-12T18:05:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Scottie Barnes": "raptors"
+   },
+   "verify": {
+    "age_h": 5.8,
+    "window_h": 30.1,
+    "sources": 4,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.nba.com/sixers/news/sixers-vs-raptors-game-preview-injury-report-and-how-to-watch-11-12-2026",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://www.si.com/nba/raptors/onsi/scottie-barnes-lebron-james-out-for-raptors-vs-76ers-what-it-means-for-toronto",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    }
+   ]
+  },
+  {
+   "id": "9140cceee476",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kawhi Leonard"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Kawhi Leonard Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T22:33:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Kawhi Leonard": "raptors"
+   },
+   "verify": {
+    "age_h": 25.3,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6c11ef3c2052",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Adem Bona",
+    "Joel Embiid",
+    "LeBron James"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "LeBron James out, Joel Embiid participates in shootaround; Adem Bona seeing a specialist",
+   "also": [],
+   "status_word": "questionable",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:38:35+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers",
+    "Joel Embiid": "sixers",
+    "Adem Bona": "sixers"
+   },
+   "verify": {
+    "age_h": 6.2,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lebron-james-joel-embiid-participates-173835048.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "caa09d8fcc3d",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kawhi Leonard"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Kawhi Leonard is out with left knee injury management and is expected to miss at least another week.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-11-12T13:30:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Kawhi Leonard": "raptors"
+   },
+   "verify": {
+    "age_h": 10.4,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.nba.com/sixers/news/sixers-vs-raptors-game-preview-injury-report-and-how-to-watch-11-12-2026",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "4033d034e75b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Nate Bittle"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Nate Bittle is out with a right foot avulsion fracture.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T18:15:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Nate Bittle": "raptors"
+   },
+   "verify": {
+    "age_h": 5.6,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_01_15PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "d0a6a3235851",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dean Wade",
+    "Jaylen Brown",
+    "Joel Embiid",
+    "Tyrese Maxey",
+    "VJ Edgecombe"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "The 76ers will start Tyrese Maxey, VJ Edgecombe, Jaylen Brown, Dean Wade, and Joel Embiid, with Wade replacing the sidelined LeBron James.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-11-12T23:31:09+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Dean Wade": "sixers",
+    "VJ Edgecombe": "sixers",
+    "Joel Embiid": "sixers",
+    "Jaylen Brown": "sixers",
+    "Tyrese Maxey": "sixers"
+   },
+   "verify": {
+    "age_h": 0.3,
+    "window_h": 20.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/Ky_Carlin/status/2121023019631976636",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Ky_Carlin"
+    },
+    {
+     "url": "https://x.com/BlakeMurphyODC/status/2121023655794905294",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/BlakeMurphyODC"
+    }
+   ]
+  },
+  {
+   "id": "af7b297766a1",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Paul George"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Paul George explains why he gave one 'a--hole' 76ers fan the middle finger during impressive return to Philly",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T14:09:28+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Paul George": "celtics"
+   },
+   "verify": {
+    "age_h": 33.7,
+    "window_h": 720.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/paul-george-76ers-fan-middle-finger/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "9f69b94aa176",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Edwards",
+    "Cooper Flagg",
+    "LeBron James"
+   ],
+   "teams": [
+    "mavericks",
+    "sixers",
+    "timberwolves"
+   ],
+   "claim": "Cooper Flagg beats LeBron James, Anthony Edwards to NBA history: How the Mavericks star leveled up",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-10T18:27:57+00:00",
+   "games": [
+    "401909976",
+    "401909978"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers",
+    "Cooper Flagg": "mavericks",
+    "Anthony Edwards": "timberwolves"
+   },
+   "verify": {
+    "age_h": 53.4,
+    "window_h": 720.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/cooper-flagg-nba-history-teenager-mavericks/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "907c7e634de1",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Daniss Jenkins",
+    "Duncan Robinson",
+    "Grayson Allen",
+    "Ja'Kobe Walter",
+    "Jakob Poeltl",
+    "Kyrie Irving",
+    "LaMelo Ball",
+    "Paul Reed",
+    "Sion James"
+   ],
+   "teams": [
+    "hornets",
+    "mavericks",
+    "pistons",
+    "raptors",
+    "timberwolves"
+   ],
+   "claim": "Thursday's fantasy hoops adds, top NBA bets: Ride hot streaks of Jenkins, Allen",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:23:39+00:00",
+   "games": [
+    "401909976",
+    "401909977",
+    "401909978",
+    "401909979"
+   ],
+   "player_teams": {
+    "Duncan Robinson": "pistons",
+    "Ja'Kobe Walter": "raptors",
+    "LaMelo Ball": "timberwolves",
+    "Sion James": "hornets",
+    "Jakob Poeltl": "raptors",
+    "Daniss Jenkins": "pistons",
+    "Kyrie Irving": "mavericks",
+    "Paul Reed": "pistons",
+    "Grayson Allen": "hornets"
+   },
+   "verify": {
+    "age_h": 6.5,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50435461/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "642215b152a1",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "raptors",
+    "sixers"
+   ],
+   "claim": "Philadelphia plays conference foe Toronto",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T07:04:39+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 16.8,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909976",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "89da4cae525c",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jayson Tatum"
+   ],
+   "teams": [
+    "celtics",
+    "raptors"
+   ],
+   "claim": "Celtics win 5th straight, overcoming 22-point deficit to beat Raptors 98-93",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T02:49:35+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Jayson Tatum": "celtics"
+   },
+   "verify": {
+    "age_h": 21.0,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909968",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2e489547f9cf",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Baylor Scheierman",
+    "Derrick White",
+    "Ja'Kobe Walter",
+    "Jayson Tatum"
+   ],
+   "teams": [
+    "celtics",
+    "raptors"
+   ],
+   "claim": "Boston Celtics vs. Toronto Raptors: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T02:51:58+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Derrick White": "celtics",
+    "Ja'Kobe Walter": "raptors",
+    "Jayson Tatum": "celtics",
+    "Baylor Scheierman": "celtics"
+   },
+   "verify": {
+    "age_h": 21.0,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50457859/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "300a7151c4d8",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "LeBron James"
+   ],
+   "teams": [
+    "raptors",
+    "sixers"
+   ],
+   "claim": "Banged-up squads square off in Raptors vs 76ers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T18:35:09+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers"
+   },
+   "verify": {
+    "age_h": 5.3,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/banged-squads-square-off-raptors-183509851.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "ac909acda702",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Sixers, Brown have a ‘humbling&#39; night in loss to Celtics",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:11:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 6.7,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/sixers-brown-humbling-night-loss-101218318.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fd7a54ff8fc9",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Four things to watch as Sixers look to respond against Raptors",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:11:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.7,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/four-things-watch-sixers-look-153959618.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "6b6c3da43114",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid"
+   ],
+   "teams": [
+    "raptors",
+    "sixers"
+   ],
+   "claim": "Joel Embiid: Available Thursday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T08:32:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 15.3,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "bf4da59c2edf",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Joel Embiid, listed questionable earlier with right foot plantar fascia injury management, was upgraded to available and is starting.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-11-12T23:29:44+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 0.4,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/Ky_Carlin/status/2121022663384850537",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Ky_Carlin"
+    },
+    {
+     "url": "https://x.com/BlakeMurphyODC/status/2121022809220567503",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/BlakeMurphyODC"
+    },
+    {
+     "url": "https://x.com/RotoWireNBA/status/2121022798315286812",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/RotoWireNBA"
+    }
+   ]
+  },
+  {
+   "id": "9586226459ad",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "cavaliers",
+    "celtics",
+    "knicks",
+    "lakers",
+    "pistons",
+    "rockets",
+    "sixers",
+    "spurs",
+    "thunder",
+    "timberwolves"
+   ],
+   "claim": "NBA trade deadline: Big questions for Knicks, Thunder and other top teams",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T16:08:05+00:00",
+   "games": [
+    "401909296",
+    "401909298",
+    "401909301",
+    "401909302",
+    "401909304",
+    "401909976",
+    "401909977",
+    "401909978"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.7,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50434044/early-nba-trade-deadline-questions-top-contenders",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "82eb40178694",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Kirk Cousins' reunion with Vikings headlines NFL trade deadline; Georgia tops CFP Top 25 rankings",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T13:46:59+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 34.1,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nfl/news/kirk-cousins-reunion-vikings-raiders-nfl-trade-deadline-georgia-utah-alabama-ucla-cfp-rankings/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "a1e42f7cefed",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown",
+    "Jayson Tatum",
+    "Paul George"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Celtics vs. 76ers winners and losers: Jayson Tatum outduels Jaylen Brown, but Paul George steals the show",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T04:58:19+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Paul George": "celtics",
+    "Jayson Tatum": "celtics",
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 42.9,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/celtics-76ers-winners-losers-jayson-tatum-jaylen-brown-paul-george/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "ced288d42c33",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown",
+    "Paul George"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Re-grading the Jaylen Brown-Paul George trade: Celtics' grade has greatly improved, 76ers' mark stays perfect",
+   "also": [
+    "How Paul George is fittingly in perfectly (very) early in his Celtics tenure"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-10T14:59:00+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Paul George": "celtics",
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 56.9,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/re-grading-jaylen-brown-paul-george-trade-celtics-76ers/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "9dc8f65dc0cb",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown",
+    "Jayson Tatum"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Jayson Tatum won't give air to Jaylen Brown drama ahead of Celtics-Sixers game: 'Another game on the schedule'",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-09T14:00:19+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Jayson Tatum": "celtics",
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 81.8,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jayson-tatum-jaylen-brown-reunion-celtics-76ers/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "22ab7acd9005",
+   "kind": "coach_comment",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Collin Murray-Boyles"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Head coach Darko Rajakovic said Collin Murray-Boyles is back from illness but still not himself.",
+   "also": [],
+   "status_word": "available",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-11-12T13:22:12+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "Collin Murray-Boyles": "raptors"
+   },
+   "verify": {
+    "age_h": 10.5,
+    "window_h": 48.1,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/nbapresserwire/status/2120869773991153750",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/nbapresserwire"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  },
+  {
+   "id": "b9e2868023e4",
+   "kind": "lineup",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Collin Murray-Boyles",
+    "Immanuel Quickley",
+    "Ja'Kobe Walter",
+    "Jakob Poeltl",
+    "RJ Barrett"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "The Raptors will start Immanuel Quickley, Ja'Kobe Walter, RJ Barrett, Collin Murray-Boyles, and Jakob Poeltl without Scottie Barnes and Kawhi Leonard.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-11-12T23:33:40+00:00",
+   "games": [
+    "401909976"
+   ],
+   "player_teams": {
+    "RJ Barrett": "raptors",
+    "Immanuel Quickley": "raptors",
+    "Jakob Poeltl": "raptors",
+    "Ja'Kobe Walter": "raptors",
+    "Collin Murray-Boyles": "raptors"
+   },
+   "verify": {
+    "age_h": 0.3,
+    "window_h": 20.1,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/BlakeMurphyODC/status/2121023655794905294",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/BlakeMurphyODC"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 4,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

@@ -1,0 +1,244 @@
+{
+ "team": "thunder",
+ "abbrev": "OKC",
+ "source": "espn_site_api_depthcharts",
+ "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/25/depthcharts",
+ "fetched_at": "2026-11-12T18:45:22-05:00",
+ "espn_timestamp": "2026-11-12T23:44:50Z",
+ "slots": {
+  "PG": [
+   {
+    "rank": 1,
+    "name": "Shai Gilgeous-Alexander",
+    "espn_id": "4278073",
+    "slug": "shai_gilgeous_alexander",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Bennett Stirtz",
+    "espn_id": "5241364",
+    "slug": "bennett_stirtz",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Ajay Mitchell",
+    "espn_id": "4900671",
+    "slug": "ajay_mitchell",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Day-To-Day"
+   },
+   {
+    "rank": 4,
+    "name": "Jared McCain",
+    "espn_id": "4683778",
+    "slug": "jared_mccain",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Nikola Topic",
+    "espn_id": "5159925",
+    "slug": "nikola_topic",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "SG": [
+   {
+    "rank": 1,
+    "name": "Jared McCain",
+    "espn_id": "4683778",
+    "slug": "jared_mccain",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Ajay Mitchell",
+    "espn_id": "4900671",
+    "slug": "ajay_mitchell",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Day-To-Day"
+   },
+   {
+    "rank": 3,
+    "name": "Bennett Stirtz",
+    "espn_id": "5241364",
+    "slug": "bennett_stirtz",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Alex Caruso",
+    "espn_id": "2991350",
+    "slug": "alex_caruso",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Nique Clifford",
+    "espn_id": "4702384",
+    "slug": "nique_clifford",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "SF": [
+   {
+    "rank": 1,
+    "name": "Alex Caruso",
+    "espn_id": "2991350",
+    "slug": "alex_caruso",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Kenrich Williams",
+    "espn_id": "3133626",
+    "slug": "kenrich_williams",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Ajay Mitchell",
+    "espn_id": "4900671",
+    "slug": "ajay_mitchell",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Day-To-Day"
+   },
+   {
+    "rank": 4,
+    "name": "Nique Clifford",
+    "espn_id": "4702384",
+    "slug": "nique_clifford",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Josh Dix",
+    "espn_id": "5105800",
+    "slug": "josh_dix",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "PF": [
+   {
+    "rank": 1,
+    "name": "Aday Mara",
+    "espn_id": "5174983",
+    "slug": "aday_mara",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Jaylin Williams",
+    "espn_id": "4432823",
+    "slug": "jaylin_williams",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   },
+   {
+    "rank": 3,
+    "name": "Kenrich Williams",
+    "espn_id": "3133626",
+    "slug": "kenrich_williams",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Alex Caruso",
+    "espn_id": "2991350",
+    "slug": "alex_caruso",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Nique Clifford",
+    "espn_id": "4702384",
+    "slug": "nique_clifford",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "C": [
+   {
+    "rank": 1,
+    "name": "Isaiah Hartenstein",
+    "espn_id": "4222252",
+    "slug": "isaiah_hartenstein",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Aday Mara",
+    "espn_id": "5174983",
+    "slug": "aday_mara",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Jaylin Williams",
+    "espn_id": "4432823",
+    "slug": "jaylin_williams",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   },
+   {
+    "rank": 4,
+    "name": "Thomas Sorber",
+    "espn_id": "5061603",
+    "slug": "thomas_sorber",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   }
+  ]
+ },
+ "starters": {
+  "PG": "Shai Gilgeous-Alexander",
+  "SG": "Jared McCain",
+  "SF": "Alex Caruso",
+  "PF": "Aday Mara",
+  "C": "Isaiah Hartenstein"
+ },
+ "unmatched": []
+}

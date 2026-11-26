@@ -1,0 +1,587 @@
+{
+ "team_key": "maryland_terrapins",
+ "display_name": "Maryland Terrapins",
+ "abbrev": "MD",
+ "espn_team_id": "120",
+ "conference": "Big Ten Conference",
+ "conference_key": "big_ten_conference",
+ "location": "Maryland",
+ "roster_size": 16,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401916296",
+   "week": null,
+   "date_utc": "2026-11-03T00:00Z",
+   "name": "Bucknell Bison at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "2083",
+   "away": "BUCK",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401909513",
+   "week": null,
+   "date_utc": "2026-11-08T00:30Z",
+   "name": "Maryland Terrapins at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401916297",
+   "week": null,
+   "date_utc": "2026-11-14T01:00Z",
+   "name": "Virginia Cavaliers at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "258",
+   "away": "UVA",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401916298",
+   "week": null,
+   "date_utc": "2026-11-16T23:00Z",
+   "name": "Alcorn State Braves at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "2016",
+   "away": "ALCN",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401916299",
+   "week": null,
+   "date_utc": "2026-11-21T00:00Z",
+   "name": "Wagner Seahawks at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "2681",
+   "away": "WAG",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401906853",
+   "week": null,
+   "date_utc": "2026-11-24T20:00Z",
+   "name": "Tennessee Volunteers at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "2633",
+   "away": "TENN",
+   "venue": "Michelob ULTRA Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401912216",
+   "week": null,
+   "date_utc": "2026-12-03T00:00Z",
+   "name": "American University Eagles at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "44",
+   "away": "AMER",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401921881",
+   "week": null,
+   "date_utc": "2026-12-06T17:00Z",
+   "name": "Maryland Terrapins at Ohio State Buckeyes",
+   "home_id": "194",
+   "home": "OSU",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Schottenstein Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921886",
+   "week": null,
+   "date_utc": "2026-12-10T01:30Z",
+   "name": "Michigan State Spartans at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401916300",
+   "week": null,
+   "date_utc": "2026-12-16T01:00Z",
+   "name": "Morgan State Bears at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "2415",
+   "away": "MORG",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401916301",
+   "week": null,
+   "date_utc": "2026-12-19T18:00Z",
+   "name": "South Carolina Gamecocks at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "CFG Bank Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401916302",
+   "week": null,
+   "date_utc": "2026-12-29T23:30Z",
+   "name": "Radford Highlanders at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "2515",
+   "away": "RAD",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921894",
+   "week": null,
+   "date_utc": "2027-01-02T23:00Z",
+   "name": "UCLA Bruins at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921901",
+   "week": null,
+   "date_utc": "2027-01-06T01:00Z",
+   "name": "USC Trojans at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921910",
+   "week": null,
+   "date_utc": "2027-01-09T23:00Z",
+   "name": "Maryland Terrapins at Iowa Hawkeyes",
+   "home_id": "2294",
+   "home": "IOWA",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Carver-Hawkeye Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921785",
+   "week": null,
+   "date_utc": "2027-01-12T23:00Z",
+   "name": "Maryland Terrapins at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921920",
+   "week": null,
+   "date_utc": "2027-01-16T19:00Z",
+   "name": "Illinois Fighting Illini at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921928",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Rutgers Scarlet Knights at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "164",
+   "away": "RUTG",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921936",
+   "week": null,
+   "date_utc": "2027-01-23T17:00Z",
+   "name": "Maryland Terrapins at Purdue Boilermakers",
+   "home_id": "2509",
+   "home": "PUR",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Mackey Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921863",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Wisconsin Badgers at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "275",
+   "away": "WIS",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921950",
+   "week": null,
+   "date_utc": "2027-01-30T17:00Z",
+   "name": "Maryland Terrapins at Penn State Nittany Lions",
+   "home_id": "213",
+   "home": "PSU",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Bryce Jordan Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921953",
+   "week": null,
+   "date_utc": "2027-02-03T00:00Z",
+   "name": "Maryland Terrapins at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921962",
+   "week": null,
+   "date_utc": "2027-02-09T23:30Z",
+   "name": "Nebraska Cornhuskers at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921794",
+   "week": null,
+   "date_utc": "2027-02-13T17:00Z",
+   "name": "Indiana Hoosiers at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921979",
+   "week": null,
+   "date_utc": "2027-02-18T02:00Z",
+   "name": "Maryland Terrapins at Oregon Ducks",
+   "home_id": "2483",
+   "home": "ORE",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Matthew Knight Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921987",
+   "week": null,
+   "date_utc": "2027-02-20T22:00Z",
+   "name": "Maryland Terrapins at Washington Huskies",
+   "home_id": "264",
+   "home": "WASH",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Alaska Airlines Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921993",
+   "week": null,
+   "date_utc": "2027-02-24T23:30Z",
+   "name": "Minnesota Golden Gophers at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "135",
+   "away": "MINN",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401922003",
+   "week": null,
+   "date_utc": "2027-02-28T22:00Z",
+   "name": "Maryland Terrapins at Rutgers Scarlet Knights",
+   "home_id": "164",
+   "home": "RUTG",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Jersey Mike\u2019s Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401922009",
+   "week": null,
+   "date_utc": "2027-03-04T23:30Z",
+   "name": "Maryland Terrapins at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401922014",
+   "week": null,
+   "date_utc": "2027-03-07T18:00Z",
+   "name": "Northwestern Wildcats at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "77",
+   "away": "NU",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

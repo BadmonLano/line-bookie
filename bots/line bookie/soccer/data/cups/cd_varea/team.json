@@ -1,0 +1,707 @@
+{
+ "team_key": "cd_varea",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "CD Varea",
+ "abbrev": "VAR",
+ "espn_team_id": "17569",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Dani Encinas",
+   "slug": "dani_encinas",
+   "espn_player_id": "375073",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Erik Nadador Neagu",
+   "slug": "erik_nadador_neagu",
+   "espn_player_id": "3142550",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rodrigo Esteban",
+   "slug": "rodrigo_esteban",
+   "espn_player_id": "92326",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marcos Voltarel",
+   "slug": "marcos_voltarel",
+   "espn_player_id": "310922",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Díaz Mendoza",
+   "slug": "sergio_diaz_mendoza",
+   "espn_player_id": "310923",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Oliva Peraita",
+   "slug": "ivan_oliva_peraita",
+   "espn_player_id": "3142549",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ivan Garcia Fernandez",
+   "slug": "ivan_garcia_fernandez",
+   "espn_player_id": "3142551",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Santolaya Escrich",
+   "slug": "pablo_santolaya_escrich",
+   "espn_player_id": "3142556",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Martínez Verano",
+   "slug": "miguel_martinez_verano",
+   "espn_player_id": "3142559",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guillermo Cabrera",
+   "slug": "guillermo_cabrera",
+   "espn_player_id": "250482",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Imanol Sarriegui",
+   "slug": "imanol_sarriegui",
+   "espn_player_id": "251664",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Herreros",
+   "slug": "juan_herreros",
+   "espn_player_id": "375074",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juanjo Gómez",
+   "slug": "juanjo_gomez",
+   "espn_player_id": "375075",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Bartolomé",
+   "slug": "diego_bartolome",
+   "espn_player_id": "377780",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alex Heras Terroba",
+   "slug": "alex_heras_terroba",
+   "espn_player_id": "3142554",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Andres Gonzalez Puras",
+   "slug": "andres_gonzalez_puras",
+   "espn_player_id": "3142555",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ignacio Torres Leon",
+   "slug": "ignacio_torres_leon",
+   "espn_player_id": "3142557",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker García Ruiz",
+   "slug": "iker_garcia_ruiz",
+   "espn_player_id": "3142558",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Oumar Koné",
+   "slug": "oumar_kone",
+   "espn_player_id": "233138",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mateo Padin Fernandez",
+   "slug": "mateo_padin_fernandez",
+   "espn_player_id": "311009",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Cordovín",
+   "slug": "sergio_cordovin",
+   "espn_player_id": "311363",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "William Alexander Fajardo Magallanes",
+   "slug": "william_alexander_fajardo_magallanes",
+   "espn_player_id": "3142547",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker Fernández Zorrilla",
+   "slug": "iker_fernandez_zorrilla",
+   "espn_player_id": "3142548",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker Pérez Mangado",
+   "slug": "iker_perez_mangado",
+   "espn_player_id": "3142552",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ángel Nalda Gonzalo",
+   "slug": "angel_nalda_gonzalo",
+   "espn_player_id": "3142553",
+   "current_team": "cd_varea",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Dani Encinas",
+   "position": "G"
+  },
+  {
+   "name": "Erik Nadador Neagu",
+   "position": "G"
+  },
+  {
+   "name": "Rodrigo Esteban",
+   "position": "D"
+  },
+  {
+   "name": "Marcos Voltarel",
+   "position": "D"
+  },
+  {
+   "name": "Sergio Díaz Mendoza",
+   "position": "D"
+  },
+  {
+   "name": "Iván Oliva Peraita",
+   "position": "D"
+  },
+  {
+   "name": "Ivan Garcia Fernandez",
+   "position": "D"
+  },
+  {
+   "name": "Pablo Santolaya Escrich",
+   "position": "D"
+  },
+  {
+   "name": "Miguel Martínez Verano",
+   "position": "D"
+  },
+  {
+   "name": "Guillermo Cabrera",
+   "position": "M"
+  },
+  {
+   "name": "Imanol Sarriegui",
+   "position": "M"
+  },
+  {
+   "name": "Juan Herreros",
+   "position": "M"
+  },
+  {
+   "name": "Juanjo Gómez",
+   "position": "M"
+  },
+  {
+   "name": "Diego Bartolomé",
+   "position": "M"
+  },
+  {
+   "name": "Alex Heras Terroba",
+   "position": "M"
+  },
+  {
+   "name": "Andres Gonzalez Puras",
+   "position": "M"
+  },
+  {
+   "name": "Ignacio Torres Leon",
+   "position": "M"
+  },
+  {
+   "name": "Iker García Ruiz",
+   "position": "M"
+  },
+  {
+   "name": "Oumar Koné",
+   "position": "F"
+  },
+  {
+   "name": "Mateo Padin Fernandez",
+   "position": "F"
+  },
+  {
+   "name": "Sergio Cordovín",
+   "position": "F"
+  },
+  {
+   "name": "William Alexander Fajardo Magallanes",
+   "position": "F"
+  },
+  {
+   "name": "Iker Fernández Zorrilla",
+   "position": "F"
+  },
+  {
+   "name": "Iker Pérez Mangado",
+   "position": "F"
+  },
+  {
+   "name": "Ángel Nalda Gonzalo",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "CD Varea",
+  "built": "2026-10-26T17:18:50.412434-04:00"
+ },
+ "key_players": [
+  "Rodrigo Esteban",
+  "Marcos Voltarel",
+  "Sergio Díaz Mendoza"
+ ],
+ "keeper": "Dani Encinas",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:51.439738-04:00"
+}

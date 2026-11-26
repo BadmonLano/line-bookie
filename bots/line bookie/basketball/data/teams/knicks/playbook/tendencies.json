@@ -1,0 +1,31 @@
+{
+  "team": "knicks",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +3.7 (off 114.2, def 110.6), pace 96.73"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -22.7 over 6 games, off 100.0, TOV% 0.128"
+  ],
+  "situational": [
+    "transition 18% of possessions (-0 vs lg)",
+    "shot diet: rim 31%, mid 11%, 3PA 46% (corner 15%)",
+    "pull-up 22 / catch-and-shoot 30 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

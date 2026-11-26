@@ -1,0 +1,1606 @@
+{
+ "team_key": "golden_knights",
+ "display_name": "Vegas Golden Knights",
+ "abbrev": "VGK",
+ "espn_team_id": "37",
+ "conference": "Western Conference",
+ "division": "Pacific Division",
+ "division_key": "pacific_division",
+ "location": "Vegas",
+ "roster_size": 29,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401892433",
+   "week": null,
+   "date_utc": "2026-10-03T02:00Z",
+   "name": "Anaheim Ducks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892444",
+   "week": null,
+   "date_utc": "2026-10-05T01:00Z",
+   "name": "Vegas Golden Knights at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892454",
+   "week": null,
+   "date_utc": "2026-10-07T01:40Z",
+   "name": "Vegas Golden Knights at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892464",
+   "week": null,
+   "date_utc": "2026-10-09T02:00Z",
+   "name": "Toronto Maple Leafs at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892481",
+   "week": null,
+   "date_utc": "2026-10-11T02:00Z",
+   "name": "Los Angeles Kings at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892487",
+   "week": null,
+   "date_utc": "2026-10-13T00:00Z",
+   "name": "Vegas Golden Knights at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892499",
+   "week": null,
+   "date_utc": "2026-10-14T00:45Z",
+   "name": "Vegas Golden Knights at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892516",
+   "week": null,
+   "date_utc": "2026-10-16T02:00Z",
+   "name": "Calgary Flames at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892532",
+   "week": null,
+   "date_utc": "2026-10-18T02:00Z",
+   "name": "Pittsburgh Penguins at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892549",
+   "week": null,
+   "date_utc": "2026-10-21T02:45Z",
+   "name": "Tampa Bay Lightning at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892558",
+   "week": null,
+   "date_utc": "2026-10-23T00:00Z",
+   "name": "Vegas Golden Knights at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892572",
+   "week": null,
+   "date_utc": "2026-10-24T23:00Z",
+   "name": "Vegas Golden Knights at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892593",
+   "week": null,
+   "date_utc": "2026-10-28T02:00Z",
+   "name": "Ottawa Senators at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892611",
+   "week": null,
+   "date_utc": "2026-10-30T22:00Z",
+   "name": "New Jersey Devils at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892629",
+   "week": null,
+   "date_utc": "2026-11-03T00:00Z",
+   "name": "Vegas Golden Knights at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892639",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Vegas Golden Knights at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892649",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Vegas Golden Knights at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892675",
+   "week": null,
+   "date_utc": "2026-11-08T20:30Z",
+   "name": "Vegas Golden Knights at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892693",
+   "week": null,
+   "date_utc": "2026-11-12T02:30Z",
+   "name": "Utah Mammoth at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892707",
+   "week": null,
+   "date_utc": "2026-11-14T03:00Z",
+   "name": "Nashville Predators at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892724",
+   "week": null,
+   "date_utc": "2026-11-16T02:00Z",
+   "name": "Vancouver Canucks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892737",
+   "week": null,
+   "date_utc": "2026-11-18T03:00Z",
+   "name": "Dallas Stars at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892753",
+   "week": null,
+   "date_utc": "2026-11-20T03:00Z",
+   "name": "Dallas Stars at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892764",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "Vegas Golden Knights at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892780",
+   "week": null,
+   "date_utc": "2026-11-25T01:00Z",
+   "name": "Vegas Golden Knights at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892805",
+   "week": null,
+   "date_utc": "2026-11-27T21:00Z",
+   "name": "Vegas Golden Knights at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892810",
+   "week": null,
+   "date_utc": "2026-11-28T21:00Z",
+   "name": "Montreal Canadiens at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892839",
+   "week": null,
+   "date_utc": "2026-12-02T03:00Z",
+   "name": "Vegas Golden Knights at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892853",
+   "week": null,
+   "date_utc": "2026-12-04T03:00Z",
+   "name": "Utah Mammoth at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401892867",
+   "week": null,
+   "date_utc": "2026-12-06T00:00Z",
+   "name": "Winnipeg Jets at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892881",
+   "week": null,
+   "date_utc": "2026-12-09T00:00Z",
+   "name": "Vegas Golden Knights at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892896",
+   "week": null,
+   "date_utc": "2026-12-11T00:00Z",
+   "name": "Vegas Golden Knights at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892914",
+   "week": null,
+   "date_utc": "2026-12-13T00:00Z",
+   "name": "Vegas Golden Knights at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892945",
+   "week": null,
+   "date_utc": "2026-12-17T03:00Z",
+   "name": "San Jose Sharks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892960",
+   "week": null,
+   "date_utc": "2026-12-19T03:00Z",
+   "name": "New York Islanders at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892982",
+   "week": null,
+   "date_utc": "2026-12-22T03:00Z",
+   "name": "Carolina Hurricanes at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401892993",
+   "week": null,
+   "date_utc": "2026-12-23T02:30Z",
+   "name": "Vegas Golden Knights at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893004",
+   "week": null,
+   "date_utc": "2026-12-27T03:00Z",
+   "name": "Vegas Golden Knights at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893012",
+   "week": null,
+   "date_utc": "2026-12-28T19:00Z",
+   "name": "Vegas Golden Knights at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893024",
+   "week": null,
+   "date_utc": "2026-12-30T01:00Z",
+   "name": "Vegas Golden Knights at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893039",
+   "week": null,
+   "date_utc": "2026-12-31T20:00Z",
+   "name": "St. Louis Blues at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893059",
+   "week": null,
+   "date_utc": "2027-01-03T03:00Z",
+   "name": "Colorado Avalanche at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893070",
+   "week": null,
+   "date_utc": "2027-01-05T02:00Z",
+   "name": "Vegas Golden Knights at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893095",
+   "week": null,
+   "date_utc": "2027-01-08T02:30Z",
+   "name": "Minnesota Wild at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893112",
+   "week": null,
+   "date_utc": "2027-01-10T03:00Z",
+   "name": "Seattle Kraken at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893123",
+   "week": null,
+   "date_utc": "2027-01-13T00:00Z",
+   "name": "Vegas Golden Knights at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893139",
+   "week": null,
+   "date_utc": "2027-01-15T00:00Z",
+   "name": "Vegas Golden Knights at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893152",
+   "week": null,
+   "date_utc": "2027-01-16T23:00Z",
+   "name": "Vegas Golden Knights at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893166",
+   "week": null,
+   "date_utc": "2027-01-17T23:00Z",
+   "name": "Vegas Golden Knights at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893189",
+   "week": null,
+   "date_utc": "2027-01-21T03:00Z",
+   "name": "Edmonton Oilers at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401893203",
+   "week": null,
+   "date_utc": "2027-01-23T03:00Z",
+   "name": "Boston Bruins at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893221",
+   "week": null,
+   "date_utc": "2027-01-25T00:00Z",
+   "name": "Vegas Golden Knights at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893234",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "Vegas Golden Knights at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893250",
+   "week": null,
+   "date_utc": "2027-01-29T03:00Z",
+   "name": "Buffalo Sabres at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893268",
+   "week": null,
+   "date_utc": "2027-01-31T03:00Z",
+   "name": "Washington Capitals at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MNMT2"
+   ]
+  },
+  {
+   "event_id": "401893274",
+   "week": null,
+   "date_utc": "2027-02-02T00:30Z",
+   "name": "Vegas Golden Knights at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893284",
+   "week": null,
+   "date_utc": "2027-02-04T02:00Z",
+   "name": "Vegas Golden Knights at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893317",
+   "week": null,
+   "date_utc": "2027-02-14T03:00Z",
+   "name": "Calgary Flames at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893329",
+   "week": null,
+   "date_utc": "2027-02-16T03:00Z",
+   "name": "Detroit Red Wings at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893352",
+   "week": null,
+   "date_utc": "2027-02-19T03:00Z",
+   "name": "Columbus Blue Jackets at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401891813",
+   "week": null,
+   "date_utc": "2027-02-21T01:00Z",
+   "name": "Vegas Golden Knights at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893380",
+   "week": null,
+   "date_utc": "2027-02-23T02:00Z",
+   "name": "Vegas Golden Knights at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893392",
+   "week": null,
+   "date_utc": "2027-02-25T02:30Z",
+   "name": "Florida Panthers at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893409",
+   "week": null,
+   "date_utc": "2027-02-27T02:00Z",
+   "name": "Anaheim Ducks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893437",
+   "week": null,
+   "date_utc": "2027-03-03T00:00Z",
+   "name": "Vegas Golden Knights at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893452",
+   "week": null,
+   "date_utc": "2027-03-05T00:00Z",
+   "name": "Vegas Golden Knights at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893454",
+   "week": null,
+   "date_utc": "2027-03-06T00:00Z",
+   "name": "Vegas Golden Knights at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893477",
+   "week": null,
+   "date_utc": "2027-03-08T00:00Z",
+   "name": "Vegas Golden Knights at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893494",
+   "week": null,
+   "date_utc": "2027-03-10T03:30Z",
+   "name": "San Jose Sharks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893507",
+   "week": null,
+   "date_utc": "2027-03-12T03:00Z",
+   "name": "Philadelphia Flyers at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil +"
+   ]
+  },
+  {
+   "event_id": "401893523",
+   "week": null,
+   "date_utc": "2027-03-14T03:00Z",
+   "name": "New York Rangers at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893537",
+   "week": null,
+   "date_utc": "2027-03-16T02:00Z",
+   "name": "Winnipeg Jets at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893550",
+   "week": null,
+   "date_utc": "2027-03-18T02:00Z",
+   "name": "Seattle Kraken at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893575",
+   "week": null,
+   "date_utc": "2027-03-21T02:30Z",
+   "name": "Vegas Golden Knights at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893597",
+   "week": null,
+   "date_utc": "2027-03-24T01:40Z",
+   "name": "Vegas Golden Knights at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893614",
+   "week": null,
+   "date_utc": "2027-03-26T02:00Z",
+   "name": "Vegas Golden Knights at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893630",
+   "week": null,
+   "date_utc": "2027-03-28T02:00Z",
+   "name": "Vegas Golden Knights at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893653",
+   "week": null,
+   "date_utc": "2027-04-01T02:30Z",
+   "name": "Vancouver Canucks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893667",
+   "week": null,
+   "date_utc": "2027-04-03T02:00Z",
+   "name": "Edmonton Oilers at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893677",
+   "week": null,
+   "date_utc": "2027-04-04T02:00Z",
+   "name": "Vegas Golden Knights at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893701",
+   "week": null,
+   "date_utc": "2027-04-07T02:30Z",
+   "name": "St. Louis Blues at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893715",
+   "week": null,
+   "date_utc": "2027-04-09T02:00Z",
+   "name": "Vegas Golden Knights at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893735",
+   "week": null,
+   "date_utc": "2027-04-11T02:30Z",
+   "name": "Los Angeles Kings at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

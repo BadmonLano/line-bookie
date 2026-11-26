@@ -1,0 +1,653 @@
+{
+ "team_key": "guijuelo",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Guijuelo",
+ "abbrev": "GUI",
+ "espn_team_id": "6858",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Johan Guzmán",
+   "slug": "johan_guzman",
+   "espn_player_id": "287853",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Fernandez García",
+   "slug": "daniel_fernandez_garcia",
+   "espn_player_id": "3133539",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rodrigo Gómez",
+   "slug": "rodrigo_gomez",
+   "espn_player_id": "104242",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Ruiz",
+   "slug": "jose_ruiz",
+   "espn_player_id": "353765",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Boigues",
+   "slug": "jesus_boigues",
+   "espn_player_id": "375303",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Dani Sánchez",
+   "slug": "dani_sanchez",
+   "espn_player_id": "398059",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Sánchez González",
+   "slug": "alvaro_sanchez_gonzalez",
+   "espn_player_id": "3103792",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Cordero Ballesteros",
+   "slug": "daniel_cordero_ballesteros",
+   "espn_player_id": "3125576",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Sanz Benito",
+   "slug": "david_sanz_benito",
+   "espn_player_id": "3142304",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Cristóbal",
+   "slug": "cristobal",
+   "espn_player_id": "154696",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Rosón",
+   "slug": "david_roson",
+   "espn_player_id": "375964",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo Parra",
+   "slug": "hugo_parra",
+   "espn_player_id": "393783",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto Martín",
+   "slug": "alberto_martin",
+   "espn_player_id": "394879",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pedro Álvarez García",
+   "slug": "pedro_alvarez_garcia",
+   "espn_player_id": "3129567",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo García Oviedo",
+   "slug": "hugo_garcia_oviedo",
+   "espn_player_id": "3133526",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Christian Herrera González",
+   "slug": "christian_herrera_gonzalez",
+   "espn_player_id": "5325541",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Christian Godson",
+   "slug": "christian_godson",
+   "espn_player_id": "413402",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Santiago Pérez Torres",
+   "slug": "santiago_perez_torres",
+   "espn_player_id": "3121428",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Roberto Lázaro Gaitán",
+   "slug": "roberto_lazaro_gaitan",
+   "espn_player_id": "3129242",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Beltrán Jiménez Sánchez",
+   "slug": "beltran_jimenez_sanchez",
+   "espn_player_id": "3133535",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Sánchez Astudillo",
+   "slug": "sergio_sanchez_astudillo",
+   "espn_player_id": "3133538",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fernando Muriel Sastre",
+   "slug": "fernando_muriel_sastre",
+   "espn_player_id": "3133553",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Roberto Andrés Reyes Ardila",
+   "slug": "roberto_andres_reyes_ardila",
+   "espn_player_id": "3133568",
+   "current_team": "guijuelo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Johan Guzmán",
+   "position": "G"
+  },
+  {
+   "name": "Daniel Fernandez García",
+   "position": "G"
+  },
+  {
+   "name": "Rodrigo Gómez",
+   "position": "D"
+  },
+  {
+   "name": "José Ruiz",
+   "position": "D"
+  },
+  {
+   "name": "Jesús Boigues",
+   "position": "D"
+  },
+  {
+   "name": "Dani Sánchez",
+   "position": "D"
+  },
+  {
+   "name": "Álvaro Sánchez González",
+   "position": "D"
+  },
+  {
+   "name": "Daniel Cordero Ballesteros",
+   "position": "D"
+  },
+  {
+   "name": "David Sanz Benito",
+   "position": "D"
+  },
+  {
+   "name": "Cristóbal",
+   "position": "M"
+  },
+  {
+   "name": "David Rosón",
+   "position": "M"
+  },
+  {
+   "name": "Hugo Parra",
+   "position": "M"
+  },
+  {
+   "name": "Alberto Martín",
+   "position": "M"
+  },
+  {
+   "name": "Pedro Álvarez García",
+   "position": "M"
+  },
+  {
+   "name": "Hugo García Oviedo",
+   "position": "M"
+  },
+  {
+   "name": "Christian Herrera González",
+   "position": "M"
+  },
+  {
+   "name": "Christian Godson",
+   "position": "F"
+  },
+  {
+   "name": "Santiago Pérez Torres",
+   "position": "F"
+  },
+  {
+   "name": "Roberto Lázaro Gaitán",
+   "position": "F"
+  },
+  {
+   "name": "Beltrán Jiménez Sánchez",
+   "position": "F"
+  },
+  {
+   "name": "Sergio Sánchez Astudillo",
+   "position": "F"
+  },
+  {
+   "name": "Fernando Muriel Sastre",
+   "position": "F"
+  },
+  {
+   "name": "Roberto Andrés Reyes Ardila",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Guijuelo",
+  "built": "2026-10-26T17:18:56.997628-04:00"
+ },
+ "key_players": [
+  "Rodrigo Gómez",
+  "José Ruiz",
+  "Jesús Boigues"
+ ],
+ "keeper": "Johan Guzmán",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:57.896136-04:00"
+}

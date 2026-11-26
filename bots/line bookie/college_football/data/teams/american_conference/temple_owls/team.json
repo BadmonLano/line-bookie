@@ -1,0 +1,243 @@
+{
+ "team_key": "temple_owls",
+ "display_name": "Temple Owls",
+ "abbrev": "TEM",
+ "espn_team_id": "218",
+ "conference": "American Conference",
+ "conference_key": "american_conference",
+ "location": "Temple",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401862698",
+   "week": 1,
+   "date_utc": "2026-09-05T18:00Z",
+   "name": "Rhode Island Rams at Temple Owls",
+   "home_id": "218",
+   "home": "TEM",
+   "away_id": "227",
+   "away": "URI",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "38",
+   "away_score": "14",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401858442",
+   "week": 2,
+   "date_utc": "2026-09-12T16:00Z",
+   "name": "Penn State Nittany Lions at Temple Owls",
+   "home_id": "218",
+   "home": "TEM",
+   "away_id": "213",
+   "away": "PSU",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "9",
+   "away_score": "27",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401862774",
+   "week": 3,
+   "date_utc": "2026-09-19T19:00Z",
+   "name": "Temple Owls at Toledo Rockets",
+   "home_id": "2649",
+   "home": "TOL",
+   "away_id": "218",
+   "away": "TEM",
+   "venue": "Glass Bowl",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "49",
+   "away_score": "48",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401862779",
+   "week": 4,
+   "date_utc": "2026-09-25T20:00Z",
+   "name": "Army Black Knights at Temple Owls",
+   "home_id": "218",
+   "home": "TEM",
+   "away_id": "349",
+   "away": "ARMY",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "21",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401862792",
+   "week": 5,
+   "date_utc": "2026-10-03T23:30Z",
+   "name": "Temple Owls at South Florida Bulls",
+   "home_id": "58",
+   "home": "USF",
+   "away_id": "218",
+   "away": "TEM",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "17",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401861964",
+   "week": 6,
+   "date_utc": "2026-10-10T19:45Z",
+   "name": "UConn Huskies at Temple Owls",
+   "home_id": "218",
+   "home": "TEM",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "34",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401862803",
+   "week": 7,
+   "date_utc": "2026-10-17T17:00Z",
+   "name": "Charlotte 49ers at Temple Owls",
+   "home_id": "218",
+   "home": "TEM",
+   "away_id": "2429",
+   "away": "CLT",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "38",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401862815",
+   "week": 9,
+   "date_utc": "2026-10-31T19:00Z",
+   "name": "Temple Owls at East Carolina Pirates",
+   "home_id": "151",
+   "home": "ECU",
+   "away_id": "218",
+   "away": "TEM",
+   "venue": "Dowdy-Ficklen Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401862820",
+   "week": 10,
+   "date_utc": "2026-11-07T20:30Z",
+   "name": "Temple Owls at Navy Midshipmen",
+   "home_id": "2426",
+   "home": "NAVY",
+   "away_id": "218",
+   "away": "TEM",
+   "venue": "Navy-Marine Corps Memorial Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401862829",
+   "week": 11,
+   "date_utc": "2026-11-14T05:00Z",
+   "name": "UAB Blazers at Temple Owls",
+   "home_id": "218",
+   "home": "TEM",
+   "away_id": "5",
+   "away": "UAB",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": []
+  },
+  {
+   "event_id": "401862830",
+   "week": 12,
+   "date_utc": "2026-11-20T00:30Z",
+   "name": "Rice Owls at Temple Owls",
+   "home_id": "218",
+   "home": "TEM",
+   "away_id": "242",
+   "away": "RICE",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401862838",
+   "week": 13,
+   "date_utc": "2026-11-27T05:00Z",
+   "name": "Temple Owls at Memphis Tigers",
+   "home_id": "235",
+   "home": "MEM",
+   "away_id": "218",
+   "away": "TEM",
+   "venue": "Simmons Bank Liberty Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

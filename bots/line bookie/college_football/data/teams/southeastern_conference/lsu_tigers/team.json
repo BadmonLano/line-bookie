@@ -1,0 +1,240 @@
+{
+ "team_key": "lsu_tigers",
+ "display_name": "LSU Tigers",
+ "abbrev": "LSU",
+ "espn_team_id": "99",
+ "conference": "Southeastern Conference",
+ "conference_key": "southeastern_conference",
+ "location": "LSU",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401856660",
+   "week": 1,
+   "date_utc": "2026-09-06T01:40Z",
+   "name": "Clemson Tigers at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "228",
+   "away": "CLEM",
+   "venue": "Tiger Stadium (LA)",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "51",
+   "away_score": "10",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401867796",
+   "week": 2,
+   "date_utc": "2026-09-12T23:30Z",
+   "name": "Louisiana Tech Bulldogs at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2348",
+   "away": "LT",
+   "venue": "Tiger Stadium (LA)",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "45",
+   "away_score": "14",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401856688",
+   "week": 3,
+   "date_utc": "2026-09-19T23:30Z",
+   "name": "LSU Tigers at Ole Miss Rebels",
+   "home_id": "145",
+   "home": "MISS",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Vaught-Hemingway Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "32",
+   "away_score": "24",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401856702",
+   "week": 4,
+   "date_utc": "2026-09-26T23:30Z",
+   "name": "Texas A&M Aggies at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "245",
+   "away": "TA&M",
+   "venue": "Tiger Stadium (LA)",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "6",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401856706",
+   "week": 5,
+   "date_utc": "2026-10-03T23:45Z",
+   "name": "McNeese Cowboys at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2377",
+   "away": "MCN",
+   "venue": "Tiger Stadium (LA)",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "63",
+   "away_score": "14",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401856715",
+   "week": 6,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "LSU Tigers at Kentucky Wildcats",
+   "home_id": "96",
+   "home": "UK",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Kroger Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "34",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401856720",
+   "week": 7,
+   "date_utc": "2026-10-17T16:00Z",
+   "name": "Mississippi State Bulldogs at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "344",
+   "away": "MSST",
+   "venue": "Tiger Stadium (LA)",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401856728",
+   "week": 8,
+   "date_utc": "2026-10-24T16:00Z",
+   "name": "LSU Tigers at Auburn Tigers",
+   "home_id": "2",
+   "home": "AUB",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Jordan-Hare Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "38",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401856740",
+   "week": 10,
+   "date_utc": "2026-11-07T20:30Z",
+   "name": "Alabama Crimson Tide at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "333",
+   "away": "ALA",
+   "venue": "Tiger Stadium (LA)",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401856885",
+   "week": 11,
+   "date_utc": "2026-11-14T05:00Z",
+   "name": "Texas Longhorns at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "251",
+   "away": "TEX",
+   "venue": "Tiger Stadium (LA)",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401856754",
+   "week": 12,
+   "date_utc": "2026-11-21T05:00Z",
+   "name": "LSU Tigers at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Neyland Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401856758",
+   "week": 13,
+   "date_utc": "2026-11-28T05:00Z",
+   "name": "LSU Tigers at Arkansas Razorbacks",
+   "home_id": "8",
+   "home": "ARK",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Donald W. Reynolds Razorback Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

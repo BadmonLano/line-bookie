@@ -1,0 +1,1628 @@
+{
+ "team_key": "mammoth",
+ "display_name": "Utah Mammoth",
+ "abbrev": "UTAH",
+ "espn_team_id": "129764",
+ "conference": "Western Conference",
+ "division": "Central Division",
+ "division_key": "central_division",
+ "location": "Utah",
+ "roster_size": 25,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891828",
+   "week": null,
+   "date_utc": "2026-10-02T01:30Z",
+   "name": "Chicago Blackhawks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892436",
+   "week": null,
+   "date_utc": "2026-10-03T23:00Z",
+   "name": "Utah Mammoth at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892443",
+   "week": null,
+   "date_utc": "2026-10-04T22:00Z",
+   "name": "Utah Mammoth at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892451",
+   "week": null,
+   "date_utc": "2026-10-06T23:00Z",
+   "name": "Utah Mammoth at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892457",
+   "week": null,
+   "date_utc": "2026-10-08T23:00Z",
+   "name": "Utah Mammoth at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892472",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Utah Mammoth at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892500",
+   "week": null,
+   "date_utc": "2026-10-14T01:00Z",
+   "name": "Toronto Maple Leafs at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892515",
+   "week": null,
+   "date_utc": "2026-10-16T01:00Z",
+   "name": "Utah Mammoth at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892531",
+   "week": null,
+   "date_utc": "2026-10-18T02:00Z",
+   "name": "Edmonton Oilers at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892538",
+   "week": null,
+   "date_utc": "2026-10-20T01:00Z",
+   "name": "Pittsburgh Penguins at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892562",
+   "week": null,
+   "date_utc": "2026-10-23T02:00Z",
+   "name": "Utah Mammoth at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "3",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892575",
+   "week": null,
+   "date_utc": "2026-10-25T01:00Z",
+   "name": "Tampa Bay Lightning at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892592",
+   "week": null,
+   "date_utc": "2026-10-28T01:00Z",
+   "name": "Minnesota Wild at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892602",
+   "week": null,
+   "date_utc": "2026-10-29T23:00Z",
+   "name": "Utah Mammoth at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892626",
+   "week": null,
+   "date_utc": "2026-11-01T21:00Z",
+   "name": "Utah Mammoth at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892633",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Utah Mammoth at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892648",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Utah Mammoth at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892666",
+   "week": null,
+   "date_utc": "2026-11-08T00:00Z",
+   "name": "Utah Mammoth at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892693",
+   "week": null,
+   "date_utc": "2026-11-12T02:30Z",
+   "name": "Utah Mammoth at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892704",
+   "week": null,
+   "date_utc": "2026-11-13T02:00Z",
+   "name": "St. Louis Blues at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892718",
+   "week": null,
+   "date_utc": "2026-11-15T02:00Z",
+   "name": "San Jose Sharks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892727",
+   "week": null,
+   "date_utc": "2026-11-17T02:30Z",
+   "name": "Vancouver Canucks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892741",
+   "week": null,
+   "date_utc": "2026-11-19T02:00Z",
+   "name": "Colorado Avalanche at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892765",
+   "week": null,
+   "date_utc": "2026-11-22T02:00Z",
+   "name": "Anaheim Ducks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892777",
+   "week": null,
+   "date_utc": "2026-11-24T00:30Z",
+   "name": "Utah Mammoth at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892791",
+   "week": null,
+   "date_utc": "2026-11-26T01:00Z",
+   "name": "Utah Mammoth at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892797",
+   "week": null,
+   "date_utc": "2026-11-27T18:00Z",
+   "name": "Utah Mammoth at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892819",
+   "week": null,
+   "date_utc": "2026-11-29T01:00Z",
+   "name": "Utah Mammoth at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892830",
+   "week": null,
+   "date_utc": "2026-12-01T02:30Z",
+   "name": "Montreal Canadiens at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892842",
+   "week": null,
+   "date_utc": "2026-12-03T02:30Z",
+   "name": "Winnipeg Jets at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401892853",
+   "week": null,
+   "date_utc": "2026-12-04T03:00Z",
+   "name": "Utah Mammoth at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401892869",
+   "week": null,
+   "date_utc": "2026-12-06T03:00Z",
+   "name": "Utah Mammoth at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401892902",
+   "week": null,
+   "date_utc": "2026-12-11T02:00Z",
+   "name": "St. Louis Blues at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401892917",
+   "week": null,
+   "date_utc": "2026-12-13T00:00Z",
+   "name": "Utah Mammoth at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401892929",
+   "week": null,
+   "date_utc": "2026-12-15T02:00Z",
+   "name": "Utah Mammoth at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401892940",
+   "week": null,
+   "date_utc": "2026-12-16T02:00Z",
+   "name": "New York Islanders at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892953",
+   "week": null,
+   "date_utc": "2026-12-18T02:00Z",
+   "name": "Carolina Hurricanes at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401892963",
+   "week": null,
+   "date_utc": "2026-12-19T20:30Z",
+   "name": "Utah Mammoth at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401892981",
+   "week": null,
+   "date_utc": "2026-12-22T02:00Z",
+   "name": "Utah Mammoth at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893003",
+   "week": null,
+   "date_utc": "2026-12-27T03:00Z",
+   "name": "Utah Mammoth at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893027",
+   "week": null,
+   "date_utc": "2026-12-30T02:00Z",
+   "name": "New Jersey Devils at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401891812",
+   "week": null,
+   "date_utc": "2026-12-31T23:00Z",
+   "name": "Colorado Avalanche at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Rice-Eccles Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893058",
+   "week": null,
+   "date_utc": "2027-01-03T03:00Z",
+   "name": "Vancouver Canucks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893078",
+   "week": null,
+   "date_utc": "2027-01-06T02:00Z",
+   "name": "Ottawa Senators at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893086",
+   "week": null,
+   "date_utc": "2027-01-08T00:00Z",
+   "name": "Utah Mammoth at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893108",
+   "week": null,
+   "date_utc": "2027-01-10T00:00Z",
+   "name": "Utah Mammoth at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893124",
+   "week": null,
+   "date_utc": "2027-01-13T01:00Z",
+   "name": "Utah Mammoth at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893132",
+   "week": null,
+   "date_utc": "2027-01-14T02:00Z",
+   "name": "Detroit Red Wings at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893149",
+   "week": null,
+   "date_utc": "2027-01-16T02:00Z",
+   "name": "Los Angeles Kings at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893173",
+   "week": null,
+   "date_utc": "2027-01-18T21:00Z",
+   "name": "Utah Mammoth at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893214",
+   "week": null,
+   "date_utc": "2027-01-24T02:00Z",
+   "name": "Boston Bruins at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893225",
+   "week": null,
+   "date_utc": "2027-01-26T02:00Z",
+   "name": "Minnesota Wild at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893240",
+   "week": null,
+   "date_utc": "2027-01-28T02:00Z",
+   "name": "Buffalo Sabres at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893255",
+   "week": null,
+   "date_utc": "2027-01-30T02:00Z",
+   "name": "Washington Capitals at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893272",
+   "week": null,
+   "date_utc": "2027-02-01T01:00Z",
+   "name": "Nashville Predators at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893278",
+   "week": null,
+   "date_utc": "2027-02-03T02:00Z",
+   "name": "Nashville Predators at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893283",
+   "week": null,
+   "date_utc": "2027-02-04T02:00Z",
+   "name": "Utah Mammoth at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893303",
+   "week": null,
+   "date_utc": "2027-02-13T02:00Z",
+   "name": "Calgary Flames at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893320",
+   "week": null,
+   "date_utc": "2027-02-14T18:00Z",
+   "name": "Utah Mammoth at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893322",
+   "week": null,
+   "date_utc": "2027-02-15T20:00Z",
+   "name": "Utah Mammoth at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893339",
+   "week": null,
+   "date_utc": "2027-02-18T02:00Z",
+   "name": "Columbus Blue Jackets at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893358",
+   "week": null,
+   "date_utc": "2027-02-20T02:00Z",
+   "name": "Seattle Kraken at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893373",
+   "week": null,
+   "date_utc": "2027-02-21T23:00Z",
+   "name": "Utah Mammoth at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893391",
+   "week": null,
+   "date_utc": "2027-02-25T01:00Z",
+   "name": "Calgary Flames at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893408",
+   "week": null,
+   "date_utc": "2027-02-27T02:00Z",
+   "name": "Florida Panthers at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893425",
+   "week": null,
+   "date_utc": "2027-03-01T00:00Z",
+   "name": "Utah Mammoth at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893435",
+   "week": null,
+   "date_utc": "2027-03-03T00:00Z",
+   "name": "Utah Mammoth at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893453",
+   "week": null,
+   "date_utc": "2027-03-05T01:00Z",
+   "name": "Utah Mammoth at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893473",
+   "week": null,
+   "date_utc": "2027-03-07T18:00Z",
+   "name": "Utah Mammoth at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16",
+    "Mammoth+"
+   ]
+  },
+  {
+   "event_id": "401893493",
+   "week": null,
+   "date_utc": "2027-03-10T02:00Z",
+   "name": "New York Rangers at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893513",
+   "week": null,
+   "date_utc": "2027-03-13T22:00Z",
+   "name": "Philadelphia Flyers at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893533",
+   "week": null,
+   "date_utc": "2027-03-16T01:00Z",
+   "name": "Dallas Stars at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893560",
+   "week": null,
+   "date_utc": "2027-03-19T02:00Z",
+   "name": "Utah Mammoth at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893563",
+   "week": null,
+   "date_utc": "2027-03-20T02:00Z",
+   "name": "Chicago Blackhawks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893577",
+   "week": null,
+   "date_utc": "2027-03-21T18:00Z",
+   "name": "Utah Mammoth at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16",
+    "Mammoth+"
+   ]
+  },
+  {
+   "event_id": "401893595",
+   "week": null,
+   "date_utc": "2027-03-24T01:30Z",
+   "name": "Utah Mammoth at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893617",
+   "week": null,
+   "date_utc": "2027-03-27T01:00Z",
+   "name": "San Jose Sharks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893648",
+   "week": null,
+   "date_utc": "2027-03-31T01:40Z",
+   "name": "Utah Mammoth at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893662",
+   "week": null,
+   "date_utc": "2027-04-02T01:00Z",
+   "name": "Anaheim Ducks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16",
+    "Mammoth+"
+   ]
+  },
+  {
+   "event_id": "401893677",
+   "week": null,
+   "date_utc": "2027-04-04T02:00Z",
+   "name": "Vegas Golden Knights at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893691",
+   "week": null,
+   "date_utc": "2027-04-06T01:30Z",
+   "name": "Winnipeg Jets at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893706",
+   "week": null,
+   "date_utc": "2027-04-08T01:00Z",
+   "name": "Dallas Stars at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893719",
+   "week": null,
+   "date_utc": "2027-04-10T00:00Z",
+   "name": "Utah Mammoth at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893731",
+   "week": null,
+   "date_utc": "2027-04-10T23:00Z",
+   "name": "Utah Mammoth at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,935 @@
+{
+ "team_key": "torreense",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Torreense",
+ "abbrev": "TOR",
+ "espn_team_id": "21615",
+ "espn_slug": "torreense",
+ "domestic_league": "por.1.promotion.relegation",
+ "domestic_league_name": "Portuguese Primeira Liga Promotion/Relegation Playoffs",
+ "comps": [
+  "UEL"
+ ],
+ "squad": [
+  {
+   "name": "Lucas Paes",
+   "slug": "lucas_paes",
+   "espn_player_id": "269654",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Gustavo Ramalho",
+   "slug": "gustavo_ramalho",
+   "espn_player_id": "315456",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "50",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Unai Pérez",
+   "slug": "unai_perez",
+   "espn_player_id": "374607",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Silas Bjerre",
+   "slug": "silas_bjerre",
+   "espn_player_id": "392827",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "44",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "David Ivanov",
+   "slug": "david_ivanov",
+   "espn_player_id": "411397",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "76",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "David Bruno",
+   "slug": "david_bruno",
+   "espn_player_id": "122768",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Stopira",
+   "slug": "stopira",
+   "espn_player_id": "148146",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Danilo",
+   "slug": "danilo",
+   "espn_player_id": "155691",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "57",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Arnau Casas",
+   "slug": "arnau_casas",
+   "espn_player_id": "213368",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Javier Vazquez",
+   "slug": "javier_vazquez",
+   "espn_player_id": "266780",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Brian Agbor",
+   "slug": "brian_agbor",
+   "espn_player_id": "307914",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "46",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Bachirou Yaméogo",
+   "slug": "bachirou_yameogo",
+   "espn_player_id": "315332",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "92",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Afonso Peixoto",
+   "slug": "afonso_peixoto",
+   "espn_player_id": "323776",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Caio Amaral",
+   "slug": "caio_amaral",
+   "espn_player_id": "398658",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "56",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "João Costa",
+   "slug": "joao_costa",
+   "espn_player_id": "74855",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Pité",
+   "slug": "pite",
+   "espn_player_id": "239969",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Jack Ipalibo",
+   "slug": "jack_ipalibo",
+   "espn_player_id": "291402",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "42",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Guilherme Liberato",
+   "slug": "guilherme_liberato",
+   "espn_player_id": "301820",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "65",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Andre Simoes",
+   "slug": "andre_simoes",
+   "espn_player_id": "347384",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Alejandro Alfaro",
+   "slug": "alejandro_alfaro",
+   "espn_player_id": "347520",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Leo Azevedo",
+   "slug": "leo_azevedo",
+   "espn_player_id": "361445",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Marquinhos",
+   "slug": "marquinhos",
+   "espn_player_id": "389360",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Mohamed Diadié",
+   "slug": "mohamed_diadie",
+   "espn_player_id": "396750",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "93",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Ricardo Rei",
+   "slug": "ricardo_rei",
+   "espn_player_id": "411396",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Luis Quintero",
+   "slug": "luis_quintero",
+   "espn_player_id": "128260",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Kévin Zohi",
+   "slug": "kevin_zohi",
+   "espn_player_id": "262094",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Dany Jean",
+   "slug": "dany_jean",
+   "espn_player_id": "297183",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Musa Drammeh",
+   "slug": "musa_drammeh",
+   "espn_player_id": "331396",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Manuel Pozo",
+   "slug": "manuel_pozo",
+   "espn_player_id": "359742",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Ismaïl Seydi",
+   "slug": "ismail_seydi",
+   "espn_player_id": "368540",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Adama Baradji",
+   "slug": "adama_baradji",
+   "espn_player_id": "418616",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "47",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Mathéo Penka",
+   "slug": "matheo_penka",
+   "espn_player_id": "419099",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "45",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  },
+  {
+   "name": "Rodrigo Marquês",
+   "slug": "rodrigo_marques",
+   "espn_player_id": "421826",
+   "current_team": "torreense",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "70",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_por.1.promotion.relegation",
+    "season_display": "2025-26 Portuguese Liga Promotion/Relegation Playoffs"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Lucas Paes",
+   "position": "G"
+  },
+  {
+   "name": "Gustavo Ramalho",
+   "position": "G"
+  },
+  {
+   "name": "Unai Pérez",
+   "position": "G"
+  },
+  {
+   "name": "Silas Bjerre",
+   "position": "G"
+  },
+  {
+   "name": "David Ivanov",
+   "position": "G"
+  },
+  {
+   "name": "David Bruno",
+   "position": "D"
+  },
+  {
+   "name": "Stopira",
+   "position": "D"
+  },
+  {
+   "name": "Danilo",
+   "position": "D"
+  },
+  {
+   "name": "Arnau Casas",
+   "position": "D"
+  },
+  {
+   "name": "Javier Vazquez",
+   "position": "D"
+  },
+  {
+   "name": "Brian Agbor",
+   "position": "D"
+  },
+  {
+   "name": "Bachirou Yaméogo",
+   "position": "D"
+  },
+  {
+   "name": "Afonso Peixoto",
+   "position": "D"
+  },
+  {
+   "name": "Caio Amaral",
+   "position": "D"
+  },
+  {
+   "name": "João Costa",
+   "position": "M"
+  },
+  {
+   "name": "Pité",
+   "position": "M"
+  },
+  {
+   "name": "Jack Ipalibo",
+   "position": "M"
+  },
+  {
+   "name": "Guilherme Liberato",
+   "position": "M"
+  },
+  {
+   "name": "Andre Simoes",
+   "position": "M"
+  },
+  {
+   "name": "Alejandro Alfaro",
+   "position": "M"
+  },
+  {
+   "name": "Leo Azevedo",
+   "position": "M"
+  },
+  {
+   "name": "Marquinhos",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Diadié",
+   "position": "D"
+  },
+  {
+   "name": "Ricardo Rei",
+   "position": "M"
+  },
+  {
+   "name": "Luis Quintero",
+   "position": "F"
+  },
+  {
+   "name": "Kévin Zohi",
+   "position": "F"
+  },
+  {
+   "name": "Dany Jean",
+   "position": "F"
+  },
+  {
+   "name": "Musa Drammeh",
+   "position": "F"
+  },
+  {
+   "name": "Manuel Pozo",
+   "position": "F"
+  },
+  {
+   "name": "Ismaïl Seydi",
+   "position": "F"
+  },
+  {
+   "name": "Adama Baradji",
+   "position": "F"
+  },
+  {
+   "name": "Mathéo Penka",
+   "position": "F"
+  },
+  {
+   "name": "Rodrigo Marquês",
+   "position": "F"
+  }
+ ],
+ "roster_size": 33,
+ "roster_source": "por.1.promotion.relegation",
+ "key_players": [
+  "David Bruno",
+  "Stopira",
+  "Danilo"
+ ],
+ "keeper": "Lucas Paes",
+ "venue": {
+  "stadium": "Estádio Dr. Magalhaes Pessoa",
+  "city": "Leiria",
+  "country": "Portugal",
+  "lat": 39.744,
+  "lon": -8.807,
+  "tz": "Europe/Lisbon",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:30.635471+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

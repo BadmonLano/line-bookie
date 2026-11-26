@@ -1,0 +1,653 @@
+{
+ "team_key": "cd_laredo",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "CD Laredo",
+ "abbrev": "CL",
+ "espn_team_id": "17888",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Arturo Ramírez",
+   "slug": "arturo_ramirez",
+   "espn_player_id": "362751",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Jesús Martínez Fernández",
+   "slug": "juan_jesus_martinez_fernandez",
+   "espn_player_id": "3126026",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Casta",
+   "slug": "casta",
+   "espn_player_id": "311583",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Dani Ojeda",
+   "slug": "dani_ojeda",
+   "espn_player_id": "394521",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Óscar Maza",
+   "slug": "oscar_maza",
+   "espn_player_id": "395065",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Lander Arenal",
+   "slug": "lander_arenal",
+   "espn_player_id": "399560",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bruno Anievas Gil",
+   "slug": "bruno_anievas_gil",
+   "espn_player_id": "3126678",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaime Hernández De Sande Uslé",
+   "slug": "jaime_hernandez_de_sande_usle",
+   "espn_player_id": "3126679",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ibon Cuesta Pontes",
+   "slug": "ibon_cuesta_pontes",
+   "espn_player_id": "5325785",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ramiro Quintana",
+   "slug": "ramiro_quintana",
+   "espn_player_id": "190841",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marcos Fernández",
+   "slug": "marcos_fernandez",
+   "espn_player_id": "331264",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ivan Lopez Martinez",
+   "slug": "ivan_lopez_martinez",
+   "espn_player_id": "332006",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Arriola",
+   "slug": "ander_arriola",
+   "espn_player_id": "394519",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Andrés Carral",
+   "slug": "andres_carral",
+   "espn_player_id": "394520",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sanmi",
+   "slug": "sanmi",
+   "espn_player_id": "394899",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Setien Ateca",
+   "slug": "ivan_setien_ateca",
+   "espn_player_id": "3126021",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel De La Maza Verano",
+   "slug": "miguel_de_la_maza_verano",
+   "espn_player_id": "3126029",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mikel Abad Lopez",
+   "slug": "mikel_abad_lopez",
+   "espn_player_id": "3126030",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eduardo Vega Sáenz",
+   "slug": "eduardo_vega_saenz",
+   "espn_player_id": "3126681",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Óscar Conde",
+   "slug": "oscar_conde",
+   "espn_player_id": "279592",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Valentín Prieto",
+   "slug": "valentin_prieto",
+   "espn_player_id": "300181",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Álvarez Fernández",
+   "slug": "carlos_alvarez_fernandez",
+   "espn_player_id": "3107637",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Cristiano Filipe Martins Matías",
+   "slug": "cristiano_filipe_martins_matias",
+   "espn_player_id": "3126680",
+   "current_team": "cd_laredo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Arturo Ramírez",
+   "position": "G"
+  },
+  {
+   "name": "Juan Jesús Martínez Fernández",
+   "position": "G"
+  },
+  {
+   "name": "Casta",
+   "position": "D"
+  },
+  {
+   "name": "Dani Ojeda",
+   "position": "D"
+  },
+  {
+   "name": "Óscar Maza",
+   "position": "D"
+  },
+  {
+   "name": "Lander Arenal",
+   "position": "D"
+  },
+  {
+   "name": "Bruno Anievas Gil",
+   "position": "D"
+  },
+  {
+   "name": "Jaime Hernández De Sande Uslé",
+   "position": "D"
+  },
+  {
+   "name": "Ibon Cuesta Pontes",
+   "position": "D"
+  },
+  {
+   "name": "Ramiro Quintana",
+   "position": "M"
+  },
+  {
+   "name": "Marcos Fernández",
+   "position": "M"
+  },
+  {
+   "name": "Ivan Lopez Martinez",
+   "position": "M"
+  },
+  {
+   "name": "Ander Arriola",
+   "position": "M"
+  },
+  {
+   "name": "Andrés Carral",
+   "position": "M"
+  },
+  {
+   "name": "Sanmi",
+   "position": "M"
+  },
+  {
+   "name": "Iván Setien Ateca",
+   "position": "M"
+  },
+  {
+   "name": "Miguel De La Maza Verano",
+   "position": "M"
+  },
+  {
+   "name": "Mikel Abad Lopez",
+   "position": "M"
+  },
+  {
+   "name": "Eduardo Vega Sáenz",
+   "position": "M"
+  },
+  {
+   "name": "Óscar Conde",
+   "position": "F"
+  },
+  {
+   "name": "Valentín Prieto",
+   "position": "F"
+  },
+  {
+   "name": "Carlos Álvarez Fernández",
+   "position": "F"
+  },
+  {
+   "name": "Cristiano Filipe Martins Matías",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "CD Laredo",
+  "built": "2026-10-26T17:18:47.115314-04:00"
+ },
+ "key_players": [
+  "Casta",
+  "Dani Ojeda",
+  "Óscar Maza"
+ ],
+ "keeper": "Arturo Ramírez",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:48.160501-04:00"
+}

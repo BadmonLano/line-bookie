@@ -1,0 +1,621 @@
+{
+ "team_key": "butler_bulldogs",
+ "display_name": "Butler Bulldogs",
+ "abbrev": "BTLR",
+ "espn_team_id": "2086",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "Butler",
+ "roster_size": 15,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401902275",
+   "week": null,
+   "date_utc": "2026-11-03T00:00Z",
+   "name": "Lafayette Leopards at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "322",
+   "away": "LAF",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401902276",
+   "week": null,
+   "date_utc": "2026-11-05T00:00Z",
+   "name": "Fairleigh Dickinson Knights at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "161",
+   "away": "FDU",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401902277",
+   "week": null,
+   "date_utc": "2026-11-08T19:00Z",
+   "name": "Butler Bulldogs at Boise State Broncos",
+   "home_id": "68",
+   "home": "BOIS",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "ExtraMile Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401902278",
+   "week": null,
+   "date_utc": "2026-11-13T23:30Z",
+   "name": "Pittsburgh Panthers at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "221",
+   "away": "PITT",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401902279",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Western Carolina Catamounts at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2717",
+   "away": "WCU",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401902280",
+   "week": null,
+   "date_utc": "2026-11-20T00:00Z",
+   "name": "Northeastern Huskies at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "111",
+   "away": "NE",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401902281",
+   "week": null,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Butler Bulldogs at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Credit Union 1 Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401902282",
+   "week": null,
+   "date_utc": "2026-11-27T20:00Z",
+   "name": "Bellarmine Knights at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "91",
+   "away": "BELL",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401902283",
+   "week": null,
+   "date_utc": "2026-12-03T00:00Z",
+   "name": "Presbyterian Blue Hose at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2506",
+   "away": "PRES",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401902284",
+   "week": null,
+   "date_utc": "2026-12-06T20:00Z",
+   "name": "Butler Bulldogs at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Dean E. Smith Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401920465",
+   "week": null,
+   "date_utc": "2026-12-12T19:00Z",
+   "name": "Butler Bulldogs at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401902285",
+   "week": null,
+   "date_utc": "2026-12-17T00:00Z",
+   "name": "South Carolina Upstate Spartans at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2908",
+   "away": "UPST",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401902286",
+   "week": null,
+   "date_utc": "2026-12-19T20:00Z",
+   "name": "Butler Bulldogs at Georgia Tech Yellow Jackets",
+   "home_id": "59",
+   "home": "GT",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Gainbridge Fieldhouse",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920576",
+   "week": null,
+   "date_utc": "2026-12-23T23:00Z",
+   "name": "Marquette Golden Eagles at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920583",
+   "week": null,
+   "date_utc": "2027-01-01T00:00Z",
+   "name": "UConn Huskies at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920587",
+   "week": null,
+   "date_utc": "2027-01-03T22:00Z",
+   "name": "St. John's Red Storm at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920594",
+   "week": null,
+   "date_utc": "2027-01-09T21:00Z",
+   "name": "Butler Bulldogs at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920599",
+   "week": null,
+   "date_utc": "2027-01-13T01:00Z",
+   "name": "Butler Bulldogs at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920605",
+   "week": null,
+   "date_utc": "2027-01-15T23:00Z",
+   "name": "Villanova Wildcats at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920609",
+   "week": null,
+   "date_utc": "2027-01-18T23:30Z",
+   "name": "Georgetown Hoyas at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920615",
+   "week": null,
+   "date_utc": "2027-01-23T17:00Z",
+   "name": "Butler Bulldogs at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920623",
+   "week": null,
+   "date_utc": "2027-01-28T00:00Z",
+   "name": "Providence Friars at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920625",
+   "week": null,
+   "date_utc": "2027-01-30T18:30Z",
+   "name": "Butler Bulldogs at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920632",
+   "week": null,
+   "date_utc": "2027-02-03T23:30Z",
+   "name": "Butler Bulldogs at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920636",
+   "week": null,
+   "date_utc": "2027-02-06T20:30Z",
+   "name": "Xavier Musketeers at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920644",
+   "week": null,
+   "date_utc": "2027-02-13T17:00Z",
+   "name": "Butler Bulldogs at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920650",
+   "week": null,
+   "date_utc": "2027-02-18T01:30Z",
+   "name": "Creighton Bluejays at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920654",
+   "week": null,
+   "date_utc": "2027-02-20T17:00Z",
+   "name": "Butler Bulldogs at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920662",
+   "week": null,
+   "date_utc": "2027-02-24T01:00Z",
+   "name": "DePaul Blue Demons at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920665",
+   "week": null,
+   "date_utc": "2027-02-27T18:00Z",
+   "name": "Butler Bulldogs at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920671",
+   "week": null,
+   "date_utc": "2027-03-03T02:30Z",
+   "name": "Butler Bulldogs at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920678",
+   "week": null,
+   "date_utc": "2027-03-06T18:30Z",
+   "name": "Seton Hall Pirates at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

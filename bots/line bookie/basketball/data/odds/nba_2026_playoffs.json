@@ -1,0 +1,19 @@
+{
+  "source": "ESPN pickcenter (DraftKings), sports.core.api.espn.com .../events/{id}/competitions/{id}/odds",
+  "note": "Free, no API key. Keyed on the ESPN event_id already stored in backtest/*.json. Line is ESPN's posted DraftKings number for the game; treat as near-closing, not verified closing.",
+  "pulled": "2026-09-07",
+  "games": [
+    {"event_id":"401859963","series":"spurs_knicks_2026","game":1,"home":"spurs","away":"knicks","spread":"SA -4.5","spread_home":-4.5,"total":217.5,"ml_home":-180,"ml_away":150},
+    {"event_id":"401859964","series":"spurs_knicks_2026","game":2,"home":"spurs","away":"knicks","spread":"SA -6.5","spread_home":-6.5,"total":217.5,"ml_home":-225,"ml_away":185},
+    {"event_id":"401859965","series":"spurs_knicks_2026","game":3,"home":"knicks","away":"spurs","spread":"NY -1.5","spread_home":-1.5,"total":215.5,"ml_home":-125,"ml_away":105},
+    {"event_id":"401859966","series":"spurs_knicks_2026","game":4,"home":"knicks","away":"spurs","spread":"NY -2.5","spread_home":-2.5,"total":216.5,"ml_home":-135,"ml_away":114},
+    {"event_id":"401859967","series":"spurs_knicks_2026","game":5,"home":"spurs","away":"knicks","spread":"SA -5.5","spread_home":-5.5,"total":216.5,"ml_home":-192,"ml_away":160},
+    {"event_id":"401873197","series":"thunder_spurs_2026","game":1,"home":"thunder","away":"spurs","spread":"OKC -7.5","spread_home":-7.5,"total":219.5,"ml_home":-265,"ml_away":215},
+    {"event_id":"401873198","series":"thunder_spurs_2026","game":2,"home":"thunder","away":"spurs","spread":"OKC -7.5","spread_home":-7.5,"total":213.5,"ml_home":-258,"ml_away":210},
+    {"event_id":"401873199","series":"thunder_spurs_2026","game":3,"home":"spurs","away":"thunder","spread":"SA -3.5","spread_home":-3.5,"total":219.5,"ml_home":-148,"ml_away":124},
+    {"event_id":"401873200","series":"thunder_spurs_2026","game":4,"home":"spurs","away":"thunder","spread":"SA -2.5","spread_home":-2.5,"total":219.5,"ml_home":-148,"ml_away":124},
+    {"event_id":"401873201","series":"thunder_spurs_2026","game":5,"home":"thunder","away":"spurs","spread":"OKC -3.5","spread_home":-3.5,"total":216.5,"ml_home":-162,"ml_away":136},
+    {"event_id":"401873202","series":"thunder_spurs_2026","game":6,"home":"spurs","away":"thunder","spread":"SA -3.5","spread_home":-3.5,"total":218.5,"ml_home":-166,"ml_away":140},
+    {"event_id":"401873203","series":"thunder_spurs_2026","game":7,"home":"thunder","away":"spurs","spread":"OKC -3.5","spread_home":-3.5,"total":211.5,"ml_home":-142,"ml_away":120}
+  ]
+}

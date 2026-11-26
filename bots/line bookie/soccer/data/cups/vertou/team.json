@@ -1,0 +1,707 @@
+{
+ "team_key": "vertou",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Vertou",
+ "abbrev": "VER",
+ "espn_team_id": "11303",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Eliot Pasture",
+   "slug": "eliot_pasture",
+   "espn_player_id": "379028",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gwendal Soulard",
+   "slug": "gwendal_soulard",
+   "espn_player_id": "5330447",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Prévost",
+   "slug": "valentin_prevost",
+   "espn_player_id": "5330455",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tuomotr Fonzy Ranchain",
+   "slug": "tuomotr_fonzy_ranchain",
+   "espn_player_id": "268443",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yannis Letard",
+   "slug": "yannis_letard",
+   "espn_player_id": "289984",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Elliot Bretaigne",
+   "slug": "elliot_bretaigne",
+   "espn_player_id": "5330436",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gauthier Sevellec",
+   "slug": "gauthier_sevellec",
+   "espn_player_id": "5330443",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lucas Rouland",
+   "slug": "lucas_rouland",
+   "espn_player_id": "5330451",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kylian Baudry",
+   "slug": "kylian_baudry",
+   "espn_player_id": "5330452",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierre Bako",
+   "slug": "pierre_bako",
+   "espn_player_id": "266768",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Faissal Mannai",
+   "slug": "faissal_mannai",
+   "espn_player_id": "364708",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marceau Panhaleux",
+   "slug": "marceau_panhaleux",
+   "espn_player_id": "5330429",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jules Chatagneau",
+   "slug": "jules_chatagneau",
+   "espn_player_id": "5330433",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théophile Verremme-Guillet",
+   "slug": "theophile_verremme_guillet",
+   "espn_player_id": "5330434",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Matis Pacaud",
+   "slug": "matis_pacaud",
+   "espn_player_id": "5330435",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Menard",
+   "slug": "enzo_menard",
+   "espn_player_id": "5330441",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Florian Héguiabéhéré",
+   "slug": "florian_heguiabehere",
+   "espn_player_id": "5330450",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Gaboreau",
+   "slug": "thomas_gaboreau",
+   "espn_player_id": "5331426",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Moktar Keita",
+   "slug": "moktar_keita",
+   "espn_player_id": "232232",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gérard Waia",
+   "slug": "gerard_waia",
+   "espn_player_id": "382681",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Diaby",
+   "slug": "mohamed_diaby",
+   "espn_player_id": "3092950",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Akram Tsagué",
+   "slug": "akram_tsague",
+   "espn_player_id": "5330428",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aloïs Kisaku",
+   "slug": "alois_kisaku",
+   "espn_player_id": "5330444",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ilaye Fall",
+   "slug": "ilaye_fall",
+   "espn_player_id": "5330448",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jordan Rambaud",
+   "slug": "jordan_rambaud",
+   "espn_player_id": "5330457",
+   "current_team": "vertou",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Eliot Pasture",
+   "position": "G"
+  },
+  {
+   "name": "Gwendal Soulard",
+   "position": "G"
+  },
+  {
+   "name": "Valentin Prévost",
+   "position": "G"
+  },
+  {
+   "name": "Tuomotr Fonzy Ranchain",
+   "position": "D"
+  },
+  {
+   "name": "Yannis Letard",
+   "position": "D"
+  },
+  {
+   "name": "Elliot Bretaigne",
+   "position": "D"
+  },
+  {
+   "name": "Gauthier Sevellec",
+   "position": "D"
+  },
+  {
+   "name": "Lucas Rouland",
+   "position": "D"
+  },
+  {
+   "name": "Kylian Baudry",
+   "position": "D"
+  },
+  {
+   "name": "Pierre Bako",
+   "position": "M"
+  },
+  {
+   "name": "Faissal Mannai",
+   "position": "M"
+  },
+  {
+   "name": "Marceau Panhaleux",
+   "position": "M"
+  },
+  {
+   "name": "Jules Chatagneau",
+   "position": "M"
+  },
+  {
+   "name": "Théophile Verremme-Guillet",
+   "position": "M"
+  },
+  {
+   "name": "Matis Pacaud",
+   "position": "M"
+  },
+  {
+   "name": "Enzo Menard",
+   "position": "M"
+  },
+  {
+   "name": "Florian Héguiabéhéré",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Gaboreau",
+   "position": "M"
+  },
+  {
+   "name": "Moktar Keita",
+   "position": "F"
+  },
+  {
+   "name": "Gérard Waia",
+   "position": "F"
+  },
+  {
+   "name": "Mohamed Diaby",
+   "position": "D"
+  },
+  {
+   "name": "Akram Tsagué",
+   "position": "F"
+  },
+  {
+   "name": "Aloïs Kisaku",
+   "position": "F"
+  },
+  {
+   "name": "Ilaye Fall",
+   "position": "F"
+  },
+  {
+   "name": "Jordan Rambaud",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Vertou",
+  "built": "2026-11-12T19:01:37.434264-05:00"
+ },
+ "key_players": [
+  "Tuomotr Fonzy Ranchain",
+  "Yannis Letard",
+  "Elliot Bretaigne"
+ ],
+ "keeper": "Eliot Pasture",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:38.436860-05:00"
+}

@@ -1,0 +1,322 @@
+{
+ "team_key": "cardinals",
+ "display_name": "Arizona Cardinals",
+ "abbrev": "ARI",
+ "espn_team_id": "22",
+ "conference": "NFC",
+ "division": "NFC West",
+ "division_key": "nfc_west",
+ "location": "Arizona",
+ "roster_size": 83,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872926",
+   "week": 1,
+   "date_utc": "2026-09-13T20:25Z",
+   "name": "Arizona Cardinals at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "26",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872943",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Seattle Seahawks at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872958",
+   "week": 3,
+   "date_utc": "2026-09-27T20:05Z",
+   "name": "Arizona Cardinals at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "36",
+   "away_score": "30",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872966",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Arizona Cardinals at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "36",
+   "away_score": "24",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872991",
+   "week": 5,
+   "date_utc": "2026-10-11T20:25Z",
+   "name": "Detroit Lions at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "45",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873004",
+   "week": 6,
+   "date_utc": "2026-10-18T20:05Z",
+   "name": "Arizona Cardinals at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "18",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873019",
+   "week": 7,
+   "date_utc": "2026-10-25T20:05Z",
+   "name": "Denver Broncos at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "30",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873024",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Arizona Cardinals at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873048",
+   "week": 9,
+   "date_utc": "2026-11-08T21:25Z",
+   "name": "Arizona Cardinals at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873061",
+   "week": 10,
+   "date_utc": "2026-11-15T21:05Z",
+   "name": "Los Angeles Rams at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873067",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Arizona Cardinals at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873092",
+   "week": 12,
+   "date_utc": "2026-11-29T21:25Z",
+   "name": "Washington Commanders at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873104",
+   "week": 13,
+   "date_utc": "2026-12-06T21:05Z",
+   "name": "Philadelphia Eagles at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873135",
+   "week": 15,
+   "date_utc": "2026-12-20T21:05Z",
+   "name": "New York Jets at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873148",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "Arizona Cardinals at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873168",
+   "week": 17,
+   "date_utc": "2027-01-03T21:05Z",
+   "name": "Las Vegas Raiders at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873184",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "San Francisco 49ers at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

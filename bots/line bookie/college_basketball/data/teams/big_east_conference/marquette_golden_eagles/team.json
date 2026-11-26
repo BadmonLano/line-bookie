@@ -1,0 +1,621 @@
+{
+ "team_key": "marquette_golden_eagles",
+ "display_name": "Marquette Golden Eagles",
+ "abbrev": "MARQ",
+ "espn_team_id": "269",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "Marquette",
+ "roster_size": 16,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401909522",
+   "week": null,
+   "date_utc": "2026-11-03T00:30Z",
+   "name": "Mercyhurst Lakers at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2385",
+   "away": "MERC",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909523",
+   "week": null,
+   "date_utc": "2026-11-07T01:00Z",
+   "name": "Detroit Mercy Titans at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2174",
+   "away": "DETM",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909524",
+   "week": null,
+   "date_utc": "2026-11-12T00:00Z",
+   "name": "Marquette Golden Eagles at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401909525",
+   "week": null,
+   "date_utc": "2026-11-15T19:30Z",
+   "name": "Missouri Tigers at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "142",
+   "away": "MIZ",
+   "venue": "United Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909526",
+   "week": null,
+   "date_utc": "2026-11-19T00:30Z",
+   "name": "Northern Illinois Huskies at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2459",
+   "away": "NIU",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909527",
+   "week": null,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Chicago State Cougars at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2130",
+   "away": "CHST",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401920428",
+   "week": null,
+   "date_utc": "2026-11-25T17:00Z",
+   "name": "Virginia Cavaliers at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "258",
+   "away": "UVA",
+   "venue": "Imperial Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401920810",
+   "week": null,
+   "date_utc": "2026-11-27T22:00Z",
+   "name": "Marquette Golden Eagles at Texas A&M Aggies",
+   "home_id": "245",
+   "home": "TA&M",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Imperial Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401909528",
+   "week": null,
+   "date_utc": "2026-12-02T00:30Z",
+   "name": "Wagner Seahawks at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2681",
+   "away": "WAG",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909529",
+   "week": null,
+   "date_utc": "2026-12-05T19:00Z",
+   "name": "Wisconsin Badgers at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "275",
+   "away": "WIS",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909530",
+   "week": null,
+   "date_utc": "2026-12-10T00:30Z",
+   "name": "New Hampshire Wildcats at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "160",
+   "away": "UNH",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401906797",
+   "week": null,
+   "date_utc": "2026-12-12T23:30Z",
+   "name": "Mississippi State Bulldogs at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "344",
+   "away": "MSST",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920573",
+   "week": null,
+   "date_utc": "2026-12-19T23:30Z",
+   "name": "Xavier Musketeers at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920576",
+   "week": null,
+   "date_utc": "2026-12-23T23:00Z",
+   "name": "Marquette Golden Eagles at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920582",
+   "week": null,
+   "date_utc": "2026-12-31T22:00Z",
+   "name": "Marquette Golden Eagles at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920589",
+   "week": null,
+   "date_utc": "2027-01-06T01:00Z",
+   "name": "Providence Friars at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920597",
+   "week": null,
+   "date_utc": "2027-01-09T22:00Z",
+   "name": "Marquette Golden Eagles at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920600",
+   "week": null,
+   "date_utc": "2027-01-13T00:00Z",
+   "name": "Marquette Golden Eagles at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920606",
+   "week": null,
+   "date_utc": "2027-01-16T18:30Z",
+   "name": "DePaul Blue Demons at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920612",
+   "week": null,
+   "date_utc": "2027-01-21T00:00Z",
+   "name": "Creighton Bluejays at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920616",
+   "week": null,
+   "date_utc": "2027-01-23T19:00Z",
+   "name": "Marquette Golden Eagles at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920622",
+   "week": null,
+   "date_utc": "2027-01-27T23:30Z",
+   "name": "Marquette Golden Eagles at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920625",
+   "week": null,
+   "date_utc": "2027-01-30T18:30Z",
+   "name": "Butler Bulldogs at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920629",
+   "week": null,
+   "date_utc": "2027-02-03T00:30Z",
+   "name": "St. John's Red Storm at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920634",
+   "week": null,
+   "date_utc": "2027-02-06T18:30Z",
+   "name": "Georgetown Hoyas at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920642",
+   "week": null,
+   "date_utc": "2027-02-11T00:00Z",
+   "name": "Marquette Golden Eagles at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920651",
+   "week": null,
+   "date_utc": "2027-02-18T00:00Z",
+   "name": "Marquette Golden Eagles at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920655",
+   "week": null,
+   "date_utc": "2027-02-20T19:30Z",
+   "name": "UConn Huskies at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920660",
+   "week": null,
+   "date_utc": "2027-02-24T02:00Z",
+   "name": "Seton Hall Pirates at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920664",
+   "week": null,
+   "date_utc": "2027-02-27T02:00Z",
+   "name": "Villanova Wildcats at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920669",
+   "week": null,
+   "date_utc": "2027-03-02T23:30Z",
+   "name": "Marquette Golden Eagles at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920677",
+   "week": null,
+   "date_utc": "2027-03-07T00:00Z",
+   "name": "Marquette Golden Eagles at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

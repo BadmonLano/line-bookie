@@ -1,0 +1,869 @@
+{
+ "team_key": "orleans",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Orléans",
+ "abbrev": "ORL",
+ "espn_team_id": "17483",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Stéphan Moussima",
+   "slug": "stephan_moussima",
+   "espn_player_id": "355311",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "40",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Fei Faham",
+   "slug": "fei_faham",
+   "espn_player_id": "391043",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Johann Obiang",
+   "slug": "johann_obiang",
+   "espn_player_id": "181334",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mamadou Sylla",
+   "slug": "mamadou_sylla",
+   "espn_player_id": "218438",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Theo Ndicka Matam",
+   "slug": "theo_ndicka_matam",
+   "espn_player_id": "290127",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ismael Dramé",
+   "slug": "ismael_drame",
+   "espn_player_id": "318759",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Boubacar Diakhaby",
+   "slug": "boubacar_diakhaby",
+   "espn_player_id": "361594",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marius Le Maître",
+   "slug": "marius_le_maitre",
+   "espn_player_id": "415333",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ange Bailly",
+   "slug": "ange_bailly",
+   "espn_player_id": "421168",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cameron Zekou",
+   "slug": "cameron_zekou",
+   "espn_player_id": "421169",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jad Koembo",
+   "slug": "jad_koembo",
+   "espn_player_id": "3117072",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Balenga Nsombi",
+   "slug": "enzo_balenga_nsombi",
+   "espn_player_id": "3121360",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathéo Guiheneuf",
+   "slug": "matheo_guiheneuf",
+   "espn_player_id": "3121361",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Junior Christian Ren Ngambi Bikoi",
+   "slug": "junior_christian_ren_ngambi_bikoi",
+   "espn_player_id": "3131168",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abou Ba",
+   "slug": "abou_ba",
+   "espn_player_id": "74520",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Grégory Berthier",
+   "slug": "gregory_berthier",
+   "espn_player_id": "209554",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Guilaume Khous",
+   "slug": "guilaume_khous",
+   "espn_player_id": "251542",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youness Aouladzian",
+   "slug": "youness_aouladzian",
+   "espn_player_id": "315266",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lilian Raillot",
+   "slug": "lilian_raillot",
+   "espn_player_id": "356273",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Belkacem Dali-Amar",
+   "slug": "belkacem_dali_amar",
+   "espn_player_id": "356718",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mamadou Diako",
+   "slug": "mamadou_diako",
+   "espn_player_id": "415317",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Alain Bernard Aubourg",
+   "slug": "hugo_alain_bernard_aubourg",
+   "espn_player_id": "3112454",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ange-Kévine Gnabo",
+   "slug": "ange_kevine_gnabo",
+   "espn_player_id": "5332314",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samuel Noireau Dauriat",
+   "slug": "samuel_noireau_dauriat",
+   "espn_player_id": "322883",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mondy Prunier",
+   "slug": "mondy_prunier",
+   "espn_player_id": "342050",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Robin Legendre",
+   "slug": "robin_legendre",
+   "espn_player_id": "367722",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noory Elazouzi",
+   "slug": "noory_elazouzi",
+   "espn_player_id": "415341",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adham Ribeiro",
+   "slug": "adham_ribeiro",
+   "espn_player_id": "416283",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Idrissa Seydi",
+   "slug": "idrissa_seydi",
+   "espn_player_id": "3109221",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pacôme Becard",
+   "slug": "pacome_becard",
+   "espn_player_id": "3124082",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Dan Boyele Mboyo",
+   "slug": "dan_boyele_mboyo",
+   "espn_player_id": "3131167",
+   "current_team": "orleans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Stéphan Moussima",
+   "position": "G"
+  },
+  {
+   "name": "Fei Faham",
+   "position": "G"
+  },
+  {
+   "name": "Johann Obiang",
+   "position": "D"
+  },
+  {
+   "name": "Mamadou Sylla",
+   "position": "D"
+  },
+  {
+   "name": "Theo Ndicka Matam",
+   "position": "D"
+  },
+  {
+   "name": "Ismael Dramé",
+   "position": "D"
+  },
+  {
+   "name": "Boubacar Diakhaby",
+   "position": "D"
+  },
+  {
+   "name": "Marius Le Maître",
+   "position": "D"
+  },
+  {
+   "name": "Ange Bailly",
+   "position": "D"
+  },
+  {
+   "name": "Cameron Zekou",
+   "position": "D"
+  },
+  {
+   "name": "Jad Koembo",
+   "position": "D"
+  },
+  {
+   "name": "Enzo Balenga Nsombi",
+   "position": "D"
+  },
+  {
+   "name": "Mathéo Guiheneuf",
+   "position": "D"
+  },
+  {
+   "name": "Junior Christian Ren Ngambi Bikoi",
+   "position": "D"
+  },
+  {
+   "name": "Abou Ba",
+   "position": "M"
+  },
+  {
+   "name": "Grégory Berthier",
+   "position": "M"
+  },
+  {
+   "name": "Guilaume Khous",
+   "position": "M"
+  },
+  {
+   "name": "Youness Aouladzian",
+   "position": "M"
+  },
+  {
+   "name": "Lilian Raillot",
+   "position": "M"
+  },
+  {
+   "name": "Belkacem Dali-Amar",
+   "position": "M"
+  },
+  {
+   "name": "Mamadou Diako",
+   "position": "M"
+  },
+  {
+   "name": "Hugo Alain Bernard Aubourg",
+   "position": "M"
+  },
+  {
+   "name": "Ange-Kévine Gnabo",
+   "position": "M"
+  },
+  {
+   "name": "Samuel Noireau Dauriat",
+   "position": "F"
+  },
+  {
+   "name": "Mondy Prunier",
+   "position": "F"
+  },
+  {
+   "name": "Robin Legendre",
+   "position": "F"
+  },
+  {
+   "name": "Noory Elazouzi",
+   "position": "F"
+  },
+  {
+   "name": "Adham Ribeiro",
+   "position": "F"
+  },
+  {
+   "name": "Idrissa Seydi",
+   "position": "F"
+  },
+  {
+   "name": "Pacôme Becard",
+   "position": "F"
+  },
+  {
+   "name": "Dan Boyele Mboyo",
+   "position": "F"
+  }
+ ],
+ "roster_size": 31,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4577,
+  "def": 2.1849,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WL",
+  "name": "Orléans",
+  "built": "2026-11-12T19:00:45.084020-05:00"
+ },
+ "key_players": [
+  "Johann Obiang",
+  "Mamadou Sylla",
+  "Theo Ndicka Matam"
+ ],
+ "keeper": "Stéphan Moussima",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:00:46.190818-05:00"
+}

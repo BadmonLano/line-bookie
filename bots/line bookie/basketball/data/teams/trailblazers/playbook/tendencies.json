@@ -1,0 +1,31 @@
+{
+  "team": "trailblazers",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +3.5 (off 108.9, def 105.4), pace 101.27"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net +55.3 over 5 games, off 159.3, TOV% 0.111"
+  ],
+  "situational": [
+    "transition 18% of possessions (-1 vs lg)",
+    "shot diet: rim 26%, mid 4%, 3PA 51% (corner 12%)",
+    "pull-up 19 / catch-and-shoot 30 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

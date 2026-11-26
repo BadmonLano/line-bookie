@@ -1,0 +1,1619 @@
+{
+ "team_key": "kings",
+ "display_name": "Los Angeles Kings",
+ "abbrev": "LA",
+ "espn_team_id": "8",
+ "conference": "Western Conference",
+ "division": "Pacific Division",
+ "division_key": "pacific_division",
+ "location": "Los Angeles",
+ "roster_size": 26,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401892441",
+   "week": null,
+   "date_utc": "2026-10-04T02:00Z",
+   "name": "Los Angeles Kings at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891806",
+   "week": null,
+   "date_utc": "2026-10-07T02:20Z",
+   "name": "Florida Panthers at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892481",
+   "week": null,
+   "date_utc": "2026-10-11T02:00Z",
+   "name": "Los Angeles Kings at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892502",
+   "week": null,
+   "date_utc": "2026-10-14T02:30Z",
+   "name": "Edmonton Oilers at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892530",
+   "week": null,
+   "date_utc": "2026-10-18T01:00Z",
+   "name": "Boston Bruins at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892542",
+   "week": null,
+   "date_utc": "2026-10-20T23:00Z",
+   "name": "Los Angeles Kings at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892557",
+   "week": null,
+   "date_utc": "2026-10-22T23:30Z",
+   "name": "Los Angeles Kings at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892567",
+   "week": null,
+   "date_utc": "2026-10-24T19:30Z",
+   "name": "Los Angeles Kings at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892582",
+   "week": null,
+   "date_utc": "2026-10-26T23:00Z",
+   "name": "Los Angeles Kings at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "6",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892587",
+   "week": null,
+   "date_utc": "2026-10-28T00:00Z",
+   "name": "Los Angeles Kings at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892609",
+   "week": null,
+   "date_utc": "2026-10-30T02:00Z",
+   "name": "Ottawa Senators at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892618",
+   "week": null,
+   "date_utc": "2026-10-31T20:00Z",
+   "name": "Buffalo Sabres at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892646",
+   "week": null,
+   "date_utc": "2026-11-05T03:00Z",
+   "name": "San Jose Sharks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892672",
+   "week": null,
+   "date_utc": "2026-11-08T02:00Z",
+   "name": "Pittsburgh Penguins at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892689",
+   "week": null,
+   "date_utc": "2026-11-11T03:00Z",
+   "name": "Nashville Predators at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892705",
+   "week": null,
+   "date_utc": "2026-11-13T03:00Z",
+   "name": "New York Islanders at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892720",
+   "week": null,
+   "date_utc": "2026-11-15T03:00Z",
+   "name": "Calgary Flames at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892728",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Los Angeles Kings at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892742",
+   "week": null,
+   "date_utc": "2026-11-20T00:00Z",
+   "name": "Los Angeles Kings at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892761",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "Los Angeles Kings at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892774",
+   "week": null,
+   "date_utc": "2026-11-24T00:30Z",
+   "name": "Los Angeles Kings at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892804",
+   "week": null,
+   "date_utc": "2026-11-27T21:00Z",
+   "name": "Los Angeles Kings at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892821",
+   "week": null,
+   "date_utc": "2026-11-29T02:00Z",
+   "name": "Anaheim Ducks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892839",
+   "week": null,
+   "date_utc": "2026-12-02T03:00Z",
+   "name": "Vegas Golden Knights at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892854",
+   "week": null,
+   "date_utc": "2026-12-04T03:00Z",
+   "name": "Minnesota Wild at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892869",
+   "week": null,
+   "date_utc": "2026-12-06T03:00Z",
+   "name": "Utah Mammoth at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401892893",
+   "week": null,
+   "date_utc": "2026-12-10T02:30Z",
+   "name": "San Jose Sharks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892908",
+   "week": null,
+   "date_utc": "2026-12-12T03:00Z",
+   "name": "Los Angeles Kings at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892920",
+   "week": null,
+   "date_utc": "2026-12-13T03:00Z",
+   "name": "Vancouver Canucks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401892933",
+   "week": null,
+   "date_utc": "2026-12-16T00:30Z",
+   "name": "Los Angeles Kings at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892949",
+   "week": null,
+   "date_utc": "2026-12-18T00:00Z",
+   "name": "Los Angeles Kings at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401892966",
+   "week": null,
+   "date_utc": "2026-12-20T00:00Z",
+   "name": "Los Angeles Kings at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401892972",
+   "week": null,
+   "date_utc": "2026-12-20T23:00Z",
+   "name": "Los Angeles Kings at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892991",
+   "week": null,
+   "date_utc": "2026-12-23T01:00Z",
+   "name": "Los Angeles Kings at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893003",
+   "week": null,
+   "date_utc": "2026-12-27T03:00Z",
+   "name": "Utah Mammoth at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893018",
+   "week": null,
+   "date_utc": "2026-12-29T02:30Z",
+   "name": "Los Angeles Kings at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893034",
+   "week": null,
+   "date_utc": "2026-12-31T03:00Z",
+   "name": "Toronto Maple Leafs at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893057",
+   "week": null,
+   "date_utc": "2027-01-03T02:00Z",
+   "name": "New Jersey Devils at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893071",
+   "week": null,
+   "date_utc": "2027-01-05T03:00Z",
+   "name": "Philadelphia Flyers at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil +"
+   ]
+  },
+  {
+   "event_id": "401893084",
+   "week": null,
+   "date_utc": "2027-01-07T03:00Z",
+   "name": "Washington Capitals at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893110",
+   "week": null,
+   "date_utc": "2027-01-10T02:00Z",
+   "name": "Dallas Stars at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893119",
+   "week": null,
+   "date_utc": "2027-01-12T03:00Z",
+   "name": "New York Rangers at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893134",
+   "week": null,
+   "date_utc": "2027-01-14T03:00Z",
+   "name": "St. Louis Blues at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893149",
+   "week": null,
+   "date_utc": "2027-01-16T02:00Z",
+   "name": "Los Angeles Kings at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893161",
+   "week": null,
+   "date_utc": "2027-01-17T03:00Z",
+   "name": "Los Angeles Kings at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893183",
+   "week": null,
+   "date_utc": "2027-01-20T03:00Z",
+   "name": "Seattle Kraken at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893199",
+   "week": null,
+   "date_utc": "2027-01-22T03:00Z",
+   "name": "Edmonton Oilers at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893206",
+   "week": null,
+   "date_utc": "2027-01-23T22:00Z",
+   "name": "Los Angeles Kings at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893219",
+   "week": null,
+   "date_utc": "2027-01-24T23:00Z",
+   "name": "Los Angeles Kings at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893229",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Los Angeles Kings at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893242",
+   "week": null,
+   "date_utc": "2027-01-29T00:30Z",
+   "name": "Los Angeles Kings at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893264",
+   "week": null,
+   "date_utc": "2027-01-31T00:00Z",
+   "name": "Los Angeles Kings at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893288",
+   "week": null,
+   "date_utc": "2027-02-09T01:00Z",
+   "name": "Los Angeles Kings at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KDFI",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893291",
+   "week": null,
+   "date_utc": "2027-02-10T01:00Z",
+   "name": "Los Angeles Kings at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893298",
+   "week": null,
+   "date_utc": "2027-02-12T03:00Z",
+   "name": "Detroit Red Wings at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893308",
+   "week": null,
+   "date_utc": "2027-02-13T23:00Z",
+   "name": "Chicago Blackhawks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893330",
+   "week": null,
+   "date_utc": "2027-02-16T03:00Z",
+   "name": "Calgary Flames at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893338",
+   "week": null,
+   "date_utc": "2027-02-18T00:30Z",
+   "name": "Los Angeles Kings at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893350",
+   "week": null,
+   "date_utc": "2027-02-19T01:00Z",
+   "name": "Los Angeles Kings at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893367",
+   "week": null,
+   "date_utc": "2027-02-21T03:30Z",
+   "name": "Seattle Kraken at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893394",
+   "week": null,
+   "date_utc": "2027-02-25T03:00Z",
+   "name": "Montreal Canadiens at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893407",
+   "week": null,
+   "date_utc": "2027-02-27T01:00Z",
+   "name": "Los Angeles Kings at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893420",
+   "week": null,
+   "date_utc": "2027-02-28T01:00Z",
+   "name": "Los Angeles Kings at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893432",
+   "week": null,
+   "date_utc": "2027-03-02T03:00Z",
+   "name": "Anaheim Ducks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893445",
+   "week": null,
+   "date_utc": "2027-03-04T03:00Z",
+   "name": "Tampa Bay Lightning at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893460",
+   "week": null,
+   "date_utc": "2027-03-06T03:00Z",
+   "name": "Columbus Blue Jackets at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893475",
+   "week": null,
+   "date_utc": "2027-03-07T21:00Z",
+   "name": "Colorado Avalanche at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893491",
+   "week": null,
+   "date_utc": "2027-03-10T01:00Z",
+   "name": "Los Angeles Kings at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893506",
+   "week": null,
+   "date_utc": "2027-03-12T02:30Z",
+   "name": "Los Angeles Kings at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893522",
+   "week": null,
+   "date_utc": "2027-03-14T02:00Z",
+   "name": "Dallas Stars at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893544",
+   "week": null,
+   "date_utc": "2027-03-17T02:00Z",
+   "name": "Winnipeg Jets at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893561",
+   "week": null,
+   "date_utc": "2027-03-19T02:00Z",
+   "name": "Carolina Hurricanes at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401893582",
+   "week": null,
+   "date_utc": "2027-03-22T00:00Z",
+   "name": "Los Angeles Kings at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893598",
+   "week": null,
+   "date_utc": "2027-03-24T02:00Z",
+   "name": "Los Angeles Kings at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893612",
+   "week": null,
+   "date_utc": "2027-03-26T01:00Z",
+   "name": "Los Angeles Kings at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893618",
+   "week": null,
+   "date_utc": "2027-03-27T19:30Z",
+   "name": "Los Angeles Kings at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893637",
+   "week": null,
+   "date_utc": "2027-03-30T01:30Z",
+   "name": "Vancouver Canucks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893652",
+   "week": null,
+   "date_utc": "2027-04-01T02:00Z",
+   "name": "Winnipeg Jets at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893666",
+   "week": null,
+   "date_utc": "2027-04-03T01:00Z",
+   "name": "Los Angeles Kings at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893680",
+   "week": null,
+   "date_utc": "2027-04-04T02:30Z",
+   "name": "St. Louis Blues at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893702",
+   "week": null,
+   "date_utc": "2027-04-07T02:15Z",
+   "name": "Los Angeles Kings at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893715",
+   "week": null,
+   "date_utc": "2027-04-09T02:00Z",
+   "name": "Vegas Golden Knights at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893735",
+   "week": null,
+   "date_utc": "2027-04-11T02:30Z",
+   "name": "Los Angeles Kings at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

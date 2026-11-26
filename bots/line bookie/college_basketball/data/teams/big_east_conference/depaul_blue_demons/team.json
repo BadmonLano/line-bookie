@@ -1,0 +1,617 @@
+{
+ "team_key": "depaul_blue_demons",
+ "display_name": "DePaul Blue Demons",
+ "abbrev": "DEP",
+ "espn_team_id": "305",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "DePaul",
+ "roster_size": 16,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401909500",
+   "week": null,
+   "date_utc": "2026-11-03T01:00Z",
+   "name": "West Georgia Wolves at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2698",
+   "away": "WGA",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909501",
+   "week": null,
+   "date_utc": "2026-11-06T01:30Z",
+   "name": "South Florida Bulls at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "58",
+   "away": "USF",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401909502",
+   "week": null,
+   "date_utc": "2026-11-10T02:00Z",
+   "name": "Alabama A&M Bulldogs at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2010",
+   "away": "AAMU",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401909503",
+   "week": null,
+   "date_utc": "2026-11-13T05:00Z",
+   "name": "DePaul Blue Demons at Northwestern Wildcats",
+   "home_id": "77",
+   "home": "NU",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Welsh-Ryan Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401909504",
+   "week": null,
+   "date_utc": "2026-11-18T01:00Z",
+   "name": "Maryland Eastern Shore Hawks at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2379",
+   "away": "UMES",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909505",
+   "week": null,
+   "date_utc": "2026-11-24T23:00Z",
+   "name": "DePaul Blue Demons at Purdue Boilermakers",
+   "home_id": "2509",
+   "home": "PUR",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Suncoast Credit Union Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401909506",
+   "week": null,
+   "date_utc": "2026-11-27T00:00Z",
+   "name": "DePaul Blue Demons at Pittsburgh Panthers",
+   "home_id": "221",
+   "home": "PITT",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Suncoast Credit Union Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909507",
+   "week": null,
+   "date_utc": "2026-12-02T01:00Z",
+   "name": "North Alabama Lions at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2453",
+   "away": "UNA",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909508",
+   "week": null,
+   "date_utc": "2026-12-05T22:30Z",
+   "name": "SMU Mustangs at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2567",
+   "away": "SMU",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401909509",
+   "week": null,
+   "date_utc": "2026-12-09T02:00Z",
+   "name": "Maine Black Bears at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "311",
+   "away": "ME",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401909510",
+   "week": null,
+   "date_utc": "2026-12-12T23:30Z",
+   "name": "DePaul Blue Demons at Saint Louis Billikens",
+   "home_id": "139",
+   "home": "SLU",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Chaifetz Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920466",
+   "week": null,
+   "date_utc": "2026-12-20T01:30Z",
+   "name": "DePaul Blue Demons at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909511",
+   "week": null,
+   "date_utc": "2026-12-23T01:00Z",
+   "name": "Canisius Golden Griffins at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2099",
+   "away": "CAN",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920580",
+   "week": null,
+   "date_utc": "2026-12-30T21:00Z",
+   "name": "Seton Hall Pirates at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920584",
+   "week": null,
+   "date_utc": "2027-01-02T19:00Z",
+   "name": "Providence Friars at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920591",
+   "week": null,
+   "date_utc": "2027-01-06T23:30Z",
+   "name": "DePaul Blue Demons at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920594",
+   "week": null,
+   "date_utc": "2027-01-09T21:00Z",
+   "name": "Butler Bulldogs at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920603",
+   "week": null,
+   "date_utc": "2027-01-14T02:00Z",
+   "name": "DePaul Blue Demons at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920606",
+   "week": null,
+   "date_utc": "2027-01-16T18:30Z",
+   "name": "DePaul Blue Demons at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920610",
+   "week": null,
+   "date_utc": "2027-01-20T00:30Z",
+   "name": "St. John's Red Storm at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920614",
+   "week": null,
+   "date_utc": "2027-01-23T00:00Z",
+   "name": "Villanova Wildcats at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920628",
+   "week": null,
+   "date_utc": "2027-01-30T19:00Z",
+   "name": "Xavier Musketeers at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920633",
+   "week": null,
+   "date_utc": "2027-02-04T01:30Z",
+   "name": "DePaul Blue Demons at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920638",
+   "week": null,
+   "date_utc": "2027-02-07T19:30Z",
+   "name": "DePaul Blue Demons at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920640",
+   "week": null,
+   "date_utc": "2027-02-11T01:30Z",
+   "name": "UConn Huskies at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920645",
+   "week": null,
+   "date_utc": "2027-02-13T17:00Z",
+   "name": "DePaul Blue Demons at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920649",
+   "week": null,
+   "date_utc": "2027-02-17T02:00Z",
+   "name": "Georgetown Hoyas at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920656",
+   "week": null,
+   "date_utc": "2027-02-20T20:00Z",
+   "name": "DePaul Blue Demons at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920662",
+   "week": null,
+   "date_utc": "2027-02-24T01:00Z",
+   "name": "DePaul Blue Demons at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920666",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "Creighton Bluejays at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920672",
+   "week": null,
+   "date_utc": "2027-03-04T00:00Z",
+   "name": "DePaul Blue Demons at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920677",
+   "week": null,
+   "date_utc": "2027-03-07T00:00Z",
+   "name": "Marquette Golden Eagles at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

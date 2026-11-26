@@ -1,6 +1,6 @@
 # football (NFL) - Line Bookie sport folder
 
-Status: data only. NOT wired into bookie.py, cadence.py, slate.py or the menu. Desk-only, not in the public repo.
+Status: data only (rosters + schedule ship in the public repo). NOT wired into line_bookie.py, the cadence, the slate or the menu yet: the sim is a future update.
 
 Layout mirrors basketball/ and soccer/:
 - config/settings.json  enabled=false

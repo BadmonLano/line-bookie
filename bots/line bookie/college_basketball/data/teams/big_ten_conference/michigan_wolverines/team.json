@@ -1,0 +1,585 @@
+{
+ "team_key": "michigan_wolverines",
+ "display_name": "Michigan Wolverines",
+ "abbrev": "MICH",
+ "espn_team_id": "130",
+ "conference": "Big Ten Conference",
+ "conference_key": "big_ten_conference",
+ "location": "Michigan",
+ "roster_size": 17,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401925733",
+   "week": null,
+   "date_utc": "2026-11-02T23:00Z",
+   "name": "Oakland Golden Grizzlies at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "2473",
+   "away": "OAK",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401920685",
+   "week": null,
+   "date_utc": "2026-11-07T01:00Z",
+   "name": "UConn Huskies at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "TD Garden",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401909524",
+   "week": null,
+   "date_utc": "2026-11-12T00:00Z",
+   "name": "Marquette Golden Eagles at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401918453",
+   "week": null,
+   "date_utc": "2026-11-15T19:00Z",
+   "name": "William & Mary Tribe at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "2729",
+   "away": "W&M",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401921776",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "Michigan Wolverines at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401909495",
+   "week": null,
+   "date_utc": "2026-11-24T22:30Z",
+   "name": "Michigan Wolverines at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "T-Mobile Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401925734",
+   "week": null,
+   "date_utc": "2026-12-02T00:00Z",
+   "name": "Mississippi Valley State Delta Devils at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "2400",
+   "away": "MVSU",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401918951",
+   "week": null,
+   "date_utc": "2026-12-05T17:00Z",
+   "name": "Louisville Cardinals at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "Little Caesars Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921887",
+   "week": null,
+   "date_utc": "2026-12-09T23:30Z",
+   "name": "Michigan Wolverines at Rutgers Scarlet Knights",
+   "home_id": "164",
+   "home": "RUTG",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Jersey Mike\u2019s Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921889",
+   "week": null,
+   "date_utc": "2026-12-12T21:30Z",
+   "name": "Northwestern Wildcats at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "77",
+   "away": "NU",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401925735",
+   "week": null,
+   "date_utc": "2026-12-21T21:00Z",
+   "name": "Detroit Mercy Titans at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "2174",
+   "away": "DETM",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401925736",
+   "week": null,
+   "date_utc": "2026-12-30T17:00Z",
+   "name": "Toledo Rockets at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "2649",
+   "away": "TOL",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921895",
+   "week": null,
+   "date_utc": "2027-01-02T19:00Z",
+   "name": "Washington Huskies at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "264",
+   "away": "WASH",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921903",
+   "week": null,
+   "date_utc": "2027-01-06T00:00Z",
+   "name": "Michigan Wolverines at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921907",
+   "week": null,
+   "date_utc": "2027-01-09T01:00Z",
+   "name": "Purdue Boilermakers at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "2509",
+   "away": "PUR",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921914",
+   "week": null,
+   "date_utc": "2027-01-12T23:30Z",
+   "name": "Minnesota Golden Gophers at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "135",
+   "away": "MINN",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921786",
+   "week": null,
+   "date_utc": "2027-01-16T18:00Z",
+   "name": "Michigan Wolverines at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921929",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Oregon Ducks at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "2483",
+   "away": "ORE",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921938",
+   "week": null,
+   "date_utc": "2027-01-23T20:00Z",
+   "name": "Michigan Wolverines at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401921943",
+   "week": null,
+   "date_utc": "2027-01-27T03:00Z",
+   "name": "Michigan Wolverines at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921947",
+   "week": null,
+   "date_utc": "2027-01-30T05:00Z",
+   "name": "Ohio State Buckeyes at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "194",
+   "away": "OSU",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921866",
+   "week": null,
+   "date_utc": "2027-02-06T05:00Z",
+   "name": "Michigan Wolverines at Wisconsin Badgers",
+   "home_id": "275",
+   "home": "WIS",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Kohl Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921963",
+   "week": null,
+   "date_utc": "2027-02-10T00:00Z",
+   "name": "Illinois Fighting Illini at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921970",
+   "week": null,
+   "date_utc": "2027-02-13T18:00Z",
+   "name": "Michigan State Spartans at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921977",
+   "week": null,
+   "date_utc": "2027-02-17T01:00Z",
+   "name": "Michigan Wolverines at Minnesota Golden Gophers",
+   "home_id": "135",
+   "home": "MINN",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921982",
+   "week": null,
+   "date_utc": "2027-02-20T18:00Z",
+   "name": "Iowa Hawkeyes at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "2294",
+   "away": "IOWA",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921991",
+   "week": null,
+   "date_utc": "2027-02-23T23:00Z",
+   "name": "Michigan Wolverines at Penn State Nittany Lions",
+   "home_id": "213",
+   "home": "PSU",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Bryce Jordan Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921997",
+   "week": null,
+   "date_utc": "2027-02-27T01:00Z",
+   "name": "Michigan Wolverines at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401922009",
+   "week": null,
+   "date_utc": "2027-03-04T23:30Z",
+   "name": "Maryland Terrapins at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401922016",
+   "week": null,
+   "date_utc": "2027-03-07T19:15Z",
+   "name": "Michigan Wolverines at Ohio State Buckeyes",
+   "home_id": "194",
+   "home": "OSU",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Schottenstein Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

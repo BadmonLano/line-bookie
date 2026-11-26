@@ -1,0 +1,978 @@
+{
+ "built": "2026-10-23T18:13:35.815987-04:00",
+ "source": "team.json squad (uefa.europa.conf) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Jan Hanus",
+   "slug": "jan_hanus",
+   "espn_player_id": "141978",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 8.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Klemen Mihelak",
+   "slug": "klemen_mihelak",
+   "espn_player_id": "276091",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "99",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Michal Kukucka",
+   "slug": "michal_kukucka",
+   "espn_player_id": "326755",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "33",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Vojtěch Reiner",
+   "slug": "vojtech_reiner",
+   "espn_player_id": "3145986",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "40",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Dusan Pavlovic",
+   "slug": "dusan_pavlovic",
+   "espn_player_id": "26853",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Filip Novak",
+   "slug": "filip_novak",
+   "espn_player_id": "167559",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "57",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Eduard Sobol",
+   "slug": "eduard_sobol",
+   "espn_player_id": "184088",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Daniel Soucek",
+   "slug": "daniel_soucek",
+   "espn_player_id": "257343",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Nemanja Tekijaski",
+   "slug": "nemanja_tekijaski",
+   "espn_player_id": "275765",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Jiri Sláma",
+   "slug": "jiri_slama",
+   "espn_player_id": "276602",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Nassim Innocenti",
+   "slug": "nassim_innocenti",
+   "espn_player_id": "307478",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "David Nykrin",
+   "slug": "david_nykrin",
+   "espn_player_id": "335276",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Martin Cedidla",
+   "slug": "martin_cedidla",
+   "espn_player_id": "338238",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Kryštof Karban",
+   "slug": "krystof_karban",
+   "espn_player_id": "3102912",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Evžen Malý",
+   "slug": "evzen_maly",
+   "espn_player_id": "3102913",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Vakhtang Chanturishvili",
+   "slug": "vakhtang_chanturishvili",
+   "espn_player_id": "221129",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Jan Suchan",
+   "slug": "jan_suchan",
+   "espn_player_id": "240254",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Richard Sedlacek",
+   "slug": "richard_sedlacek",
+   "espn_player_id": "277226",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Sebastian Nebyla",
+   "slug": "sebastian_nebyla",
+   "espn_player_id": "280810",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Matej Polidar",
+   "slug": "matej_polidar",
+   "espn_player_id": "308366",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Nelson Okeke",
+   "slug": "nelson_okeke",
+   "espn_player_id": "324434",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Garang Kuol",
+   "slug": "garang_kuol",
+   "espn_player_id": "332947",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "36",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Dominik Holly",
+   "slug": "dominik_holly",
+   "espn_player_id": "340709",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Filip Zorvan",
+   "slug": "filip_zorvan",
+   "espn_player_id": "344182",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Roman Horák",
+   "slug": "roman_horak",
+   "espn_player_id": "380418",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Hugo Ahl",
+   "slug": "hugo_ahl",
+   "espn_player_id": "386830",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Adam Kubát",
+   "slug": "adam_kubat",
+   "espn_player_id": "3145987",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Jan Chramosta",
+   "slug": "jan_chramosta",
+   "espn_player_id": "141472",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Lamin Jawo",
+   "slug": "lamin_jawo",
+   "espn_player_id": "241404",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Antonin Rusek",
+   "slug": "antonin_rusek",
+   "espn_player_id": "257078",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Saidou Alioum Moubarak",
+   "slug": "saidou_alioum_moubarak",
+   "espn_player_id": "297099",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Filip Vecheta",
+   "slug": "filip_vecheta",
+   "espn_player_id": "323769",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Kevin-Prince Milla",
+   "slug": "kevin_prince_milla",
+   "espn_player_id": "386215",
+   "current_team": "jablonec",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  }
+ ],
+ "dropped": [],
+ "added": []
+}

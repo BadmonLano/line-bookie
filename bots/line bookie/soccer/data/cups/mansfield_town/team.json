@@ -1,0 +1,979 @@
+{
+ "team_key": "mansfield_town",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Mansfield Town",
+ "abbrev": "MNF",
+ "espn_team_id": "304",
+ "domestic_league": "eng.3",
+ "squad": [
+  {
+   "name": "Liam Roberts",
+   "slug": "liam_roberts",
+   "espn_player_id": "223596",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 10.0,
+    "saves": 21.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Harry Lewis",
+   "slug": "harry_lewis",
+   "espn_player_id": "223980",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 7.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Anthony Núñez",
+   "slug": "anthony_nunez",
+   "espn_player_id": "385241",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Jordan Bowery",
+   "slug": "jordan_bowery",
+   "espn_player_id": "124266",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Elliott Hewitt",
+   "slug": "elliott_hewitt",
+   "espn_player_id": "157988",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Stephen McLaughlin",
+   "slug": "stephen_mclaughlin",
+   "espn_player_id": "158919",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Deji Oshilaja",
+   "slug": "deji_oshilaja",
+   "espn_player_id": "164778",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 16.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Baily Cargill",
+   "slug": "baily_cargill",
+   "espn_player_id": "190939",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Ryan Sweeney",
+   "slug": "ryan_sweeney",
+   "espn_player_id": "214017",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Kyle Knoyle",
+   "slug": "kyle_knoyle",
+   "espn_player_id": "221050",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Luke Bolton",
+   "slug": "luke_bolton",
+   "espn_player_id": "256911",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Frazer Blake-Tracy",
+   "slug": "frazer_blake_tracy",
+   "espn_player_id": "290875",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Owen Dodgson",
+   "slug": "owen_dodgson",
+   "espn_player_id": "325364",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "39",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Regan Hendry",
+   "slug": "regan_hendry",
+   "espn_player_id": "199732",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Louis Reed",
+   "slug": "louis_reed",
+   "espn_player_id": "200960",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 13.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "George Maris",
+   "slug": "george_maris",
+   "espn_player_id": "205982",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Jonathan Russell",
+   "slug": "jonathan_russell",
+   "espn_player_id": "291432",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 3.0,
+    "shots": 21.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Liam Thompson",
+   "slug": "liam_thompson",
+   "espn_player_id": "312539",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 9.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Nathan Moriah-Welsh",
+   "slug": "nathan_moriah_welsh",
+   "espn_player_id": "316545",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 2.0,
+    "shots": 8.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "George Abbott",
+   "slug": "george_abbott",
+   "espn_player_id": "348265",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "40",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Ollie Taylor",
+   "slug": "ollie_taylor",
+   "espn_player_id": "376395",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "David McGoldrick",
+   "slug": "david_mcgoldrick",
+   "espn_player_id": "41384",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 8.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Lucas Akins",
+   "slug": "lucas_akins",
+   "espn_player_id": "98512",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 11.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Michael Smith",
+   "slug": "michael_smith",
+   "espn_player_id": "180496",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 6.0,
+    "assists": 2.0,
+    "shots": 29.0,
+    "shots_on_target": 12.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Rhys Oates",
+   "slug": "rhys_oates",
+   "espn_player_id": "182065",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 2.0,
+    "shots": 18.0,
+    "shots_on_target": 9.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  },
+  {
+   "name": "Tyler Roberts",
+   "slug": "tyler_roberts",
+   "espn_player_id": "219391",
+   "current_team": "mansfield_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.3",
+    "season_display": "2026-27 English League One"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Liam Roberts",
+   "position": "G"
+  },
+  {
+   "name": "Harry Lewis",
+   "position": "M"
+  },
+  {
+   "name": "Anthony Núñez",
+   "position": "G"
+  },
+  {
+   "name": "Jordan Bowery",
+   "position": "D"
+  },
+  {
+   "name": "Elliott Hewitt",
+   "position": "D"
+  },
+  {
+   "name": "Stephen McLaughlin",
+   "position": "D"
+  },
+  {
+   "name": "Deji Oshilaja",
+   "position": "D"
+  },
+  {
+   "name": "Baily Cargill",
+   "position": "D"
+  },
+  {
+   "name": "Ryan Sweeney",
+   "position": "D"
+  },
+  {
+   "name": "Kyle Knoyle",
+   "position": "D"
+  },
+  {
+   "name": "Luke Bolton",
+   "position": "D"
+  },
+  {
+   "name": "Frazer Blake-Tracy",
+   "position": "D"
+  },
+  {
+   "name": "Owen Dodgson",
+   "position": "D"
+  },
+  {
+   "name": "Regan Hendry",
+   "position": "M"
+  },
+  {
+   "name": "Louis Reed",
+   "position": "M"
+  },
+  {
+   "name": "George Maris",
+   "position": "M"
+  },
+  {
+   "name": "Jonathan Russell",
+   "position": "D"
+  },
+  {
+   "name": "Liam Thompson",
+   "position": "M"
+  },
+  {
+   "name": "Nathan Moriah-Welsh",
+   "position": "M"
+  },
+  {
+   "name": "George Abbott",
+   "position": "M"
+  },
+  {
+   "name": "Ollie Taylor",
+   "position": "M"
+  },
+  {
+   "name": "David McGoldrick",
+   "position": "F"
+  },
+  {
+   "name": "Lucas Akins",
+   "position": "F"
+  },
+  {
+   "name": "Michael Smith",
+   "position": "F"
+  },
+  {
+   "name": "Rhys Oates",
+   "position": "F"
+  },
+  {
+   "name": "Tyler Roberts",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.476,
+  "def": 2.1794,
+  "source": "strength model (91 ESPN results, eng.3)",
+  "form": "DWDWW",
+  "name": "Mansfield Town",
+  "built": "2026-10-26T17:21:03.520107-04:00"
+ },
+ "key_players": [
+  "Michael Smith",
+  "Jonathan Russell",
+  "Nathan Moriah-Welsh"
+ ],
+ "keeper": "Liam Roberts",
+ "venue": {
+  "stadium": "One Call Stadium",
+  "city": "Mansfield",
+  "country": "England",
+  "lat": 53.133,
+  "lon": -1.2,
+  "tz": "Europe/London",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule eng.3"
+ },
+ "schedule": [],
+ "built": "2026-10-26T17:21:04.615009-04:00"
+}

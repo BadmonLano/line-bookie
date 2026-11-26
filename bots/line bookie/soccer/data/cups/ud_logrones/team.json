@@ -1,0 +1,923 @@
+{
+ "team_key": "ud_logrones",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "UD Logroñés",
+ "abbrev": "LOG",
+ "espn_team_id": "7206",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Fermin Sobrón",
+   "slug": "fermin_sobron",
+   "espn_player_id": "231238",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Taliby Konate",
+   "slug": "taliby_konate",
+   "espn_player_id": "280617",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eric Gamen Morales",
+   "slug": "eric_gamen_morales",
+   "espn_player_id": "3122613",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Navarro",
+   "slug": "david_navarro",
+   "espn_player_id": "180290",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eduardo Cabetas",
+   "slug": "eduardo_cabetas",
+   "espn_player_id": "279729",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Camacho",
+   "slug": "sergio_camacho",
+   "espn_player_id": "311487",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos García",
+   "slug": "carlos_garcia",
+   "espn_player_id": "311772",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Pedreño",
+   "slug": "manuel_pedreno",
+   "espn_player_id": "354215",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Val",
+   "slug": "jose_val",
+   "espn_player_id": "374853",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bolo",
+   "slug": "bolo",
+   "espn_player_id": "375460",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Sálamo",
+   "slug": "jorge_salamo",
+   "espn_player_id": "395457",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaime Vallejo",
+   "slug": "jaime_vallejo",
+   "espn_player_id": "399600",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eder Larrea",
+   "slug": "eder_larrea",
+   "espn_player_id": "413129",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Ocón",
+   "slug": "sergio_ocon",
+   "espn_player_id": "413142",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Barandalla Ostiz",
+   "slug": "miguel_barandalla_ostiz",
+   "espn_player_id": "3122611",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adei Mendinueta Pérez De Villarreal",
+   "slug": "adei_mendinueta_perez_de_villarreal",
+   "espn_player_id": "3140592",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Marí",
+   "slug": "miguel_mari",
+   "espn_player_id": "169767",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Enrique Rivero Pérez",
+   "slug": "enrique_rivero_perez",
+   "espn_player_id": "173018",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mikel Zabala",
+   "slug": "mikel_zabala",
+   "espn_player_id": "333334",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Maroto",
+   "slug": "mario_maroto",
+   "espn_player_id": "362593",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Anai Morales",
+   "slug": "anai_morales",
+   "espn_player_id": "413124",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Latif Issman",
+   "slug": "latif_issman",
+   "espn_player_id": "413130",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Martínez Alonso",
+   "slug": "daniel_martinez_alonso",
+   "espn_player_id": "3140589",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marcos Baselga",
+   "slug": "marcos_baselga",
+   "espn_player_id": "300863",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguelete",
+   "slug": "miguelete",
+   "espn_player_id": "311296",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Amigo",
+   "slug": "david_amigo",
+   "espn_player_id": "316148",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Albert Rosas",
+   "slug": "albert_rosas",
+   "espn_player_id": "326550",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Papa Dame Ba",
+   "slug": "papa_dame_ba",
+   "espn_player_id": "395234",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ismael Santana",
+   "slug": "ismael_santana",
+   "espn_player_id": "397117",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Raúl Bello",
+   "slug": "raul_bello",
+   "espn_player_id": "418614",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ibai Asenjo",
+   "slug": "ibai_asenjo",
+   "espn_player_id": "421929",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Julen Berasategi Hernández",
+   "slug": "julen_berasategi_hernandez",
+   "espn_player_id": "3140590",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Prince Chinedu Kevins Brito",
+   "slug": "prince_chinedu_kevins_brito",
+   "espn_player_id": "3140591",
+   "current_team": "ud_logrones",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Fermin Sobrón",
+   "position": "G"
+  },
+  {
+   "name": "Taliby Konate",
+   "position": "G"
+  },
+  {
+   "name": "Eric Gamen Morales",
+   "position": "G"
+  },
+  {
+   "name": "David Navarro",
+   "position": "D"
+  },
+  {
+   "name": "Eduardo Cabetas",
+   "position": "D"
+  },
+  {
+   "name": "Sergio Camacho",
+   "position": "D"
+  },
+  {
+   "name": "Carlos García",
+   "position": "D"
+  },
+  {
+   "name": "Manuel Pedreño",
+   "position": "D"
+  },
+  {
+   "name": "José Val",
+   "position": "D"
+  },
+  {
+   "name": "Bolo",
+   "position": "D"
+  },
+  {
+   "name": "Jorge Sálamo",
+   "position": "D"
+  },
+  {
+   "name": "Jaime Vallejo",
+   "position": "D"
+  },
+  {
+   "name": "Eder Larrea",
+   "position": "D"
+  },
+  {
+   "name": "Sergio Ocón",
+   "position": "D"
+  },
+  {
+   "name": "Miguel Barandalla Ostiz",
+   "position": "D"
+  },
+  {
+   "name": "Adei Mendinueta Pérez De Villarreal",
+   "position": "D"
+  },
+  {
+   "name": "Miguel Marí",
+   "position": "M"
+  },
+  {
+   "name": "Enrique Rivero Pérez",
+   "position": "M"
+  },
+  {
+   "name": "Mikel Zabala",
+   "position": "M"
+  },
+  {
+   "name": "Mario Maroto",
+   "position": "M"
+  },
+  {
+   "name": "Anai Morales",
+   "position": "M"
+  },
+  {
+   "name": "Latif Issman",
+   "position": "M"
+  },
+  {
+   "name": "Daniel Martínez Alonso",
+   "position": "M"
+  },
+  {
+   "name": "Marcos Baselga",
+   "position": "F"
+  },
+  {
+   "name": "Miguelete",
+   "position": "F"
+  },
+  {
+   "name": "David Amigo",
+   "position": "F"
+  },
+  {
+   "name": "Albert Rosas",
+   "position": "F"
+  },
+  {
+   "name": "Papa Dame Ba",
+   "position": "F"
+  },
+  {
+   "name": "Ismael Santana",
+   "position": "F"
+  },
+  {
+   "name": "Raúl Bello",
+   "position": "F"
+  },
+  {
+   "name": "Ibai Asenjo",
+   "position": "F"
+  },
+  {
+   "name": "Julen Berasategi Hernández",
+   "position": "F"
+  },
+  {
+   "name": "Prince Chinedu Kevins Brito",
+   "position": "F"
+  }
+ ],
+ "roster_size": 33,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4395,
+  "def": 2.2754,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "DL",
+  "name": "UD Logroñés",
+  "built": "2026-10-26T17:17:37.683766-04:00"
+ },
+ "key_players": [
+  "David Navarro",
+  "Eduardo Cabetas",
+  "Sergio Camacho"
+ ],
+ "keeper": "Fermin Sobrón",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:38.655448-04:00"
+}

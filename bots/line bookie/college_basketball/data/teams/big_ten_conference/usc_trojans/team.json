@@ -1,0 +1,621 @@
+{
+ "team_key": "usc_trojans",
+ "display_name": "USC Trojans",
+ "abbrev": "USC",
+ "espn_team_id": "30",
+ "conference": "Big Ten Conference",
+ "conference_key": "big_ten_conference",
+ "location": "USC",
+ "roster_size": 14,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401926771",
+   "week": null,
+   "date_utc": "2026-11-03T03:30Z",
+   "name": "Milwaukee Panthers at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "270",
+   "away": "MILW",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401919029",
+   "week": null,
+   "date_utc": "2026-11-09T04:00Z",
+   "name": "USC Trojans at Wichita State Shockers",
+   "home_id": "2724",
+   "home": "WICH",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Tahoe Blue Event Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918054",
+   "week": null,
+   "date_utc": "2026-11-12T04:00Z",
+   "name": "USC Trojans at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401926772",
+   "week": null,
+   "date_utc": "2026-11-16T00:00Z",
+   "name": "Arkansas-Pine Bluff Golden Lions at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "2029",
+   "away": "UAPB",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401926773",
+   "week": null,
+   "date_utc": "2026-11-20T04:00Z",
+   "name": "Tarleton State Texans at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "2627",
+   "away": "TAR",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401926774",
+   "week": null,
+   "date_utc": "2026-11-23T01:00Z",
+   "name": "Louisiana Ragin' Cajuns at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "309",
+   "away": "UL",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401921670",
+   "week": null,
+   "date_utc": "2026-11-25T21:30Z",
+   "name": "South Carolina Gamecocks at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Acrisure Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401921673",
+   "week": null,
+   "date_utc": "2026-11-26T21:30Z",
+   "name": "Utah State Aggies at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "328",
+   "away": "USU",
+   "venue": "Acrisure Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401921879",
+   "week": null,
+   "date_utc": "2026-12-03T03:30Z",
+   "name": "Washington Huskies at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "264",
+   "away": "WASH",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921880",
+   "week": null,
+   "date_utc": "2026-12-05T21:00Z",
+   "name": "USC Trojans at Oregon Ducks",
+   "home_id": "2483",
+   "home": "ORE",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Matthew Knight Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401917563",
+   "week": null,
+   "date_utc": "2026-12-09T02:30Z",
+   "name": "USC Trojans at San Diego Toreros",
+   "home_id": "301",
+   "home": "USD",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Jenny Craig Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401921136",
+   "week": null,
+   "date_utc": "2026-12-13T19:00Z",
+   "name": "USC Trojans at Texas Tech Red Raiders",
+   "home_id": "2641",
+   "home": "TTU",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Dickies Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401920883",
+   "week": null,
+   "date_utc": "2026-12-19T21:30Z",
+   "name": "Jacksonville Dolphins at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "294",
+   "away": "JAX",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401926775",
+   "week": null,
+   "date_utc": "2026-12-23T03:00Z",
+   "name": "Western Michigan Broncos at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "2711",
+   "away": "WMU",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921892",
+   "week": null,
+   "date_utc": "2026-12-30T23:00Z",
+   "name": "USC Trojans at Purdue Boilermakers",
+   "home_id": "2509",
+   "home": "PUR",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Mackey Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921782",
+   "week": null,
+   "date_utc": "2027-01-02T19:00Z",
+   "name": "USC Trojans at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921901",
+   "week": null,
+   "date_utc": "2027-01-06T01:00Z",
+   "name": "USC Trojans at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921908",
+   "week": null,
+   "date_utc": "2027-01-09T00:00Z",
+   "name": "USC Trojans at Rutgers Scarlet Knights",
+   "home_id": "164",
+   "home": "RUTG",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Jersey Mike\u2019s Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921917",
+   "week": null,
+   "date_utc": "2027-01-13T03:00Z",
+   "name": "Michigan State Spartans at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921860",
+   "week": null,
+   "date_utc": "2027-01-16T23:00Z",
+   "name": "Wisconsin Badgers at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "275",
+   "away": "WIS",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921938",
+   "week": null,
+   "date_utc": "2027-01-23T20:00Z",
+   "name": "Michigan Wolverines at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401921944",
+   "week": null,
+   "date_utc": "2027-01-28T02:00Z",
+   "name": "USC Trojans at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921949",
+   "week": null,
+   "date_utc": "2027-01-30T19:00Z",
+   "name": "USC Trojans at Northwestern Wildcats",
+   "home_id": "77",
+   "home": "NU",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Welsh-Ryan Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921955",
+   "week": null,
+   "date_utc": "2027-02-04T03:30Z",
+   "name": "Iowa Hawkeyes at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "2294",
+   "away": "IOWA",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921960",
+   "week": null,
+   "date_utc": "2027-02-06T21:00Z",
+   "name": "Minnesota Golden Gophers at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "135",
+   "away": "MINN",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921967",
+   "week": null,
+   "date_utc": "2027-02-11T03:30Z",
+   "name": "USC Trojans at Washington Huskies",
+   "home_id": "264",
+   "home": "WASH",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Alaska Airlines Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921973",
+   "week": null,
+   "date_utc": "2027-02-13T22:30Z",
+   "name": "UCLA Bruins at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921986",
+   "week": null,
+   "date_utc": "2027-02-20T20:00Z",
+   "name": "Ohio State Buckeyes at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "194",
+   "away": "OSU",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401921990",
+   "week": null,
+   "date_utc": "2027-02-24T02:00Z",
+   "name": "USC Trojans at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401922001",
+   "week": null,
+   "date_utc": "2027-02-27T23:00Z",
+   "name": "Oregon Ducks at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "2483",
+   "away": "ORE",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401922006",
+   "week": null,
+   "date_utc": "2027-03-03T02:00Z",
+   "name": "Penn State Nittany Lions at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "213",
+   "away": "PSU",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401922012",
+   "week": null,
+   "date_utc": "2027-03-06T22:30Z",
+   "name": "USC Trojans at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

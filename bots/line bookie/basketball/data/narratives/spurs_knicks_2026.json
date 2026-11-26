@@ -1,0 +1,109 @@
+{
+  "_README": [
+    "PRE-GAME ONLY. Nothing in here may reveal how a game went.",
+    "",
+    "Deliberately absent, because including any of it would turn the blind run into the",
+    "oracle run: game results, the real series score at any point, Trump being booed (that",
+    "happened during Game 3), post-game arrest counts, the parade, the final 4-1.",
+    "",
+    "Also absent on purpose: the REAL series standing before each game. In a blind sim the",
+    "coaches' own series may have diverged from history - telling them 'you are down 0-2'",
+    "when their sim has them 1-1 both leaks and contradicts. Series state reaches them",
+    "through series_memory, built from THEIR games.",
+    "",
+    "confidence: 'reported' = a cited source said it. 'unsourced' = someone typed it."
+  ],
+  "series": "spurs_knicks",
+  "season": 2026,
+  "series_context": {
+    "matchup": "San Antonio Spurs (West 2, 62-20) vs New York Knicks (East 3, 53-29)",
+    "format": "best of seven, 2-2-1-1-1, San Antonio holds home court",
+    "spurs_path": "beat Portland 4-1, Minnesota 4-2, Oklahoma City 4-3 in the West finals",
+    "knicks_path": "beat Atlanta 4-2, swept Philadelphia 4-0, swept Cleveland 4-0",
+    "spurs_storyline": [
+      "Second Finals trip since 2014; second-youngest team ever to reach one (avg 25.06)",
+      "Victor Wembanyama, third season: unanimous Defensive Player of the Year, youngest ever to win it, third in MVP voting",
+      "De'Aaron Fox arrived mid-season from Sacramento",
+      "Mitch Johnson in his first full season as head coach after Gregg Popovich stepped down",
+      "40-game turnaround from 22-60 two seasons ago",
+      "Arrived off a seven-game conference final; the Knicks have been idle"
+    ],
+    "knicks_storyline": [
+      "53 years without a title, last won in 1973",
+      "First Finals appearance since 1999 - when they lost to these same Spurs in five",
+      "Mike Brown in his first season, following Tom Thibodeau's departure",
+      "Carrying a 13-game postseason winning streak into the series",
+      "Brunson, Hart and Bridges chasing the first trio to win an NCAA and an NBA title together",
+      "Swept their way through the East; long layoff, question is rhythm versus rust"
+    ],
+    "history": "Rematch of the 1999 Finals (San Antonio in five) and of the 2025 NBA Cup final (New York 124-113)",
+    "sources": [
+      {"claim": "seeds, records, paths, storylines, venues", "url": "https://en.wikipedia.org/wiki/2026_NBA_Finals", "date": "2026-09-03", "confidence": "reported"}
+    ]
+  },
+  "games": {
+    "1": {
+      "summary": "Finals opener in San Antonio. The Spurs are coming off a seven-game war with Oklahoma City; the Knicks have been idle since sweeping Cleveland and bring a 13-game postseason winning streak. Rhythm against rust, and the crowd expects a statement.",
+      "venue": "San Antonio",
+      "crowd": "home opener for a 62-win team in its first Finals of the Wembanyama era",
+      "storyline": "Spurs fatigue after a seven-game series vs Knicks rust after a long layoff",
+      "in_the_building": [],
+      "injury_news": [],
+      "sources": [{"claim": "paths and layoff", "url": "https://en.wikipedia.org/wiki/2026_NBA_Finals", "date": "2026-09-03", "confidence": "reported"}]
+    },
+    "2": {
+      "summary": "Second game in San Antonio before the series moves to New York. Whatever the opener revealed, both benches have had two days to answer it.",
+      "venue": "San Antonio",
+      "crowd": "second straight in San Antonio",
+      "storyline": "adjustment game; the road team has not yet had to play in front of a Finals crowd at the Garden",
+      "in_the_building": [],
+      "injury_news": [],
+      "sources": []
+    },
+    "3": {
+      "summary": "First Finals game at Madison Square Garden since 1999. President Donald Trump is attending at the invitation of owner James Dolan - the first sitting president ever to attend an NBA Finals game - and the building is under a security operation unlike any regular Finals night.",
+      "venue": "Madison Square Garden, New York",
+      "crowd": "first Finals game in the Garden in 27 years; the traditional Plaza33 watch party outside the arena was cancelled by NYPD in coordination with the Secret Service, so the street energy is displaced into the building",
+      "in_the_building": [
+        "President Donald Trump, on James Dolan's invitation - first sitting president at an NBA Finals game"
+      ],
+      "security_and_atmosphere": [
+        "NYPD restricted zone between Sixth and Eighth avenues, 30th to 35th streets, from 4pm",
+        "Seventh and Eighth avenues closed to vehicles and pedestrians",
+        "Five entry points, TSA-level screening, no-bag policy, New Year's Eve protocols",
+        "Ticketholders told to arrive roughly two hours early to clear screening",
+        "Mayor Mamdani set up free watch parties at Bryant Park, Central Park and Brooklyn Bowl"
+      ],
+      "storyline": "the loudest, most heavily policed building of the series; a home crowd 27 years hungry and a political spectacle on top of it",
+      "injury_news": [],
+      "sources": [
+        {"claim": "Trump attending, first sitting president, Dolan invitation", "url": "https://en.wikipedia.org/wiki/2026_NBA_Finals", "date": "2026-09-03", "confidence": "reported"},
+        {"claim": "security perimeter, screening, cancelled Plaza33 party, Mamdani watch parties", "url": "https://ny1.com/nyc/manhattan/news/2026/06/08/security-madison-square-garden-trump-knicks-spurs-game-3-nba-finals", "date": "2026-06-08T12:10 ET, before tip-off", "confidence": "reported"}
+      ]
+    },
+    "4": {
+      "summary": "Second game at the Garden. The building has had one Finals night to find its voice and the visitors have had one to get used to it.",
+      "venue": "Madison Square Garden, New York",
+      "crowd": "second straight at the Garden, no special security operation reported",
+      "storyline": "the road team's adjustment game in a hostile building",
+      "in_the_building": [],
+      "injury_news": [],
+      "sources": []
+    },
+    "5": {
+      "summary": "Back to San Antonio. Whatever the series looks like, this is the last game guaranteed to be played in Texas.",
+      "venue": "San Antonio",
+      "crowd": "home crowd, and the last certain home game of the season",
+      "storyline": "series returns west; urgency on both benches",
+      "in_the_building": [],
+      "injury_news": [],
+      "sources": []
+    }
+  },
+  "_date_note": [
+    "Wikipedia lists the games as June 3, 5, 8, 10, 13. Our backtest boxes are stamped June",
+    "4, 6, 9, 11, 14 - a consistent one-day offset, almost certainly the ESPN pull recording",
+    "UTC dates for evening US tip-offs. Narratives are keyed by GAME NUMBER, so it does not",
+    "matter here, but it is worth knowing before anyone joins these tables on date."
+  ]
+}

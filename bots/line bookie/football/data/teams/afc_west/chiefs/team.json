@@ -1,0 +1,322 @@
+{
+ "team_key": "chiefs",
+ "display_name": "Kansas City Chiefs",
+ "abbrev": "KC",
+ "espn_team_id": "12",
+ "conference": "AFC",
+ "division": "AFC West",
+ "division_key": "afc_west",
+ "location": "Kansas City",
+ "roster_size": 77,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872931",
+   "week": 1,
+   "date_utc": "2026-09-15T00:15Z",
+   "name": "Denver Broncos at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "10",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401872945",
+   "week": 2,
+   "date_utc": "2026-09-21T00:20Z",
+   "name": "Indianapolis Colts at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "30",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872952",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Kansas City Chiefs at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "24",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872976",
+   "week": 4,
+   "date_utc": "2026-10-04T20:25Z",
+   "name": "Kansas City Chiefs at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "30",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873006",
+   "week": 6,
+   "date_utc": "2026-10-18T20:25Z",
+   "name": "Los Angeles Chargers at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "22",
+   "away_score": "6",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873022",
+   "week": 7,
+   "date_utc": "2026-10-26T00:20Z",
+   "name": "Kansas City Chiefs at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "3",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873033",
+   "week": 8,
+   "date_utc": "2026-11-01T21:25Z",
+   "name": "Kansas City Chiefs at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873045",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "New York Jets at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873058",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Kansas City Chiefs at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873067",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Arizona Cardinals at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873082",
+   "week": 12,
+   "date_utc": "2026-11-27T01:20Z",
+   "name": "Kansas City Chiefs at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873096",
+   "week": 13,
+   "date_utc": "2026-12-04T01:15Z",
+   "name": "Kansas City Chiefs at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873119",
+   "week": 14,
+   "date_utc": "2026-12-13T21:25Z",
+   "name": "Kansas City Chiefs at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873139",
+   "week": 15,
+   "date_utc": "2026-12-22T01:15Z",
+   "name": "New England Patriots at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873153",
+   "week": 16,
+   "date_utc": "2026-12-27T21:25Z",
+   "name": "San Francisco 49ers at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873158",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Kansas City Chiefs at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873178",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Las Vegas Raiders at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

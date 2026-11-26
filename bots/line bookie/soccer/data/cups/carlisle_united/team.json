@@ -1,0 +1,1398 @@
+{
+ "team_key": "carlisle_united",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Carlisle United",
+ "abbrev": "CAR",
+ "espn_team_id": "322",
+ "domestic_league": "eng.4",
+ "squad": [
+  {
+   "name": "Harry Lewis",
+   "slug": "harry_lewis",
+   "espn_player_id": "223980",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "1",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 14.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 28.0,
+    "saves": 29.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jude Smith",
+   "slug": "jude_smith",
+   "espn_player_id": "291503",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "23",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Gabriel Breeze",
+   "slug": "gabriel_breeze",
+   "espn_player_id": "312668",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 32.0,
+    "yellow_cards": 5.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 43.0,
+    "saves": 120.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Thomas Randall",
+   "slug": "thomas_randall",
+   "espn_player_id": "397567",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "41",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Paul Dummett",
+   "slug": "paul_dummett",
+   "espn_player_id": "167118",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 35,
+   "status": {
+    "id": "2",
+    "name": "Inactive",
+    "type": "inactive"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Terell Thomas",
+   "slug": "terell_thomas",
+   "espn_player_id": "212674",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 32.0,
+    "yellow_cards": 5.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 26.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 46.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Aaron Hayden",
+   "slug": "aaron_hayden",
+   "espn_player_id": "222458",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 24.0,
+    "yellow_cards": 10.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 17.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 32.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Ben Barclay",
+   "slug": "ben_barclay",
+   "espn_player_id": "243468",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 22.0,
+    "yellow_cards": 6.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 16.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 21.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Archie Davies",
+   "slug": "archie_davies",
+   "espn_player_id": "243613",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 21.0,
+    "yellow_cards": 7.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 8.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 34.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Sam Lavelle",
+   "slug": "sam_lavelle",
+   "espn_player_id": "260778",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 37.0,
+    "yellow_cards": 7.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 1.0,
+    "shots": 28.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 51.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Cameron Harper",
+   "slug": "cameron_harper",
+   "espn_player_id": "270302",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 36.0,
+    "yellow_cards": 5.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 3.0,
+    "shots": 15.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 40.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Charlie Mcarthur",
+   "slug": "charlie_mcarthur",
+   "espn_player_id": "322598",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jack Ellis",
+   "slug": "jack_ellis",
+   "espn_player_id": "328816",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 21.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 3.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Joshua Williams",
+   "slug": "joshua_williams",
+   "espn_player_id": "333428",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Aran Fitzpatrick",
+   "slug": "aran_fitzpatrick",
+   "espn_player_id": "376757",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 20,
+   "status": {
+    "id": "2",
+    "name": "Inactive",
+    "type": "inactive"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Hayden Atkinson",
+   "slug": "hayden_atkinson",
+   "espn_player_id": "393652",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Kadeem Harris",
+   "slug": "kadeem_harris",
+   "espn_player_id": "142244",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "40",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 30.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 2.0,
+    "shots": 41.0,
+    "shots_on_target": 12.0,
+    "goals_conceded": 33.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Joshua Vela",
+   "slug": "joshua_vela",
+   "espn_player_id": "158281",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 32,
+   "status": {
+    "id": "2",
+    "name": "Inactive",
+    "type": "inactive"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 29.0,
+    "yellow_cards": 8.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 13.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 38.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Dylan McGeouch",
+   "slug": "dylan_mcgeouch",
+   "espn_player_id": "162822",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Elliot Embleton",
+   "slug": "elliot_embleton",
+   "espn_player_id": "227782",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 18.0,
+    "yellow_cards": 3.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 3.0,
+    "shots": 19.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Will Patching",
+   "slug": "will_patching",
+   "espn_player_id": "228496",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "42",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Callum Guy",
+   "slug": "callum_guy",
+   "espn_player_id": "236055",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 29,
+   "status": {
+    "id": "2",
+    "name": "Inactive",
+    "type": "inactive"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 20.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Callum Whelan",
+   "slug": "callum_whelan",
+   "espn_player_id": "285688",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "43",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 23.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 19.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 27.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Stephen Wearne",
+   "slug": "stephen_wearne",
+   "espn_player_id": "291246",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "39",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 29.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 3.0,
+    "shots": 30.0,
+    "shots_on_target": 11.0,
+    "goals_conceded": 33.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Sean Fusire",
+   "slug": "sean_fusire",
+   "espn_player_id": "352803",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "45",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 14.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 8.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 16.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jake Allan",
+   "slug": "jake_allan",
+   "espn_player_id": "388669",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Sam Hetherington",
+   "slug": "sam_hetherington",
+   "espn_player_id": "388823",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Seb Mason",
+   "slug": "seb_mason",
+   "espn_player_id": "393654",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "35",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jonah Lowes",
+   "slug": "jonah_lowes",
+   "espn_player_id": "396098",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "36",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Charlie Wyke",
+   "slug": "charlie_wyke",
+   "espn_player_id": "172009",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 16.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 19.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jordan Jones",
+   "slug": "jordan_jones",
+   "espn_player_id": "181509",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 21.0,
+    "yellow_cards": 6.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 27.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 29.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Cedwyn Scott",
+   "slug": "cedwyn_scott",
+   "espn_player_id": "270570",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 21.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 15.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Georgie Kelly",
+   "slug": "georgie_kelly",
+   "espn_player_id": "275686",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 18.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 5.0,
+    "assists": 1.0,
+    "shots": 23.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Matthew Dennis",
+   "slug": "matthew_dennis",
+   "espn_player_id": "307075",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 17.0,
+    "yellow_cards": 3.0,
+    "red_cards": 1.0,
+    "goals": 6.0,
+    "assists": 1.0,
+    "shots": 32.0,
+    "shots_on_target": 12.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Joe Hugill",
+   "slug": "joe_hugill",
+   "espn_player_id": "308225",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 17.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 28.0,
+    "shots_on_target": 15.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Joe Bevan",
+   "slug": "joe_bevan",
+   "espn_player_id": "352390",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "37",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 14.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Anton Dudik",
+   "slug": "anton_dudik",
+   "espn_player_id": "380611",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 21,
+   "status": {
+    "id": "2",
+    "name": "Inactive",
+    "type": "inactive"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Freddie O'Donoghue",
+   "slug": "freddie_o_donoghue",
+   "espn_player_id": "390647",
+   "current_team": "carlisle_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Harry Lewis",
+   "position": "M"
+  },
+  {
+   "name": "Jude Smith",
+   "position": "G"
+  },
+  {
+   "name": "Gabriel Breeze",
+   "position": "G"
+  },
+  {
+   "name": "Thomas Randall",
+   "position": "G"
+  },
+  {
+   "name": "Paul Dummett",
+   "position": "D"
+  },
+  {
+   "name": "Terell Thomas",
+   "position": "D"
+  },
+  {
+   "name": "Aaron Hayden",
+   "position": "D"
+  },
+  {
+   "name": "Ben Barclay",
+   "position": "D"
+  },
+  {
+   "name": "Archie Davies",
+   "position": "D"
+  },
+  {
+   "name": "Sam Lavelle",
+   "position": "D"
+  },
+  {
+   "name": "Cameron Harper",
+   "position": "F"
+  },
+  {
+   "name": "Charlie Mcarthur",
+   "position": "D"
+  },
+  {
+   "name": "Jack Ellis",
+   "position": "D"
+  },
+  {
+   "name": "Joshua Williams",
+   "position": "F"
+  },
+  {
+   "name": "Aran Fitzpatrick",
+   "position": "D"
+  },
+  {
+   "name": "Hayden Atkinson",
+   "position": "D"
+  },
+  {
+   "name": "Kadeem Harris",
+   "position": "M"
+  },
+  {
+   "name": "Joshua Vela",
+   "position": "M"
+  },
+  {
+   "name": "Dylan McGeouch",
+   "position": "M"
+  },
+  {
+   "name": "Elliot Embleton",
+   "position": "M"
+  },
+  {
+   "name": "Will Patching",
+   "position": "M"
+  },
+  {
+   "name": "Callum Guy",
+   "position": "M"
+  },
+  {
+   "name": "Callum Whelan",
+   "position": "M"
+  },
+  {
+   "name": "Stephen Wearne",
+   "position": "M"
+  },
+  {
+   "name": "Sean Fusire",
+   "position": "M"
+  },
+  {
+   "name": "Jake Allan",
+   "position": "M"
+  },
+  {
+   "name": "Sam Hetherington",
+   "position": "M"
+  },
+  {
+   "name": "Seb Mason",
+   "position": "M"
+  },
+  {
+   "name": "Jonah Lowes",
+   "position": "M"
+  },
+  {
+   "name": "Charlie Wyke",
+   "position": "F"
+  },
+  {
+   "name": "Jordan Jones",
+   "position": "F"
+  },
+  {
+   "name": "Cedwyn Scott",
+   "position": "F"
+  },
+  {
+   "name": "Georgie Kelly",
+   "position": "F"
+  },
+  {
+   "name": "Matthew Dennis",
+   "position": "F"
+  },
+  {
+   "name": "Joe Hugill",
+   "position": "F"
+  },
+  {
+   "name": "Joe Bevan",
+   "position": "M"
+  },
+  {
+   "name": "Anton Dudik",
+   "position": "F"
+  },
+  {
+   "name": "Freddie O'Donoghue",
+   "position": "F"
+  }
+ ],
+ "roster_size": 38,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.3594,
+  "def": 3.1426,
+  "source": "strength model (26 ESPN results, eng.4)",
+  "form": "DLDWL",
+  "name": "Carlisle United",
+  "built": "2026-10-26T17:20:01.784231-04:00"
+ },
+ "key_players": [
+  "Matthew Dennis",
+  "Georgie Kelly",
+  "Kadeem Harris"
+ ],
+ "keeper": "Gabriel Breeze",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:03.568379-04:00"
+}

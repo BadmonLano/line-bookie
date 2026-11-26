@@ -1,0 +1,322 @@
+{
+ "team_key": "lions",
+ "display_name": "Detroit Lions",
+ "abbrev": "DET",
+ "espn_team_id": "8",
+ "conference": "NFC",
+ "division": "NFC North",
+ "division_key": "nfc_north",
+ "location": "Detroit",
+ "roster_size": 83,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872923",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "New Orleans Saints at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "30",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872932",
+   "week": 2,
+   "date_utc": "2026-09-18T00:15Z",
+   "name": "Detroit Lions at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "41",
+   "away_score": "31",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401872954",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "New York Jets at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "24",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872978",
+   "week": 4,
+   "date_utc": "2026-10-05T00:20Z",
+   "name": "Detroit Lions at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "32",
+   "away_score": "26",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872991",
+   "week": 5,
+   "date_utc": "2026-10-11T20:25Z",
+   "name": "Detroit Lions at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "45",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873020",
+   "week": 7,
+   "date_utc": "2026-10-25T20:25Z",
+   "name": "Green Bay Packers at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "17",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873030",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Minnesota Vikings at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873042",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Detroit Lions at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873053",
+   "week": 10,
+   "date_utc": "2026-11-15T14:30Z",
+   "name": "New England Patriots at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "FC Bayern Munich Stadium",
+   "neutral": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873072",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Tampa Bay Buccaneers at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873081",
+   "week": 12,
+   "date_utc": "2026-11-26T18:00Z",
+   "name": "Chicago Bears at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873098",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Detroit Lions at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873117",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Tennessee Titans at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873138",
+   "week": 15,
+   "date_utc": "2026-12-21T01:20Z",
+   "name": "Detroit Lions at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873155",
+   "week": 16,
+   "date_utc": "2026-12-29T01:15Z",
+   "name": "New York Giants at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873169",
+   "week": 17,
+   "date_utc": "2027-01-03T21:25Z",
+   "name": "Detroit Lions at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873176",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Detroit Lions at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

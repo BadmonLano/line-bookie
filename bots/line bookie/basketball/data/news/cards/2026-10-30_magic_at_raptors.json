@@ -1,0 +1,583 @@
+{
+ "game": {
+  "event_id": "401909281",
+  "home": "raptors",
+  "away": "magic",
+  "tip_et": "2026-10-30T19:30-04:00",
+  "hours_to_tip": 0.26
+ },
+ "generated_at": "2026-10-30T19:17:34-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "9835ac517dad",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "The Raptors are also playing the second night of a back-to-back after beating the Magic 129-99 at home on Wednesday.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:18:00+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.9,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/10/30/how-to-watch-magic-at-raptors-injury-report-spread-odds-on-oct-30/92514969007/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "therookiewire.usatoday.com"
+    },
+    {
+     "url": "https://www.orlandosentinel.com/2026/10/28/orlando-magic-toronto-raptors-franz-wagner-desmond-bane-anthony-black-nba-game-recap-scotiabank-arena-sean-sweeney/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "orlandosentinel.com"
+    }
+   ]
+  },
+  {
+   "id": "c8612ccb544d",
+   "kind": "coach_comment",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Magic coach Sean Sweeney said the team lacked physicality at times in Wednesday's loss and that communication and paint defense need to be cleaned up.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T14:44:00+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 8.5,
+    "window_h": 48.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.si.com/nba/magic/onsi/magic-looking-for-revenge-at-raptors-preview-starters-injuries-how-to-watch-01m65m1hh70g",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    }
+   ]
+  },
+  {
+   "id": "72964a8718c5",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jonathan Isaac"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Jonathan Isaac Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T18:29:00+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {
+    "Jonathan Isaac": "magic"
+   },
+   "verify": {
+    "age_h": 28.8,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1ed5465c56ee",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Malachi Smith"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Malachi Smith Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:00:00+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {
+    "Malachi Smith": "raptors"
+   },
+   "verify": {
+    "age_h": 13.2,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1d9f306c50c0",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ja'Kobe Walter",
+    "Tristan da Silva"
+   ],
+   "teams": [
+    "magic",
+    "raptors"
+   ],
+   "claim": "Fantasy Basketball Weekend Streamers: Ja&#39;Kobe Walter, Tristan da Silva starring as injury replacements",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:05:34+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {
+    "Tristan da Silva": "magic",
+    "Ja'Kobe Walter": "raptors"
+   },
+   "verify": {
+    "age_h": 4.1,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/fantasy-basketball-weekend-streamers-jakobe-190534310.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "c379d0ea239f",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "magic",
+    "raptors"
+   ],
+   "claim": "The Raptors start NBA Cup contention today. Are they ready?",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T13:44:50+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 9.5,
+    "window_h": 20.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/raptors-start-nba-cup-contention-134450347.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "abebe8c61dd5",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Black",
+    "Desmond Bane",
+    "Franz Wagner",
+    "Jase Richardson",
+    "Wendell Carter Jr."
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Orlando's projected starters are Anthony Black, Franz Wagner, Wendell Carter Jr., Desmond Bane and Jase Richardson with Paolo Banchero and Jalen Suggs out.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T14:44:00+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {
+    "Wendell Carter Jr.": "magic",
+    "Desmond Bane": "magic",
+    "Franz Wagner": "magic",
+    "Jase Richardson": "magic",
+    "Anthony Black": "magic"
+   },
+   "verify": {
+    "age_h": 8.5,
+    "window_h": 20.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.si.com/nba/magic/onsi/magic-looking-for-revenge-at-raptors-preview-starters-injuries-how-to-watch-01m65m1hh70g",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    },
+    {
+     "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/10/30/how-to-watch-magic-at-raptors-injury-report-spread-odds-on-oct-30/92514969007/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "therookiewire.usatoday.com"
+    }
+   ]
+  },
+  {
+   "id": "135908f24f8b",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Immanuel Quickley",
+    "Ja'Kobe Walter",
+    "Jakob Poeltl",
+    "RJ Barrett",
+    "Scottie Barnes"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Toronto's projected starters are RJ Barrett, Scottie Barnes, Jakob Poeltl, Immanuel Quickley and Ja'Kobe Walter with Kawhi Leonard out.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T14:44:00+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {
+    "RJ Barrett": "raptors",
+    "Ja'Kobe Walter": "raptors",
+    "Immanuel Quickley": "raptors",
+    "Jakob Poeltl": "raptors",
+    "Scottie Barnes": "raptors"
+   },
+   "verify": {
+    "age_h": 8.5,
+    "window_h": 20.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.si.com/nba/magic/onsi/magic-looking-for-revenge-at-raptors-preview-starters-injuries-how-to-watch-01m65m1hh70g",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    },
+    {
+     "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/10/30/how-to-watch-magic-at-raptors-injury-report-spread-odds-on-oct-30/92514969007/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "therookiewire.usatoday.com"
+    }
+   ]
+  },
+  {
+   "id": "5734edff0540",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Friday is both teams' NBA Cup group-play opener, and the Magic are seeking a different result two nights after losing by 30 in the same building.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T14:44:00+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 8.5,
+    "window_h": 720.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.si.com/nba/magic/onsi/magic-looking-for-revenge-at-raptors-preview-starters-injuries-how-to-watch-01m65m1hh70g",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    },
+    {
+     "url": "https://apnews.com/article/toronto-raptors-orlando-magic-6effcd86af20404da0e640d7e8ef677e",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "apnews.com"
+    }
+   ]
+  },
+  {
+   "id": "13c1b7bab870",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dillon Brooks",
+    "Ja'Kobe Walter",
+    "Paul Reed",
+    "Terrence Shannon Jr"
+   ],
+   "teams": [
+    "pistons",
+    "raptors",
+    "suns",
+    "timberwolves"
+   ],
+   "claim": "Friday's fantasy basketball adds and bets to make in the NBA",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:03:01+00:00",
+   "games": [
+    "401909279",
+    "401909281",
+    "401909284",
+    "401909286",
+    "401909901"
+   ],
+   "player_teams": {
+    "Paul Reed": "pistons",
+    "Terrence Shannon Jr": "timberwolves",
+    "Dillon Brooks": "suns",
+    "Ja'Kobe Walter": "raptors"
+   },
+   "verify": {
+    "age_h": 6.2,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50324957/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:55:06+00:00",
+   "games": [
+    "401909278",
+    "401909279",
+    "401909280",
+    "401909281",
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.3,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "f7de0d7d8baa",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Malachi Smith"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Malachi Smith is listed out on a two-way G League assignment and is not available.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T10:00:00+00:00",
+   "games": [
+    "401909281"
+   ],
+   "player_teams": {
+    "Malachi Smith": "raptors"
+   },
+   "verify": {
+    "age_h": 13.2,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_06_00AM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://x.com/SICscore/status/2116272607645290808",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/SICscore"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 14,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

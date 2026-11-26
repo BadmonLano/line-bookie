@@ -1,0 +1,123 @@
+{
+  "name": "Kevon Looney",
+  "slug": "kevon_looney",
+  "espn_player_id": null,
+  "nba_player_id": 1626172,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.581147+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.096,
+      "ts_pct": 0.458,
+      "efg_pct": 0.433,
+      "ast_pct": 0.148,
+      "reb_pct": 0.171,
+      "oreb_pct": 0.132,
+      "dreb_pct": 0.214,
+      "pie": 0.093,
+      "off_rating": 105.3,
+      "def_rating": 115.7,
+      "net_rating": -10.4,
+      "pace": 102.64,
+      "tov_pct": 8.3
+    },
+    "averages": {
+      "gp": 21,
+      "min": 14.6,
+      "pts": 2.8,
+      "reb": 5.6,
+      "ast": 1.6,
+      "fga": 2.9,
+      "fgm": 1.2,
+      "tpa": 0.6,
+      "tpm": 0.1,
+      "fta": 0.5,
+      "ftm": 0.3,
+      "tov": 0.4,
+      "stl": 0.4,
+      "blk": 0.5
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 14.6,
+          "std": null,
+          "n": 21,
+          "source": "2025-26 stint with pelicans"
+        },
+        "fga": {
+          "mean": 2.9,
+          "std": null,
+          "n": 21,
+          "source": "2025-26 stint with pelicans"
+        },
+        "tpa": {
+          "mean": 0.6,
+          "std": null,
+          "n": 21,
+          "source": "2025-26 stint with pelicans"
+        },
+        "pts": {
+          "mean": 2.8,
+          "std": null,
+          "n": 21,
+          "source": "2025-26 stint with pelicans"
+        },
+        "reb": {
+          "mean": 5.6,
+          "std": null,
+          "n": 21,
+          "source": "2025-26 stint with pelicans"
+        },
+        "ast": {
+          "mean": 1.6,
+          "std": null,
+          "n": 21,
+          "source": "2025-26 stint with pelicans"
+        },
+        "tpm": {
+          "mean": 0.1,
+          "std": null,
+          "n": 21,
+          "source": "2025-26 stint with pelicans"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612740 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.581147+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.581147+00:00",
+  "season_team_abbr": "NOP",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "pelicans",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:45.303634+00:00"
+  }
+}

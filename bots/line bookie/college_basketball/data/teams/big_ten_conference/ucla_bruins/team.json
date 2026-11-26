@@ -1,0 +1,604 @@
+{
+ "team_key": "ucla_bruins",
+ "display_name": "UCLA Bruins",
+ "abbrev": "UCLA",
+ "espn_team_id": "26",
+ "conference": "Big Ten Conference",
+ "conference_key": "big_ten_conference",
+ "location": "UCLA",
+ "roster_size": 15,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401909738",
+   "week": null,
+   "date_utc": "2026-11-03T03:00Z",
+   "name": "Arizona Wildcats at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "T-Mobile Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401922219",
+   "week": null,
+   "date_utc": "2026-11-07T03:30Z",
+   "name": "North Florida Ospreys at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2454",
+   "away": "UNF",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401930177",
+   "week": null,
+   "date_utc": "2026-11-11T05:00Z",
+   "name": "Arkansas-Pine Bluff Golden Lions at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2029",
+   "away": "UAPB",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401924265",
+   "week": null,
+   "date_utc": "2026-11-17T03:00Z",
+   "name": "Long Beach State Beach at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "299",
+   "away": "LBSU",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401920158",
+   "week": null,
+   "date_utc": "2026-11-19T03:30Z",
+   "name": "Cal State Fullerton Titans at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2239",
+   "away": "CSUF",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401920905",
+   "week": null,
+   "date_utc": "2026-11-23T00:00Z",
+   "name": "Delaware Blue Hens at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "48",
+   "away": "DEL",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401917547",
+   "week": null,
+   "date_utc": "2026-11-26T22:00Z",
+   "name": "Saint Mary's Gaels at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2608",
+   "away": "SMC",
+   "venue": "Jenny Craig Pavilion",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921875",
+   "week": null,
+   "date_utc": "2026-12-02T03:00Z",
+   "name": "Oregon Ducks at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2483",
+   "away": "ORE",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401926138",
+   "week": null,
+   "date_utc": "2026-12-06T04:30Z",
+   "name": "Gonzaga Bulldogs at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2250",
+   "away": "GONZ",
+   "venue": "Honda Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921890",
+   "week": null,
+   "date_utc": "2026-12-14T01:00Z",
+   "name": "UCLA Bruins at Washington Huskies",
+   "home_id": "264",
+   "home": "WASH",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Alaska Airlines Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401924862",
+   "week": null,
+   "date_utc": "2026-12-19T21:30Z",
+   "name": "Quinnipiac Bobcats at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2514",
+   "away": "QUIN",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401926139",
+   "week": null,
+   "date_utc": "2026-12-22T21:00Z",
+   "name": "UC Riverside Highlanders at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "27",
+   "away": "UCR",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401926140",
+   "week": null,
+   "date_utc": "2026-12-30T03:00Z",
+   "name": "San Diego State Aztecs at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "21",
+   "away": "SDSU",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921894",
+   "week": null,
+   "date_utc": "2027-01-02T23:00Z",
+   "name": "UCLA Bruins at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921904",
+   "week": null,
+   "date_utc": "2027-01-05T23:00Z",
+   "name": "UCLA Bruins at Rutgers Scarlet Knights",
+   "home_id": "164",
+   "home": "RUTG",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Jersey Mike\u2019s Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921911",
+   "week": null,
+   "date_utc": "2027-01-10T01:00Z",
+   "name": "Michigan State Spartans at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921924",
+   "week": null,
+   "date_utc": "2027-01-16T20:00Z",
+   "name": "Washington Huskies at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "264",
+   "away": "WASH",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921861",
+   "week": null,
+   "date_utc": "2027-01-20T03:30Z",
+   "name": "Wisconsin Badgers at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "275",
+   "away": "WIS",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921932",
+   "week": null,
+   "date_utc": "2027-01-23T02:00Z",
+   "name": "UCLA Bruins at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921943",
+   "week": null,
+   "date_utc": "2027-01-27T03:00Z",
+   "name": "Michigan Wolverines at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921790",
+   "week": null,
+   "date_utc": "2027-01-30T17:00Z",
+   "name": "UCLA Bruins at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921952",
+   "week": null,
+   "date_utc": "2027-02-03T02:00Z",
+   "name": "UCLA Bruins at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921959",
+   "week": null,
+   "date_utc": "2027-02-06T05:00Z",
+   "name": "Iowa Hawkeyes at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2294",
+   "away": "IOWA",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921964",
+   "week": null,
+   "date_utc": "2027-02-10T03:00Z",
+   "name": "Minnesota Golden Gophers at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "135",
+   "away": "MINN",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921973",
+   "week": null,
+   "date_utc": "2027-02-13T22:30Z",
+   "name": "UCLA Bruins at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921981",
+   "week": null,
+   "date_utc": "2027-02-18T04:00Z",
+   "name": "Ohio State Buckeyes at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "194",
+   "away": "OSU",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921989",
+   "week": null,
+   "date_utc": "2027-02-21T18:00Z",
+   "name": "UCLA Bruins at Purdue Boilermakers",
+   "home_id": "2509",
+   "home": "PUR",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Mackey Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921994",
+   "week": null,
+   "date_utc": "2027-02-25T01:30Z",
+   "name": "UCLA Bruins at Northwestern Wildcats",
+   "home_id": "77",
+   "home": "NU",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Welsh-Ryan Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401922000",
+   "week": null,
+   "date_utc": "2027-02-28T03:30Z",
+   "name": "Penn State Nittany Lions at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "213",
+   "away": "PSU",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401922007",
+   "week": null,
+   "date_utc": "2027-03-04T03:30Z",
+   "name": "UCLA Bruins at Oregon Ducks",
+   "home_id": "2483",
+   "home": "ORE",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Matthew Knight Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401922012",
+   "week": null,
+   "date_utc": "2027-03-06T22:30Z",
+   "name": "USC Trojans at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

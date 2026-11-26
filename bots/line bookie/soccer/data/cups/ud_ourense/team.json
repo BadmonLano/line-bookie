@@ -1,0 +1,788 @@
+{
+ "team_key": "ud_ourense",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "UD Ourense",
+ "abbrev": "UDO",
+ "espn_team_id": "131474",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Manuel Vizoso",
+   "slug": "manuel_vizoso",
+   "espn_player_id": "353790",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bruno Rielo",
+   "slug": "bruno_rielo",
+   "espn_player_id": "412562",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samuel Rodríguez",
+   "slug": "samuel_rodriguez",
+   "espn_player_id": "200993",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Lucas Fernández",
+   "slug": "lucas_fernandez",
+   "espn_player_id": "300459",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Julio Cabrera",
+   "slug": "julio_cabrera",
+   "espn_player_id": "376014",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Noel González",
+   "slug": "noel_gonzalez",
+   "espn_player_id": "393786",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Igor Irazu",
+   "slug": "igor_irazu",
+   "espn_player_id": "394743",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javi Labrada",
+   "slug": "javi_labrada",
+   "espn_player_id": "412563",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Fernández",
+   "slug": "alvaro_fernandez",
+   "espn_player_id": "412906",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Víctor Nieves",
+   "slug": "victor_nieves",
+   "espn_player_id": "412913",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Ferreiro",
+   "slug": "david_ferreiro",
+   "espn_player_id": "176743",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Bastida",
+   "slug": "alvaro_bastida",
+   "espn_player_id": "319304",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rivelott",
+   "slug": "rivelott",
+   "espn_player_id": "331446",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Tejón Naves",
+   "slug": "diego_tejon_naves",
+   "espn_player_id": "399541",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Champi",
+   "slug": "champi",
+   "espn_player_id": "412908",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Roi Currás",
+   "slug": "roi_curras",
+   "espn_player_id": "412912",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alvaro Soriano Estevez",
+   "slug": "alvaro_soriano_estevez",
+   "espn_player_id": "3132946",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo Santalices Suarez",
+   "slug": "hugo_santalices_suarez",
+   "espn_player_id": "3143588",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Héctor Janeiro",
+   "slug": "hector_janeiro",
+   "espn_player_id": "3144183",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rufino Familiar Sanchez",
+   "slug": "rufino_familiar_sanchez",
+   "espn_player_id": "279602",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 39,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Seri Baldrich",
+   "slug": "seri_baldrich",
+   "espn_player_id": "332090",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Xabier Dominguez",
+   "slug": "xabier_dominguez",
+   "espn_player_id": "351069",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Romualdas Jansonas",
+   "slug": "romualdas_jansonas",
+   "espn_player_id": "359824",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mateo Gandarillas",
+   "slug": "mateo_gandarillas",
+   "espn_player_id": "394296",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Cristian Roberto Carro Arceo",
+   "slug": "cristian_roberto_carro_arceo",
+   "espn_player_id": "3100797",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Borja Chao Otero",
+   "slug": "borja_chao_otero",
+   "espn_player_id": "3123874",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iago Feijoo Domínguez",
+   "slug": "iago_feijoo_dominguez",
+   "espn_player_id": "3123876",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mauro Varela Regueiro",
+   "slug": "mauro_varela_regueiro",
+   "espn_player_id": "3123877",
+   "current_team": "ud_ourense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Manuel Vizoso",
+   "position": "G"
+  },
+  {
+   "name": "Bruno Rielo",
+   "position": "G"
+  },
+  {
+   "name": "Samuel Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "Lucas Fernández",
+   "position": "D"
+  },
+  {
+   "name": "Julio Cabrera",
+   "position": "D"
+  },
+  {
+   "name": "Noel González",
+   "position": "D"
+  },
+  {
+   "name": "Igor Irazu",
+   "position": "D"
+  },
+  {
+   "name": "Javi Labrada",
+   "position": "D"
+  },
+  {
+   "name": "Álvaro Fernández",
+   "position": "D"
+  },
+  {
+   "name": "Víctor Nieves",
+   "position": "D"
+  },
+  {
+   "name": "David Ferreiro",
+   "position": "M"
+  },
+  {
+   "name": "Álvaro Bastida",
+   "position": "M"
+  },
+  {
+   "name": "Rivelott",
+   "position": "M"
+  },
+  {
+   "name": "Diego Tejón Naves",
+   "position": "M"
+  },
+  {
+   "name": "Champi",
+   "position": "M"
+  },
+  {
+   "name": "Roi Currás",
+   "position": "M"
+  },
+  {
+   "name": "Alvaro Soriano Estevez",
+   "position": "M"
+  },
+  {
+   "name": "Hugo Santalices Suarez",
+   "position": "M"
+  },
+  {
+   "name": "Héctor Janeiro",
+   "position": "M"
+  },
+  {
+   "name": "Rufino Familiar Sanchez",
+   "position": "F"
+  },
+  {
+   "name": "Seri Baldrich",
+   "position": "F"
+  },
+  {
+   "name": "Xabier Dominguez",
+   "position": "F"
+  },
+  {
+   "name": "Romualdas Jansonas",
+   "position": "F"
+  },
+  {
+   "name": "Mateo Gandarillas",
+   "position": "F"
+  },
+  {
+   "name": "Cristian Roberto Carro Arceo",
+   "position": "F"
+  },
+  {
+   "name": "Borja Chao Otero",
+   "position": "F"
+  },
+  {
+   "name": "Iago Feijoo Domínguez",
+   "position": "F"
+  },
+  {
+   "name": "Mauro Varela Regueiro",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4788,
+  "def": 2.0887,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "D",
+  "name": "UD Ourense",
+  "built": "2026-10-26T17:18:06.024532-04:00"
+ },
+ "key_players": [
+  "Samuel Rodríguez",
+  "Lucas Fernández",
+  "Julio Cabrera"
+ ],
+ "keeper": "Manuel Vizoso",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:06.919782-04:00"
+}

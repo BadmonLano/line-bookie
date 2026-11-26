@@ -1,0 +1,123 @@
+{
+  "name": "Norman Powell",
+  "slug": "norman_powell",
+  "espn_player_id": null,
+  "nba_player_id": 1626181,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.451144+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.262,
+      "ts_pct": 0.609,
+      "efg_pct": 0.558,
+      "ast_pct": 0.123,
+      "reb_pct": 0.054,
+      "oreb_pct": 0.012,
+      "dreb_pct": 0.097,
+      "pie": 0.113,
+      "off_rating": 114.7,
+      "def_rating": 114.1,
+      "net_rating": 0.6,
+      "pace": 105.69,
+      "tov_pct": 8.7
+    },
+    "averages": {
+      "gp": 58,
+      "min": 29.6,
+      "pts": 21.7,
+      "reb": 3.5,
+      "ast": 2.5,
+      "fga": 15.4,
+      "fgm": 7.3,
+      "tpa": 7.1,
+      "tpm": 2.7,
+      "fta": 5.5,
+      "ftm": 4.5,
+      "tov": 1.9,
+      "stl": 1.1,
+      "blk": 0.2
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 29.6,
+          "std": null,
+          "n": 58,
+          "source": "2025-26 stint with heat"
+        },
+        "fga": {
+          "mean": 15.4,
+          "std": null,
+          "n": 58,
+          "source": "2025-26 stint with heat"
+        },
+        "tpa": {
+          "mean": 7.1,
+          "std": null,
+          "n": 58,
+          "source": "2025-26 stint with heat"
+        },
+        "pts": {
+          "mean": 21.7,
+          "std": null,
+          "n": 58,
+          "source": "2025-26 stint with heat"
+        },
+        "reb": {
+          "mean": 3.5,
+          "std": null,
+          "n": 58,
+          "source": "2025-26 stint with heat"
+        },
+        "ast": {
+          "mean": 2.5,
+          "std": null,
+          "n": 58,
+          "source": "2025-26 stint with heat"
+        },
+        "tpm": {
+          "mean": 2.7,
+          "std": null,
+          "n": 58,
+          "source": "2025-26 stint with heat"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612748 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.452143+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.452143+00:00",
+  "season_team_abbr": "MIA",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "heat",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:43.923512+00:00"
+  }
+}

@@ -1,0 +1,869 @@
+{
+ "team_key": "pontevedra",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Pontevedra",
+ "abbrev": "PON",
+ "espn_team_id": "3748",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Raúl Marqueta",
+   "slug": "raul_marqueta",
+   "espn_player_id": "279489",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Efrén Rebouras Martínez",
+   "slug": "efren_rebouras_martinez",
+   "espn_player_id": "3115177",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker Galindo Tolosa",
+   "slug": "iker_galindo_tolosa",
+   "espn_player_id": "3119448",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juanra",
+   "slug": "juanra",
+   "espn_player_id": "206256",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro",
+   "slug": "alvaro",
+   "espn_player_id": "230851",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Alba",
+   "slug": "david_alba",
+   "espn_player_id": "273286",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Reda Ergouai",
+   "slug": "reda_ergouai",
+   "espn_player_id": "363135",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rui Pedro",
+   "slug": "rui_pedro",
+   "espn_player_id": "392821",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Andrés Fernández",
+   "slug": "andres_fernandez",
+   "espn_player_id": "412018",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iago Fernández",
+   "slug": "iago_fernandez",
+   "espn_player_id": "415377",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "André Delgado",
+   "slug": "andre_delgado",
+   "espn_player_id": "415378",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Argos Díaz",
+   "slug": "adrian_argos_diaz",
+   "espn_player_id": "3119453",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex González",
+   "slug": "alex_gonzalez",
+   "espn_player_id": "205190",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Yelko Pino",
+   "slug": "yelko_pino",
+   "espn_player_id": "226791",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jerin Ramos",
+   "slug": "jerin_ramos",
+   "espn_player_id": "279700",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Vidorreta",
+   "slug": "ander_vidorreta",
+   "espn_player_id": "289344",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Tiago Rodríguez",
+   "slug": "tiago_rodriguez",
+   "espn_player_id": "354391",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Canosa",
+   "slug": "canosa",
+   "espn_player_id": "394740",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luisao Macías",
+   "slug": "luisao_macias",
+   "espn_player_id": "411974",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker Ivorra Rebelles",
+   "slug": "iker_ivorra_rebelles",
+   "espn_player_id": "3119450",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gabriel Vázquez Alonso",
+   "slug": "gabriel_vazquez_alonso",
+   "espn_player_id": "3119486",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto Gil",
+   "slug": "alberto_gil",
+   "espn_player_id": "111856",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marcos Bravo",
+   "slug": "marcos_bravo",
+   "espn_player_id": "300349",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iñaki Elejalde",
+   "slug": "inaki_elejalde",
+   "espn_player_id": "315542",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Comparada",
+   "slug": "alex_comparada",
+   "espn_player_id": "381049",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bob Omoregbe",
+   "slug": "bob_omoregbe",
+   "espn_player_id": "382768",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Papa Magueye Gaye",
+   "slug": "papa_magueye_gaye",
+   "espn_player_id": "389705",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Domingo Ayecaba",
+   "slug": "domingo_ayecaba",
+   "espn_player_id": "393685",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Raúl Gil",
+   "slug": "raul_gil",
+   "espn_player_id": "412019",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ilias Charid Sbaa",
+   "slug": "ilias_charid_sbaa",
+   "espn_player_id": "3119451",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fernando Iglesias Rodríguez",
+   "slug": "fernando_iglesias_rodriguez",
+   "espn_player_id": "3123878",
+   "current_team": "pontevedra",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Raúl Marqueta",
+   "position": "G"
+  },
+  {
+   "name": "Efrén Rebouras Martínez",
+   "position": "G"
+  },
+  {
+   "name": "Iker Galindo Tolosa",
+   "position": "G"
+  },
+  {
+   "name": "Juanra",
+   "position": "D"
+  },
+  {
+   "name": "Álvaro",
+   "position": "D"
+  },
+  {
+   "name": "David Alba",
+   "position": "D"
+  },
+  {
+   "name": "Reda Ergouai",
+   "position": "D"
+  },
+  {
+   "name": "Rui Pedro",
+   "position": "D"
+  },
+  {
+   "name": "Andrés Fernández",
+   "position": "D"
+  },
+  {
+   "name": "Iago Fernández",
+   "position": "D"
+  },
+  {
+   "name": "André Delgado",
+   "position": "D"
+  },
+  {
+   "name": "Adrián Argos Díaz",
+   "position": "D"
+  },
+  {
+   "name": "Álex González",
+   "position": "M"
+  },
+  {
+   "name": "Yelko Pino",
+   "position": "M"
+  },
+  {
+   "name": "Jerin Ramos",
+   "position": "M"
+  },
+  {
+   "name": "Ander Vidorreta",
+   "position": "M"
+  },
+  {
+   "name": "Tiago Rodríguez",
+   "position": "M"
+  },
+  {
+   "name": "Canosa",
+   "position": "M"
+  },
+  {
+   "name": "Luisao Macías",
+   "position": "M"
+  },
+  {
+   "name": "Iker Ivorra Rebelles",
+   "position": "M"
+  },
+  {
+   "name": "Gabriel Vázquez Alonso",
+   "position": "M"
+  },
+  {
+   "name": "Alberto Gil",
+   "position": "F"
+  },
+  {
+   "name": "Marcos Bravo",
+   "position": "F"
+  },
+  {
+   "name": "Iñaki Elejalde",
+   "position": "F"
+  },
+  {
+   "name": "Álex Comparada",
+   "position": "F"
+  },
+  {
+   "name": "Bob Omoregbe",
+   "position": "F"
+  },
+  {
+   "name": "Papa Magueye Gaye",
+   "position": "F"
+  },
+  {
+   "name": "Domingo Ayecaba",
+   "position": "F"
+  },
+  {
+   "name": "Raúl Gil",
+   "position": "F"
+  },
+  {
+   "name": "Ilias Charid Sbaa",
+   "position": "F"
+  },
+  {
+   "name": "Fernando Iglesias Rodríguez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 31,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4061,
+  "def": 2.4623,
+  "source": "tier prior (tier 5) + 4 results",
+  "form": "WLDL",
+  "name": "Pontevedra",
+  "built": "2026-10-26T17:16:54.400454-04:00"
+ },
+ "key_players": [
+  "Juanra",
+  "Álvaro",
+  "David Alba"
+ ],
+ "keeper": "Raúl Marqueta",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:55.419683-04:00"
+}

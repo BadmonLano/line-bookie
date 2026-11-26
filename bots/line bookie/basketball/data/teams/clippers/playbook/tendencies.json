@@ -1,0 +1,31 @@
+{
+  "team": "clippers",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +0.9 (off 108.6, def 107.7), pace 103.0"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -62.2 over 3 games, off 78.4, TOV% 0.324"
+  ],
+  "situational": [
+    "transition 16% of possessions (-2 vs lg)",
+    "shot diet: rim 28%, mid 9%, 3PA 43% (corner 9%)",
+    "pull-up 22 / catch-and-shoot 27 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

@@ -1,0 +1,653 @@
+{
+ "team_key": "berkhamsted",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Berkhamsted",
+ "abbrev": "BER",
+ "espn_team_id": "132350",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Charlie Horlock",
+   "slug": "charlie_horlock",
+   "espn_player_id": "181265",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Hubert Graczyk",
+   "slug": "hubert_graczyk",
+   "espn_player_id": "311174",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Matthew Burch",
+   "slug": "matthew_burch",
+   "espn_player_id": "3146146",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jeanmal Prosper",
+   "slug": "jeanmal_prosper",
+   "espn_player_id": "180410",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jack Tompkins",
+   "slug": "jack_tompkins",
+   "espn_player_id": "298747",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Lewis Rolfe",
+   "slug": "lewis_rolfe",
+   "espn_player_id": "375449",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Thomas Joe Georgiou",
+   "slug": "thomas_joe_georgiou",
+   "espn_player_id": "3124178",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cameron Hyde",
+   "slug": "cameron_hyde",
+   "espn_player_id": "3146144",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Rosner",
+   "slug": "max_rosner",
+   "espn_player_id": "3146145",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "James Whittaker Gurteen",
+   "slug": "james_whittaker_gurteen",
+   "espn_player_id": "3146147",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Adam Watkins",
+   "slug": "adam_watkins",
+   "espn_player_id": "139129",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke Andrews",
+   "slug": "luke_andrews",
+   "espn_player_id": "325694",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Harry Rush",
+   "slug": "harry_rush",
+   "espn_player_id": "375450",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Declan Phillips",
+   "slug": "declan_phillips",
+   "espn_player_id": "380717",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Billy Mardell-Smith",
+   "slug": "billy_mardell_smith",
+   "espn_player_id": "3124593",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ryan Blake",
+   "slug": "ryan_blake",
+   "espn_player_id": "138478",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Connor Kurran-Browne",
+   "slug": "connor_kurran_browne",
+   "espn_player_id": "332541",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jeffrey Sekyere",
+   "slug": "jeffrey_sekyere",
+   "espn_player_id": "397312",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ruben Bartlett-Antwi",
+   "slug": "ruben_bartlett_antwi",
+   "espn_player_id": "412534",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Michael Mcsorley",
+   "slug": "michael_mcsorley",
+   "espn_player_id": "3124217",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Billie Busari",
+   "slug": "billie_busari",
+   "espn_player_id": "3146155",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ricardo De Niro German",
+   "slug": "ricardo_de_niro_german",
+   "espn_player_id": "3146162",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jonathan Lacey",
+   "slug": "jonathan_lacey",
+   "espn_player_id": "3146163",
+   "current_team": "berkhamsted",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Charlie Horlock",
+   "position": "G"
+  },
+  {
+   "name": "Hubert Graczyk",
+   "position": "G"
+  },
+  {
+   "name": "Matthew Burch",
+   "position": "G"
+  },
+  {
+   "name": "Jeanmal Prosper",
+   "position": "D"
+  },
+  {
+   "name": "Jack Tompkins",
+   "position": "D"
+  },
+  {
+   "name": "Lewis Rolfe",
+   "position": "D"
+  },
+  {
+   "name": "Thomas Joe Georgiou",
+   "position": "D"
+  },
+  {
+   "name": "Cameron Hyde",
+   "position": "D"
+  },
+  {
+   "name": "Max Rosner",
+   "position": "D"
+  },
+  {
+   "name": "James Whittaker Gurteen",
+   "position": "D"
+  },
+  {
+   "name": "Adam Watkins",
+   "position": "M"
+  },
+  {
+   "name": "Luke Andrews",
+   "position": "M"
+  },
+  {
+   "name": "Harry Rush",
+   "position": "M"
+  },
+  {
+   "name": "Declan Phillips",
+   "position": "M"
+  },
+  {
+   "name": "Billy Mardell-Smith",
+   "position": "M"
+  },
+  {
+   "name": "Ryan Blake",
+   "position": "F"
+  },
+  {
+   "name": "Connor Kurran-Browne",
+   "position": "F"
+  },
+  {
+   "name": "Jeffrey Sekyere",
+   "position": "F"
+  },
+  {
+   "name": "Ruben Bartlett-Antwi",
+   "position": "F"
+  },
+  {
+   "name": "Michael Mcsorley",
+   "position": "F"
+  },
+  {
+   "name": "Billie Busari",
+   "position": "F"
+  },
+  {
+   "name": "Ricardo De Niro German",
+   "position": "F"
+  },
+  {
+   "name": "Jonathan Lacey",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Berkhamsted",
+  "built": "2026-10-26T17:21:59.086963-04:00"
+ },
+ "key_players": [
+  "Jeanmal Prosper",
+  "Jack Tompkins",
+  "Lewis Rolfe"
+ ],
+ "keeper": "Charlie Horlock",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:22:00.902642-04:00"
+}

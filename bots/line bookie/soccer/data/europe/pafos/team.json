@@ -1,0 +1,1035 @@
+{
+ "team_key": "pafos",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Pafos",
+ "abbrev": "PAF",
+ "espn_team_id": "22281",
+ "espn_slug": "pafos",
+ "domestic_league": "cyp.1",
+ "domestic_league_name": "Cypriot First Division",
+ "comps": [
+  "UECL"
+ ],
+ "squad": [
+  {
+   "name": "Petros Petrou",
+   "slug": "petros_petrou",
+   "espn_player_id": "26731",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "82",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Neophytos Michael",
+   "slug": "neophytos_michael",
+   "espn_player_id": "235291",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "93",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Jay Gorter",
+   "slug": "jay_gorter",
+   "espn_player_id": "287740",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Athanasios-Theologos Papadoudis",
+   "slug": "athanasios_theologos_papadoudis",
+   "espn_player_id": "345884",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "99",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "David Luiz",
+   "slug": "david_luiz",
+   "espn_player_id": "98398",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 39,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "João Correia",
+   "slug": "joao_correia",
+   "espn_player_id": "107995",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 10.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "David Goldar",
+   "slug": "david_goldar",
+   "espn_player_id": "202422",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Nicholas Ioannou",
+   "slug": "nicholas_ioannou",
+   "espn_player_id": "205240",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Derrick Luckassen",
+   "slug": "derrick_luckassen",
+   "espn_player_id": "205737",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Kostas Pileas",
+   "slug": "kostas_pileas",
+   "espn_player_id": "274671",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Axel Guessand",
+   "slug": "axel_guessand",
+   "espn_player_id": "325597",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Pedro Henrique Franklim Martins",
+   "slug": "pedro_henrique_franklim_martins",
+   "espn_player_id": "341413",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "35",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Ognjen Mimovic",
+   "slug": "ognjen_mimovic",
+   "espn_player_id": "380332",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Pêpê",
+   "slug": "pepe",
+   "espn_player_id": "155143",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "88",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Ken Sema",
+   "slug": "ken_sema",
+   "espn_player_id": "186004",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Ivan Sunjic",
+   "slug": "ivan_sunjic",
+   "espn_player_id": "194767",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Domingos Quina",
+   "slug": "domingos_quina",
+   "espn_player_id": "236708",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 6.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Vlad Dragomir",
+   "slug": "vlad_dragomir",
+   "espn_player_id": "266180",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 5.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Daniel Silva",
+   "slug": "daniel_silva",
+   "espn_player_id": "290083",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Wilmer Odefalk",
+   "slug": "wilmer_odefalk",
+   "espn_player_id": "356378",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Alexandre Brito",
+   "slug": "alexandre_brito",
+   "espn_player_id": "397119",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Andreas Mavroudis",
+   "slug": "andreas_mavroudis",
+   "espn_player_id": "410918",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Georgios Michael",
+   "slug": "georgios_michael",
+   "espn_player_id": "417366",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Anderson Silva",
+   "slug": "anderson_silva",
+   "espn_player_id": "36807",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 10.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Mislav Orsic",
+   "slug": "mislav_orsic",
+   "espn_player_id": "194277",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Bruno",
+   "slug": "bruno",
+   "espn_player_id": "258886",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Mons Bassouamina",
+   "slug": "mons_bassouamina",
+   "espn_player_id": "276452",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Jajá",
+   "slug": "jaja",
+   "espn_player_id": "303503",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Lelê",
+   "slug": "lele",
+   "espn_player_id": "333936",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  },
+  {
+   "name": "Pedro Henrique Fontoura Caldieraro",
+   "slug": "pedro_henrique_fontoura_caldieraro",
+   "espn_player_id": "418017",
+   "current_team": "pafos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "87",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_cyp.1",
+    "season_display": "2025-26 Cypriot First Division"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Petros Petrou",
+   "position": "G"
+  },
+  {
+   "name": "Neophytos Michael",
+   "position": "G"
+  },
+  {
+   "name": "Jay Gorter",
+   "position": "G"
+  },
+  {
+   "name": "Athanasios-Theologos Papadoudis",
+   "position": "G"
+  },
+  {
+   "name": "David Luiz",
+   "position": "D"
+  },
+  {
+   "name": "João Correia",
+   "position": "D"
+  },
+  {
+   "name": "David Goldar",
+   "position": "D"
+  },
+  {
+   "name": "Nicholas Ioannou",
+   "position": "D"
+  },
+  {
+   "name": "Derrick Luckassen",
+   "position": "D"
+  },
+  {
+   "name": "Kostas Pileas",
+   "position": "D"
+  },
+  {
+   "name": "Axel Guessand",
+   "position": "D"
+  },
+  {
+   "name": "Pedro Henrique Franklim Martins",
+   "position": "D"
+  },
+  {
+   "name": "Ognjen Mimovic",
+   "position": "D"
+  },
+  {
+   "name": "Pêpê",
+   "position": "M"
+  },
+  {
+   "name": "Ken Sema",
+   "position": "M"
+  },
+  {
+   "name": "Ivan Sunjic",
+   "position": "M"
+  },
+  {
+   "name": "Domingos Quina",
+   "position": "M"
+  },
+  {
+   "name": "Vlad Dragomir",
+   "position": "M"
+  },
+  {
+   "name": "Daniel Silva",
+   "position": "M"
+  },
+  {
+   "name": "Wilmer Odefalk",
+   "position": "M"
+  },
+  {
+   "name": "Alexandre Brito",
+   "position": "M"
+  },
+  {
+   "name": "Andreas Mavroudis",
+   "position": "M"
+  },
+  {
+   "name": "Georgios Michael",
+   "position": "M"
+  },
+  {
+   "name": "Anderson Silva",
+   "position": "F"
+  },
+  {
+   "name": "Mislav Orsic",
+   "position": "F"
+  },
+  {
+   "name": "Bruno",
+   "position": "F"
+  },
+  {
+   "name": "Mons Bassouamina",
+   "position": "F"
+  },
+  {
+   "name": "Jajá",
+   "position": "F"
+  },
+  {
+   "name": "Lelê",
+   "position": "F"
+  },
+  {
+   "name": "Pedro Henrique Fontoura Caldieraro",
+   "position": "F"
+  }
+ ],
+ "roster_size": 30,
+ "roster_source": "cyp.1",
+ "key_players": [
+  "João Correia",
+  "Anderson Silva",
+  "Domingos Quina"
+ ],
+ "keeper": "Petros Petrou",
+ "venue": {
+  "stadium": "Stelios Kyriakides Stadium",
+  "city": "Paphos",
+  "country": "Cyprus",
+  "lat": 34.777,
+  "lon": 32.425,
+  "tz": "Asia/Nicosia",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule cyp.1"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:40.160171+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

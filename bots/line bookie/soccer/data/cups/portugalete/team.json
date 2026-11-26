@@ -1,0 +1,653 @@
+{
+ "team_key": "portugalete",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Portugalete",
+ "abbrev": "POR",
+ "espn_team_id": "5464",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Ibón González",
+   "slug": "ibon_gonzalez",
+   "espn_player_id": "411968",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Kevin Ríos Zapata",
+   "slug": "kevin_rios_zapata",
+   "espn_player_id": "3133726",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iñaki Recio",
+   "slug": "inaki_recio",
+   "espn_player_id": "320770",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander González",
+   "slug": "ander_gonzalez",
+   "espn_player_id": "413338",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gorka Tapiador",
+   "slug": "gorka_tapiador",
+   "espn_player_id": "413339",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Elías Estebas",
+   "slug": "javier_elias_estebas",
+   "espn_player_id": "3117863",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Anartz Amilibia Santa Cruz",
+   "slug": "anartz_amilibia_santa_cruz",
+   "espn_player_id": "3133548",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Del Campo De La Llosa",
+   "slug": "ivan_del_campo_de_la_llosa",
+   "espn_player_id": "3133715",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Unai Lechosa Alonso",
+   "slug": "unai_lechosa_alonso",
+   "espn_player_id": "3133729",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Uztaritz Expósito Etxegarai",
+   "slug": "uztaritz_exposito_etxegarai",
+   "espn_player_id": "3133738",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge García",
+   "slug": "jorge_garcia",
+   "espn_player_id": "162654",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Markel Mayo",
+   "slug": "markel_mayo",
+   "espn_player_id": "300380",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Lamadrid",
+   "slug": "diego_lamadrid",
+   "espn_player_id": "331458",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jonlo",
+   "slug": "jonlo",
+   "espn_player_id": "402919",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Yeray Cuello",
+   "slug": "yeray_cuello",
+   "espn_player_id": "411971",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Llamazares",
+   "slug": "llamazares",
+   "espn_player_id": "413345",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Unax Odriozola Garcia",
+   "slug": "unax_odriozola_garcia",
+   "espn_player_id": "3133762",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Oier Erdozia Arkaia",
+   "slug": "oier_erdozia_arkaia",
+   "espn_player_id": "3134699",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aimar Barrera",
+   "slug": "aimar_barrera",
+   "espn_player_id": "411967",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gorka Crespo",
+   "slug": "gorka_crespo",
+   "espn_player_id": "411986",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Honrado",
+   "slug": "ander_honrado",
+   "espn_player_id": "412107",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Imanol Aranburu",
+   "slug": "imanol_aranburu",
+   "espn_player_id": "413341",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alain Arreitunandia",
+   "slug": "alain_arreitunandia",
+   "espn_player_id": "413343",
+   "current_team": "portugalete",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ibón González",
+   "position": "G"
+  },
+  {
+   "name": "Kevin Ríos Zapata",
+   "position": "G"
+  },
+  {
+   "name": "Iñaki Recio",
+   "position": "D"
+  },
+  {
+   "name": "Ander González",
+   "position": "D"
+  },
+  {
+   "name": "Gorka Tapiador",
+   "position": "D"
+  },
+  {
+   "name": "Javier Elías Estebas",
+   "position": "D"
+  },
+  {
+   "name": "Anartz Amilibia Santa Cruz",
+   "position": "D"
+  },
+  {
+   "name": "Iván Del Campo De La Llosa",
+   "position": "D"
+  },
+  {
+   "name": "Unai Lechosa Alonso",
+   "position": "D"
+  },
+  {
+   "name": "Uztaritz Expósito Etxegarai",
+   "position": "D"
+  },
+  {
+   "name": "Jorge García",
+   "position": "F"
+  },
+  {
+   "name": "Markel Mayo",
+   "position": "M"
+  },
+  {
+   "name": "Diego Lamadrid",
+   "position": "M"
+  },
+  {
+   "name": "Jonlo",
+   "position": "M"
+  },
+  {
+   "name": "Yeray Cuello",
+   "position": "M"
+  },
+  {
+   "name": "Llamazares",
+   "position": "M"
+  },
+  {
+   "name": "Unax Odriozola Garcia",
+   "position": "M"
+  },
+  {
+   "name": "Oier Erdozia Arkaia",
+   "position": "M"
+  },
+  {
+   "name": "Aimar Barrera",
+   "position": "F"
+  },
+  {
+   "name": "Gorka Crespo",
+   "position": "F"
+  },
+  {
+   "name": "Ander Honrado",
+   "position": "F"
+  },
+  {
+   "name": "Imanol Aranburu",
+   "position": "F"
+  },
+  {
+   "name": "Alain Arreitunandia",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4506,
+  "def": 2.2192,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WL",
+  "name": "Portugalete",
+  "built": "2026-11-12T19:06:01.306149-05:00"
+ },
+ "key_players": [
+  "Iñaki Recio",
+  "Ander González",
+  "Gorka Tapiador"
+ ],
+ "keeper": "Ibón González",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:06:02.234975-05:00"
+}

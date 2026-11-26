@@ -1,0 +1,253 @@
+{
+ "team": "nets",
+ "abbrev": "BKN",
+ "source": "espn_site_api_depthcharts",
+ "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/17/depthcharts",
+ "fetched_at": "2026-11-12T18:45:10-05:00",
+ "espn_timestamp": "2026-11-12T23:41:20Z",
+ "slots": {
+  "PG": [
+   {
+    "rank": 1,
+    "name": "Nolan Traore",
+    "espn_id": "5279130",
+    "slug": "nolan_traore",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Day-To-Day"
+   },
+   {
+    "rank": 2,
+    "name": "Mikel Brown Jr.",
+    "espn_id": "5101761",
+    "slug": "mikel_brown_jr",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Day-To-Day"
+   },
+   {
+    "rank": 3,
+    "name": "Egor Demin",
+    "espn_id": "5175643",
+    "slug": "egor_demin",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Keon Ellis",
+    "espn_id": "4702177",
+    "slug": "keon_ellis",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Terance Mann",
+    "espn_id": "3907823",
+    "slug": "terance_mann",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "SG": [
+   {
+    "rank": 1,
+    "name": "Egor Demin",
+    "espn_id": "5175643",
+    "slug": "egor_demin",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Keon Ellis",
+    "espn_id": "4702177",
+    "slug": "keon_ellis",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Mikel Brown Jr.",
+    "espn_id": "5101761",
+    "slug": "mikel_brown_jr",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Day-To-Day"
+   },
+   {
+    "rank": 4,
+    "name": "Nolan Traore",
+    "espn_id": "5279130",
+    "slug": "nolan_traore",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Day-To-Day"
+   },
+   {
+    "rank": 5,
+    "name": "Terance Mann",
+    "espn_id": "3907823",
+    "slug": "terance_mann",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "SF": [
+   {
+    "rank": 1,
+    "name": "Michael Porter Jr.",
+    "espn_id": "4278104",
+    "slug": "michael_porter_jr",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Chaney Johnson",
+    "espn_id": "5174655",
+    "slug": "chaney_johnson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Keon Ellis",
+    "espn_id": "4702177",
+    "slug": "keon_ellis",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Noah Clowney",
+    "espn_id": "4712896",
+    "slug": "noah_clowney",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Terance Mann",
+    "espn_id": "3907823",
+    "slug": "terance_mann",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "PF": [
+   {
+    "rank": 1,
+    "name": "Julius Randle",
+    "espn_id": "3064514",
+    "slug": "julius_randle",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Noah Clowney",
+    "espn_id": "4712896",
+    "slug": "noah_clowney",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Chaney Johnson",
+    "espn_id": "5174655",
+    "slug": "chaney_johnson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Terance Mann",
+    "espn_id": "3907823",
+    "slug": "terance_mann",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Josh Minott",
+    "espn_id": "4687718",
+    "slug": "josh_minott",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "C": [
+   {
+    "rank": 1,
+    "name": "Day'Ron Sharpe",
+    "espn_id": "4432194",
+    "slug": "dayron_sharpe",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Moritz Wagner",
+    "espn_id": "3150844",
+    "slug": "moritz_wagner",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Danny Wolf",
+    "espn_id": "5107173",
+    "slug": "danny_wolf",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Josh Minott",
+    "espn_id": "4687718",
+    "slug": "josh_minott",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Chaney Johnson",
+    "espn_id": "5174655",
+    "slug": "chaney_johnson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ]
+ },
+ "starters": {
+  "PG": "Nolan Traore",
+  "SG": "Egor Demin",
+  "SF": "Michael Porter Jr.",
+  "PF": "Julius Randle",
+  "C": "Day'Ron Sharpe"
+ },
+ "unmatched": []
+}

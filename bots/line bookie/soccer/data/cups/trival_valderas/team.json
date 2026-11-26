@@ -1,0 +1,869 @@
+{
+ "team_key": "trival_valderas",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Trival Valderas",
+ "abbrev": "TRI",
+ "espn_team_id": "17573",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Aitor Arias",
+   "slug": "aitor_arias",
+   "espn_player_id": "300337",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Sánchez",
+   "slug": "alex_sanchez",
+   "espn_player_id": "412284",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro López Álvarez",
+   "slug": "alvaro_lopez_alvarez",
+   "espn_player_id": "3142261",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Jiménez Gómez",
+   "slug": "adrian_jimenez_gomez",
+   "espn_player_id": "240626",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Víctor Calarge",
+   "slug": "victor_calarge",
+   "espn_player_id": "279717",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rubén Lobato",
+   "slug": "ruben_lobato",
+   "espn_player_id": "290356",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ivi",
+   "slug": "ivi",
+   "espn_player_id": "298817",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Raúl Díez",
+   "slug": "raul_diez",
+   "espn_player_id": "312000",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 39,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Cristian Alexander Guzmán Vargas",
+   "slug": "cristian_alexander_guzman_vargas",
+   "espn_player_id": "3142260",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Pascual Hernández",
+   "slug": "daniel_pascual_hernandez",
+   "espn_player_id": "3142262",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Benedict Adom",
+   "slug": "benedict_adom",
+   "espn_player_id": "3142266",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Víctor Alonso González",
+   "slug": "victor_alonso_gonzalez",
+   "espn_player_id": "3142269",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto Rojas Martinez",
+   "slug": "alberto_rojas_martinez",
+   "espn_player_id": "3143694",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rodrigo Sabido",
+   "slug": "rodrigo_sabido",
+   "espn_player_id": "5325574",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Gutiérrez Álvarez",
+   "slug": "jorge_gutierrez_alvarez",
+   "espn_player_id": "5325575",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Wenjun Ge",
+   "slug": "wenjun_ge",
+   "espn_player_id": "5325604",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Rodríguez",
+   "slug": "david_rodriguez",
+   "espn_player_id": "172301",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Francisco Reguera",
+   "slug": "francisco_reguera",
+   "espn_player_id": "279719",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Godfred Yeboah",
+   "slug": "godfred_yeboah",
+   "espn_player_id": "353657",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Yeray Rioja Serrano",
+   "slug": "yeray_rioja_serrano",
+   "espn_player_id": "3129229",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marcos Gozalo Rodríguez",
+   "slug": "marcos_gozalo_rodriguez",
+   "espn_player_id": "3142268",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samuel Alale",
+   "slug": "samuel_alale",
+   "espn_player_id": "5324296",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rivero",
+   "slug": "rivero",
+   "espn_player_id": "375131",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Tanke",
+   "slug": "tanke",
+   "espn_player_id": "375805",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Franklin Aduamoah Antwi",
+   "slug": "franklin_aduamoah_antwi",
+   "espn_player_id": "3126585",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Bielo Beata",
+   "slug": "manuel_bielo_beata",
+   "espn_player_id": "3128233",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joseph Vorda Donatus",
+   "slug": "joseph_vorda_donatus",
+   "espn_player_id": "3142264",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Kpanloh Baptistin Goha",
+   "slug": "kpanloh_baptistin_goha",
+   "espn_player_id": "3142265",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Raúl Yago Jusdado Sánchez",
+   "slug": "raul_yago_jusdado_sanchez",
+   "espn_player_id": "3142267",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ignacio Haralambos Fertis Valeriani",
+   "slug": "ignacio_haralambos_fertis_valeriani",
+   "espn_player_id": "3142270",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Pérez Gómez",
+   "slug": "alex_perez_gomez",
+   "espn_player_id": "3145950",
+   "current_team": "trival_valderas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Aitor Arias",
+   "position": "G"
+  },
+  {
+   "name": "Álex Sánchez",
+   "position": "G"
+  },
+  {
+   "name": "Álvaro López Álvarez",
+   "position": "G"
+  },
+  {
+   "name": "Adrián Jiménez Gómez",
+   "position": "D"
+  },
+  {
+   "name": "Víctor Calarge",
+   "position": "D"
+  },
+  {
+   "name": "Rubén Lobato",
+   "position": "D"
+  },
+  {
+   "name": "Ivi",
+   "position": "D"
+  },
+  {
+   "name": "Raúl Díez",
+   "position": "D"
+  },
+  {
+   "name": "Cristian Alexander Guzmán Vargas",
+   "position": "D"
+  },
+  {
+   "name": "Daniel Pascual Hernández",
+   "position": "D"
+  },
+  {
+   "name": "Benedict Adom",
+   "position": "D"
+  },
+  {
+   "name": "Víctor Alonso González",
+   "position": "D"
+  },
+  {
+   "name": "Alberto Rojas Martinez",
+   "position": "D"
+  },
+  {
+   "name": "Rodrigo Sabido",
+   "position": "D"
+  },
+  {
+   "name": "Jorge Gutiérrez Álvarez",
+   "position": "D"
+  },
+  {
+   "name": "Wenjun Ge",
+   "position": "D"
+  },
+  {
+   "name": "David Rodríguez",
+   "position": "M"
+  },
+  {
+   "name": "Francisco Reguera",
+   "position": "M"
+  },
+  {
+   "name": "Godfred Yeboah",
+   "position": "M"
+  },
+  {
+   "name": "Yeray Rioja Serrano",
+   "position": "M"
+  },
+  {
+   "name": "Marcos Gozalo Rodríguez",
+   "position": "M"
+  },
+  {
+   "name": "Samuel Alale",
+   "position": "M"
+  },
+  {
+   "name": "Rivero",
+   "position": "F"
+  },
+  {
+   "name": "Tanke",
+   "position": "F"
+  },
+  {
+   "name": "Franklin Aduamoah Antwi",
+   "position": "F"
+  },
+  {
+   "name": "Manuel Bielo Beata",
+   "position": "F"
+  },
+  {
+   "name": "Joseph Vorda Donatus",
+   "position": "F"
+  },
+  {
+   "name": "Kpanloh Baptistin Goha",
+   "position": "F"
+  },
+  {
+   "name": "Raúl Yago Jusdado Sánchez",
+   "position": "F"
+  },
+  {
+   "name": "Ignacio Haralambos Fertis Valeriani",
+   "position": "F"
+  },
+  {
+   "name": "Álex Pérez Gómez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 31,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Trival Valderas",
+  "built": "2026-10-26T17:17:54.929937-04:00"
+ },
+ "key_players": [
+  "Adrián Jiménez Gómez",
+  "Víctor Calarge",
+  "Rubén Lobato"
+ ],
+ "keeper": "Aitor Arias",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:55.999347-04:00"
+}

@@ -1,0 +1,974 @@
+{
+ "team_key": "kairat_almaty",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Kairat Almaty",
+ "abbrev": "KAI",
+ "espn_team_id": "2528",
+ "espn_slug": "team.kairat_almaty",
+ "domestic_league": null,
+ "domestic_league_name": "UEFA Conference League",
+ "comps": [
+  "UECL"
+ ],
+ "squad": [
+  {
+   "name": "Temirlan Anarbekov",
+   "slug": "temirlan_anarbekov",
+   "espn_player_id": "306134",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 14.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Sherkhan Kalmurza",
+   "slug": "sherkhan_kalmurza",
+   "espn_player_id": "406973",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "82",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Danila Buch",
+   "slug": "danila_buch",
+   "espn_player_id": "415473",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Alyaksandr Martynovich",
+   "slug": "alyaksandr_martynovich",
+   "espn_player_id": "140152",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 39,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Luis Mata",
+   "slug": "luis_mata",
+   "espn_player_id": "227259",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Lucas Áfrico",
+   "slug": "lucas_africo",
+   "espn_player_id": "276119",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Erkin Tapalov",
+   "slug": "erkin_tapalov",
+   "espn_player_id": "287874",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Aleksandr Shirobokov",
+   "slug": "aleksandr_shirobokov",
+   "espn_player_id": "306131",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Aleksandr Mrynskiy",
+   "slug": "aleksandr_mrynskiy",
+   "espn_player_id": "326288",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Damir Kasabulat",
+   "slug": "damir_kasabulat",
+   "espn_player_id": "336780",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Lev Kurgin",
+   "slug": "lev_kurgin",
+   "espn_player_id": "343368",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Daniyar Tashpulatov",
+   "slug": "daniyar_tashpulatov",
+   "espn_player_id": "405644",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "59",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Adlan Nurgaliev",
+   "slug": "adlan_nurgaliev",
+   "espn_player_id": "422059",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Jaakko Oksanen",
+   "slug": "jaakko_oksanen",
+   "espn_player_id": "275994",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Adilet Sadybekov",
+   "slug": "adilet_sadybekov",
+   "espn_player_id": "322548",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Olzhas Baybek",
+   "slug": "olzhas_baybek",
+   "espn_player_id": "345109",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Gustavo Mendonça",
+   "slug": "gustavo_mendonca",
+   "espn_player_id": "352200",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Oiva Jukkola",
+   "slug": "oiva_jukkola",
+   "espn_player_id": "385789",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Azamat Tuyakbayev",
+   "slug": "azamat_tuyakbayev",
+   "espn_player_id": "406968",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Mukhamedali Abish",
+   "slug": "mukhamedali_abish",
+   "espn_player_id": "418001",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Shyngys Duysenbek",
+   "slug": "shyngys_duysenbek",
+   "espn_player_id": "422053",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Karim Makhametzhan",
+   "slug": "karim_makhametzhan",
+   "espn_player_id": "422055",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Jorginho",
+   "slug": "jorginho",
+   "espn_player_id": "215728",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Marc Gual",
+   "slug": "marc_gual",
+   "espn_player_id": "250068",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 9.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Edmilson",
+   "slug": "edmilson",
+   "espn_player_id": "352291",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Ismail Bekbolat",
+   "slug": "ismail_bekbolat",
+   "espn_player_id": "405661",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "81",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Mansur Birkurmanov",
+   "slug": "mansur_birkurmanov",
+   "espn_player_id": "418000",
+   "current_team": "kairat_almaty",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Temirlan Anarbekov",
+   "position": "G"
+  },
+  {
+   "name": "Sherkhan Kalmurza",
+   "position": "G"
+  },
+  {
+   "name": "Danila Buch",
+   "position": "G"
+  },
+  {
+   "name": "Alyaksandr Martynovich",
+   "position": "D"
+  },
+  {
+   "name": "Luis Mata",
+   "position": "D"
+  },
+  {
+   "name": "Lucas Áfrico",
+   "position": "D"
+  },
+  {
+   "name": "Erkin Tapalov",
+   "position": "D"
+  },
+  {
+   "name": "Aleksandr Shirobokov",
+   "position": "D"
+  },
+  {
+   "name": "Aleksandr Mrynskiy",
+   "position": "D"
+  },
+  {
+   "name": "Damir Kasabulat",
+   "position": "D"
+  },
+  {
+   "name": "Lev Kurgin",
+   "position": "D"
+  },
+  {
+   "name": "Daniyar Tashpulatov",
+   "position": "D"
+  },
+  {
+   "name": "Adlan Nurgaliev",
+   "position": "D"
+  },
+  {
+   "name": "Jaakko Oksanen",
+   "position": "M"
+  },
+  {
+   "name": "Adilet Sadybekov",
+   "position": "M"
+  },
+  {
+   "name": "Olzhas Baybek",
+   "position": "M"
+  },
+  {
+   "name": "Gustavo Mendonça",
+   "position": "M"
+  },
+  {
+   "name": "Oiva Jukkola",
+   "position": "M"
+  },
+  {
+   "name": "Azamat Tuyakbayev",
+   "position": "M"
+  },
+  {
+   "name": "Mukhamedali Abish",
+   "position": "M"
+  },
+  {
+   "name": "Shyngys Duysenbek",
+   "position": "M"
+  },
+  {
+   "name": "Karim Makhametzhan",
+   "position": "M"
+  },
+  {
+   "name": "Jorginho",
+   "position": "F"
+  },
+  {
+   "name": "Marc Gual",
+   "position": "F"
+  },
+  {
+   "name": "Edmilson",
+   "position": "F"
+  },
+  {
+   "name": "Ismail Bekbolat",
+   "position": "F"
+  },
+  {
+   "name": "Mansur Birkurmanov",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "roster_source": "uefa.europa.conf",
+ "key_players": [
+  "Marc Gual",
+  "Ismail Bekbolat",
+  "Edmilson"
+ ],
+ "keeper": "Temirlan Anarbekov",
+ "venue": {
+  "stadium": "Turkistan Arena",
+  "city": "Shymkent",
+  "country": "Kazakhstan",
+  "lat": 42.31,
+  "lon": 69.6,
+  "tz": "Asia/Almaty",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule uefa.champions_qual"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:38.404312+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

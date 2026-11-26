@@ -1,0 +1,1644 @@
+{
+ "team_key": "kraken",
+ "display_name": "Seattle Kraken",
+ "abbrev": "SEA",
+ "espn_team_id": "124292",
+ "conference": "Western Conference",
+ "division": "Pacific Division",
+ "division_key": "pacific_division",
+ "location": "Seattle",
+ "roster_size": 26,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891777",
+   "week": null,
+   "date_utc": "2026-10-02T01:00Z",
+   "name": "Seattle Kraken at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892437",
+   "week": null,
+   "date_utc": "2026-10-03T23:00Z",
+   "name": "Seattle Kraken at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "1",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401891824",
+   "week": null,
+   "date_utc": "2026-10-05T00:00Z",
+   "name": "Calgary Flames at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892454",
+   "week": null,
+   "date_utc": "2026-10-07T01:40Z",
+   "name": "Vegas Golden Knights at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892465",
+   "week": null,
+   "date_utc": "2026-10-09T23:00Z",
+   "name": "Seattle Kraken at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892482",
+   "week": null,
+   "date_utc": "2026-10-11T21:00Z",
+   "name": "Seattle Kraken at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892492",
+   "week": null,
+   "date_utc": "2026-10-13T23:00Z",
+   "name": "Seattle Kraken at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892509",
+   "week": null,
+   "date_utc": "2026-10-15T23:00Z",
+   "name": "Seattle Kraken at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892522",
+   "week": null,
+   "date_utc": "2026-10-17T22:00Z",
+   "name": "Seattle Kraken at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "8",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892547",
+   "week": null,
+   "date_utc": "2026-10-21T01:40Z",
+   "name": "Detroit Red Wings at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892562",
+   "week": null,
+   "date_utc": "2026-10-23T02:00Z",
+   "name": "Utah Mammoth at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "3",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892577",
+   "week": null,
+   "date_utc": "2026-10-25T02:00Z",
+   "name": "Minnesota Wild at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892599",
+   "week": null,
+   "date_utc": "2026-10-29T02:00Z",
+   "name": "Toronto Maple Leafs at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892613",
+   "week": null,
+   "date_utc": "2026-10-31T00:00Z",
+   "name": "Seattle Kraken at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892647",
+   "week": null,
+   "date_utc": "2026-11-05T03:00Z",
+   "name": "Calgary Flames at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892664",
+   "week": null,
+   "date_utc": "2026-11-07T22:00Z",
+   "name": "New York Rangers at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891808",
+   "week": null,
+   "date_utc": "2026-11-12T17:00Z",
+   "name": "Carolina Hurricanes at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Veikkaus Arena",
+   "neutral": true,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401891809",
+   "week": null,
+   "date_utc": "2026-11-14T18:00Z",
+   "name": "Seattle Kraken at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Veikkaus Arena",
+   "neutral": true,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892752",
+   "week": null,
+   "date_utc": "2026-11-20T02:40Z",
+   "name": "Vancouver Canucks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892767",
+   "week": null,
+   "date_utc": "2026-11-22T03:00Z",
+   "name": "Seattle Kraken at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892778",
+   "week": null,
+   "date_utc": "2026-11-24T02:40Z",
+   "name": "Anaheim Ducks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892794",
+   "week": null,
+   "date_utc": "2026-11-26T02:40Z",
+   "name": "Chicago Blackhawks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892809",
+   "week": null,
+   "date_utc": "2026-11-28T01:00Z",
+   "name": "Seattle Kraken at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892822",
+   "week": null,
+   "date_utc": "2026-11-29T03:00Z",
+   "name": "Edmonton Oilers at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892837",
+   "week": null,
+   "date_utc": "2026-12-02T02:40Z",
+   "name": "Dallas Stars at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892852",
+   "week": null,
+   "date_utc": "2026-12-04T03:00Z",
+   "name": "Dallas Stars at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892858",
+   "week": null,
+   "date_utc": "2026-12-05T03:00Z",
+   "name": "Seattle Kraken at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG"
+   ]
+  },
+  {
+   "event_id": "401892876",
+   "week": null,
+   "date_utc": "2026-12-07T01:00Z",
+   "name": "Buffalo Sabres at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892890",
+   "week": null,
+   "date_utc": "2026-12-09T03:00Z",
+   "name": "Seattle Kraken at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892904",
+   "week": null,
+   "date_utc": "2026-12-11T02:30Z",
+   "name": "Washington Capitals at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892921",
+   "week": null,
+   "date_utc": "2026-12-13T03:00Z",
+   "name": "Nashville Predators at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892938",
+   "week": null,
+   "date_utc": "2026-12-16T01:00Z",
+   "name": "Seattle Kraken at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892951",
+   "week": null,
+   "date_utc": "2026-12-18T00:00Z",
+   "name": "Seattle Kraken at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401892957",
+   "week": null,
+   "date_utc": "2026-12-19T00:00Z",
+   "name": "Seattle Kraken at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892977",
+   "week": null,
+   "date_utc": "2026-12-21T01:00Z",
+   "name": "Seattle Kraken at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401892992",
+   "week": null,
+   "date_utc": "2026-12-23T02:40Z",
+   "name": "San Jose Sharks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893028",
+   "week": null,
+   "date_utc": "2026-12-30T02:40Z",
+   "name": "Philadelphia Flyers at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893033",
+   "week": null,
+   "date_utc": "2026-12-31T02:30Z",
+   "name": "Seattle Kraken at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893060",
+   "week": null,
+   "date_utc": "2027-01-03T03:00Z",
+   "name": "New York Islanders at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893065",
+   "week": null,
+   "date_utc": "2027-01-04T01:00Z",
+   "name": "Vancouver Canucks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893080",
+   "week": null,
+   "date_utc": "2027-01-06T02:40Z",
+   "name": "Tampa Bay Lightning at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893098",
+   "week": null,
+   "date_utc": "2027-01-09T02:00Z",
+   "name": "Seattle Kraken at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893112",
+   "week": null,
+   "date_utc": "2027-01-10T03:00Z",
+   "name": "Seattle Kraken at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893128",
+   "week": null,
+   "date_utc": "2027-01-13T02:40Z",
+   "name": "Florida Panthers at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893144",
+   "week": null,
+   "date_utc": "2027-01-15T02:00Z",
+   "name": "Seattle Kraken at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893163",
+   "week": null,
+   "date_utc": "2027-01-17T03:00Z",
+   "name": "San Jose Sharks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893174",
+   "week": null,
+   "date_utc": "2027-01-18T21:00Z",
+   "name": "Columbus Blue Jackets at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893183",
+   "week": null,
+   "date_utc": "2027-01-20T03:00Z",
+   "name": "Seattle Kraken at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893190",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Seattle Kraken at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893211",
+   "week": null,
+   "date_utc": "2027-01-24T00:30Z",
+   "name": "Seattle Kraken at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893223",
+   "week": null,
+   "date_utc": "2027-01-26T00:00Z",
+   "name": "Seattle Kraken at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893230",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Seattle Kraken at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893249",
+   "week": null,
+   "date_utc": "2027-01-29T02:00Z",
+   "name": "Seattle Kraken at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893271",
+   "week": null,
+   "date_utc": "2027-01-31T21:00Z",
+   "name": "New Jersey Devils at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893286",
+   "week": null,
+   "date_utc": "2027-02-04T02:40Z",
+   "name": "Montreal Canadiens at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893318",
+   "week": null,
+   "date_utc": "2027-02-14T03:00Z",
+   "name": "St. Louis Blues at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893325",
+   "week": null,
+   "date_utc": "2027-02-15T21:00Z",
+   "name": "Pittsburgh Penguins at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893342",
+   "week": null,
+   "date_utc": "2027-02-18T02:40Z",
+   "name": "Ottawa Senators at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893358",
+   "week": null,
+   "date_utc": "2027-02-20T02:00Z",
+   "name": "Seattle Kraken at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893367",
+   "week": null,
+   "date_utc": "2027-02-21T03:30Z",
+   "name": "Seattle Kraken at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893381",
+   "week": null,
+   "date_utc": "2027-02-23T02:40Z",
+   "name": "Boston Bruins at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893393",
+   "week": null,
+   "date_utc": "2027-02-25T03:00Z",
+   "name": "Seattle Kraken at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893419",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "Winnipeg Jets at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893430",
+   "week": null,
+   "date_utc": "2027-03-02T00:00Z",
+   "name": "Seattle Kraken at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893439",
+   "week": null,
+   "date_utc": "2027-03-03T23:30Z",
+   "name": "Seattle Kraken at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893448",
+   "week": null,
+   "date_utc": "2027-03-05T00:00Z",
+   "name": "Seattle Kraken at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893464",
+   "week": null,
+   "date_utc": "2027-03-06T20:00Z",
+   "name": "Seattle Kraken at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893480",
+   "week": null,
+   "date_utc": "2027-03-09T00:00Z",
+   "name": "Seattle Kraken at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893506",
+   "week": null,
+   "date_utc": "2027-03-12T02:30Z",
+   "name": "Los Angeles Kings at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893524",
+   "week": null,
+   "date_utc": "2027-03-14T03:00Z",
+   "name": "Edmonton Oilers at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893536",
+   "week": null,
+   "date_utc": "2027-03-16T01:40Z",
+   "name": "St. Louis Blues at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893550",
+   "week": null,
+   "date_utc": "2027-03-18T02:00Z",
+   "name": "Seattle Kraken at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893564",
+   "week": null,
+   "date_utc": "2027-03-20T02:00Z",
+   "name": "Colorado Avalanche at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893582",
+   "week": null,
+   "date_utc": "2027-03-22T00:00Z",
+   "name": "Los Angeles Kings at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893597",
+   "week": null,
+   "date_utc": "2027-03-24T01:40Z",
+   "name": "Vegas Golden Knights at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893613",
+   "week": null,
+   "date_utc": "2027-03-26T01:40Z",
+   "name": "Anaheim Ducks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP"
+   ]
+  },
+  {
+   "event_id": "401893619",
+   "week": null,
+   "date_utc": "2027-03-27T18:00Z",
+   "name": "Seattle Kraken at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893631",
+   "week": null,
+   "date_utc": "2027-03-28T18:00Z",
+   "name": "Seattle Kraken at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893648",
+   "week": null,
+   "date_utc": "2027-03-31T01:40Z",
+   "name": "Utah Mammoth at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893675",
+   "week": null,
+   "date_utc": "2027-04-03T23:00Z",
+   "name": "Winnipeg Jets at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893690",
+   "week": null,
+   "date_utc": "2027-04-06T00:00Z",
+   "name": "Seattle Kraken at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG"
+   ]
+  },
+  {
+   "event_id": "401893698",
+   "week": null,
+   "date_utc": "2027-04-07T00:00Z",
+   "name": "Seattle Kraken at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893712",
+   "week": null,
+   "date_utc": "2027-04-09T00:00Z",
+   "name": "Seattle Kraken at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893727",
+   "week": null,
+   "date_utc": "2027-04-10T22:00Z",
+   "name": "Seattle Kraken at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

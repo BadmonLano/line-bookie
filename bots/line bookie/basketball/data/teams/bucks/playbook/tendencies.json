@@ -1,0 +1,31 @@
+{
+  "team": "bucks",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net -5.8 (off 95.1, def 101.0), pace 103.33"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -40.7 over 5 games, off 73.1, TOV% 0.192"
+  ],
+  "situational": [
+    "transition 16% of possessions (-2 vs lg)",
+    "shot diet: rim 29%, mid 8%, 3PA 49% (corner 14%)",
+    "pull-up 20 / catch-and-shoot 32 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

@@ -1,0 +1,104 @@
+{
+ "fixture": {
+  "event_id": "401878761",
+  "league": "epl",
+  "code": "eng.1",
+  "tip": "2026-10-31T17:30:00+00:00",
+  "hours_to_tip": 6.88,
+  "et_date": "2026-10-31",
+  "home": "Tottenham Hotspur",
+  "away": "Crystal Palace",
+  "home_id": "367",
+  "away_id": "384"
+ },
+ "generated_at": "2026-10-31T06:40:59-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "James Maddison available for Tottenham's clash with Crystal Palace",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:26:09+00:00",
+   "verify": {
+    "age_h": 19.2,
+    "window_h": 36.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50328247/james-maddison-available-tottenham-clash-crystal-palace",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "Tottenham's Pedro Porro keen on future LaLiga return",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:26:57+00:00",
+   "verify": {
+    "age_h": 19.2,
+    "window_h": 726.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50327134/pedro-porro-tottenham-hotspur-premier-league-laliga-real-madrid-barcelona",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Crystal Palace's Ismaïla Sarr set to be sidelined for weeks, Pierre Sage confirms",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T16:55:12+00:00",
+   "verify": {
+    "age_h": 41.7,
+    "window_h": 42.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50319628/crystal-palace-ismaila-sarr-injury-pierre-sage-premier-league",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Real Madrid best Barça in brilliant Clásico; Man United mess deepens; Spurs win again",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T13:04:26+00:00",
+   "verify": {
+    "age_h": 117.5,
+    "window_h": 726.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50284670/marcotti-musings-analysis-clasico-real-madrid-barcelona-man-united-carrick-tottenham-chelsea",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 8
+}

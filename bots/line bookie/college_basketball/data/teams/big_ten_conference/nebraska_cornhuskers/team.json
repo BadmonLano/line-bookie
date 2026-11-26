@@ -1,0 +1,623 @@
+{
+ "team_key": "nebraska_cornhuskers",
+ "display_name": "Nebraska Cornhuskers",
+ "abbrev": "NEB",
+ "espn_team_id": "158",
+ "conference": "Big Ten Conference",
+ "conference_key": "big_ten_conference",
+ "location": "Nebraska",
+ "roster_size": 15,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401919780",
+   "week": null,
+   "date_utc": "2026-11-03T00:30Z",
+   "name": "Le Moyne Dolphins at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2330",
+   "away": "LEM",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401909532",
+   "week": null,
+   "date_utc": "2026-11-08T00:00Z",
+   "name": "Providence Friars at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Mohegan Sun Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401926062",
+   "week": null,
+   "date_utc": "2026-11-12T02:00Z",
+   "name": "Lindenwood Lions at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2815",
+   "away": "LIN",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401926063",
+   "week": null,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Boise State Broncos at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "68",
+   "away": "BOIS",
+   "venue": "Sanford Pentagon",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401926064",
+   "week": null,
+   "date_utc": "2026-11-19T01:30Z",
+   "name": "South Dakota Coyotes at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "233",
+   "away": "SDAK",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401902281",
+   "week": null,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Butler Bulldogs at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Credit Union 1 Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401926065",
+   "week": null,
+   "date_utc": "2026-11-25T22:00Z",
+   "name": "Southern Jaguars at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2582",
+   "away": "SOU",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921878",
+   "week": null,
+   "date_utc": "2026-12-03T01:30Z",
+   "name": "Ohio State Buckeyes at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "194",
+   "away": "OSU",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401909497",
+   "week": null,
+   "date_utc": "2026-12-05T18:00Z",
+   "name": "Nebraska Cornhuskers at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401921884",
+   "week": null,
+   "date_utc": "2026-12-09T01:00Z",
+   "name": "Nebraska Cornhuskers at Penn State Nittany Lions",
+   "home_id": "213",
+   "home": "PSU",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Bryce Jordan Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921690",
+   "week": null,
+   "date_utc": "2026-12-13T00:00Z",
+   "name": "Nebraska Cornhuskers at Missouri Tigers",
+   "home_id": "142",
+   "home": "MIZ",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "T-Mobile Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401920927",
+   "week": null,
+   "date_utc": "2026-12-18T00:00Z",
+   "name": "Mount St. Mary's Mountaineers at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "116",
+   "away": "MSM",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401919766",
+   "week": null,
+   "date_utc": "2026-12-20T21:00Z",
+   "name": "Fairleigh Dickinson Knights at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "161",
+   "away": "FDU",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401926066",
+   "week": null,
+   "date_utc": "2026-12-30T19:00Z",
+   "name": "New Haven Chargers at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2441",
+   "away": "NHVN",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921896",
+   "week": null,
+   "date_utc": "2027-01-02T20:45Z",
+   "name": "Michigan State Spartans at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921903",
+   "week": null,
+   "date_utc": "2027-01-06T00:00Z",
+   "name": "Michigan Wolverines at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921912",
+   "week": null,
+   "date_utc": "2027-01-10T23:30Z",
+   "name": "Nebraska Cornhuskers at Oregon Ducks",
+   "home_id": "2483",
+   "home": "ORE",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Matthew Knight Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921919",
+   "week": null,
+   "date_utc": "2027-01-14T04:00Z",
+   "name": "Nebraska Cornhuskers at Washington Huskies",
+   "home_id": "264",
+   "home": "WASH",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Alaska Airlines Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921922",
+   "week": null,
+   "date_utc": "2027-01-17T01:00Z",
+   "name": "Iowa Hawkeyes at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2294",
+   "away": "IOWA",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401921927",
+   "week": null,
+   "date_utc": "2027-01-20T02:00Z",
+   "name": "Nebraska Cornhuskers at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921932",
+   "week": null,
+   "date_utc": "2027-01-23T02:00Z",
+   "name": "UCLA Bruins at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921942",
+   "week": null,
+   "date_utc": "2027-01-26T23:00Z",
+   "name": "Nebraska Cornhuskers at Purdue Boilermakers",
+   "home_id": "2509",
+   "home": "PUR",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Mackey Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921946",
+   "week": null,
+   "date_utc": "2027-01-30T22:00Z",
+   "name": "Nebraska Cornhuskers at Iowa Hawkeyes",
+   "home_id": "2294",
+   "home": "IOWA",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Carver-Hawkeye Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921792",
+   "week": null,
+   "date_utc": "2027-02-06T05:00Z",
+   "name": "Indiana Hoosiers at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921962",
+   "week": null,
+   "date_utc": "2027-02-09T23:30Z",
+   "name": "Nebraska Cornhuskers at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921968",
+   "week": null,
+   "date_utc": "2027-02-13T02:30Z",
+   "name": "Penn State Nittany Lions at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "213",
+   "away": "PSU",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921978",
+   "week": null,
+   "date_utc": "2027-02-17T00:00Z",
+   "name": "Rutgers Scarlet Knights at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "164",
+   "away": "RUTG",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921983",
+   "week": null,
+   "date_utc": "2027-02-21T01:00Z",
+   "name": "Nebraska Cornhuskers at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921990",
+   "week": null,
+   "date_utc": "2027-02-24T02:00Z",
+   "name": "USC Trojans at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921999",
+   "week": null,
+   "date_utc": "2027-02-27T20:00Z",
+   "name": "Nebraska Cornhuskers at Northwestern Wildcats",
+   "home_id": "77",
+   "home": "NU",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Welsh-Ryan Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921871",
+   "week": null,
+   "date_utc": "2027-03-04T01:30Z",
+   "name": "Nebraska Cornhuskers at Wisconsin Badgers",
+   "home_id": "275",
+   "home": "WIS",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Kohl Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401922015",
+   "week": null,
+   "date_utc": "2027-03-08T00:00Z",
+   "name": "Minnesota Golden Gophers at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "135",
+   "away": "MINN",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

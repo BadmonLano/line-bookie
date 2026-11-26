@@ -1,0 +1,734 @@
+{
+ "team_key": "cf_calamocha",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "CF Calamocha",
+ "abbrev": "CF ",
+ "espn_team_id": "133839",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Rúben Cebollada",
+   "slug": "ruben_cebollada",
+   "espn_player_id": "331215",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Unai Calavia",
+   "slug": "unai_calavia",
+   "espn_player_id": "331740",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iñaki Serrano",
+   "slug": "inaki_serrano",
+   "espn_player_id": "3141254",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Solbes",
+   "slug": "daniel_solbes",
+   "espn_player_id": "331736",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Tyler Carrington",
+   "slug": "tyler_carrington",
+   "espn_player_id": "363315",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Antonio Ginoves",
+   "slug": "antonio_ginoves",
+   "espn_player_id": "393788",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Roberto Pérez",
+   "slug": "roberto_perez",
+   "espn_player_id": "394922",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Bellmunt Herrero",
+   "slug": "javier_bellmunt_herrero",
+   "espn_player_id": "3138700",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joel Andrés Peribáñez",
+   "slug": "joel_andres_peribanez",
+   "espn_player_id": "3138701",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ramon Asensio Asensio",
+   "slug": "ramon_asensio_asensio",
+   "espn_player_id": "3141253",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Ferruz Matute",
+   "slug": "carlos_ferruz_matute",
+   "espn_player_id": "3141256",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Luis Escuín Gracia",
+   "slug": "alejandro_luis_escuin_gracia",
+   "espn_player_id": "3141259",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Choren Campillo",
+   "slug": "mario_choren_campillo",
+   "espn_player_id": "3141264",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Edson Kluver So Delgado Pinto",
+   "slug": "edson_kluver_so_delgado_pinto",
+   "espn_player_id": "3141266",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Celesdonio",
+   "slug": "celesdonio",
+   "espn_player_id": "331892",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Arnau Sans",
+   "slug": "arnau_sans",
+   "espn_player_id": "393801",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iñigo Cortés García",
+   "slug": "inigo_cortes_garcia",
+   "espn_player_id": "3141255",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fernando Casero Imaña",
+   "slug": "fernando_casero_imana",
+   "espn_player_id": "3141257",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Enrique Navarro Martínez",
+   "slug": "enrique_navarro_martinez",
+   "espn_player_id": "3141258",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Oleksandr Ilchenko",
+   "slug": "oleksandr_ilchenko",
+   "espn_player_id": "3141261",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nilton Gomes Furtado",
+   "slug": "nilton_gomes_furtado",
+   "espn_player_id": "3141263",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge López Ibáñez",
+   "slug": "jorge_lopez_ibanez",
+   "espn_player_id": "3141265",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Álvarez",
+   "slug": "jorge_alvarez",
+   "espn_player_id": "118537",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Torcal",
+   "slug": "daniel_torcal",
+   "espn_player_id": "300693",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Francisco Rotellar Márquez",
+   "slug": "francisco_rotellar_marquez",
+   "espn_player_id": "3141260",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Seydina Oumar Sene Sarr",
+   "slug": "seydina_oumar_sene_sarr",
+   "espn_player_id": "3141262",
+   "current_team": "cf_calamocha",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Rúben Cebollada",
+   "position": "G"
+  },
+  {
+   "name": "Unai Calavia",
+   "position": "G"
+  },
+  {
+   "name": "Iñaki Serrano",
+   "position": "G"
+  },
+  {
+   "name": "Daniel Solbes",
+   "position": "D"
+  },
+  {
+   "name": "Tyler Carrington",
+   "position": "D"
+  },
+  {
+   "name": "Antonio Ginoves",
+   "position": "D"
+  },
+  {
+   "name": "Roberto Pérez",
+   "position": "D"
+  },
+  {
+   "name": "Javier Bellmunt Herrero",
+   "position": "D"
+  },
+  {
+   "name": "Joel Andrés Peribáñez",
+   "position": "D"
+  },
+  {
+   "name": "Ramon Asensio Asensio",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Ferruz Matute",
+   "position": "D"
+  },
+  {
+   "name": "Alejandro Luis Escuín Gracia",
+   "position": "D"
+  },
+  {
+   "name": "Mario Choren Campillo",
+   "position": "D"
+  },
+  {
+   "name": "Edson Kluver So Delgado Pinto",
+   "position": "D"
+  },
+  {
+   "name": "Celesdonio",
+   "position": "M"
+  },
+  {
+   "name": "Arnau Sans",
+   "position": "M"
+  },
+  {
+   "name": "Iñigo Cortés García",
+   "position": "M"
+  },
+  {
+   "name": "Fernando Casero Imaña",
+   "position": "M"
+  },
+  {
+   "name": "Enrique Navarro Martínez",
+   "position": "M"
+  },
+  {
+   "name": "Oleksandr Ilchenko",
+   "position": "M"
+  },
+  {
+   "name": "Nilton Gomes Furtado",
+   "position": "M"
+  },
+  {
+   "name": "Jorge López Ibáñez",
+   "position": "M"
+  },
+  {
+   "name": "Jorge Álvarez",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Torcal",
+   "position": "F"
+  },
+  {
+   "name": "Francisco Rotellar Márquez",
+   "position": "F"
+  },
+  {
+   "name": "Seydina Oumar Sene Sarr",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "CF Calamocha",
+  "built": "2026-10-26T17:16:20.280504-04:00"
+ },
+ "key_players": [
+  "Daniel Solbes",
+  "Tyler Carrington",
+  "Antonio Ginoves"
+ ],
+ "keeper": "Rúben Cebollada",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:21.468186-04:00"
+}

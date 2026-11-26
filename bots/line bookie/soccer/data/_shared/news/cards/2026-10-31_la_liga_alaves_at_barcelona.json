@@ -1,0 +1,314 @@
+{
+ "fixture": {
+  "event_id": "401882822",
+  "league": "la_liga",
+  "code": "esp.1",
+  "tip": "2026-10-31T20:00:00+00:00",
+  "hours_to_tip": 1.23,
+  "et_date": "2026-10-31",
+  "home": "Barcelona",
+  "away": "Alavés",
+  "home_id": "83",
+  "away_id": "96"
+ },
+ "generated_at": "2026-10-31T14:46:15-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Global power ranking: The top 20 soccer teams in the world, ranked!",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:06:05+00:00",
+   "verify": {
+    "age_h": 30.7,
+    "window_h": 37.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "Tottenham's Pedro Porro keen on future LaLiga return",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:26:57+00:00",
+   "verify": {
+    "age_h": 27.3,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50327134/pedro-porro-tottenham-hotspur-premier-league-laliga-real-madrid-barcelona",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Barcelona's Flick on Yamal's Ballon d'Or setback: He reacted well",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:38:32+00:00",
+   "verify": {
+    "age_h": 27.1,
+    "window_h": 31.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50327622/barcelona-flick-yamal-ballon-dor-setback-reacted-well",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Fan who struck Real Madrid's Eduardo Camavinga in Clásico identified by police",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:29:54+00:00",
+   "verify": {
+    "age_h": 26.3,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50326620/fan-struck-real-madrid-eduardo-camavinga-clasico-identified-police",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Mourinho: Real Madrid won El Clásico with all the merit",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T14:33:14+00:00",
+   "verify": {
+    "age_h": 124.2,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50287482/real-madrid-won-el-clasico-all-merit",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Real Madrid best Barça in brilliant Clásico; Man United mess deepens; Spurs win again",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T13:04:26+00:00",
+   "verify": {
+    "age_h": 125.7,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50284670/marcotti-musings-analysis-clasico-real-madrid-barcelona-man-united-carrick-tottenham-chelsea",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Flick 'not accepting excuses' after Barcelona's El Clásico defeat",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T08:29:29+00:00",
+   "verify": {
+    "age_h": 130.3,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50285690/flick-not-accepting-excuses-barcelona-el-clasico-defeat",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "José Mourinho not satisfied with just beating Barcelona: 'Real Madrid play to win the league'",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-25T23:45:49+00:00",
+   "verify": {
+    "age_h": 139.0,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50282227/jose-mourinho-barcelona-real-madrid-play-win-league",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "McManaman: Real Madrid's El Clásico victory vs. Barcelona is good for LaLiga",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-25T23:16:06+00:00",
+   "verify": {
+    "age_h": 139.5,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50282182/real-madrid-el-clasico-victory-vs-barcelona-good-laliga",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Kylian Mbappé double wins El Clasico for Real Madrid",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-25T22:57:33+00:00",
+   "verify": {
+    "age_h": 139.8,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50281913/kylian-mbappe-double-wins-el-clasico-real-madrid",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Mbappé double gives Madrid Clasico win over Barcelona",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-25T22:13:31+00:00",
+   "verify": {
+    "age_h": 140.5,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/soccer/report/_/gameId/401882832",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Kylian Mbappé scores 100th goal for Real Madrid in dramatic Clásico win",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-25T23:26:54+00:00",
+   "verify": {
+    "age_h": 139.3,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50246032/kylian-mbappe-scores-100th-goal-real-madrid-dramatic-clasico-win",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "As Anthony Gordon prepares for El Clásico debut, how have other British stars fared?",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-25T12:07:32+00:00",
+   "verify": {
+    "age_h": 150.6,
+    "window_h": 721.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50239093/anthony-gordon-el-clasico-debut-barcelona-real-madrid",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "signing",
+   "status": "verified",
+   "claim": "Transfer rumors, news: Barcelona to end up signing Sullivan?",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-23T18:39:43+00:00",
+   "verify": {
+    "age_h": 192.1,
+    "window_h": 505.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50255747/transfer-rumors-news-comos-paz-destroyed-man-united-now-want-sign-him",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 18
+}

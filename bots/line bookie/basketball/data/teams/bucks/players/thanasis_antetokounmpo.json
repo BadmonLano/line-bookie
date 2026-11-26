@@ -1,0 +1,123 @@
+{
+  "name": "Thanasis Antetokounmpo",
+  "slug": "thanasis_antetokounmpo",
+  "espn_player_id": null,
+  "nba_player_id": 203648,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.373625+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.154,
+      "ts_pct": 0.52,
+      "efg_pct": 0.469,
+      "ast_pct": 0.172,
+      "reb_pct": 0.096,
+      "oreb_pct": 0.071,
+      "dreb_pct": 0.125,
+      "pie": 0.094,
+      "off_rating": 97.4,
+      "def_rating": 94.3,
+      "net_rating": 3.1,
+      "pace": 102.35,
+      "tov_pct": 14.3
+    },
+    "averages": {
+      "gp": 34,
+      "min": 4.4,
+      "pts": 1.4,
+      "reb": 0.9,
+      "ast": 0.4,
+      "fga": 0.9,
+      "fgm": 0.4,
+      "tpa": 0.1,
+      "tpm": 0.0,
+      "fta": 0.9,
+      "ftm": 0.5,
+      "tov": 0.3,
+      "stl": 0.4,
+      "blk": 0.2
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 4.4,
+          "std": null,
+          "n": 34,
+          "source": "2025-26 stint with bucks"
+        },
+        "fga": {
+          "mean": 0.9,
+          "std": null,
+          "n": 34,
+          "source": "2025-26 stint with bucks"
+        },
+        "tpa": {
+          "mean": 0.1,
+          "std": null,
+          "n": 34,
+          "source": "2025-26 stint with bucks"
+        },
+        "pts": {
+          "mean": 1.4,
+          "std": null,
+          "n": 34,
+          "source": "2025-26 stint with bucks"
+        },
+        "reb": {
+          "mean": 0.9,
+          "std": null,
+          "n": 34,
+          "source": "2025-26 stint with bucks"
+        },
+        "ast": {
+          "mean": 0.4,
+          "std": null,
+          "n": 34,
+          "source": "2025-26 stint with bucks"
+        },
+        "tpm": {
+          "mean": 0.0,
+          "std": null,
+          "n": 34,
+          "source": "2025-26 stint with bucks"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612749 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.373625+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.373625+00:00",
+  "season_team_abbr": "MIL",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "bucks",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:44.425549+00:00"
+  }
+}

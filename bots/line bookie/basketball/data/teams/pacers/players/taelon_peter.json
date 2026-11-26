@@ -1,0 +1,123 @@
+{
+  "name": "Taelon Peter",
+  "slug": "taelon_peter",
+  "espn_player_id": null,
+  "nba_player_id": 1643007,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.572145+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.159,
+      "ts_pct": 0.518,
+      "efg_pct": 0.509,
+      "ast_pct": 0.113,
+      "reb_pct": 0.057,
+      "oreb_pct": 0.019,
+      "dreb_pct": 0.096,
+      "pie": 0.057,
+      "off_rating": 103.2,
+      "def_rating": 111.8,
+      "net_rating": -8.7,
+      "pace": 105.12,
+      "tov_pct": 11.7
+    },
+    "averages": {
+      "gp": 38,
+      "min": 13.0,
+      "pts": 4.5,
+      "reb": 1.6,
+      "ast": 1.1,
+      "fga": 4.2,
+      "fgm": 1.6,
+      "tpa": 3.3,
+      "tpm": 1.1,
+      "fta": 0.4,
+      "ftm": 0.3,
+      "tov": 0.7,
+      "stl": 0.7,
+      "blk": 0.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 13.0,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pacers"
+        },
+        "fga": {
+          "mean": 4.2,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pacers"
+        },
+        "tpa": {
+          "mean": 3.3,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pacers"
+        },
+        "pts": {
+          "mean": 4.5,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pacers"
+        },
+        "reb": {
+          "mean": 1.6,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pacers"
+        },
+        "ast": {
+          "mean": 1.1,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pacers"
+        },
+        "tpm": {
+          "mean": 1.1,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pacers"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612754 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.572145+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.572145+00:00",
+  "season_team_abbr": "IND",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "pacers",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:42.174488+00:00"
+  }
+}

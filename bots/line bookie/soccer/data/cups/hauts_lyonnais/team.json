@@ -1,0 +1,788 @@
+{
+ "team_key": "hauts_lyonnais",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Hauts Lyonnais",
+ "abbrev": "HLY",
+ "espn_team_id": "18101",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Isidore Tissot",
+   "slug": "isidore_tissot",
+   "espn_player_id": "397341",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loris Cochini",
+   "slug": "loris_cochini",
+   "espn_player_id": "397743",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noam Laine",
+   "slug": "noam_laine",
+   "espn_player_id": "397744",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Clement Cabaton",
+   "slug": "clement_cabaton",
+   "espn_player_id": "227336",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jordan Halaïmia",
+   "slug": "jordan_halaimia",
+   "espn_player_id": "377930",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Romain Poncet",
+   "slug": "romain_poncet",
+   "espn_player_id": "397343",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Blot",
+   "slug": "thomas_blot",
+   "espn_player_id": "397716",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gilali Lebrini",
+   "slug": "gilali_lebrini",
+   "espn_player_id": "416348",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noa Benramdane",
+   "slug": "noa_benramdane",
+   "espn_player_id": "5327453",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lilian Deville",
+   "slug": "lilian_deville",
+   "espn_player_id": "5327459",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Léo Lebon",
+   "slug": "leo_lebon",
+   "espn_player_id": "5327461",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hilal Bouguerra",
+   "slug": "hilal_bouguerra",
+   "espn_player_id": "214985",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Joris Cottin",
+   "slug": "joris_cottin",
+   "espn_player_id": "315378",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nacim El Hassani",
+   "slug": "nacim_el_hassani",
+   "espn_player_id": "336773",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Thizy",
+   "slug": "hugo_thizy",
+   "espn_player_id": "397348",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gabin Besson",
+   "slug": "gabin_besson",
+   "espn_player_id": "397741",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lucas Carvalho",
+   "slug": "lucas_carvalho",
+   "espn_player_id": "416339",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alex Hospital",
+   "slug": "alex_hospital",
+   "espn_player_id": "416347",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Saïd Marwan Boulaghlem",
+   "slug": "said_marwan_boulaghlem",
+   "espn_player_id": "5327455",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Victor Vericel",
+   "slug": "victor_vericel",
+   "espn_player_id": "5327458",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adel Belaroussi",
+   "slug": "adel_belaroussi",
+   "espn_player_id": "245561",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Boussaid",
+   "slug": "mohamed_boussaid",
+   "espn_player_id": "301105",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samy Messili",
+   "slug": "samy_messili",
+   "espn_player_id": "377938",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aymeric Dumas",
+   "slug": "aymeric_dumas",
+   "espn_player_id": "397349",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Prince Mombong",
+   "slug": "prince_mombong",
+   "espn_player_id": "5327454",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Daniel Agami",
+   "slug": "daniel_agami",
+   "espn_player_id": "5327456",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Brian Feneuil",
+   "slug": "brian_feneuil",
+   "espn_player_id": "5327457",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxime Fleury",
+   "slug": "maxime_fleury",
+   "espn_player_id": "5327460",
+   "current_team": "hauts_lyonnais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Isidore Tissot",
+   "position": "G"
+  },
+  {
+   "name": "Loris Cochini",
+   "position": "G"
+  },
+  {
+   "name": "Noam Laine",
+   "position": "G"
+  },
+  {
+   "name": "Clement Cabaton",
+   "position": "D"
+  },
+  {
+   "name": "Jordan Halaïmia",
+   "position": "D"
+  },
+  {
+   "name": "Romain Poncet",
+   "position": "D"
+  },
+  {
+   "name": "Thomas Blot",
+   "position": "D"
+  },
+  {
+   "name": "Gilali Lebrini",
+   "position": "D"
+  },
+  {
+   "name": "Noa Benramdane",
+   "position": "D"
+  },
+  {
+   "name": "Lilian Deville",
+   "position": "D"
+  },
+  {
+   "name": "Léo Lebon",
+   "position": "D"
+  },
+  {
+   "name": "Hilal Bouguerra",
+   "position": "M"
+  },
+  {
+   "name": "Joris Cottin",
+   "position": "M"
+  },
+  {
+   "name": "Nacim El Hassani",
+   "position": "M"
+  },
+  {
+   "name": "Hugo Thizy",
+   "position": "M"
+  },
+  {
+   "name": "Gabin Besson",
+   "position": "M"
+  },
+  {
+   "name": "Lucas Carvalho",
+   "position": "M"
+  },
+  {
+   "name": "Alex Hospital",
+   "position": "M"
+  },
+  {
+   "name": "Saïd Marwan Boulaghlem",
+   "position": "M"
+  },
+  {
+   "name": "Victor Vericel",
+   "position": "M"
+  },
+  {
+   "name": "Adel Belaroussi",
+   "position": "F"
+  },
+  {
+   "name": "Mohamed Boussaid",
+   "position": "F"
+  },
+  {
+   "name": "Samy Messili",
+   "position": "F"
+  },
+  {
+   "name": "Aymeric Dumas",
+   "position": "F"
+  },
+  {
+   "name": "Prince Mombong",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Agami",
+   "position": "F"
+  },
+  {
+   "name": "Brian Feneuil",
+   "position": "F"
+  },
+  {
+   "name": "Maxime Fleury",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.451,
+  "def": 2.2175,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WL",
+  "name": "Hauts Lyonnais",
+  "built": "2026-11-12T19:01:20.427446-05:00"
+ },
+ "key_players": [
+  "Clement Cabaton",
+  "Jordan Halaïmia",
+  "Romain Poncet"
+ ],
+ "keeper": "Isidore Tissot",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:21.426206-05:00"
+}

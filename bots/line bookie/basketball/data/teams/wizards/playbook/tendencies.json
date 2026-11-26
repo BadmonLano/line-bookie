@@ -1,0 +1,31 @@
+{
+  "team": "wizards",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net -5.9 (off 105.8, def 111.7), pace 102.67"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -38.9 over 5 games, off 94.4, TOV% 0.056"
+  ],
+  "situational": [
+    "transition 18% of possessions (-0 vs lg)",
+    "shot diet: rim 29%, mid 14%, 3PA 38% (corner 12%)",
+    "pull-up 24 / catch-and-shoot 24 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

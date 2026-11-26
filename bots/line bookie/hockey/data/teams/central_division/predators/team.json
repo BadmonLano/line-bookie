@@ -1,0 +1,1620 @@
+{
+ "team_key": "predators",
+ "display_name": "Nashville Predators",
+ "abbrev": "NSH",
+ "espn_team_id": "27",
+ "conference": "Western Conference",
+ "division": "Central Division",
+ "division_key": "central_division",
+ "location": "Nashville",
+ "roster_size": 25,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891816",
+   "week": null,
+   "date_utc": "2026-10-02T00:00Z",
+   "name": "Minnesota Wild at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892438",
+   "week": null,
+   "date_utc": "2026-10-04T00:00Z",
+   "name": "Dallas Stars at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892449",
+   "week": null,
+   "date_utc": "2026-10-06T23:00Z",
+   "name": "Nashville Predators at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892459",
+   "week": null,
+   "date_utc": "2026-10-08T23:00Z",
+   "name": "Nashville Predators at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892474",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Nashville Predators at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892499",
+   "week": null,
+   "date_utc": "2026-10-14T00:45Z",
+   "name": "Vegas Golden Knights at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892513",
+   "week": null,
+   "date_utc": "2026-10-16T00:00Z",
+   "name": "San Jose Sharks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892529",
+   "week": null,
+   "date_utc": "2026-10-18T00:00Z",
+   "name": "St. Louis Blues at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892552",
+   "week": null,
+   "date_utc": "2026-10-22T23:00Z",
+   "name": "Nashville Predators at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892570",
+   "week": null,
+   "date_utc": "2026-10-24T23:00Z",
+   "name": "Nashville Predators at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892580",
+   "week": null,
+   "date_utc": "2026-10-26T00:00Z",
+   "name": "Colorado Avalanche at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892589",
+   "week": null,
+   "date_utc": "2026-10-28T00:00Z",
+   "name": "New York Islanders at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892605",
+   "week": null,
+   "date_utc": "2026-10-30T00:00Z",
+   "name": "Washington Capitals at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892616",
+   "week": null,
+   "date_utc": "2026-10-31T18:00Z",
+   "name": "Tampa Bay Lightning at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892642",
+   "week": null,
+   "date_utc": "2026-11-04T01:00Z",
+   "name": "Carolina Hurricanes at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892658",
+   "week": null,
+   "date_utc": "2026-11-06T02:30Z",
+   "name": "Nashville Predators at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892663",
+   "week": null,
+   "date_utc": "2026-11-07T18:00Z",
+   "name": "St. Louis Blues at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892689",
+   "week": null,
+   "date_utc": "2026-11-11T03:00Z",
+   "name": "Nashville Predators at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892694",
+   "week": null,
+   "date_utc": "2026-11-12T03:00Z",
+   "name": "Nashville Predators at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892707",
+   "week": null,
+   "date_utc": "2026-11-14T03:00Z",
+   "name": "Nashville Predators at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892725",
+   "week": null,
+   "date_utc": "2026-11-16T02:00Z",
+   "name": "Nashville Predators at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892735",
+   "week": null,
+   "date_utc": "2026-11-18T01:00Z",
+   "name": "Nashville Predators at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892757",
+   "week": null,
+   "date_utc": "2026-11-21T23:00Z",
+   "name": "Pittsburgh Penguins at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892790",
+   "week": null,
+   "date_utc": "2026-11-26T01:00Z",
+   "name": "Nashville Predators at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892797",
+   "week": null,
+   "date_utc": "2026-11-27T18:00Z",
+   "name": "Utah Mammoth at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892812",
+   "week": null,
+   "date_utc": "2026-11-29T00:00Z",
+   "name": "Nashville Predators at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892825",
+   "week": null,
+   "date_utc": "2026-11-30T18:00Z",
+   "name": "Ottawa Senators at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892849",
+   "week": null,
+   "date_utc": "2026-12-04T01:00Z",
+   "name": "Chicago Blackhawks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401892861",
+   "week": null,
+   "date_utc": "2026-12-05T19:00Z",
+   "name": "Columbus Blue Jackets at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892872",
+   "week": null,
+   "date_utc": "2026-12-06T22:00Z",
+   "name": "Nashville Predators at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892888",
+   "week": null,
+   "date_utc": "2026-12-09T01:00Z",
+   "name": "Nashville Predators at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892903",
+   "week": null,
+   "date_utc": "2026-12-11T02:00Z",
+   "name": "Nashville Predators at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892921",
+   "week": null,
+   "date_utc": "2026-12-13T03:00Z",
+   "name": "Nashville Predators at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892938",
+   "week": null,
+   "date_utc": "2026-12-16T01:00Z",
+   "name": "Seattle Kraken at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892955",
+   "week": null,
+   "date_utc": "2026-12-19T00:00Z",
+   "name": "Nashville Predators at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892974",
+   "week": null,
+   "date_utc": "2026-12-21T00:00Z",
+   "name": "Nashville Predators at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892989",
+   "week": null,
+   "date_utc": "2026-12-23T01:00Z",
+   "name": "Winnipeg Jets at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893000",
+   "week": null,
+   "date_utc": "2026-12-27T00:00Z",
+   "name": "Detroit Red Wings at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893014",
+   "week": null,
+   "date_utc": "2026-12-29T00:00Z",
+   "name": "Nashville Predators at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893021",
+   "week": null,
+   "date_utc": "2026-12-30T00:00Z",
+   "name": "Nashville Predators at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893042",
+   "week": null,
+   "date_utc": "2027-01-01T19:00Z",
+   "name": "Florida Panthers at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893051",
+   "week": null,
+   "date_utc": "2027-01-03T00:00Z",
+   "name": "Nashville Predators at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893076",
+   "week": null,
+   "date_utc": "2027-01-06T00:30Z",
+   "name": "Edmonton Oilers at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893091",
+   "week": null,
+   "date_utc": "2027-01-08T01:00Z",
+   "name": "Nashville Predators at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893109",
+   "week": null,
+   "date_utc": "2027-01-10T01:00Z",
+   "name": "Nashville Predators at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893115",
+   "week": null,
+   "date_utc": "2027-01-11T01:00Z",
+   "name": "Nashville Predators at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893125",
+   "week": null,
+   "date_utc": "2027-01-13T01:00Z",
+   "name": "Philadelphia Flyers at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893141",
+   "week": null,
+   "date_utc": "2027-01-15T01:00Z",
+   "name": "Montreal Canadiens at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893153",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Nashville Predators at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893170",
+   "week": null,
+   "date_utc": "2027-01-18T20:00Z",
+   "name": "Nashville Predators at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893184",
+   "week": null,
+   "date_utc": "2027-01-20T19:00Z",
+   "name": "Vancouver Canucks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893194",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Nashville Predators at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893206",
+   "week": null,
+   "date_utc": "2027-01-23T22:00Z",
+   "name": "Los Angeles Kings at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893234",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "Vegas Golden Knights at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893252",
+   "week": null,
+   "date_utc": "2027-01-29T03:00Z",
+   "name": "Nashville Predators at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893269",
+   "week": null,
+   "date_utc": "2027-01-31T03:00Z",
+   "name": "Nashville Predators at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893272",
+   "week": null,
+   "date_utc": "2027-02-01T01:00Z",
+   "name": "Nashville Predators at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893278",
+   "week": null,
+   "date_utc": "2027-02-03T02:00Z",
+   "name": "Nashville Predators at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893305",
+   "week": null,
+   "date_utc": "2027-02-13T18:00Z",
+   "name": "Anaheim Ducks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893334",
+   "week": null,
+   "date_utc": "2027-02-17T01:00Z",
+   "name": "New Jersey Devils at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893348",
+   "week": null,
+   "date_utc": "2027-02-19T01:00Z",
+   "name": "Toronto Maple Leafs at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893363",
+   "week": null,
+   "date_utc": "2027-02-20T22:00Z",
+   "name": "Nashville Predators at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893372",
+   "week": null,
+   "date_utc": "2027-02-21T23:00Z",
+   "name": "Nashville Predators at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893387",
+   "week": null,
+   "date_utc": "2027-02-24T01:00Z",
+   "name": "Winnipeg Jets at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893400",
+   "week": null,
+   "date_utc": "2027-02-26T01:00Z",
+   "name": "Edmonton Oilers at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893420",
+   "week": null,
+   "date_utc": "2027-02-28T01:00Z",
+   "name": "Los Angeles Kings at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893438",
+   "week": null,
+   "date_utc": "2027-03-03T01:00Z",
+   "name": "Colorado Avalanche at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893453",
+   "week": null,
+   "date_utc": "2027-03-05T01:00Z",
+   "name": "Utah Mammoth at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893468",
+   "week": null,
+   "date_utc": "2027-03-07T01:00Z",
+   "name": "Minnesota Wild at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893488",
+   "week": null,
+   "date_utc": "2027-03-10T01:00Z",
+   "name": "Nashville Predators at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893504",
+   "week": null,
+   "date_utc": "2027-03-12T01:00Z",
+   "name": "Nashville Predators at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893512",
+   "week": null,
+   "date_utc": "2027-03-13T20:30Z",
+   "name": "Nashville Predators at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893535",
+   "week": null,
+   "date_utc": "2027-03-16T01:30Z",
+   "name": "Nashville Predators at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893549",
+   "week": null,
+   "date_utc": "2027-03-18T02:00Z",
+   "name": "Nashville Predators at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893569",
+   "week": null,
+   "date_utc": "2027-03-20T21:00Z",
+   "name": "Boston Bruins at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893591",
+   "week": null,
+   "date_utc": "2027-03-24T00:00Z",
+   "name": "New York Rangers at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893616",
+   "week": null,
+   "date_utc": "2027-03-27T00:00Z",
+   "name": "Nashville Predators at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893629",
+   "week": null,
+   "date_utc": "2027-03-28T00:00Z",
+   "name": "Nashville Predators at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893646",
+   "week": null,
+   "date_utc": "2027-03-31T00:00Z",
+   "name": "Buffalo Sabres at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893661",
+   "week": null,
+   "date_utc": "2027-04-02T00:00Z",
+   "name": "Chicago Blackhawks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893670",
+   "week": null,
+   "date_utc": "2027-04-03T19:30Z",
+   "name": "Calgary Flames at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893698",
+   "week": null,
+   "date_utc": "2027-04-07T00:00Z",
+   "name": "Seattle Kraken at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893711",
+   "week": null,
+   "date_utc": "2027-04-09T00:00Z",
+   "name": "Nashville Predators at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893728",
+   "week": null,
+   "date_utc": "2027-04-10T23:00Z",
+   "name": "Dallas Stars at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

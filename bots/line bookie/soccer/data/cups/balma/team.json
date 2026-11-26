@@ -1,0 +1,950 @@
+{
+ "team_key": "balma",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Balma",
+ "abbrev": "BAL",
+ "espn_team_id": "10680",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Malang Faty",
+   "slug": "malang_faty",
+   "espn_player_id": "3136987",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Eymeric Pelous",
+   "slug": "eymeric_pelous",
+   "espn_player_id": "5330915",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Evan Martinez",
+   "slug": "evan_martinez",
+   "espn_player_id": "5330939",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Emile Dalouze",
+   "slug": "emile_dalouze",
+   "espn_player_id": "5330131",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kévin Léoni",
+   "slug": "kevin_leoni",
+   "espn_player_id": "5330865",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kylian De Sousa Coelho",
+   "slug": "kylian_de_sousa_coelho",
+   "espn_player_id": "5330916",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Baptiste Dupont",
+   "slug": "baptiste_dupont",
+   "espn_player_id": "5330936",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Eliott Garcia",
+   "slug": "eliott_garcia",
+   "espn_player_id": "5330938",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Dorian Cau",
+   "slug": "dorian_cau",
+   "espn_player_id": "5330940",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Louis Coat",
+   "slug": "louis_coat",
+   "espn_player_id": "5331021",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mouctar Coumbassa",
+   "slug": "mouctar_coumbassa",
+   "espn_player_id": "5331064",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samuel Ramia",
+   "slug": "samuel_ramia",
+   "espn_player_id": "5331066",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Junior Cauneze",
+   "slug": "junior_cauneze",
+   "espn_player_id": "5329012",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mamadou Camara",
+   "slug": "mamadou_camara",
+   "espn_player_id": "5329035",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nathan Alexandre",
+   "slug": "nathan_alexandre",
+   "espn_player_id": "5330914",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yaya Diallo",
+   "slug": "yaya_diallo",
+   "espn_player_id": "5330935",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aboudourahamaneseiti Touré",
+   "slug": "aboudourahamaneseiti_toure",
+   "espn_player_id": "5330941",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Antoine Mathe",
+   "slug": "antoine_mathe",
+   "espn_player_id": "5331020",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youssef Moujahid",
+   "slug": "youssef_moujahid",
+   "espn_player_id": "5331022",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aaron Saliba",
+   "slug": "aaron_saliba",
+   "espn_player_id": "5331054",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ayoub Kezadri",
+   "slug": "ayoub_kezadri",
+   "espn_player_id": "5331063",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bilal Ali Fezari",
+   "slug": "bilal_ali_fezari",
+   "espn_player_id": "3138721",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Ramothe",
+   "slug": "thomas_ramothe",
+   "espn_player_id": "5329026",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anibal Koné",
+   "slug": "anibal_kone",
+   "espn_player_id": "5329027",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bastien Rouanet",
+   "slug": "bastien_rouanet",
+   "espn_player_id": "5329029",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Driss Khalid",
+   "slug": "driss_khalid",
+   "espn_player_id": "5330114",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jean-René Bidi",
+   "slug": "jean_rene_bidi",
+   "espn_player_id": "5330866",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aboudourahamane Karamoko",
+   "slug": "aboudourahamane_karamoko",
+   "espn_player_id": "5330867",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kévin Cardinali",
+   "slug": "kevin_cardinali",
+   "espn_player_id": "5330937",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lucas Prosper",
+   "slug": "lucas_prosper",
+   "espn_player_id": "5331019",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jovany Bangu Biyela",
+   "slug": "jovany_bangu_biyela",
+   "espn_player_id": "5331062",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Wissem Ouali",
+   "slug": "wissem_ouali",
+   "espn_player_id": "5331065",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Soumaila Gassama",
+   "slug": "soumaila_gassama",
+   "espn_player_id": "5331067",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Barruche",
+   "slug": "theo_barruche",
+   "espn_player_id": "5331068",
+   "current_team": "balma",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Malang Faty",
+   "position": "G"
+  },
+  {
+   "name": "Eymeric Pelous",
+   "position": "G"
+  },
+  {
+   "name": "Evan Martinez",
+   "position": "G"
+  },
+  {
+   "name": "Emile Dalouze",
+   "position": "D"
+  },
+  {
+   "name": "Kévin Léoni",
+   "position": "D"
+  },
+  {
+   "name": "Kylian De Sousa Coelho",
+   "position": "D"
+  },
+  {
+   "name": "Baptiste Dupont",
+   "position": "D"
+  },
+  {
+   "name": "Eliott Garcia",
+   "position": "D"
+  },
+  {
+   "name": "Dorian Cau",
+   "position": "D"
+  },
+  {
+   "name": "Louis Coat",
+   "position": "D"
+  },
+  {
+   "name": "Mouctar Coumbassa",
+   "position": "D"
+  },
+  {
+   "name": "Samuel Ramia",
+   "position": "D"
+  },
+  {
+   "name": "Junior Cauneze",
+   "position": "M"
+  },
+  {
+   "name": "Mamadou Camara",
+   "position": "M"
+  },
+  {
+   "name": "Nathan Alexandre",
+   "position": "M"
+  },
+  {
+   "name": "Yaya Diallo",
+   "position": "M"
+  },
+  {
+   "name": "Aboudourahamaneseiti Touré",
+   "position": "M"
+  },
+  {
+   "name": "Antoine Mathe",
+   "position": "M"
+  },
+  {
+   "name": "Youssef Moujahid",
+   "position": "M"
+  },
+  {
+   "name": "Aaron Saliba",
+   "position": "M"
+  },
+  {
+   "name": "Ayoub Kezadri",
+   "position": "M"
+  },
+  {
+   "name": "Bilal Ali Fezari",
+   "position": "F"
+  },
+  {
+   "name": "Thomas Ramothe",
+   "position": "F"
+  },
+  {
+   "name": "Anibal Koné",
+   "position": "F"
+  },
+  {
+   "name": "Bastien Rouanet",
+   "position": "F"
+  },
+  {
+   "name": "Driss Khalid",
+   "position": "F"
+  },
+  {
+   "name": "Jean-René Bidi",
+   "position": "F"
+  },
+  {
+   "name": "Aboudourahamane Karamoko",
+   "position": "F"
+  },
+  {
+   "name": "Kévin Cardinali",
+   "position": "F"
+  },
+  {
+   "name": "Lucas Prosper",
+   "position": "F"
+  },
+  {
+   "name": "Jovany Bangu Biyela",
+   "position": "F"
+  },
+  {
+   "name": "Wissem Ouali",
+   "position": "F"
+  },
+  {
+   "name": "Soumaila Gassama",
+   "position": "F"
+  },
+  {
+   "name": "Théo Barruche",
+   "position": "F"
+  }
+ ],
+ "roster_size": 34,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Balma",
+  "built": "2026-11-12T19:03:04.821430-05:00"
+ },
+ "key_players": [
+  "Emile Dalouze",
+  "Kévin Léoni",
+  "Kylian De Sousa Coelho"
+ ],
+ "keeper": "Malang Faty",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:03:05.837130-05:00"
+}

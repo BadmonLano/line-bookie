@@ -1,0 +1,653 @@
+{
+ "team_key": "atletico_baleares",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Atlético Baleares",
+ "abbrev": "BAL",
+ "espn_team_id": "14263",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Vicente Sabater De Juan",
+   "slug": "vicente_sabater_de_juan",
+   "espn_player_id": "331899",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Julián Rivas",
+   "slug": "julian_rivas",
+   "espn_player_id": "414033",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Víctor Esteban",
+   "slug": "victor_esteban",
+   "espn_player_id": "414034",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Martín Espiau",
+   "slug": "alvaro_martin_espiau",
+   "espn_player_id": "300690",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Onofre Riera",
+   "slug": "onofre_riera",
+   "espn_player_id": "311780",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo Anglada",
+   "slug": "hugo_anglada",
+   "espn_player_id": "330434",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fabrice Montcheu",
+   "slug": "fabrice_montcheu",
+   "espn_player_id": "386442",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alpha",
+   "slug": "alpha",
+   "espn_player_id": "394883",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Izan Llinares Pascual",
+   "slug": "izan_llinares_pascual",
+   "espn_player_id": "3124287",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto Espiñeira Bozada",
+   "slug": "alberto_espineira_bozada",
+   "espn_player_id": "3138561",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alvaro Guijarro Rico",
+   "slug": "alvaro_guijarro_rico",
+   "espn_player_id": "3142240",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ruben Bover",
+   "slug": "ruben_bover",
+   "espn_player_id": "164203",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jofre Cherta",
+   "slug": "jofre_cherta",
+   "espn_player_id": "292274",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gerardo Bonet",
+   "slug": "gerardo_bonet",
+   "espn_player_id": "331904",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Martín García",
+   "slug": "miguel_martin_garcia",
+   "espn_player_id": "333840",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Hernández",
+   "slug": "pablo_hernandez",
+   "espn_player_id": "350207",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Soler",
+   "slug": "miguel_soler",
+   "espn_player_id": "395011",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Martí Payeras",
+   "slug": "marti_payeras",
+   "espn_player_id": "395062",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bartomeu Ribas",
+   "slug": "bartomeu_ribas",
+   "espn_player_id": "414031",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Florin Andone",
+   "slug": "florin_andone",
+   "espn_player_id": "182674",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Axel Bejarano Fernandez",
+   "slug": "axel_bejarano_fernandez",
+   "espn_player_id": "393958",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrian Catalá",
+   "slug": "adrian_catala",
+   "espn_player_id": "412025",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rubén Catalá",
+   "slug": "ruben_catala",
+   "espn_player_id": "419060",
+   "current_team": "atletico_baleares",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Vicente Sabater De Juan",
+   "position": "G"
+  },
+  {
+   "name": "Julián Rivas",
+   "position": "G"
+  },
+  {
+   "name": "Víctor Esteban",
+   "position": "G"
+  },
+  {
+   "name": "Álvaro Martín Espiau",
+   "position": "D"
+  },
+  {
+   "name": "Onofre Riera",
+   "position": "D"
+  },
+  {
+   "name": "Hugo Anglada",
+   "position": "D"
+  },
+  {
+   "name": "Fabrice Montcheu",
+   "position": "D"
+  },
+  {
+   "name": "Alpha",
+   "position": "D"
+  },
+  {
+   "name": "Izan Llinares Pascual",
+   "position": "D"
+  },
+  {
+   "name": "Alberto Espiñeira Bozada",
+   "position": "D"
+  },
+  {
+   "name": "Alvaro Guijarro Rico",
+   "position": "D"
+  },
+  {
+   "name": "Ruben Bover",
+   "position": "M"
+  },
+  {
+   "name": "Jofre Cherta",
+   "position": "M"
+  },
+  {
+   "name": "Gerardo Bonet",
+   "position": "M"
+  },
+  {
+   "name": "Miguel Martín García",
+   "position": "M"
+  },
+  {
+   "name": "Pablo Hernández",
+   "position": "M"
+  },
+  {
+   "name": "Miguel Soler",
+   "position": "M"
+  },
+  {
+   "name": "Martí Payeras",
+   "position": "M"
+  },
+  {
+   "name": "Bartomeu Ribas",
+   "position": "M"
+  },
+  {
+   "name": "Florin Andone",
+   "position": "F"
+  },
+  {
+   "name": "Axel Bejarano Fernandez",
+   "position": "F"
+  },
+  {
+   "name": "Adrian Catalá",
+   "position": "F"
+  },
+  {
+   "name": "Rubén Catalá",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4485,
+  "def": 2.2299,
+  "source": "tier prior (tier 5) + 3 results",
+  "form": "WWL",
+  "name": "Atlético Baleares",
+  "built": "2026-10-26T17:18:32.646477-04:00"
+ },
+ "key_players": [
+  "Álvaro Martín Espiau",
+  "Onofre Riera",
+  "Hugo Anglada"
+ ],
+ "keeper": "Vicente Sabater De Juan",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:33.662362-04:00"
+}

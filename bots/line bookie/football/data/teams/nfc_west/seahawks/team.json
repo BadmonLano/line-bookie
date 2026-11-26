@@ -1,0 +1,323 @@
+{
+ "team_key": "seahawks",
+ "display_name": "Seattle Seahawks",
+ "abbrev": "SEA",
+ "espn_team_id": "26",
+ "conference": "NFC",
+ "division": "NFC West",
+ "division_key": "nfc_west",
+ "location": "Seattle",
+ "roster_size": 83,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872656",
+   "week": 1,
+   "date_utc": "2026-09-10T00:20Z",
+   "name": "New England Patriots at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "10",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872943",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Seattle Seahawks at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872955",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Seattle Seahawks at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872977",
+   "week": 4,
+   "date_utc": "2026-10-04T20:25Z",
+   "name": "Los Angeles Chargers at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "23",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872992",
+   "week": 5,
+   "date_utc": "2026-10-11T20:25Z",
+   "name": "San Francisco 49ers at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "29",
+   "away_score": "32",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872995",
+   "week": 6,
+   "date_utc": "2026-10-16T00:15Z",
+   "name": "Seattle Seahawks at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "14",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873022",
+   "week": 7,
+   "date_utc": "2026-10-26T00:20Z",
+   "name": "Kansas City Chiefs at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "3",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873036",
+   "week": 8,
+   "date_utc": "2026-11-03T01:15Z",
+   "name": "Chicago Bears at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873048",
+   "week": 9,
+   "date_utc": "2026-11-08T21:25Z",
+   "name": "Arizona Cardinals at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873062",
+   "week": 10,
+   "date_utc": "2026-11-15T21:05Z",
+   "name": "Seattle Seahawks at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873091",
+   "week": 12,
+   "date_utc": "2026-11-29T21:25Z",
+   "name": "Seattle Seahawks at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873108",
+   "week": 13,
+   "date_utc": "2026-12-08T01:15Z",
+   "name": "Dallas Cowboys at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873121",
+   "week": 14,
+   "date_utc": "2026-12-13T21:25Z",
+   "name": "New York Giants at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873125",
+   "week": 15,
+   "date_utc": "2026-12-19T22:00Z",
+   "name": "Seattle Seahawks at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873143",
+   "week": 16,
+   "date_utc": "2026-12-26T01:15Z",
+   "name": "Los Angeles Rams at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873167",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Seattle Seahawks at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873185",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Seattle Seahawks at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,734 @@
+{
+ "team_key": "worcester_city",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Worcester City",
+ "abbrev": "Worcester Ci",
+ "espn_team_id": "649",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Harvey Randle",
+   "slug": "harvey_randle",
+   "espn_player_id": "355140",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cristiano Dzialuk",
+   "slug": "cristiano_dzialuk",
+   "espn_player_id": "5323056",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Ezewele",
+   "slug": "josh_ezewele",
+   "espn_player_id": "241130",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Mitchell Roberts",
+   "slug": "mitchell_roberts",
+   "espn_player_id": "243067",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Duncan Idehen",
+   "slug": "duncan_idehen",
+   "espn_player_id": "282886",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke Ward",
+   "slug": "luke_ward",
+   "espn_player_id": "285822",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Muhamed Diomande",
+   "slug": "muhamed_diomande",
+   "espn_player_id": "388843",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Archie Duerden",
+   "slug": "archie_duerden",
+   "espn_player_id": "390676",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Taroi",
+   "slug": "josh_taroi",
+   "espn_player_id": "396103",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Wise",
+   "slug": "charlie_wise",
+   "espn_player_id": "5323057",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Adam Willis",
+   "slug": "adam_willis",
+   "espn_player_id": "5849",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 50,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Izak Reid",
+   "slug": "izak_reid",
+   "espn_player_id": "82721",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Nathan Hayward",
+   "slug": "nathan_hayward",
+   "espn_player_id": "128923",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke Rowe",
+   "slug": "luke_rowe",
+   "espn_player_id": "163270",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Brandon Smalley",
+   "slug": "brandon_smalley",
+   "espn_player_id": "273667",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Harry Burns",
+   "slug": "harry_burns",
+   "espn_player_id": "308697",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Zachary Guinan",
+   "slug": "zachary_guinan",
+   "espn_player_id": "330216",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Matthew Richards",
+   "slug": "matthew_richards",
+   "espn_player_id": "388842",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "William Glennon",
+   "slug": "william_glennon",
+   "espn_player_id": "3120685",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Vladimiro Granjal Martins Pais",
+   "slug": "vladimiro_granjal_martins_pais",
+   "espn_player_id": "3120693",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jeremy Addae Yeboah Abbey",
+   "slug": "jeremy_addae_yeboah_abbey",
+   "espn_player_id": "5323055",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Liam Lockett",
+   "slug": "liam_lockett",
+   "espn_player_id": "5323058",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kyle Clayton",
+   "slug": "kyle_clayton",
+   "espn_player_id": "5323060",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tre Mitford",
+   "slug": "tre_mitford",
+   "espn_player_id": "309673",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ryan Mclean",
+   "slug": "ryan_mclean",
+   "espn_player_id": "352884",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Fabian Leo Salmon",
+   "slug": "fabian_leo_salmon",
+   "espn_player_id": "5323059",
+   "current_team": "worcester_city",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Harvey Randle",
+   "position": "G"
+  },
+  {
+   "name": "Cristiano Dzialuk",
+   "position": "G"
+  },
+  {
+   "name": "Josh Ezewele",
+   "position": "D"
+  },
+  {
+   "name": "Mitchell Roberts",
+   "position": "D"
+  },
+  {
+   "name": "Duncan Idehen",
+   "position": "D"
+  },
+  {
+   "name": "Luke Ward",
+   "position": "D"
+  },
+  {
+   "name": "Muhamed Diomande",
+   "position": "D"
+  },
+  {
+   "name": "Archie Duerden",
+   "position": "D"
+  },
+  {
+   "name": "Josh Taroi",
+   "position": "D"
+  },
+  {
+   "name": "Charlie Wise",
+   "position": "D"
+  },
+  {
+   "name": "Adam Willis",
+   "position": "M"
+  },
+  {
+   "name": "Izak Reid",
+   "position": "M"
+  },
+  {
+   "name": "Nathan Hayward",
+   "position": "M"
+  },
+  {
+   "name": "Luke Rowe",
+   "position": "M"
+  },
+  {
+   "name": "Brandon Smalley",
+   "position": "M"
+  },
+  {
+   "name": "Harry Burns",
+   "position": "M"
+  },
+  {
+   "name": "Zachary Guinan",
+   "position": "M"
+  },
+  {
+   "name": "Matthew Richards",
+   "position": "M"
+  },
+  {
+   "name": "William Glennon",
+   "position": "M"
+  },
+  {
+   "name": "Vladimiro Granjal Martins Pais",
+   "position": "M"
+  },
+  {
+   "name": "Jeremy Addae Yeboah Abbey",
+   "position": "M"
+  },
+  {
+   "name": "Liam Lockett",
+   "position": "M"
+  },
+  {
+   "name": "Kyle Clayton",
+   "position": "M"
+  },
+  {
+   "name": "Tre Mitford",
+   "position": "F"
+  },
+  {
+   "name": "Ryan Mclean",
+   "position": "F"
+  },
+  {
+   "name": "Fabian Leo Salmon",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Worcester City",
+  "built": "2026-10-26T17:20:15.123942-04:00"
+ },
+ "key_players": [
+  "Josh Ezewele",
+  "Mitchell Roberts",
+  "Duncan Idehen"
+ ],
+ "keeper": "Harvey Randle",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:16.782486-04:00"
+}

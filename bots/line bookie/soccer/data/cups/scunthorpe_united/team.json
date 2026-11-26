@@ -1,0 +1,734 @@
+{
+ "team_key": "scunthorpe_united",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Scunthorpe United",
+ "abbrev": "SCU",
+ "espn_team_id": "313",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Louis Jones",
+   "slug": "louis_jones",
+   "espn_player_id": "249181",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Maison Campbell",
+   "slug": "maison_campbell",
+   "espn_player_id": "303530",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Will Evans",
+   "slug": "will_evans",
+   "espn_player_id": "150835",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Callum Howe",
+   "slug": "callum_howe",
+   "espn_player_id": "174403",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tyler Denton",
+   "slug": "tyler_denton",
+   "espn_player_id": "240967",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ross Barrows",
+   "slug": "ross_barrows",
+   "espn_player_id": "249329",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Reagan Ogle",
+   "slug": "reagan_ogle",
+   "espn_player_id": "249579",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Branden Horton",
+   "slug": "branden_horton",
+   "espn_player_id": "267683",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joseph Starbuck",
+   "slug": "joseph_starbuck",
+   "espn_player_id": "293340",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jean Belehouan",
+   "slug": "jean_belehouan",
+   "espn_player_id": "312601",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Regan Clayton",
+   "slug": "regan_clayton",
+   "espn_player_id": "346708",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Stanl Ashbee",
+   "slug": "stanl_ashbee",
+   "espn_player_id": "379039",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jacob Butterfield",
+   "slug": "jacob_butterfield",
+   "espn_player_id": "107609",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jordan Richards",
+   "slug": "jordan_richards",
+   "espn_player_id": "162570",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Alfie Beestin",
+   "slug": "alfie_beestin",
+   "espn_player_id": "241083",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Dan Batty",
+   "slug": "dan_batty",
+   "espn_player_id": "245550",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joe Rowley",
+   "slug": "joe_rowley",
+   "espn_player_id": "254201",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Harry Shipstone",
+   "slug": "harry_shipstone",
+   "espn_player_id": "414126",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "James Norwood",
+   "slug": "james_norwood",
+   "espn_player_id": "138506",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kyle Hurst",
+   "slug": "kyle_hurst",
+   "espn_player_id": "306846",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke Brennan",
+   "slug": "luke_brennan",
+   "espn_player_id": "308892",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Patrick Jones",
+   "slug": "patrick_jones",
+   "espn_player_id": "312114",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "James Gale",
+   "slug": "james_gale",
+   "espn_player_id": "329185",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tyrell Sellars-Fleming",
+   "slug": "tyrell_sellars_fleming",
+   "espn_player_id": "340641",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Declan Howe",
+   "slug": "declan_howe",
+   "espn_player_id": "374705",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Hugh Parker",
+   "slug": "hugh_parker",
+   "espn_player_id": "415481",
+   "current_team": "scunthorpe_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Louis Jones",
+   "position": "G"
+  },
+  {
+   "name": "Maison Campbell",
+   "position": "G"
+  },
+  {
+   "name": "Will Evans",
+   "position": "D"
+  },
+  {
+   "name": "Callum Howe",
+   "position": "D"
+  },
+  {
+   "name": "Tyler Denton",
+   "position": "D"
+  },
+  {
+   "name": "Ross Barrows",
+   "position": "D"
+  },
+  {
+   "name": "Reagan Ogle",
+   "position": "D"
+  },
+  {
+   "name": "Branden Horton",
+   "position": "D"
+  },
+  {
+   "name": "Joseph Starbuck",
+   "position": "D"
+  },
+  {
+   "name": "Jean Belehouan",
+   "position": "D"
+  },
+  {
+   "name": "Regan Clayton",
+   "position": "D"
+  },
+  {
+   "name": "Stanl Ashbee",
+   "position": "D"
+  },
+  {
+   "name": "Jacob Butterfield",
+   "position": "M"
+  },
+  {
+   "name": "Jordan Richards",
+   "position": "D"
+  },
+  {
+   "name": "Alfie Beestin",
+   "position": "M"
+  },
+  {
+   "name": "Dan Batty",
+   "position": "M"
+  },
+  {
+   "name": "Joe Rowley",
+   "position": "M"
+  },
+  {
+   "name": "Harry Shipstone",
+   "position": "M"
+  },
+  {
+   "name": "James Norwood",
+   "position": "F"
+  },
+  {
+   "name": "Kyle Hurst",
+   "position": "F"
+  },
+  {
+   "name": "Luke Brennan",
+   "position": "F"
+  },
+  {
+   "name": "Patrick Jones",
+   "position": "F"
+  },
+  {
+   "name": "James Gale",
+   "position": "F"
+  },
+  {
+   "name": "Tyrell Sellars-Fleming",
+   "position": "F"
+  },
+  {
+   "name": "Declan Howe",
+   "position": "F"
+  },
+  {
+   "name": "Hugh Parker",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4794,
+  "def": 2.0859,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Scunthorpe United",
+  "built": "2026-10-26T17:21:25.652168-04:00"
+ },
+ "key_players": [
+  "Will Evans",
+  "Callum Howe",
+  "Tyler Denton"
+ ],
+ "keeper": "Louis Jones",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:21:27.363001-04:00"
+}

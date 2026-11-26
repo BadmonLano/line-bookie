@@ -1,0 +1,761 @@
+{
+ "team_key": "angouleme",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Angouleme",
+ "abbrev": "ANG",
+ "espn_team_id": "7720",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Amine Essomba",
+   "slug": "amine_essomba",
+   "espn_player_id": "5332844",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ghjuvanni Quilichini",
+   "slug": "ghjuvanni_quilichini",
+   "espn_player_id": "323810",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexis Mignonneaud",
+   "slug": "alexis_mignonneaud",
+   "espn_player_id": "5328992",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jason Perian",
+   "slug": "jason_perian",
+   "espn_player_id": "5329005",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nathan Vitré",
+   "slug": "nathan_vitre",
+   "espn_player_id": "269345",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kévin Peyrat",
+   "slug": "kevin_peyrat",
+   "espn_player_id": "5328989",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Hamdi",
+   "slug": "mohamed_hamdi",
+   "espn_player_id": "5328990",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lorick Cots",
+   "slug": "lorick_cots",
+   "espn_player_id": "5328998",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Chauvier",
+   "slug": "theo_chauvier",
+   "espn_player_id": "5328999",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Axel Thomas",
+   "slug": "axel_thomas",
+   "espn_player_id": "5329002",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Issam Ben Khemis",
+   "slug": "issam_ben_khemis",
+   "espn_player_id": "236310",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Montavit",
+   "slug": "theo_montavit",
+   "espn_player_id": "378271",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Léo Fichten",
+   "slug": "leo_fichten",
+   "espn_player_id": "5328991",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Dasquet",
+   "slug": "thomas_dasquet",
+   "espn_player_id": "5328995",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Victor Elissalt",
+   "slug": "victor_elissalt",
+   "espn_player_id": "5328997",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Evan Vonner",
+   "slug": "evan_vonner",
+   "espn_player_id": "5329001",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mahamadou Diarra",
+   "slug": "mahamadou_diarra",
+   "espn_player_id": "5329003",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ibrahima Diaby",
+   "slug": "ibrahima_diaby",
+   "espn_player_id": "5329004",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Walid Bencheikh",
+   "slug": "walid_bencheikh",
+   "espn_player_id": "5329008",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lilian Fournier",
+   "slug": "lilian_fournier",
+   "espn_player_id": "267011",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kevin Testud",
+   "slug": "kevin_testud",
+   "espn_player_id": "284381",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Romain Escarpit",
+   "slug": "romain_escarpit",
+   "espn_player_id": "5328993",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lucas Makan Duclaux Biliok",
+   "slug": "lucas_makan_duclaux_biliok",
+   "espn_player_id": "5328994",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adel Bouazza",
+   "slug": "adel_bouazza",
+   "espn_player_id": "5328996",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anthony Castera",
+   "slug": "anthony_castera",
+   "espn_player_id": "5329000",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mouhamadou Sacko",
+   "slug": "mouhamadou_sacko",
+   "espn_player_id": "5329006",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexy Sénac",
+   "slug": "alexy_senac",
+   "espn_player_id": "5329007",
+   "current_team": "angouleme",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Amine Essomba",
+   "position": ""
+  },
+  {
+   "name": "Ghjuvanni Quilichini",
+   "position": "G"
+  },
+  {
+   "name": "Alexis Mignonneaud",
+   "position": "G"
+  },
+  {
+   "name": "Jason Perian",
+   "position": "G"
+  },
+  {
+   "name": "Nathan Vitré",
+   "position": "D"
+  },
+  {
+   "name": "Kévin Peyrat",
+   "position": "D"
+  },
+  {
+   "name": "Mohamed Hamdi",
+   "position": "D"
+  },
+  {
+   "name": "Lorick Cots",
+   "position": "D"
+  },
+  {
+   "name": "Théo Chauvier",
+   "position": "D"
+  },
+  {
+   "name": "Axel Thomas",
+   "position": "D"
+  },
+  {
+   "name": "Issam Ben Khemis",
+   "position": "M"
+  },
+  {
+   "name": "Théo Montavit",
+   "position": "M"
+  },
+  {
+   "name": "Léo Fichten",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Dasquet",
+   "position": "M"
+  },
+  {
+   "name": "Victor Elissalt",
+   "position": "M"
+  },
+  {
+   "name": "Evan Vonner",
+   "position": "M"
+  },
+  {
+   "name": "Mahamadou Diarra",
+   "position": "M"
+  },
+  {
+   "name": "Ibrahima Diaby",
+   "position": "M"
+  },
+  {
+   "name": "Walid Bencheikh",
+   "position": "M"
+  },
+  {
+   "name": "Lilian Fournier",
+   "position": "F"
+  },
+  {
+   "name": "Kevin Testud",
+   "position": "F"
+  },
+  {
+   "name": "Romain Escarpit",
+   "position": "F"
+  },
+  {
+   "name": "Lucas Makan Duclaux Biliok",
+   "position": "F"
+  },
+  {
+   "name": "Adel Bouazza",
+   "position": "F"
+  },
+  {
+   "name": "Anthony Castera",
+   "position": "F"
+  },
+  {
+   "name": "Mouhamadou Sacko",
+   "position": "F"
+  },
+  {
+   "name": "Alexy Sénac",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Angouleme",
+  "built": "2026-11-12T19:03:20.306435-05:00"
+ },
+ "key_players": [
+  "Amine Essomba",
+  "Nathan Vitré",
+  "Kévin Peyrat"
+ ],
+ "keeper": "Ghjuvanni Quilichini",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:03:21.356159-05:00"
+}

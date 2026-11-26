@@ -1,0 +1,1352 @@
+{
+ "game": {
+  "event_id": "401909902",
+  "home": "rockets",
+  "away": "thunder",
+  "tip_et": "2026-10-31T20:30-04:00",
+  "hours_to_tip": 0.13
+ },
+ "generated_at": "2026-10-31T20:22:22-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "ba5336beaeeb",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Fred VanVleet"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "The Rockets are on the second night of a back-to-back after losing 116-111 at Dallas on Friday.",
+   "also": [],
+   "status_word": null,
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-31T17:46:24+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Fred VanVleet": "rockets"
+   },
+   "verify": {
+    "age_h": 6.6,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/WillGuillory/status/2116587606234259580",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/WillGuillory"
+    },
+    {
+     "url": "https://roundtable.io/sports/nba/rockets/game-day/rockets-vs-thunder-injury-report-sengun-returns-as-vanvleet-sits",
+     "via": "grok",
+     "tier": "reported",
+     "key": "roundtable.io"
+    }
+   ]
+  },
+  {
+   "id": "a428a3a33e49",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Reed Sheppard"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Reed Sheppard Out",
+   "also": [
+    "Reed Sheppard is out with low back soreness for a second straight game."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-31T17:33:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Reed Sheppard": "rockets"
+   },
+   "verify": {
+    "age_h": 6.8,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/BrandonRahbar/status/2116576921932955837",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/BrandonRahbar"
+    },
+    {
+     "url": "https://x.com/WillGuillory/status/2116587606234259580",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/WillGuillory"
+    }
+   ]
+  },
+  {
+   "id": "956f1b24d0eb",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Fred VanVleet"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Fred VanVleet Out",
+   "also": [
+    "Fred VanVleet is out for right knee injury management on the second night of a back-to-back."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "ast",
+   "published": "2026-10-31T17:31:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Fred VanVleet": "rockets"
+   },
+   "verify": {
+    "age_h": 6.9,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/BrandonRahbar/status/2116576921932955837",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/BrandonRahbar"
+    },
+    {
+     "url": "https://x.com/WillGuillory/status/2116587606234259580",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/WillGuillory"
+    }
+   ]
+  },
+  {
+   "id": "54ba4298db83",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Cason Wallace Out",
+   "also": [
+    "Cason Wallace is out after Friday surgery for a left shoulder labral tear and will be re-evaluated before the end of the season."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-31T01:30:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Cason Wallace": "thunder"
+   },
+   "verify": {
+    "age_h": 22.9,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.hoopsrumors.com/2026/10/chet-holmgren-has-small-patellar-tendon-tear-out-8-10-weeks.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "hoopsrumors.com"
+    },
+    {
+     "url": "https://clutchpoints.com/nba/oklahoma-city-thunder/thunder-news-chet-holmgren-out-indefinitely-knee-injury-joins-jalen-williams-cason-wallace",
+     "via": "grok",
+     "tier": "reported",
+     "key": "clutchpoints.com"
+    }
+   ]
+  },
+  {
+   "id": "91441f8a183e",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Chet Holmgren"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Chet Holmgren Out",
+   "also": [
+    "Chet Holmgren is out after undergoing biological treatment Friday for a small right patellar tendon tear and is expected to miss 8-10 weeks."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-31T01:02:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder"
+   },
+   "verify": {
+    "age_h": 23.3,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.hoopsrumors.com/2026/10/chet-holmgren-has-small-patellar-tendon-tear-out-8-10-weeks.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "hoopsrumors.com"
+    }
+   ]
+  },
+  {
+   "id": "b4b5d366dd6f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Chet Holmgren",
+    "Jalen Williams"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Holmgren (knee) out 8-10 weeks; Thunder reconsider Agbaji, sources say",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:07:07+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder",
+    "Jalen Williams": "thunder",
+    "Cason Wallace": "thunder"
+   },
+   "verify": {
+    "age_h": 1.2,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50332283/thunder-say-chet-holmgren-8-10-weeks-due-knee",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1aaa34b17032",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Thunder's $500 million problem: Execs on what they could -- and should -- do",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T22:20:27+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50322550/thunder-trade-jalen-williams-cason-wallace",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "da6af6b4bca1",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Chet Holmgren"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Another Chet Holmgren Setback Adds to Oklahoma City’s Growing Inactive List",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T09:53:30+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder"
+   },
+   "verify": {
+    "age_h": 14.5,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/another-chet-holmgren-setback-adds-095330396.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "e18b722e0853",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Williams"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Jalen Williams is out while recovering from left ankle surgery after a fractured fibula and dislocation.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T20:08:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Jalen Williams": "thunder"
+   },
+   "verify": {
+    "age_h": 28.2,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://athlonsports.com/nba/oklahoma-city-thunder/final-injury-report-for-thunder-rockets-will-chet-holmgren-alperen-sengun-play",
+     "via": "grok",
+     "tier": "reported",
+     "key": "athlonsports.com"
+    },
+    {
+     "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/10/31/full-injury-report-for-saturdays-thunder-vs-rockets-matchup/92529883007/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "okcthunderwire.usatoday.com"
+    }
+   ]
+  },
+  {
+   "id": "8266671e84d6",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alex Caruso"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Alex Caruso is out with a right ankle sprain.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T20:08:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Alex Caruso": "thunder"
+   },
+   "verify": {
+    "age_h": 28.2,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://athlonsports.com/nba/oklahoma-city-thunder/final-injury-report-for-thunder-rockets-will-chet-holmgren-alperen-sengun-play",
+     "via": "grok",
+     "tier": "reported",
+     "key": "athlonsports.com"
+    },
+    {
+     "url": "https://legionreport.com/thunder-vs-rockets/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "legionreport.com"
+    }
+   ]
+  },
+  {
+   "id": "469a9532af28",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Nikola Topic",
+    "Thomas Sorber"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Nikola Topic (low back surgery) and Thomas Sorber (right knee surgery) are both ruled out.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-31T00:00:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Nikola Topic": "thunder",
+    "Thomas Sorber": "thunder"
+   },
+   "verify": {
+    "age_h": 24.4,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/10/31/full-injury-report-for-saturdays-thunder-vs-rockets-matchup/92529883007/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "okcthunderwire.usatoday.com"
+    },
+    {
+     "url": "https://legionreport.com/thunder-vs-rockets/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "legionreport.com"
+    }
+   ]
+  },
+  {
+   "id": "4999b02b1c92",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Marcus Smart"
+   ],
+   "teams": [
+    "rockets",
+    "thunder"
+   ],
+   "claim": "Marcus Smart: Starting Saturday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T07:52:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Marcus Smart": "rockets"
+   },
+   "verify": {
+    "age_h": 16.5,
+    "window_h": 20.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/marcus-smart-3575",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "417bd9f8f010",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alperen Sengun",
+    "Amen Thompson",
+    "Jabari Smith Jr.",
+    "Kevin Durant",
+    "Marcus Smart"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Houston will start Marcus Smart, Amen Thompson, Kevin Durant, Jabari Smith Jr. and Alperen Sengun, with Smart replacing the resting Fred VanVleet.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T22:55:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Marcus Smart": "rockets",
+    "Kevin Durant": "rockets",
+    "Amen Thompson": "rockets",
+    "Jabari Smith Jr.": "rockets",
+    "Alperen Sengun": "rockets"
+   },
+   "verify": {
+    "age_h": 1.5,
+    "window_h": 20.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-31/hou-starts-smart-thompson-durant-smith-sengun",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nbcsports.com"
+    },
+    {
+     "url": "https://www.si.com/nba/rockets/onsi/rockets-make-lineup-changes-before-clash-vs-depleted-thunder-preview-starters-injuries-how-to-watch-01m69tbdr3k5",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    }
+   ]
+  },
+  {
+   "id": "77639f7566d2",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Aday Mara",
+    "Isaiah Hartenstein",
+    "Jeremiah Fears",
+    "Tari Eason"
+   ],
+   "teams": [
+    "pelicans",
+    "rockets",
+    "thunder"
+   ],
+   "claim": "Saturday's fantasy basketball adds, NBA bets to make: Look to OKC's frontcourt",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:10:03+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Tari Eason": "rockets",
+    "Aday Mara": "thunder",
+    "Jeremiah Fears": "pelicans",
+    "Isaiah Hartenstein": "thunder"
+   },
+   "verify": {
+    "age_h": 8.2,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50336329/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b5621bc48be0",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "rockets",
+    "thunder"
+   ],
+   "claim": "Houston and Oklahoma City meet for conference showdown",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T07:02:46+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 17.3,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909902",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "41ade1aad045",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cooper Flagg",
+    "Kyrie Irving"
+   ],
+   "teams": [
+    "mavericks",
+    "rockets"
+   ],
+   "claim": "Irving scores 35 and Flagg adds 33 as Mavericks hand Rockets 1st loss of season 116-111",
+   "also": [
+    "Mavericks vs. Rockets Quoteboard: “We’re deep, we’re young, we have great character.”"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:16:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Cooper Flagg": "mavericks",
+    "Kyrie Irving": "mavericks"
+   },
+   "verify": {
+    "age_h": 11.1,
+    "window_h": 36.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909283",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/articles/mavericks-vs-rockets-quoteboard-deep-131600979.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "51b9186e7263",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Daniel Gafford",
+    "Kevin Durant",
+    "Kyrie Irving"
+   ],
+   "teams": [
+    "mavericks",
+    "rockets"
+   ],
+   "claim": "Houston Rockets vs. Dallas Mavericks: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:58:44+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Daniel Gafford": "mavericks",
+    "Kevin Durant": "rockets",
+    "Kyrie Irving": "mavericks"
+   },
+   "verify": {
+    "age_h": 21.4,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50332952/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "5291e80ffaa6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kevin Durant"
+   ],
+   "teams": [
+    "rockets",
+    "thunder"
+   ],
+   "claim": "An exclusive with Kevin Durant: On his time in OKC, his legacy and the Thunder's 2025 title",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T22:20:27+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Kevin Durant": "rockets"
+   },
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50308763/kevin-durant-oklahoma-city-thunder-reflection",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a1d58d8506f4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:49:02+00:00",
+   "games": [
+    "401909902",
+    "401909905"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 28.6,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c4f3f4b4ae9a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Reed Sheppard"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Reed Sheppard gets paid… well, kind of",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T19:03:31+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Reed Sheppard": "rockets"
+   },
+   "verify": {
+    "age_h": 5.3,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/reed-sheppard-gets-paid-well-190331576.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "e043b356a6dc",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "mavericks",
+    "rockets"
+   ],
+   "claim": "Player Grades: Recapping the Mavericks’ exhilarating 116-111 NBA Cup win over the Rockets",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T11:30:44+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/player-grades-recapping-mavericks-exhilarating-113044092.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "6b23f8cb1d5a",
+   "kind": "rest",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "rockets",
+    "thunder"
+   ],
+   "claim": "Houston Rockets vs. Oklahoma City Thunder game preview",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T10:00:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 14.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/houston-rockets-vs-oklahoma-city-100000707.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "27a11ebcc0d6",
+   "kind": "signing",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Chet Holmgren",
+    "Ochai Agbaji"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Sources: Thunder no longer signing Ochai Agbaji following Chet Holmgren injury",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:46:50+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder",
+    "Ochai Agbaji": null
+   },
+   "verify": {
+    "age_h": 7.6,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": [
+     "Ochai Agbaji"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50336717/sources-thunder-no-longer-signing-ochai-agbaji",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "843c2084d574",
+   "kind": "signing",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Chet Holmgren",
+    "Jalen Williams",
+    "Ochai Agbaji"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Thunder's Chet Holmgren out 8-10 weeks; OKC flips on Agbaji signing, per sources",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:21:40+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder",
+    "Ochai Agbaji": null,
+    "Jalen Williams": "thunder",
+    "Cason Wallace": "thunder"
+   },
+   "verify": {
+    "age_h": 8.0,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": [
+     "Ochai Agbaji"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50332283/thunder-say-chet-holmgren-8-10-weeks-due-knee",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c1a307bd085b",
+   "kind": "signing",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Jalen Williams",
+    "Ochai Agbaji"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Sources: Thunder signing Agbaji to fill roster after Williams, Wallace injuries",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:15:00+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Ochai Agbaji": null,
+    "Jalen Williams": "thunder",
+    "Cason Wallace": "thunder"
+   },
+   "verify": {
+    "age_h": 30.1,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": [
+     "Ochai Agbaji"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50329298/sources-thunder-signing-ochai-agbaji-fill-open-roster-spot",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e976439d01e9",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alperen Sengun"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Alperen Sengun is available and off the injury report after missing the last two games with low back soreness.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-10-31T17:03:56+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Alperen Sengun": "rockets"
+   },
+   "verify": {
+    "age_h": 7.3,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/BrandonRahbar/status/2116576921932955837",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/BrandonRahbar"
+    },
+    {
+     "url": "https://x.com/WillGuillory/status/2116587606234259580",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/WillGuillory"
+    },
+    {
+     "url": "https://www.houstonchronicle.com/sports/rockets/article/alperen-sengun-returns-thunder-22504340.php",
+     "via": "grok",
+     "tier": "reported",
+     "key": "houstonchronicle.com"
+    }
+   ]
+  },
+  {
+   "id": "41ebe3475eeb",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "kings",
+    "pelicans",
+    "thunder"
+   ],
+   "claim": "A trade? More cost-cutting? Where OKC could be headed this season",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:26:56+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 22.9,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50322550/thunder-trade-jalen-williams-cason-wallace",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6768bd7bcae5",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Aday Mara",
+    "Chet Holmgren"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "How can Thunder survive Chet Holmgren's absence? Rookie Aday Mara becomes vital as trade rumors swirl",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:39:54+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder",
+    "Aday Mara": "thunder"
+   },
+   "verify": {
+    "age_h": 7.7,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/chet-holmgren-injury-how-can-thunder-survive-trade-rumors/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "5242ed622876",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Five ways the NBA's injury outbreak could impact trade season: OKC has work to do, Rockets are in control",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T13:51:12+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 58.5,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/five-ways-nba-injury-outbreak-impact-trade-season-thunder-rockets/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "43c7cd683b04",
+   "kind": "coach_comment",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Chet Holmgren"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Mark Daigneault said the team’s circumstances have changed significantly in a week and that sympathy and excuses do not help them compete.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:05:51+00:00",
+   "games": [
+    "401909902"
+   ],
+   "player_teams": {
+    "Chet Holmgren": "thunder"
+   },
+   "verify": {
+    "age_h": 1.3,
+    "window_h": 48.1,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/CAlmanza1007/status/2116667997666566650",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/CAlmanza1007"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 9,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

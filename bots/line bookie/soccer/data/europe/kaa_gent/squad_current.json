@@ -1,0 +1,614 @@
+{
+ "built": "2026-10-23T18:13:35.822985-04:00",
+ "source": "team.json squad (bel.1) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Davy Roef",
+   "slug": "davy_roef",
+   "espn_player_id": "178363",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "33",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 22.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Christian Burgess",
+   "slug": "christian_burgess",
+   "espn_player_id": "181403",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Siebe van der Heyden",
+   "slug": "siebe_van_der_heyden",
+   "espn_player_id": "240517",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Maksim Paskotši",
+   "slug": "maksim_paskotsi",
+   "espn_player_id": "305459",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Tiago Araújo",
+   "slug": "tiago_araujo",
+   "espn_player_id": "310801",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 2.0,
+    "shots": 11.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Mouhamed Ngom",
+   "slug": "mouhamed_ngom",
+   "espn_player_id": "344701",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Leo Da Silva Lopes",
+   "slug": "leo_da_silva_lopes",
+   "espn_player_id": "214439",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "László Bénes",
+   "slug": "laszlo_benes",
+   "espn_player_id": "221047",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Abdelkahar Kadri",
+   "slug": "abdelkahar_kadri",
+   "espn_player_id": "299294",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "37",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Aime Omgba",
+   "slug": "aime_omgba",
+   "espn_player_id": "356927",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Michel-Ange Balikwisha",
+   "slug": "michel_ange_balikwisha",
+   "espn_player_id": "304204",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Momodou Sonko",
+   "slug": "momodou_sonko",
+   "espn_player_id": "325338",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 21.0,
+    "shots_on_target": 9.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Kyrell Wilson",
+   "slug": "kyrell_wilson",
+   "espn_player_id": "376638",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Bi Goore",
+   "slug": "bi_goore",
+   "espn_player_id": "399631",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "45",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Josué Yamir Vergara Ortega",
+   "slug": "josue_yamir_vergara_ortega",
+   "espn_player_id": "3098895",
+   "current_team": "kaa_gent",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "47",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 0.0,
+    "shots": 16.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Kjell Peersman",
+   "id": "318781",
+   "pos": "G",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Bas Evers",
+   "id": "379025",
+   "pos": "G",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Victor De Coninck",
+   "id": "3098695",
+   "pos": "G",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Noa Vandenabeele",
+   "id": "3129007",
+   "pos": "G",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Mamadou Diallo",
+   "id": "371548",
+   "pos": "D",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Abdul Ayinde",
+   "id": "379423",
+   "pos": "D",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Hannes Vernemmen",
+   "id": "384600",
+   "pos": "D",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Gilles De Meyer",
+   "id": "395940",
+   "pos": "D",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Matties Volckaert",
+   "id": "414540",
+   "pos": "D",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Matisse Samoise",
+   "id": "308143",
+   "pos": "M",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Mathias Delorge-Knieper",
+   "id": "313240",
+   "pos": "M",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Tibe De Vlieger",
+   "id": "379297",
+   "pos": "M",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Mohammed El Adfaoui",
+   "id": "403618",
+   "pos": "M",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Lars Cooman",
+   "id": "3098894",
+   "pos": "M",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "El Hadji Seck",
+   "id": "215077",
+   "pos": "F",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Max Dean",
+   "id": "307140",
+   "pos": "F",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Ibrahima Cisse",
+   "id": "418988",
+   "pos": "F",
+   "why": "ESPN current team 133162 is not a club we hold"
+  },
+  {
+   "name": "Abubakar Idris Abdullahi",
+   "id": "3116726",
+   "pos": "F",
+   "why": "ESPN current team 133162 is not a club we hold"
+  }
+ ],
+ "added": [],
+ "owner_enforced": "2026-11-10T01:13:26.356323-05:00"
+}

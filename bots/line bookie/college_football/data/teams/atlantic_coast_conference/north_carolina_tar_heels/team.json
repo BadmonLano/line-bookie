@@ -1,0 +1,242 @@
+{
+ "team_key": "north_carolina_tar_heels",
+ "display_name": "North Carolina Tar Heels",
+ "abbrev": "UNC",
+ "espn_team_id": "153",
+ "conference": "Atlantic Coast Conference",
+ "conference_key": "atlantic_coast_conference",
+ "location": "North Carolina",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401856766",
+   "week": 1,
+   "date_utc": "2026-08-29T16:00Z",
+   "name": "North Carolina Tar Heels at TCU Horned Frogs",
+   "home_id": "2628",
+   "home": "TCU",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Aviva Stadium",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "15",
+   "broadcast": [
+    "ESPN",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401858218",
+   "week": 2,
+   "date_utc": "2026-09-12T16:00Z",
+   "name": "East Tennessee State Buccaneers at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "2193",
+   "away": "ETSU",
+   "venue": "Kenan Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "3",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401858229",
+   "week": 3,
+   "date_utc": "2026-09-19T16:00Z",
+   "name": "North Carolina Tar Heels at Clemson Tigers",
+   "home_id": "228",
+   "home": "CLEM",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Memorial Stadium (Clemson, SC)",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "20",
+   "broadcast": [
+    "ESPNEWS",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401858250",
+   "week": 5,
+   "date_utc": "2026-10-03T16:00Z",
+   "name": "Notre Dame Fighting Irish at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "87",
+   "away": "ND",
+   "venue": "Kenan Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "37",
+   "broadcast": [
+    "ESPN",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401858256",
+   "week": 6,
+   "date_utc": "2026-10-10T16:00Z",
+   "name": "North Carolina Tar Heels at Pittsburgh Panthers",
+   "home_id": "221",
+   "home": "PITT",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "21",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401858266",
+   "week": 7,
+   "date_utc": "2026-10-17T19:30Z",
+   "name": "North Carolina Tar Heels at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Wallace Wade Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "24",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401858275",
+   "week": 8,
+   "date_utc": "2026-10-24T23:30Z",
+   "name": "Syracuse Orange at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Kenan Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "31",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858282",
+   "week": 9,
+   "date_utc": "2026-10-31T23:30Z",
+   "name": "Miami Hurricanes at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "2390",
+   "away": "MIA",
+   "venue": "Kenan Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401858292",
+   "week": 10,
+   "date_utc": "2026-11-07T17:00Z",
+   "name": "North Carolina Tar Heels at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Pratt & Whitney Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401858298",
+   "week": 11,
+   "date_utc": "2026-11-14T05:00Z",
+   "name": "Louisville Cardinals at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "Kenan Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401858305",
+   "week": 12,
+   "date_utc": "2026-11-21T05:00Z",
+   "name": "North Carolina Tar Heels at Virginia Cavaliers",
+   "home_id": "258",
+   "home": "UVA",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Scott Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401858313",
+   "week": 13,
+   "date_utc": "2026-11-28T05:00Z",
+   "name": "NC State Wolfpack at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "152",
+   "away": "NCSU",
+   "venue": "Kenan Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

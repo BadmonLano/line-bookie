@@ -1,0 +1,254 @@
+{
+ "fixture": {
+  "event_id": "401882820",
+  "league": "la_liga",
+  "code": "esp.1",
+  "tip": "2026-10-31T13:00:00+00:00",
+  "hours_to_tip": 1.28,
+  "et_date": "2026-10-31",
+  "home": "Levante",
+  "away": "Atlético Madrid",
+  "home_id": "1538",
+  "away_id": "1068"
+ },
+ "generated_at": "2026-10-31T07:44:34-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Koke Resurrección is out of Atlético Madrid’s squad for the Levante match with a muscle injury and will miss a fifth consecutive game.",
+   "players": [
+    "Koke Resurrección"
+   ],
+   "direction": "down",
+   "stat": "ast",
+   "published": "2026-10-30T17:12:00+00:00",
+   "verify": {
+    "age_h": 18.5,
+    "window_h": 31.3,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.marca.com/futbol/atletico/2026/10/30/atletico-viaja-valencia-koke-cardoso.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.mundodeportivo.com/futbol/atletico-madrid/20261030/1004245154/alta-dos-bajas-convocatoria-atletico-levante.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Johnny Cardoso remains unavailable with a muscle injury and is not included in Atlético Madrid’s squad to face Levante.",
+   "players": [
+    "Johnny Cardoso"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T17:12:00+00:00",
+   "verify": {
+    "age_h": 18.5,
+    "window_h": 31.3,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.marca.com/futbol/atletico/2026/10/30/atletico-viaja-valencia-koke-cardoso.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.flashscore.com.ve/noticias/futbol-laliga-atletico-madrid-dos-ausencias-convocatoria-levante/UROhLy1E/",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "Cristian Romero has returned to the Atlético Madrid squad and is available after missing the previous two matches with a muscle strain.",
+   "players": [
+    "Cristian Romero"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T17:12:00+00:00",
+   "verify": {
+    "age_h": 18.5,
+    "window_h": 31.3,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.marca.com/futbol/atletico/2026/10/30/atletico-viaja-valencia-koke-cardoso.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.flashscore.com.ve/noticias/futbol-laliga-atletico-madrid-dos-ausencias-convocatoria-levante/UROhLy1E/",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Enzo Bardeli is Levante’s only confirmed absentee with a left hamstring injury and will not play against Atlético Madrid.",
+   "players": [
+    "Enzo Bardeli"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T09:26:00+00:00",
+   "verify": {
+    "age_h": 26.3,
+    "window_h": 31.3,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.futbolfantasy.com/laliga/noticias/153800-dela-se-suma-al-grupo-y-bardeli-es-la-unica-baja",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.marca.com/futbol/levante/2026/10/30/luis-castro-atletico-mejor-ano-pasado-tanto-nivel-individual-colectivo.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "Luís Castro said Adrián de la Fuente is fully fit at 100 percent and available for the squad after missing the previous two matches with muscle discomfort.",
+   "players": [
+    "Adrián de la Fuente"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T11:42:00+00:00",
+   "verify": {
+    "age_h": 24.0,
+    "window_h": 31.3,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.marca.com/futbol/levante/2026/10/30/luis-castro-atletico-mejor-ano-pasado-tanto-nivel-individual-colectivo.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.levante-emv.com/deportes/2026/10/31/levante-quiere-frenar-atletico-135931948.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "role",
+   "status": "verified",
+   "claim": "Marcos Llorente is expected to move into midfield to cover the absences of Koke Resurrección and Johnny Cardoso.",
+   "players": [
+    "Marcos Llorente"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-29T12:46:00+00:00",
+   "verify": {
+    "age_h": 47.0,
+    "window_h": 73.3,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.infobae.com/america/agencias/2026/10/29/cuti-romero-directo-al-once-del-atletico-de-madrid-contra-el-levante/",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.levante-emv.com/deportes/2026/10/31/levante-quiere-frenar-atletico-135931948.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "coach_comment",
+   "status": "verified",
+   "claim": "Luís Castro said Atlético Madrid is much stronger than last season and has more collective and individual solutions.",
+   "players": [
+    "Luís Castro"
+   ],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T11:42:00+00:00",
+   "verify": {
+    "age_h": 24.0,
+    "window_h": 49.3,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.marca.com/futbol/levante/2026/10/30/luis-castro-atletico-mejor-ano-pasado-tanto-nivel-individual-colectivo.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.levanteud.com/noticias/rueda-de-prensa-or-luis-castro-es-un-atletico-de-madrid-mas-fuerte-y-por-eso-solo-han-perdido-un-partido",
+     "tier": "reported"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "kind": "motivation",
+   "status": "unverified",
+   "claim": "A win would extend Atlético Madrid’s league winning run to seven and put them temporarily first before Barcelona play later the same day.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-30T17:12:00+00:00",
+   "verify": {
+    "age_h": 18.5,
+    "window_h": 721.3,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.marca.com/futbol/atletico/2026/10/30/atletico-viaja-valencia-koke-cardoso.html",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  },
+  {
+   "kind": "rest",
+   "status": "unverified",
+   "claim": "Levante had extra preparation time after their Copa del Rey first-round match against CD Tarancón was postponed.",
+   "players": [],
+   "direction": "up",
+   "stat": null,
+   "published": "2026-10-31T05:00:00+00:00",
+   "verify": {
+    "age_h": 6.7,
+    "window_h": 31.3,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.levante-emv.com/deportes/2026/10/31/levante-quiere-frenar-atletico-135931948.html",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  }
+ ],
+ "stale_count": 9
+}

@@ -1,0 +1,1030 @@
+{
+ "game": {
+  "event_id": "401909280",
+  "home": "sixers",
+  "away": "knicks",
+  "tip_et": "2026-10-30T19:30-04:00",
+  "hours_to_tip": 0.26
+ },
+ "generated_at": "2026-10-30T19:17:34-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "2dc8a85d1ded",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Philadelphia 76ers star Brown to miss Friday NBA Cup game vs. New York Knicks",
+   "also": [
+    "76ers star Brown to miss Friday's NBA Cup game vs. Knicks",
+    "76ers&#39; Jaylen Brown out for Friday&#39;s game vs. Knicks with left patellar tendinopathy",
+    "Brown out with left knee injury for Sixers vs. Knicks"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T00:02:08+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": -0.8,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50331446/76ers-jaylen-brown-friday-nba-cup-game",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/nba/article/76ers-jaylen-brown-out-for-fridays-game-vs-knicks-with-left-patellar-tendinopathy-220037719.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fa6632b2e18f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jose Alvarado"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Knicks' Jose Alvarado (ankle) to miss fourth straight vs. 76ers",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T01:22:15+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "Jose Alvarado": "knicks"
+   },
+   "verify": {
+    "age_h": 21.9,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50323505/knicks-jose-alvarado-ankle-injury-76ers",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "cefd05dabb80",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jose Alvarado"
+   ],
+   "teams": [
+    "knicks"
+   ],
+   "claim": "Jose Alvarado Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T22:50:00+00:00",
+   "games": [
+    "401909280"
+   ],
+   "player_teams": {
+    "Jose Alvarado": "knicks"
+   },
+   "verify": {
+    "age_h": 24.4,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6c77e959a0f8",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Jaylen Brown Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:50:00+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 1.4,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d88900916189",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jabari Walker"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Jabari Walker Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T21:34:00+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "Jabari Walker": "sixers"
+   },
+   "verify": {
+    "age_h": 25.7,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2a2062fbd453",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Knicks vs. 76ers prediction, odds, betting preview, start time: NBA picks, best bets for Friday, Oct. 30",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:10:38+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 1.1,
+    "window_h": 20.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/knicks-vs-76ers-prediction-odds-betting-preview-start-time-nba-picks-best-bets-friday-oct-30/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "8285510b55aa",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid",
+    "LeBron James"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Early returns on LeBron James, Joel Embiid and the 76ers: How Philly is finding success",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T14:14:59+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers",
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 9.0,
+    "window_h": 20.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/nba/article/early-returns-on-lebron-james-joel-embiid-and-the-76ers-how-philly-is-finding-success-141459001.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:55:06+00:00",
+   "games": [
+    "401909278",
+    "401909279",
+    "401909280",
+    "401909281",
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.3,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1f808c83657e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Giannis Antetokounmpo",
+    "Jalen Williams",
+    "Jimmy Butler III",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "grizzlies",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "spurs",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season NBA overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T20:10:00+00:00",
+   "games": [
+    "401909278",
+    "401909280",
+    "401909282",
+    "401909285",
+    "401909896",
+    "401909897",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {
+    "Jimmy Butler III": "warriors",
+    "Giannis Antetokounmpo": "heat",
+    "Cason Wallace": "thunder",
+    "Jalen Williams": "thunder",
+    "Walker Kessler": "lakers"
+   },
+   "verify": {
+    "age_h": 27.1,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a1d58d8506f4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:49:02+00:00",
+   "games": [
+    "401909280",
+    "401909285",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.4,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "33eeba8b8da6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Use BetMGM bonus code CBSSPORTS to land $1,500 bonus bets for 76ers-Knicks, NBA, Baylor-UCF, college football",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:32:43+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 0.7,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-land-1500-bonus-bets-for-76ers-knicks-nba-baylor-ucf-college-football/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "faef921c8b7f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Use DraftKings promo code to get $200 bonus, free NBA League Pass for Knicks-76ers, NBA, UCF-Baylor on Friday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:26:36+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 0.8,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-200-bonus-free-nba-league-pass-knicks-76ers-nba-ucf-baylor-friday/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "60df5a36ebd3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "lakers",
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Knicks at 76ers, Lakers at Warriors, UCF vs. Baylor and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:42:50+00:00",
+   "games": [
+    "401909280",
+    "401909285",
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 0.5,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-knicks-at-76ers-lakers-at-warriors-ucf-vs-baylor-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "6bf9554428d7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "sixers",
+    "timberwolves"
+   ],
+   "claim": "NBA's five biggest X-Factors for 2026-27 season: Hopes hinge on Joel Embiid, LaMelo Ball and others",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:25:51+00:00",
+   "games": [
+    "401909280",
+    "401909284",
+    "401909897",
+    "401909901"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers",
+    "LaMelo Ball": "timberwolves"
+   },
+   "verify": {
+    "age_h": 6.8,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/nba-five-biggest-x-factors-2026-27-season-joel-embiid-lamelo-ball/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "70a6970be42f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid"
+   ],
+   "teams": [
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Yahoo Perfect 5: Building around Luka Dončić, Joel Embiid and two Warriors&#39; value plays for Friday&#39;s slate",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:22:33+00:00",
+   "games": [
+    "401909280",
+    "401909285",
+    "401909897"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 5.9,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-building-around-luka-doncic-joel-embiid-and-two-warriors-value-plays-for-fridays-slate-172233225.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fca40789ffa4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Brunson",
+    "Tyler Kolek"
+   ],
+   "teams": [
+    "knicks"
+   ],
+   "claim": "Knicks Bulletin: ‘He’s a great guy to play off’",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:00:00+00:00",
+   "games": [
+    "401909280"
+   ],
+   "player_teams": {
+    "Tyler Kolek": "knicks",
+    "Jalen Brunson": "knicks"
+   },
+   "verify": {
+    "age_h": 7.2,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/knicks-bulletin-great-guy-play-160000062.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "ad1b608be92d",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Brunson"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Jalen Brunson wins Philly sports writers’ top honor after 76ers torture",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:56:38+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "Jalen Brunson": "knicks"
+   },
+   "verify": {
+    "age_h": 7.3,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jalen-brunson-wins-philly-sports-155638315.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "3ba5aaae5f3a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Brunson"
+   ],
+   "teams": [
+    "knicks"
+   ],
+   "claim": "Jalen Brunson named Athlete of the Year by the Philadelphia Sports Writers Association",
+   "also": [
+    "How a chance meeting with Jalen Brunson helped brothers’ clothing company go next level and into a $300M empire"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T13:47:27+00:00",
+   "games": [
+    "401909280"
+   ],
+   "player_teams": {
+    "Jalen Brunson": "knicks"
+   },
+   "verify": {
+    "age_h": 9.4,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jalen-brunson-named-athlete-philadelphia-134727166.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "6ee510a19ca6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks"
+   ],
+   "claim": "NBA Cup Preview: Can the Knicks pass their first title defense?",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:30:00+00:00",
+   "games": [
+    "401909280"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 10.7,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/nba-cup-preview-knicks-pass-123000527.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "01c8ec6d367e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks"
+   ],
+   "claim": "Sixers kick off NBA Cup Tournament with matchup against Knicks",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T11:00:00+00:00",
+   "games": [
+    "401909280"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.2,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/sixers-kick-off-nba-cup-110000247.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "9076afb8f7a9",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Karl-Anthony Towns"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Karl-Anthony Towns: Cleared to play Friday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T07:22:00+00:00",
+   "games": [
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "Karl-Anthony Towns": "knicks"
+   },
+   "verify": {
+    "age_h": 15.9,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "5d5101e0b431",
+   "kind": "role",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Brunson"
+   ],
+   "teams": [
+    "knicks"
+   ],
+   "claim": "Jalen Brunson’s ‘Law & Order SVU’ role revealed as trailer drops",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T14:59:54+00:00",
+   "games": [
+    "401909280"
+   ],
+   "player_teams": {
+    "Jalen Brunson": "knicks"
+   },
+   "verify": {
+    "age_h": 8.2,
+    "window_h": 72.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/entertainment/tv/articles/jalen-brunson-law-order-svu-145954317.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "2544cd4143d6",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Jaylen Brown insists he never demanded Celtics trade, pushes back on 'false allegations' from Brian Scalabrine",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T14:01:59+00:00",
+   "games": [
+    "401909278",
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 33.2,
+    "window_h": 504.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jaylen-brown-never-demanded-celtics-trade-false-allegations-brian-scalabrine/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 10,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

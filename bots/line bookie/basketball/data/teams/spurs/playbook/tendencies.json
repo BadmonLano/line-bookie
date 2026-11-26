@@ -1,0 +1,31 @@
+{
+  "team": "spurs",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +3.3 (off 116.8, def 113.6), pace 101.83"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net +6.6 over 4 games, off 91.9, TOV% 0.054"
+  ],
+  "situational": [
+    "transition 21% of possessions (+3 vs lg)",
+    "shot diet: rim 33%, mid 10%, 3PA 38% (corner 12%)",
+    "pull-up 17 / catch-and-shoot 32 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

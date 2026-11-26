@@ -1,0 +1,680 @@
+{
+ "team_key": "arosa",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Arosa",
+ "abbrev": "ARO",
+ "espn_team_id": "22080",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "José María Leobalde",
+   "slug": "jose_maria_leobalde",
+   "espn_player_id": "300345",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Anton Pérez Rodríguez",
+   "slug": "anton_perez_rodriguez",
+   "espn_player_id": "3136958",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Pacheco",
+   "slug": "carlos_pacheco",
+   "espn_player_id": "147054",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Torrado",
+   "slug": "carlos_torrado",
+   "espn_player_id": "300457",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Morante",
+   "slug": "david_morante",
+   "espn_player_id": "311941",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario García",
+   "slug": "mario_garcia",
+   "espn_player_id": "354254",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samu Santos",
+   "slug": "samu_santos",
+   "espn_player_id": "354255",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pedro González",
+   "slug": "pedro_gonzalez",
+   "espn_player_id": "413547",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Edgar Jesus Redondo Cabado",
+   "slug": "edgar_jesus_redondo_cabado",
+   "espn_player_id": "3115148",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo Torres Fernández",
+   "slug": "hugo_torres_fernandez",
+   "espn_player_id": "3119349",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marcos Remeseiro",
+   "slug": "marcos_remeseiro",
+   "espn_player_id": "208859",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mateo Arellano",
+   "slug": "mateo_arellano",
+   "espn_player_id": "300286",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Antón Concheiro",
+   "slug": "anton_concheiro",
+   "espn_player_id": "331722",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo García Fernández",
+   "slug": "hugo_garcia_fernandez",
+   "espn_player_id": "3103767",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrian Lombao Chao",
+   "slug": "adrian_lombao_chao",
+   "espn_player_id": "3115145",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Lucas Castro Vilas",
+   "slug": "lucas_castro_vilas",
+   "espn_player_id": "3119365",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Rivera",
+   "slug": "jose_rivera",
+   "espn_player_id": "104067",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Inaki Martínez",
+   "slug": "inaki_martinez",
+   "espn_player_id": "267445",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Martín Diz",
+   "slug": "martin_diz",
+   "espn_player_id": "311289",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gabriel Palmás",
+   "slug": "gabriel_palmas",
+   "espn_player_id": "311551",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Rey Cantero",
+   "slug": "alejandro_rey_cantero",
+   "espn_player_id": "3115144",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Maceira González",
+   "slug": "jorge_maceira_gonzalez",
+   "espn_player_id": "3118603",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alexandre Fraga Garrido",
+   "slug": "alexandre_fraga_garrido",
+   "espn_player_id": "3136959",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Coira Villaverde",
+   "slug": "alejandro_coira_villaverde",
+   "espn_player_id": "3136960",
+   "current_team": "arosa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "José María Leobalde",
+   "position": "G"
+  },
+  {
+   "name": "Anton Pérez Rodríguez",
+   "position": "G"
+  },
+  {
+   "name": "Carlos Pacheco",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Torrado",
+   "position": "D"
+  },
+  {
+   "name": "David Morante",
+   "position": "D"
+  },
+  {
+   "name": "Mario García",
+   "position": "D"
+  },
+  {
+   "name": "Samu Santos",
+   "position": "D"
+  },
+  {
+   "name": "Pedro González",
+   "position": "D"
+  },
+  {
+   "name": "Edgar Jesus Redondo Cabado",
+   "position": "D"
+  },
+  {
+   "name": "Hugo Torres Fernández",
+   "position": "D"
+  },
+  {
+   "name": "Marcos Remeseiro",
+   "position": "M"
+  },
+  {
+   "name": "Mateo Arellano",
+   "position": "M"
+  },
+  {
+   "name": "Antón Concheiro",
+   "position": "M"
+  },
+  {
+   "name": "Hugo García Fernández",
+   "position": "M"
+  },
+  {
+   "name": "Adrian Lombao Chao",
+   "position": "M"
+  },
+  {
+   "name": "Lucas Castro Vilas",
+   "position": "M"
+  },
+  {
+   "name": "José Rivera",
+   "position": "F"
+  },
+  {
+   "name": "Inaki Martínez",
+   "position": "F"
+  },
+  {
+   "name": "Martín Diz",
+   "position": "F"
+  },
+  {
+   "name": "Gabriel Palmás",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Rey Cantero",
+   "position": "F"
+  },
+  {
+   "name": "Jorge Maceira González",
+   "position": "F"
+  },
+  {
+   "name": "Alexandre Fraga Garrido",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Coira Villaverde",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Arosa",
+  "built": "2026-10-26T17:16:52.967051-04:00"
+ },
+ "key_players": [
+  "Carlos Pacheco",
+  "Carlos Torrado",
+  "David Morante"
+ ],
+ "keeper": "José María Leobalde",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:54.000408-04:00"
+}

@@ -1,0 +1,325 @@
+{
+ "team_key": "cowboys",
+ "display_name": "Dallas Cowboys",
+ "abbrev": "DAL",
+ "espn_team_id": "6",
+ "conference": "NFC",
+ "division": "NFC East",
+ "division_key": "nfc_east",
+ "location": "Dallas",
+ "roster_size": 79,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872930",
+   "week": 1,
+   "date_utc": "2026-09-14T00:20Z",
+   "name": "Dallas Cowboys at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "20",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872944",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Washington Commanders at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "37",
+   "away_score": "20",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872960",
+   "week": 3,
+   "date_utc": "2026-09-27T20:25Z",
+   "name": "Baltimore Ravens at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Maracan\u00e3 Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "34",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872967",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Dallas Cowboys at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "34",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872980",
+   "week": 5,
+   "date_utc": "2026-10-09T00:15Z",
+   "name": "Tampa Bay Buccaneers at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "24",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873007",
+   "week": 6,
+   "date_utc": "2026-10-19T00:20Z",
+   "name": "Dallas Cowboys at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "13",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873009",
+   "week": 7,
+   "date_utc": "2026-10-27T00:15Z",
+   "name": "Dallas Cowboys at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "38",
+   "broadcast": [
+    "ESPN",
+    "ABC",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401873024",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Arizona Cardinals at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873040",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Dallas Cowboys at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873063",
+   "week": 10,
+   "date_utc": "2026-11-15T21:25Z",
+   "name": "San Francisco 49ers at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873073",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Tennessee Titans at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873080",
+   "week": 12,
+   "date_utc": "2026-11-26T21:30Z",
+   "name": "Philadelphia Eagles at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873108",
+   "week": 13,
+   "date_utc": "2026-12-08T01:15Z",
+   "name": "Dallas Cowboys at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873136",
+   "week": 15,
+   "date_utc": "2026-12-20T21:25Z",
+   "name": "Dallas Cowboys at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873154",
+   "week": 16,
+   "date_utc": "2026-12-28T01:20Z",
+   "name": "Jacksonville Jaguars at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873165",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "New York Giants at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873175",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Dallas Cowboys at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,842 @@
+{
+ "team_key": "bourges_foot",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Bourges Foot",
+ "abbrev": "BOU",
+ "espn_team_id": "18085",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Aly Toure",
+   "slug": "aly_toure",
+   "espn_player_id": "5332924",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Rabouille",
+   "slug": "valentin_rabouille",
+   "espn_player_id": "298011",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "David Agossa",
+   "slug": "david_agossa",
+   "espn_player_id": "416282",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loick Massé",
+   "slug": "loick_masse",
+   "espn_player_id": "3133171",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Moussa Mansaly",
+   "slug": "moussa_mansaly",
+   "espn_player_id": "5325709",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Malick Lopy",
+   "slug": "malick_lopy",
+   "espn_player_id": "284483",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Manu Latron",
+   "slug": "manu_latron",
+   "espn_player_id": "301140",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Florian Ricard",
+   "slug": "florian_ricard",
+   "espn_player_id": "355308",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hamza Sbai",
+   "slug": "hamza_sbai",
+   "espn_player_id": "363014",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Paul Lehoux",
+   "slug": "paul_lehoux",
+   "espn_player_id": "397326",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sekou Traoré",
+   "slug": "sekou_traore",
+   "espn_player_id": "402990",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Izhak Hammoudi",
+   "slug": "izhak_hammoudi",
+   "espn_player_id": "407439",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mayoro N'Doye",
+   "slug": "mayoro_n_doye",
+   "espn_player_id": "167687",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nianankoro Doumbia",
+   "slug": "nianankoro_doumbia",
+   "espn_player_id": "181542",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexis Mane",
+   "slug": "alexis_mane",
+   "espn_player_id": "229130",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ibou Faye",
+   "slug": "ibou_faye",
+   "espn_player_id": "284444",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hamed Belem",
+   "slug": "hamed_belem",
+   "espn_player_id": "312751",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Malick Sambou",
+   "slug": "malick_sambou",
+   "espn_player_id": "315037",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Brimau Nziengui",
+   "slug": "brimau_nziengui",
+   "espn_player_id": "333021",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierre-Bertrand Arné",
+   "slug": "pierre_bertrand_arne",
+   "espn_player_id": "341879",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mamadou Lamine Massaly",
+   "slug": "mamadou_lamine_massaly",
+   "espn_player_id": "3120966",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdoulaye Diallo",
+   "slug": "abdoulaye_diallo",
+   "espn_player_id": "143024",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gaëtan Missi Mezu",
+   "slug": "gaetan_missi_mezu",
+   "espn_player_id": "230582",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "El Hadj Coly",
+   "slug": "el_hadj_coly",
+   "espn_player_id": "288923",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alpha Kubotasawane",
+   "slug": "alpha_kubotasawane",
+   "espn_player_id": "302262",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ali Sghiouari",
+   "slug": "ali_sghiouari",
+   "espn_player_id": "3120962",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mamadou Lamine Touré",
+   "slug": "mamadou_lamine_toure",
+   "espn_player_id": "3124673",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maguette Diop",
+   "slug": "maguette_diop",
+   "espn_player_id": "3133179",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Amadou Sadio Diallo",
+   "slug": "amadou_sadio_diallo",
+   "espn_player_id": "3133180",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noah Marchesseau",
+   "slug": "noah_marchesseau",
+   "espn_player_id": "3133181",
+   "current_team": "bourges_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Aly Toure",
+   "position": "D"
+  },
+  {
+   "name": "Valentin Rabouille",
+   "position": "G"
+  },
+  {
+   "name": "David Agossa",
+   "position": "G"
+  },
+  {
+   "name": "Loick Massé",
+   "position": "G"
+  },
+  {
+   "name": "Moussa Mansaly",
+   "position": "G"
+  },
+  {
+   "name": "Malick Lopy",
+   "position": "D"
+  },
+  {
+   "name": "Manu Latron",
+   "position": "D"
+  },
+  {
+   "name": "Florian Ricard",
+   "position": "D"
+  },
+  {
+   "name": "Hamza Sbai",
+   "position": "D"
+  },
+  {
+   "name": "Paul Lehoux",
+   "position": "D"
+  },
+  {
+   "name": "Sekou Traoré",
+   "position": "D"
+  },
+  {
+   "name": "Izhak Hammoudi",
+   "position": "D"
+  },
+  {
+   "name": "Mayoro N'Doye",
+   "position": "M"
+  },
+  {
+   "name": "Nianankoro Doumbia",
+   "position": "M"
+  },
+  {
+   "name": "Alexis Mane",
+   "position": "M"
+  },
+  {
+   "name": "Ibou Faye",
+   "position": "M"
+  },
+  {
+   "name": "Hamed Belem",
+   "position": "M"
+  },
+  {
+   "name": "Malick Sambou",
+   "position": "M"
+  },
+  {
+   "name": "Brimau Nziengui",
+   "position": "M"
+  },
+  {
+   "name": "Pierre-Bertrand Arné",
+   "position": "M"
+  },
+  {
+   "name": "Mamadou Lamine Massaly",
+   "position": "M"
+  },
+  {
+   "name": "Abdoulaye Diallo",
+   "position": "F"
+  },
+  {
+   "name": "Gaëtan Missi Mezu",
+   "position": "F"
+  },
+  {
+   "name": "El Hadj Coly",
+   "position": "F"
+  },
+  {
+   "name": "Alpha Kubotasawane",
+   "position": "F"
+  },
+  {
+   "name": "Ali Sghiouari",
+   "position": "F"
+  },
+  {
+   "name": "Mamadou Lamine Touré",
+   "position": "F"
+  },
+  {
+   "name": "Maguette Diop",
+   "position": "F"
+  },
+  {
+   "name": "Amadou Sadio Diallo",
+   "position": "F"
+  },
+  {
+   "name": "Noah Marchesseau",
+   "position": "F"
+  }
+ ],
+ "roster_size": 30,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Bourges Foot",
+  "built": "2026-11-12T19:04:55.605382-05:00"
+ },
+ "key_players": [
+  "Aly Toure",
+  "Malick Lopy",
+  "Manu Latron"
+ ],
+ "keeper": "Valentin Rabouille",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:04:56.592175-05:00"
+}

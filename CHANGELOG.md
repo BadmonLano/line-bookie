@@ -1,6 +1,14 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.1
+- Bundled sport data: `bots/line bookie/<sport>/data/` now ships (NBA ~56 MB, soccer ~134 MB, weather stations, plus
+  NFL / MLB / NHL / college rosters and schedules as data only), so a fresh clone sims at boot with no first sync.
+  The fetch commands still refresh it in place. Per-team LEARNINGS notebooks, logs, packets, diag, caches, state
+  (except the derived soccer mismatch backtest), comms and keys stay git-ignored.
+- README: Bundled data and Future updates sections; SETUP step 5 is now an optional refresh.
+- Tests: the offline suite runs on the bundled data (554 run, 2 skipped: they need your own sim packets).
+
+## 1.0.0
 - First public release of Line Bookie: NBA and soccer sims (big five leagues, MLS, European cups), one real coached
   game per match (Grok vs Gork by default, other providers selectable), Kalshi lines with sim hit rates on every
   packet, agent desk (singles, sells/closes, combos via RFQ, cancel/amend/decrease, reads) with receipts, risk limits,

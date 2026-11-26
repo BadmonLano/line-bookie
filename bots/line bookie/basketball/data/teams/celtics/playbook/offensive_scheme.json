@@ -1,0 +1,166 @@
+{
+  "team": "celtics",
+  "source": "stats.nba.com",
+  "pace": 95.58,
+  "play_type_frequency": {
+    "Transition": {
+      "poss_pct": 0.15,
+      "ppp": 1.177,
+      "percentile": 0.828,
+      "efg_pct": 0.627,
+      "poss": 16.5,
+      "pts": 19.4
+    },
+    "Isolation": {
+      "poss_pct": 0.096,
+      "ppp": 0.949,
+      "percentile": 0.655,
+      "efg_pct": 0.483,
+      "poss": 10.6,
+      "pts": 10.0
+    },
+    "PRBallHandler": {
+      "poss_pct": 0.183,
+      "ppp": 0.923,
+      "percentile": 0.931,
+      "efg_pct": 0.488,
+      "poss": 20.2,
+      "pts": 18.6
+    },
+    "PRRollman": {
+      "poss_pct": 0.058,
+      "ppp": 1.136,
+      "percentile": 0.69,
+      "efg_pct": 0.574,
+      "poss": 6.4,
+      "pts": 7.3
+    },
+    "Postup": {
+      "poss_pct": 0.02,
+      "ppp": 0.977,
+      "percentile": 0.483,
+      "efg_pct": 0.507,
+      "poss": 2.2,
+      "pts": 2.2
+    },
+    "Spotup": {
+      "poss_pct": 0.231,
+      "ppp": 1.103,
+      "percentile": 0.828,
+      "efg_pct": 0.564,
+      "poss": 25.4,
+      "pts": 28.0
+    },
+    "Handoff": {
+      "poss_pct": 0.053,
+      "ppp": 0.957,
+      "percentile": 0.517,
+      "efg_pct": 0.501,
+      "poss": 5.8,
+      "pts": 5.6
+    },
+    "Cut": {
+      "poss_pct": 0.054,
+      "ppp": 1.358,
+      "percentile": 0.793,
+      "efg_pct": 0.675,
+      "poss": 6.0,
+      "pts": 8.2
+    },
+    "OffScreen": {
+      "poss_pct": 0.049,
+      "ppp": 0.982,
+      "percentile": 0.552,
+      "efg_pct": 0.482,
+      "poss": 5.5,
+      "pts": 5.4
+    },
+    "OffRebound": {
+      "poss_pct": 0.055,
+      "ppp": 1.179,
+      "percentile": 0.759,
+      "efg_pct": 0.613,
+      "poss": 6.1,
+      "pts": 7.2
+    },
+    "Misc": {
+      "poss_pct": 0.051,
+      "ppp": 0.517,
+      "percentile": 0.759,
+      "efg_pct": 0.39,
+      "poss": 5.6,
+      "pts": 2.9
+    }
+  },
+  "favored_sets": [
+    "spot-up 23% (-1 vs lg, 1.10 ppp)",
+    "PnR ball-handler 18% (+3 vs lg, 0.92 ppp)",
+    "isolation 10% (+2 vs lg, 0.95 ppp)"
+  ],
+  "shot_profile": {
+    "fga_pg": 87.1,
+    "rim_share": 0.262,
+    "paint_share": 0.142,
+    "mid_share": 0.114,
+    "corner3_share": 0.109,
+    "atb3_share": 0.373,
+    "three_share": 0.482,
+    "rim_fg": 0.628,
+    "paint_fg": 0.43,
+    "mid_fg": 0.412,
+    "c3_fg": 0.43,
+    "atb3_fg": 0.367,
+    "vs_league": {
+      "rim_share": -0.012,
+      "mid_share": 0.012,
+      "three_share": 0.05,
+      "corner3_share": -0.007
+    },
+    "season": "2026-27",
+    "source": "stats.nba.com leaguedashteamshotlocations"
+  },
+  "notes": [],
+  "off_rating": 120.0,
+  "net_rating": 8.3,
+  "four_factors": {
+    "efg_pct": 0.553,
+    "tov_pct": 0.129,
+    "oreb_pct": 0.336,
+    "ts_pct": 0.583,
+    "ast_pct": 0.585
+  },
+  "last_updated": "2026-07-26T02:51:22.580496+00:00",
+  "tracking": {
+    "drives": 51.1,
+    "drive_fga": 20.8,
+    "drive_pts": 25.0,
+    "drive_pass_pct": 0.439,
+    "drive_fg_pct": 0.456,
+    "cs_fga": 28.1,
+    "cs_fg3a": 27.0,
+    "cs_efg": 0.593,
+    "pu_fga": 27.4,
+    "pu_fg3a": 14.5,
+    "pu_efg": 0.459,
+    "post_touches": 5.3,
+    "post_pts": 3.0,
+    "elbow_touches": 7.5,
+    "elbow_pts": 3.9,
+    "passes": 291.2,
+    "ast": 26.8,
+    "potential_ast": 47.7,
+    "season": "2026-27",
+    "source": "stats.nba.com leaguedashptstats (team)"
+  },
+  "_derived": {
+    "fields": [
+      "favored_sets",
+      "shot_profile",
+      "tracking"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

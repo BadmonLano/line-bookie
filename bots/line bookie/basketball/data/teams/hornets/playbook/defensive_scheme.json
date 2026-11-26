@@ -1,0 +1,146 @@
+{
+  "team": "hornets",
+  "source": "stats.nba.com (+curation)",
+  "coverage_scheme": "balanced",
+  "pnr_coverage": "mixed",
+  "switch_rate": 0.25,
+  "blitz_rate": 0.05,
+  "defensive_rating": 113.5,
+  "matchup_tendencies": [],
+  "notes": [],
+  "opponent_play_types": {
+    "Isolation": {
+      "poss_pct": 0.067,
+      "ppp": 0.941,
+      "percentile": 0.379,
+      "efg_pct": 0.479,
+      "poss": 7.4,
+      "pts": 6.9
+    },
+    "PRBallHandler": {
+      "poss_pct": 0.171,
+      "ppp": 0.907,
+      "percentile": 0.207,
+      "efg_pct": 0.485,
+      "poss": 18.6,
+      "pts": 16.9
+    },
+    "PRRollman": {
+      "poss_pct": 0.05,
+      "ppp": 1.116,
+      "percentile": 0.414,
+      "efg_pct": 0.565,
+      "poss": 5.5,
+      "pts": 6.1
+    },
+    "Postup": {
+      "poss_pct": 0.04,
+      "ppp": 0.997,
+      "percentile": 0.517,
+      "efg_pct": 0.5,
+      "poss": 4.4,
+      "pts": 4.4
+    },
+    "Spotup": {
+      "poss_pct": 0.225,
+      "ppp": 1.027,
+      "percentile": 0.759,
+      "efg_pct": 0.524,
+      "poss": 24.6,
+      "pts": 25.3
+    },
+    "Handoff": {
+      "poss_pct": 0.051,
+      "ppp": 0.888,
+      "percentile": 0.862,
+      "efg_pct": 0.452,
+      "poss": 5.5,
+      "pts": 4.9
+    },
+    "OffScreen": {
+      "poss_pct": 0.044,
+      "ppp": 1.0,
+      "percentile": 0.407,
+      "efg_pct": 0.488,
+      "poss": 4.8,
+      "pts": 4.8
+    }
+  },
+  "last_updated": "2026-07-26T02:51:22.627498+00:00",
+  "opponent_play_types_extra": {
+    "Transition": {
+      "poss_pct": 0.188,
+      "ppp": 1.145,
+      "percentile": 0.379,
+      "efg_pct": 0.62,
+      "poss": 20.0,
+      "pts": 22.9
+    },
+    "Cut": {
+      "poss_pct": 0.069,
+      "ppp": 1.37,
+      "percentile": 0.207,
+      "efg_pct": 0.716,
+      "poss": 7.4,
+      "pts": 10.1
+    },
+    "OffRebound": {
+      "poss_pct": 0.049,
+      "ppp": 0.737,
+      "percentile": 1.0,
+      "efg_pct": 0.429,
+      "poss": 5.2,
+      "pts": 3.8
+    },
+    "Misc": {
+      "poss_pct": 0.073,
+      "ppp": 0.523,
+      "percentile": 0.552,
+      "efg_pct": 0.455,
+      "poss": 7.8,
+      "pts": 4.1
+    }
+  },
+  "opponent_play_types_extra_meta": {
+    "season": "2026-27",
+    "source": "stats.nba.com team synergy defensive",
+    "note": "coach briefing only; engine reads opponent_play_types",
+    "updated": "2026-11-12T23:47:51.383816+00:00"
+  },
+  "opp_shot_profile": {
+    "fga_pg": 82.4,
+    "rim_share": 0.29,
+    "paint_share": 0.176,
+    "mid_share": 0.103,
+    "corner3_share": 0.112,
+    "atb3_share": 0.319,
+    "three_share": 0.431,
+    "rim_fg": 0.65,
+    "paint_fg": 0.463,
+    "mid_fg": 0.29,
+    "c3_fg": 0.386,
+    "atb3_fg": 0.415,
+    "vs_league": {
+      "rim_share": 0.015,
+      "mid_share": 0.001,
+      "three_share": 0.0,
+      "rim_fg": -0.008
+    },
+    "season": "2026-27",
+    "source": "stats.nba.com shot locations (opponent)"
+  },
+  "_derived": {
+    "fields": [
+      "blitz_rate",
+      "coverage_scheme",
+      "matchup_tendencies",
+      "opp_shot_profile",
+      "pnr_coverage",
+      "switch_rate"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

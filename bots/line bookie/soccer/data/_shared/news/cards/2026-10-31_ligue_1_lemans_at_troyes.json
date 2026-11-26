@@ -1,0 +1,194 @@
+{
+ "fixture": {
+  "event_id": "401876413",
+  "league": "ligue_1",
+  "code": "fra.1",
+  "tip": "2026-10-31T19:45:00+00:00",
+  "hours_to_tip": 0.98,
+  "et_date": "2026-10-31",
+  "home": "Troyes",
+  "away": "Le Mans",
+  "home_id": "170",
+  "away_id": "2697"
+ },
+ "generated_at": "2026-10-31T14:47:26-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Djibril Sidibé is out with a second-metatarsal fracture suffered against Auxerre and is expected to miss at least until the November international break, including this trip to his formative club Troyes.",
+   "players": [
+    "Djibril Sidibé"
+   ],
+   "direction": "down",
+   "stat": null,
+   "published": "2026-10-30T15:24:00+00:00",
+   "verify": {
+    "age_h": 27.4,
+    "window_h": 31.0,
+    "sources": 3,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.ouest-france.fr/sport/football/le-mans-fc/ligue-1-victime-dune-fracture-djibril-sidibe-sera-absent-plusieurs-semaines-05ca72dc-d478-11f1-84f3-5611f158a658",
+     "tier": "reported"
+    },
+    {
+     "url": "https://madeinfoot.ouest-france.fr/infos/article-le-mans-fc-gros-coup-dur-pour-djibril-sidibe-544071.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.lest-eclair.fr/id837165/article/2026-10-30/ancien-de-la-maison-djibril-sidibe-forfait-contre-lestac-ce-samedi-soir",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "Harold Voyer and Yasser Larouci have returned to the Le Mans matchday squad after missing the Auxerre trip and are both candidates to start.",
+   "players": [
+    "Harold Voyer",
+    "Yasser Larouci"
+   ],
+   "direction": "up",
+   "stat": null,
+   "published": "2026-10-30T17:31:45+00:00",
+   "verify": {
+    "age_h": 25.2,
+    "window_h": 31.0,
+    "sources": 3,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://x.com/LEMANSFC/status/2116221534088097866",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.ouest-france.fr/sport/football/le-mans-fc/estac-troyes-le-mans-fc-le-groupe-des-sang-et-or-pour-le-deplacement-dans-laube-1f29d344-d450-11f1-84f3-5611f158a658",
+     "tier": "reported"
+    },
+    {
+     "url": "https://madeinfoot.ouest-france.fr/infos/article-le-mans-fc-deux-retours-mais-quatre-absents-dans-le-groupe-de-patrick-videira-pour-le-match-face-a-l-estac-troyes-544078.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Adil Bourabaa remains unavailable after ankle surgery and is not in the squad for Troyes.",
+   "players": [
+    "Adil Bourabaa"
+   ],
+   "direction": "down",
+   "stat": null,
+   "published": "2026-10-30T17:31:45+00:00",
+   "verify": {
+    "age_h": 25.2,
+    "window_h": 31.0,
+    "sources": 3,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://x.com/LEMANSFC/status/2116221534088097866",
+     "tier": "reported"
+    },
+    {
+     "url": "https://madeinfoot.ouest-france.fr/infos/article-le-mans-fc-deux-retours-mais-quatre-absents-dans-le-groupe-de-patrick-videira-pour-le-match-face-a-l-estac-troyes-544078.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.ouest-france.fr/sport/football/le-mans-fc/estac-troyes-le-mans-fc-le-groupe-des-sang-et-or-pour-le-deplacement-dans-laube-1f29d344-d450-11f1-84f3-5611f158a658",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Martin Rossignol and Théo Eyoum are listed among the injured absentees and are not in Patrick Videira’s 20-man squad for Troyes.",
+   "players": [
+    "Martin Rossignol",
+    "Théo Eyoum"
+   ],
+   "direction": "down",
+   "stat": null,
+   "published": "2026-10-30T17:31:45+00:00",
+   "verify": {
+    "age_h": 25.2,
+    "window_h": 31.0,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://x.com/LEMANSFC/status/2116221534088097866",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.ouest-france.fr/sport/football/le-mans-fc/estac-troyes-le-mans-fc-le-groupe-des-sang-et-or-pour-le-deplacement-dans-laube-1f29d344-d450-11f1-84f3-5611f158a658",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "coach_comment",
+   "status": "verified",
+   "claim": "Patrick Videira said he believes Sidibé is lost until the international break because of the metatarsal fracture and warned that facing lowly Troyes will not be an easier match.",
+   "players": [
+    "Patrick Videira"
+   ],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:59:00+00:00",
+   "verify": {
+    "age_h": 25.8,
+    "window_h": 49.0,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.ouest-france.fr/sport/football/le-mans-fc/ligue-1-victime-dune-fracture-djibril-sidibe-sera-absent-plusieurs-semaines-05ca72dc-d478-11f1-84f3-5611f158a658",
+     "tier": "reported"
+    },
+    {
+     "url": "https://madeinfoot.ouest-france.fr/infos/article-le-mans-fc-gros-coup-dur-pour-djibril-sidibe-544071.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "Troyes sit 17th with five points and Le Mans 15th with seven, so a win would let the hosts climb out of the relegation places and drop Le Mans into them.",
+   "players": [],
+   "direction": null,
+   "stat": "team_pts",
+   "published": "2026-10-30T16:59:00+00:00",
+   "verify": {
+    "age_h": 25.8,
+    "window_h": 721.0,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.ouest-france.fr/sport/football/le-mans-fc/ligue-1-victime-dune-fracture-djibril-sidibe-sera-absent-plusieurs-semaines-05ca72dc-d478-11f1-84f3-5611f158a658",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.befoot.net/troyes-le-mans-compos-probables-chaine-tv-heure/",
+     "tier": "reported"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 4
+}

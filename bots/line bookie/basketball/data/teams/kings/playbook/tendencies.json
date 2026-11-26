@@ -1,0 +1,31 @@
+{
+  "team": "kings",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net -10.6 (off 108.6, def 119.2), pace 101.82"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -68.6 over 4 games, off 66.7, TOV% 0.167"
+  ],
+  "situational": [
+    "transition 16% of possessions (-2 vs lg)",
+    "shot diet: rim 21%, mid 12%, 3PA 41% (corner 10%)",
+    "pull-up 27 / catch-and-shoot 22 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

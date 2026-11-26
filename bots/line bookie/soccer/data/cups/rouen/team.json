@@ -1,0 +1,734 @@
+{
+ "team_key": "rouen",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Rouen",
+ "abbrev": "ROU",
+ "espn_team_id": "9009",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Onur Kızıltaş",
+   "slug": "onur_kzltas",
+   "espn_player_id": "5332820",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Axel Maraval",
+   "slug": "axel_maraval",
+   "espn_player_id": "191941",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Didier Desprez",
+   "slug": "didier_desprez",
+   "espn_player_id": "274183",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Sanglier",
+   "slug": "thomas_sanglier",
+   "espn_player_id": "3109220",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Formose Mendy",
+   "slug": "formose_mendy",
+   "espn_player_id": "137397",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jordy Gaspar",
+   "slug": "jordy_gaspar",
+   "espn_player_id": "242006",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Clement Bassin",
+   "slug": "clement_bassin",
+   "espn_player_id": "301126",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Salim Diaby",
+   "slug": "salim_diaby",
+   "espn_player_id": "378129",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Zakary Lamgahez",
+   "slug": "zakary_lamgahez",
+   "espn_player_id": "378978",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Melvin Borne",
+   "slug": "melvin_borne",
+   "espn_player_id": "3109219",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Frébourg",
+   "slug": "enzo_frebourg",
+   "espn_player_id": "3124078",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nolan Mbemba",
+   "slug": "nolan_mbemba",
+   "espn_player_id": "214658",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marvin Gakpa",
+   "slug": "marvin_gakpa",
+   "espn_player_id": "215250",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noé Sommer",
+   "slug": "noe_sommer",
+   "espn_player_id": "309639",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bakari Camara",
+   "slug": "bakari_camara",
+   "espn_player_id": "356040",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Guiry Egny",
+   "slug": "guiry_egny",
+   "espn_player_id": "356914",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Amara Touré",
+   "slug": "amara_toure",
+   "espn_player_id": "397399",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ibrahima Samoura",
+   "slug": "ibrahima_samoura",
+   "espn_player_id": "3116323",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bilal Merouga",
+   "slug": "bilal_merouga",
+   "espn_player_id": "5329437",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sory Traore",
+   "slug": "sory_traore",
+   "espn_player_id": "187901",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Malik Tchokounte",
+   "slug": "malik_tchokounte",
+   "espn_player_id": "215127",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lisandru Tramoni",
+   "slug": "lisandru_tramoni",
+   "espn_player_id": "299399",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Issiaka Kazamoko",
+   "slug": "issiaka_kazamoko",
+   "espn_player_id": "313338",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Woobens Pacius",
+   "slug": "woobens_pacius",
+   "espn_player_id": "324768",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Fuss",
+   "slug": "valentin_fuss",
+   "espn_player_id": "332731",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Joël Viana",
+   "slug": "joel_viana",
+   "espn_player_id": "3121397",
+   "current_team": "rouen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Onur Kızıltaş",
+   "position": "D"
+  },
+  {
+   "name": "Axel Maraval",
+   "position": "G"
+  },
+  {
+   "name": "Didier Desprez",
+   "position": "G"
+  },
+  {
+   "name": "Thomas Sanglier",
+   "position": "G"
+  },
+  {
+   "name": "Formose Mendy",
+   "position": "D"
+  },
+  {
+   "name": "Jordy Gaspar",
+   "position": "D"
+  },
+  {
+   "name": "Clement Bassin",
+   "position": "D"
+  },
+  {
+   "name": "Salim Diaby",
+   "position": "D"
+  },
+  {
+   "name": "Zakary Lamgahez",
+   "position": "D"
+  },
+  {
+   "name": "Melvin Borne",
+   "position": "D"
+  },
+  {
+   "name": "Enzo Frébourg",
+   "position": "D"
+  },
+  {
+   "name": "Nolan Mbemba",
+   "position": "M"
+  },
+  {
+   "name": "Marvin Gakpa",
+   "position": "M"
+  },
+  {
+   "name": "Noé Sommer",
+   "position": "M"
+  },
+  {
+   "name": "Bakari Camara",
+   "position": "M"
+  },
+  {
+   "name": "Guiry Egny",
+   "position": "M"
+  },
+  {
+   "name": "Amara Touré",
+   "position": "M"
+  },
+  {
+   "name": "Ibrahima Samoura",
+   "position": "M"
+  },
+  {
+   "name": "Bilal Merouga",
+   "position": "M"
+  },
+  {
+   "name": "Sory Traore",
+   "position": "F"
+  },
+  {
+   "name": "Malik Tchokounte",
+   "position": "F"
+  },
+  {
+   "name": "Lisandru Tramoni",
+   "position": "F"
+  },
+  {
+   "name": "Issiaka Kazamoko",
+   "position": "F"
+  },
+  {
+   "name": "Woobens Pacius",
+   "position": "F"
+  },
+  {
+   "name": "Valentin Fuss",
+   "position": "F"
+  },
+  {
+   "name": "Joël Viana",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Rouen",
+  "built": "2026-11-12T19:02:41.756998-05:00"
+ },
+ "key_players": [
+  "Onur Kızıltaş",
+  "Formose Mendy",
+  "Jordy Gaspar"
+ ],
+ "keeper": "Axel Maraval",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:02:42.775247-05:00"
+}

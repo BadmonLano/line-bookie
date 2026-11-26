@@ -1,0 +1,320 @@
+{
+ "team_key": "jaguars",
+ "display_name": "Jacksonville Jaguars",
+ "abbrev": "JAX",
+ "espn_team_id": "30",
+ "conference": "AFC",
+ "division": "AFC South",
+ "division_key": "afc_south",
+ "location": "Jacksonville",
+ "roster_size": 81,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872922",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Cleveland Browns at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "34",
+   "away_score": "10",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872940",
+   "week": 2,
+   "date_utc": "2026-09-20T20:05Z",
+   "name": "Jacksonville Jaguars at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "13",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872957",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "New England Patriots at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "6",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872969",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Jacksonville Jaguars at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "22",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872981",
+   "week": 5,
+   "date_utc": "2026-10-11T13:30Z",
+   "name": "Philadelphia Eagles at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Tottenham Hotspur Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "19",
+   "away_score": "17",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401872996",
+   "week": 6,
+   "date_utc": "2026-10-18T13:30Z",
+   "name": "Houston Texans at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Wembley Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "34",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401873028",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Indianapolis Colts at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873037",
+   "week": 9,
+   "date_utc": "2026-11-06T01:15Z",
+   "name": "Jacksonville Jaguars at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873057",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Jacksonville Jaguars at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873069",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Jacksonville Jaguars at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873090",
+   "week": 12,
+   "date_utc": "2026-11-29T21:05Z",
+   "name": "Tennessee Titans at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873100",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Jacksonville Jaguars at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873123",
+   "week": 14,
+   "date_utc": "2026-12-15T01:15Z",
+   "name": "Pittsburgh Steelers at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873132",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Jacksonville Jaguars at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873154",
+   "week": 16,
+   "date_utc": "2026-12-28T01:20Z",
+   "name": "Jacksonville Jaguars at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873160",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Washington Commanders at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873177",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Jacksonville Jaguars at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,604 @@
+{
+ "team_key": "villanova_wildcats",
+ "display_name": "Villanova Wildcats",
+ "abbrev": "VILL",
+ "espn_team_id": "222",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "Villanova",
+ "roster_size": 14,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401920982",
+   "week": null,
+   "date_utc": "2026-11-01T14:30Z",
+   "name": "Notre Dame Fighting Irish at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "87",
+   "away": "ND",
+   "venue": "Palazzo dello Sport",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921285",
+   "week": null,
+   "date_utc": "2026-11-07T00:00Z",
+   "name": "Holy Cross Crusaders at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "107",
+   "away": "HC",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401921774",
+   "week": null,
+   "date_utc": "2026-11-11T00:00Z",
+   "name": "La Salle Explorers at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2325",
+   "away": "LAS",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401921775",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Rider Broncs at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2520",
+   "away": "RID",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909708",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Villanova Wildcats at Pittsburgh Panthers",
+   "home_id": "221",
+   "home": "PITT",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Petersen Events Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401921776",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "Michigan Wolverines at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921777",
+   "week": null,
+   "date_utc": "2026-11-25T00:00Z",
+   "name": "Coppin State Eagles at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2154",
+   "away": "COPP",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401909789",
+   "week": null,
+   "date_utc": "2026-11-27T22:00Z",
+   "name": "Villanova Wildcats at Kansas Jayhawks",
+   "home_id": "2305",
+   "home": "KU",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Allen Fieldhouse",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401921778",
+   "week": null,
+   "date_utc": "2026-12-02T00:00Z",
+   "name": "Villanova Wildcats at Temple Owls",
+   "home_id": "218",
+   "home": "TEM",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Liacouras Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920897",
+   "week": null,
+   "date_utc": "2026-12-12T17:00Z",
+   "name": "Villanova Wildcats at Wisconsin Badgers",
+   "home_id": "275",
+   "home": "WIS",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920572",
+   "week": null,
+   "date_utc": "2026-12-20T01:00Z",
+   "name": "Villanova Wildcats at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920575",
+   "week": null,
+   "date_utc": "2026-12-22T23:30Z",
+   "name": "Providence Friars at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401928839",
+   "week": null,
+   "date_utc": "2026-12-30T00:00Z",
+   "name": "Fairleigh Dickinson Knights at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "161",
+   "away": "FDU",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920588",
+   "week": null,
+   "date_utc": "2027-01-03T17:00Z",
+   "name": "Villanova Wildcats at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920593",
+   "week": null,
+   "date_utc": "2027-01-07T00:00Z",
+   "name": "Villanova Wildcats at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920597",
+   "week": null,
+   "date_utc": "2027-01-09T22:00Z",
+   "name": "Marquette Golden Eagles at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920601",
+   "week": null,
+   "date_utc": "2027-01-12T23:00Z",
+   "name": "Seton Hall Pirates at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920605",
+   "week": null,
+   "date_utc": "2027-01-15T23:00Z",
+   "name": "Villanova Wildcats at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920611",
+   "week": null,
+   "date_utc": "2027-01-19T23:30Z",
+   "name": "Xavier Musketeers at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920614",
+   "week": null,
+   "date_utc": "2027-01-23T00:00Z",
+   "name": "Villanova Wildcats at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920621",
+   "week": null,
+   "date_utc": "2027-01-28T00:00Z",
+   "name": "Creighton Bluejays at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920631",
+   "week": null,
+   "date_utc": "2027-02-04T00:00Z",
+   "name": "Villanova Wildcats at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920635",
+   "week": null,
+   "date_utc": "2027-02-06T17:30Z",
+   "name": "St. John's Red Storm at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920643",
+   "week": null,
+   "date_utc": "2027-02-11T01:00Z",
+   "name": "Villanova Wildcats at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920647",
+   "week": null,
+   "date_utc": "2027-02-14T17:00Z",
+   "name": "UConn Huskies at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920653",
+   "week": null,
+   "date_utc": "2027-02-17T23:30Z",
+   "name": "Villanova Wildcats at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920654",
+   "week": null,
+   "date_utc": "2027-02-20T17:00Z",
+   "name": "Butler Bulldogs at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920661",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "Villanova Wildcats at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920664",
+   "week": null,
+   "date_utc": "2027-02-27T02:00Z",
+   "name": "Villanova Wildcats at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920672",
+   "week": null,
+   "date_utc": "2027-03-04T00:00Z",
+   "name": "DePaul Blue Demons at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920676",
+   "week": null,
+   "date_utc": "2027-03-06T17:30Z",
+   "name": "Georgetown Hoyas at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

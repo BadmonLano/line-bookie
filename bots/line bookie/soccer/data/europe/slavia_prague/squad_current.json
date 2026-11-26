@@ -1,0 +1,824 @@
+{
+ "built": "2026-10-23T18:13:35.884501-04:00",
+ "source": "team.json squad (uefa.champions) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Ondrej Kolar",
+   "slug": "ondrej_kolar",
+   "espn_player_id": "159130",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Jakub Markovic",
+   "slug": "jakub_markovic",
+   "espn_player_id": "291407",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "35",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 10.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Ange N'Guessan",
+   "slug": "ange_n_guessan",
+   "espn_player_id": "220165",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Igoh Ogbu",
+   "slug": "igoh_ogbu",
+   "espn_player_id": "271265",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Tomás Holes",
+   "slug": "tomas_holes",
+   "espn_player_id": "280885",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Tomás Vlcek",
+   "slug": "tomas_vlcek",
+   "espn_player_id": "283008",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "David Zima",
+   "slug": "david_zima",
+   "espn_player_id": "290116",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "David Jurásek",
+   "slug": "david_jurasek",
+   "espn_player_id": "335996",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "39",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Stepán Chaloupek",
+   "slug": "stepan_chaloupek",
+   "espn_player_id": "370744",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Samuel Isife",
+   "slug": "samuel_isife",
+   "espn_player_id": "417931",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Oskar Kubiak",
+   "slug": "oskar_kubiak",
+   "espn_player_id": "3099524",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Michal Sadílek",
+   "slug": "michal_sadilek",
+   "espn_player_id": "249525",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "David Moses",
+   "slug": "david_moses",
+   "espn_player_id": "256751",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Lukás Provod",
+   "slug": "lukas_provod",
+   "espn_player_id": "294618",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Toumani Diakité",
+   "slug": "toumani_diakite",
+   "espn_player_id": "406125",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Wiktor Nowak",
+   "slug": "wiktor_nowak",
+   "espn_player_id": "410093",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Mubarak Suleiman",
+   "slug": "mubarak_suleiman",
+   "espn_player_id": "418535",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Pavel Kacor",
+   "slug": "pavel_kacor",
+   "espn_player_id": "420913",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Emmanuel Dennis Ayaosi",
+   "slug": "emmanuel_dennis_ayaosi",
+   "espn_player_id": "3098601",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 8.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Ivan Schranz",
+   "slug": "ivan_schranz",
+   "espn_player_id": "175766",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Tomás Chorý",
+   "slug": "tomas_chory",
+   "espn_player_id": "257336",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Mojmír Chytil",
+   "slug": "mojmir_chytil",
+   "espn_player_id": "343733",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Adonija Bryan Ouanda",
+   "slug": "adonija_bryan_ouanda",
+   "espn_player_id": "3098598",
+   "current_team": "slavia_prague",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Adam Rezek",
+   "id": "411696",
+   "pos": "G",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Nazar Domchak",
+   "id": "412120",
+   "pos": "G",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Mikulás Konecny",
+   "id": "352303",
+   "pos": "D",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Jakub Kolísek",
+   "id": "395008",
+   "pos": "D",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "David Barcot",
+   "id": "403926",
+   "pos": "D",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Miguel Solarte",
+   "id": "413840",
+   "pos": "D",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Eliás Piták",
+   "id": "413940",
+   "pos": "D",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Pavel Behenský",
+   "id": "3101991",
+   "pos": "D",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Adam Rajnoha",
+   "id": "414121",
+   "pos": "M",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Izuchukwu Okonkwo",
+   "id": "419800",
+   "pos": "M",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Karel Belžík",
+   "id": "3101981",
+   "pos": "M",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Petr Potmesil",
+   "id": "403778",
+   "pos": "F",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Matěj Kotrba",
+   "id": "3111595",
+   "pos": "F",
+   "why": "ESPN current team 22533 is not a club we hold"
+  },
+  {
+   "name": "Danijel Sturm",
+   "id": "322169",
+   "pos": "F",
+   "why": "ESPN current team 3360 is not a club we hold"
+  }
+ ],
+ "added": [],
+ "owner_enforced": "2026-11-10T01:13:26.389887-05:00"
+}

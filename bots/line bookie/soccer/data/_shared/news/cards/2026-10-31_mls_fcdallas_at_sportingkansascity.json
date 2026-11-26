@@ -1,0 +1,324 @@
+{
+ "fixture": {
+  "event_id": "761928",
+  "league": "mls",
+  "code": "usa.1",
+  "tip": "2026-10-31T19:00:00+00:00",
+  "hours_to_tip": 0.23,
+  "et_date": "2026-10-31",
+  "home": "Sporting Kansas City",
+  "away": "FC Dallas",
+  "home_id": "186",
+  "away_id": "185"
+ },
+ "generated_at": "2026-10-31T14:48:32-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "Nolan Norris and Shaq Moore are suspended for yellow-card accumulation and will not play against Sporting Kansas City after both were booked in Wednesday's loss to Columbus.",
+   "players": [
+    "Nolan Norris",
+    "Shaq Moore"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.sportingkc.com/news/preview-sporting-kc-plays-fc-dallas-in-halloween-home-finale-on-saturday-afternoon",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Logan Farrington is questionable with a lower-body injury after being listed out for the previous matchday.",
+   "players": [
+    "Logan Farrington"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 3,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.bigdsoccer.com/fc-dallas-injury-report-vs-sporting-kc-october-2026/",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.sportingkc.com/news/player-availability-report-skcvdal-oct-31-2026",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Kwaku Agyabeng suffered an ankle injury Wednesday in Minnesota and is out for Sporting Kansas City's final two matches, including this game.",
+   "players": [
+    "Kwaku Agyabeng"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 3,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sportingkc.com/news/player-availability-report-skcvdal-oct-31-2026",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://x.com/PlayFor90/status/2116273762454864289",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "Zorhan Bassong has been downgraded to out with a hamstring injury after being listed questionable earlier in the week.",
+   "players": [
+    "Zorhan Bassong"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T20:59:18+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 3,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://x.com/PlayFor90/status/2116273762454864289",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.sportingkc.com/news/player-availability-report-skcvdal-oct-31-2026",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Or Blorian (chest), Diego Borges (adductor), Moises Mosquera (hamstring), Seymour Reid (hamstring) and Justin Reynolds (quad) are all out.",
+   "players": [
+    "Or Blorian",
+    "Diego Borges",
+    "Moises Mosquera",
+    "Seymour Reid",
+    "Justin Reynolds"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.sportingkc.com/news/player-availability-report-skcvdal-oct-31-2026",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Lasse Berg Johnsen is questionable with a hamstring injury.",
+   "players": [
+    "Lasse Berg Johnsen"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.sportingkc.com/news/player-availability-report-skcvdal-oct-31-2026",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "role",
+   "status": "verified",
+   "claim": "With Agyabeng and Bassong out, beat reporting says Jacob Bartlett and Jake Davis are the only healthy central midfielders available.",
+   "players": [
+    "Jacob Bartlett",
+    "Jake Davis"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T20:59:18+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 72.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://x.com/PlayFor90/status/2116273762454864289",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.sportingkc.com/news/player-availability-report-skcvdal-oct-31-2026",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "congestion",
+   "status": "verified",
+   "claim": "FC Dallas is on a three-day turnaround after playing Columbus on Wednesday.",
+   "players": [],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T18:33:00+00:00",
+   "verify": {
+    "age_h": 24.2,
+    "window_h": 168.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sportingkc.com/news/preview-sporting-kc-plays-fc-dallas-in-halloween-home-finale-on-saturday-afternoon",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.bigdsoccer.com/fc-dallas-injury-report-vs-sporting-kc-october-2026/",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "congestion",
+   "status": "verified",
+   "claim": "Sporting Kansas City is on a three-day turnaround after a 3-1 loss at Minnesota on Wednesday.",
+   "players": [],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T16:15:00+00:00",
+   "verify": {
+    "age_h": 26.5,
+    "window_h": 168.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.beinsports.com/en-us/soccer/mls/articles/wicky-slams-sporting-kcs-slack-defending-2026-10-30",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.sportingkc.com/news/preview-sporting-kc-plays-fc-dallas-in-halloween-home-finale-on-saturday-afternoon",
+     "tier": "reported"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "kind": "motivation",
+   "status": "unverified",
+   "claim": "Sporting Kansas City plays its home finale trying to end a six-game winless run and four-game losing streak while still able to climb out of last place after conceding an MLS-record 80 goals.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-29T18:55:00+00:00",
+   "verify": {
+    "age_h": 47.9,
+    "window_h": 720.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sportingkc.com/news/preview-sporting-kc-plays-fc-dallas-in-halloween-home-finale-on-saturday-afternoon",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  },
+  {
+   "kind": "motivation",
+   "status": "unverified",
+   "claim": "FC Dallas head coach Eric Quill, who made 57 appearances for the Kansas City Wizards from 2002 to 2003, brings his side to Kansas City after a 2-0 midweek loss to Columbus.",
+   "players": [
+    "Eric Quill"
+   ],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:33:00+00:00",
+   "verify": {
+    "age_h": 24.2,
+    "window_h": 720.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sportingkc.com/news/preview-sporting-kc-plays-fc-dallas-in-halloween-home-finale-on-saturday-afternoon",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  }
+ ],
+ "stale_count": 5
+}

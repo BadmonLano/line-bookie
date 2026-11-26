@@ -1,0 +1,615 @@
+{
+ "team_key": "california_golden_bears",
+ "display_name": "California Golden Bears",
+ "abbrev": "CAL",
+ "espn_team_id": "25",
+ "conference": "Atlantic Coast Conference",
+ "conference_key": "atlantic_coast_conference",
+ "location": "California",
+ "roster_size": 18,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401918051",
+   "week": null,
+   "date_utc": "2026-11-03T01:00Z",
+   "name": "Adams State Grizzlies at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "2001",
+   "away": "ADSU",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401918052",
+   "week": null,
+   "date_utc": "2026-11-05T02:00Z",
+   "name": "Radford Highlanders at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "2515",
+   "away": "RAD",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401918053",
+   "week": null,
+   "date_utc": "2026-11-09T01:30Z",
+   "name": "Houston Cougars at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "248",
+   "away": "HOU",
+   "venue": "Tahoe Blue Event Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918054",
+   "week": null,
+   "date_utc": "2026-11-12T04:00Z",
+   "name": "USC Trojans at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401918055",
+   "week": null,
+   "date_utc": "2026-11-14T22:00Z",
+   "name": "Utah Tech Trailblazers at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "3101",
+   "away": "UTU",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401918056",
+   "week": null,
+   "date_utc": "2026-11-20T03:00Z",
+   "name": "East Texas A&M Lions at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "2837",
+   "away": "ETAM",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401918057",
+   "week": null,
+   "date_utc": "2026-11-24T03:00Z",
+   "name": "Alabama State Hornets at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "2011",
+   "away": "ALST",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401916308",
+   "week": null,
+   "date_utc": "2026-11-29T01:00Z",
+   "name": "California Golden Bears at Minnesota Golden Gophers",
+   "home_id": "135",
+   "home": "MINN",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Sanford Pentagon",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401918058",
+   "week": null,
+   "date_utc": "2026-12-03T02:00Z",
+   "name": "California Golden Bears at Utah Utes",
+   "home_id": "254",
+   "home": "UTAH",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Jon M. Huntsman Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401918059",
+   "week": null,
+   "date_utc": "2026-12-07T01:00Z",
+   "name": "Vanderbilt Commodores at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "238",
+   "away": "VAN",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918060",
+   "week": null,
+   "date_utc": "2026-12-11T03:00Z",
+   "name": "SE Louisiana Lions at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "2545",
+   "away": "SELA",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918061",
+   "week": null,
+   "date_utc": "2026-12-12T20:00Z",
+   "name": "UC Riverside Highlanders at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "27",
+   "away": "UCR",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918062",
+   "week": null,
+   "date_utc": "2026-12-20T20:00Z",
+   "name": "Southern Jaguars at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "2582",
+   "away": "SOU",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918063",
+   "week": null,
+   "date_utc": "2026-12-22T23:00Z",
+   "name": "Northeastern Huskies at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "111",
+   "away": "NE",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918096",
+   "week": null,
+   "date_utc": "2026-12-30T21:00Z",
+   "name": "California Golden Bears at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Dean E. Smith Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918100",
+   "week": null,
+   "date_utc": "2027-01-02T19:15Z",
+   "name": "California Golden Bears at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Cameron Indoor Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401918113",
+   "week": null,
+   "date_utc": "2027-01-07T02:00Z",
+   "name": "Florida State Seminoles at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "52",
+   "away": "FSU",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401918117",
+   "week": null,
+   "date_utc": "2027-01-09T21:00Z",
+   "name": "Virginia Cavaliers at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "258",
+   "away": "UVA",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401918130",
+   "week": null,
+   "date_utc": "2027-01-14T00:00Z",
+   "name": "California Golden Bears at Louisville Cardinals",
+   "home_id": "97",
+   "home": "LOU",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "KFC Yum! Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918134",
+   "week": null,
+   "date_utc": "2027-01-16T19:00Z",
+   "name": "California Golden Bears at Notre Dame Fighting Irish",
+   "home_id": "87",
+   "home": "ND",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Purcell Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918149",
+   "week": null,
+   "date_utc": "2027-01-24T02:00Z",
+   "name": "Stanford Cardinal at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "24",
+   "away": "STAN",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401918163",
+   "week": null,
+   "date_utc": "2027-01-28T02:00Z",
+   "name": "NC State Wolfpack at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "152",
+   "away": "NCSU",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918165",
+   "week": null,
+   "date_utc": "2027-01-30T22:30Z",
+   "name": "Syracuse Orange at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918178",
+   "week": null,
+   "date_utc": "2027-02-04T01:00Z",
+   "name": "California Golden Bears at SMU Mustangs",
+   "home_id": "2567",
+   "home": "SMU",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Moody Coliseum (Dallas)",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401918182",
+   "week": null,
+   "date_utc": "2027-02-06T17:00Z",
+   "name": "California Golden Bears at Clemson Tigers",
+   "home_id": "228",
+   "home": "CLEM",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Littlejohn Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401918193",
+   "week": null,
+   "date_utc": "2027-02-11T02:00Z",
+   "name": "Virginia Tech Hokies at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "259",
+   "away": "VT",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918197",
+   "week": null,
+   "date_utc": "2027-02-14T03:00Z",
+   "name": "Miami Hurricanes at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "2390",
+   "away": "MIA",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401918210",
+   "week": null,
+   "date_utc": "2027-02-18T00:00Z",
+   "name": "California Golden Bears at Pittsburgh Panthers",
+   "home_id": "221",
+   "home": "PITT",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Petersen Events Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918213",
+   "week": null,
+   "date_utc": "2027-02-20T17:00Z",
+   "name": "California Golden Bears at NC State Wolfpack",
+   "home_id": "152",
+   "home": "NCSU",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401918226",
+   "week": null,
+   "date_utc": "2027-02-25T02:00Z",
+   "name": "Boston College Eagles at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918230",
+   "week": null,
+   "date_utc": "2027-02-27T21:30Z",
+   "name": "Wake Forest Demon Deacons at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "154",
+   "away": "WAKE",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918254",
+   "week": null,
+   "date_utc": "2027-03-06T21:00Z",
+   "name": "California Golden Bears at Stanford Cardinal",
+   "home_id": "24",
+   "home": "STAN",
+   "away_id": "25",
+   "away": "CAL",
+   "venue": "Maples Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,788 @@
+{
+ "team_key": "afc_fylde",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "AFC Fylde",
+ "abbrev": "FYL",
+ "espn_team_id": "13884",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Zac Jones",
+   "slug": "zac_jones",
+   "espn_player_id": "109333",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Patrick Boyes",
+   "slug": "patrick_boyes",
+   "espn_player_id": "330470",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "George Pickford",
+   "slug": "george_pickford",
+   "espn_player_id": "379897",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Corey Whelan",
+   "slug": "corey_whelan",
+   "espn_player_id": "182128",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Adam Lewis",
+   "slug": "adam_lewis",
+   "espn_player_id": "227786",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Taylor",
+   "slug": "max_taylor",
+   "espn_player_id": "249562",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Aaron Drewe",
+   "slug": "aaron_drewe",
+   "espn_player_id": "309769",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Harvey Broad",
+   "slug": "harvey_broad",
+   "espn_player_id": "392340",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cullen Meadowcroft",
+   "slug": "cullen_meadowcroft",
+   "espn_player_id": "3100842",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Alex Healy-Byrne",
+   "slug": "alex_healy_byrne",
+   "espn_player_id": "3100847",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Danny Mayor",
+   "slug": "danny_mayor",
+   "espn_player_id": "132641",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Greg Olley",
+   "slug": "greg_olley",
+   "espn_player_id": "241080",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Christopher Merrie",
+   "slug": "christopher_merrie",
+   "espn_player_id": "259578",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tom Whelan",
+   "slug": "tom_whelan",
+   "espn_player_id": "275900",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Fisher",
+   "slug": "max_fisher",
+   "espn_player_id": "283263",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke McCormick",
+   "slug": "luke_mccormick",
+   "espn_player_id": "291144",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Will Lancaster",
+   "slug": "will_lancaster",
+   "espn_player_id": "306776",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ethan Mitchell",
+   "slug": "ethan_mitchell",
+   "espn_player_id": "310301",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke Butterfield",
+   "slug": "luke_butterfield",
+   "espn_player_id": "328019",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kyrell Malcolm",
+   "slug": "kyrell_malcolm",
+   "espn_player_id": "374152",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jack Morris",
+   "slug": "jack_morris",
+   "espn_player_id": "384055",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Theo Upton",
+   "slug": "theo_upton",
+   "espn_player_id": "390982",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Faris Mohammed",
+   "slug": "faris_mohammed",
+   "espn_player_id": "3100838",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Zack Stritch",
+   "slug": "zack_stritch",
+   "espn_player_id": "3109856",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cedric Main",
+   "slug": "cedric_main",
+   "espn_player_id": "300277",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luca Thomas",
+   "slug": "luca_thomas",
+   "espn_player_id": "328047",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Millar Matthews-Lewis",
+   "slug": "millar_matthews_lewis",
+   "espn_player_id": "412491",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ben Jackson",
+   "slug": "ben_jackson",
+   "espn_player_id": "3100845",
+   "current_team": "afc_fylde",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Zac Jones",
+   "position": "G"
+  },
+  {
+   "name": "Patrick Boyes",
+   "position": "G"
+  },
+  {
+   "name": "George Pickford",
+   "position": "G"
+  },
+  {
+   "name": "Corey Whelan",
+   "position": "D"
+  },
+  {
+   "name": "Adam Lewis",
+   "position": "D"
+  },
+  {
+   "name": "Max Taylor",
+   "position": "D"
+  },
+  {
+   "name": "Aaron Drewe",
+   "position": "D"
+  },
+  {
+   "name": "Harvey Broad",
+   "position": "D"
+  },
+  {
+   "name": "Cullen Meadowcroft",
+   "position": "D"
+  },
+  {
+   "name": "Alex Healy-Byrne",
+   "position": "D"
+  },
+  {
+   "name": "Danny Mayor",
+   "position": "M"
+  },
+  {
+   "name": "Greg Olley",
+   "position": "M"
+  },
+  {
+   "name": "Christopher Merrie",
+   "position": "M"
+  },
+  {
+   "name": "Tom Whelan",
+   "position": "M"
+  },
+  {
+   "name": "Max Fisher",
+   "position": "M"
+  },
+  {
+   "name": "Luke McCormick",
+   "position": "M"
+  },
+  {
+   "name": "Will Lancaster",
+   "position": "M"
+  },
+  {
+   "name": "Ethan Mitchell",
+   "position": "M"
+  },
+  {
+   "name": "Luke Butterfield",
+   "position": "M"
+  },
+  {
+   "name": "Kyrell Malcolm",
+   "position": "M"
+  },
+  {
+   "name": "Jack Morris",
+   "position": "M"
+  },
+  {
+   "name": "Theo Upton",
+   "position": "M"
+  },
+  {
+   "name": "Faris Mohammed",
+   "position": "M"
+  },
+  {
+   "name": "Zack Stritch",
+   "position": "M"
+  },
+  {
+   "name": "Cedric Main",
+   "position": "F"
+  },
+  {
+   "name": "Luca Thomas",
+   "position": "F"
+  },
+  {
+   "name": "Millar Matthews-Lewis",
+   "position": "F"
+  },
+  {
+   "name": "Ben Jackson",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "AFC Fylde",
+  "built": "2026-10-26T17:20:43.434936-04:00"
+ },
+ "key_players": [
+  "Corey Whelan",
+  "Adam Lewis",
+  "Max Taylor"
+ ],
+ "keeper": "Zac Jones",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:45.597477-04:00"
+}

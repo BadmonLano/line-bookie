@@ -1,0 +1,923 @@
+{
+ "team_key": "bourg_peronnas",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Bourg-Peronnas",
+ "abbrev": "FBBP",
+ "espn_team_id": "11895",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Pierre Popp",
+   "slug": "pierre_popp",
+   "espn_player_id": "301177",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lenny Montfort",
+   "slug": "lenny_montfort",
+   "espn_player_id": "397325",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Arthur Mazuy",
+   "slug": "arthur_mazuy",
+   "espn_player_id": "415328",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "16",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mouhamed Seye",
+   "slug": "mouhamed_seye",
+   "espn_player_id": "416259",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Quentin Lacour",
+   "slug": "quentin_lacour",
+   "espn_player_id": "170182",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Grégory Coelho",
+   "slug": "gregory_coelho",
+   "espn_player_id": "290159",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Victor Lebas",
+   "slug": "victor_lebas",
+   "espn_player_id": "357865",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Romain Muro",
+   "slug": "romain_muro",
+   "espn_player_id": "415332",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mamadou Conté",
+   "slug": "mamadou_conte",
+   "espn_player_id": "415334",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adam Dihad",
+   "slug": "adam_dihad",
+   "espn_player_id": "416129",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youssouf Kanoute",
+   "slug": "youssouf_kanoute",
+   "espn_player_id": "3116322",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aymen Sabri",
+   "slug": "aymen_sabri",
+   "espn_player_id": "3121181",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noah Dede-Lhomme",
+   "slug": "noah_dede_lhomme",
+   "espn_player_id": "3121182",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Esteban Alberto",
+   "slug": "esteban_alberto",
+   "espn_player_id": "3121211",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathéo Tyburn",
+   "slug": "matheo_tyburn",
+   "espn_player_id": "3121213",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Rayan Souici",
+   "slug": "rayan_souici",
+   "espn_player_id": "227340",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Exauce Mpembele Boula",
+   "slug": "exauce_mpembele_boula",
+   "espn_player_id": "331042",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Gomes",
+   "slug": "tom_gomes",
+   "espn_player_id": "378963",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Onesime Muepu",
+   "slug": "onesime_muepu",
+   "espn_player_id": "401684",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yassine Abraou",
+   "slug": "yassine_abraou",
+   "espn_player_id": "415344",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Frayssinous",
+   "slug": "tom_frayssinous",
+   "espn_player_id": "3121212",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mounir El Hajjami",
+   "slug": "mounir_el_hajjami",
+   "espn_player_id": "3121214",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alvin Krizoua",
+   "slug": "alvin_krizoua",
+   "espn_player_id": "3121215",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thibaut-André Ehling",
+   "slug": "thibaut_andre_ehling",
+   "espn_player_id": "3139139",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nehemie Ilanda Kintuntu",
+   "slug": "nehemie_ilanda_kintuntu",
+   "espn_player_id": "3144191",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Andy Pembele",
+   "slug": "andy_pembele",
+   "espn_player_id": "308451",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ikauar Mendes",
+   "slug": "ikauar_mendes",
+   "espn_player_id": "356531",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mahmoud El Wakil",
+   "slug": "mahmoud_el_wakil",
+   "espn_player_id": "397796",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aness Gharbi",
+   "slug": "aness_gharbi",
+   "espn_player_id": "398011",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Elhadj Keita",
+   "slug": "elhadj_keita",
+   "espn_player_id": "415346",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aly",
+   "slug": "aly",
+   "espn_player_id": "3139140",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Timothée Adoumbou",
+   "slug": "timothee_adoumbou",
+   "espn_player_id": "3144197",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jeremie Divin Sergio Domingos",
+   "slug": "jeremie_divin_sergio_domingos",
+   "espn_player_id": "5323780",
+   "current_team": "bourg_peronnas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Pierre Popp",
+   "position": "G"
+  },
+  {
+   "name": "Lenny Montfort",
+   "position": "G"
+  },
+  {
+   "name": "Arthur Mazuy",
+   "position": "G"
+  },
+  {
+   "name": "Mouhamed Seye",
+   "position": "G"
+  },
+  {
+   "name": "Quentin Lacour",
+   "position": "D"
+  },
+  {
+   "name": "Grégory Coelho",
+   "position": "D"
+  },
+  {
+   "name": "Victor Lebas",
+   "position": "D"
+  },
+  {
+   "name": "Romain Muro",
+   "position": "D"
+  },
+  {
+   "name": "Mamadou Conté",
+   "position": "D"
+  },
+  {
+   "name": "Adam Dihad",
+   "position": "D"
+  },
+  {
+   "name": "Youssouf Kanoute",
+   "position": "D"
+  },
+  {
+   "name": "Aymen Sabri",
+   "position": "D"
+  },
+  {
+   "name": "Noah Dede-Lhomme",
+   "position": "D"
+  },
+  {
+   "name": "Esteban Alberto",
+   "position": "D"
+  },
+  {
+   "name": "Mathéo Tyburn",
+   "position": "D"
+  },
+  {
+   "name": "Rayan Souici",
+   "position": "M"
+  },
+  {
+   "name": "Exauce Mpembele Boula",
+   "position": "M"
+  },
+  {
+   "name": "Tom Gomes",
+   "position": "M"
+  },
+  {
+   "name": "Onesime Muepu",
+   "position": "M"
+  },
+  {
+   "name": "Yassine Abraou",
+   "position": "M"
+  },
+  {
+   "name": "Tom Frayssinous",
+   "position": "M"
+  },
+  {
+   "name": "Mounir El Hajjami",
+   "position": "M"
+  },
+  {
+   "name": "Alvin Krizoua",
+   "position": "M"
+  },
+  {
+   "name": "Thibaut-André Ehling",
+   "position": "M"
+  },
+  {
+   "name": "Nehemie Ilanda Kintuntu",
+   "position": "M"
+  },
+  {
+   "name": "Andy Pembele",
+   "position": "F"
+  },
+  {
+   "name": "Ikauar Mendes",
+   "position": "F"
+  },
+  {
+   "name": "Mahmoud El Wakil",
+   "position": "F"
+  },
+  {
+   "name": "Aness Gharbi",
+   "position": "F"
+  },
+  {
+   "name": "Elhadj Keita",
+   "position": "F"
+  },
+  {
+   "name": "Aly",
+   "position": "F"
+  },
+  {
+   "name": "Timothée Adoumbou",
+   "position": "F"
+  },
+  {
+   "name": "Jeremie Divin Sergio Domingos",
+   "position": "F"
+  }
+ ],
+ "roster_size": 33,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4764,
+  "def": 2.0992,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Bourg-Peronnas",
+  "built": "2026-11-12T19:01:40.754594-05:00"
+ },
+ "key_players": [
+  "Quentin Lacour",
+  "Grégory Coelho",
+  "Victor Lebas"
+ ],
+ "keeper": "Pierre Popp",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:41.753337-05:00"
+}

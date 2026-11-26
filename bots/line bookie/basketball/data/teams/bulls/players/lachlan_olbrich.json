@@ -1,0 +1,123 @@
+{
+  "name": "Lachlan Olbrich",
+  "slug": "lachlan_olbrich",
+  "espn_player_id": null,
+  "nba_player_id": 1642950,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.390631+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.125,
+      "ts_pct": 0.47,
+      "efg_pct": 0.481,
+      "ast_pct": 0.153,
+      "reb_pct": 0.142,
+      "oreb_pct": 0.112,
+      "dreb_pct": 0.174,
+      "pie": 0.074,
+      "off_rating": 109.0,
+      "def_rating": 106.7,
+      "net_rating": 2.3,
+      "pace": 105.91,
+      "tov_pct": 10.3
+    },
+    "averages": {
+      "gp": 37,
+      "min": 9.3,
+      "pts": 2.4,
+      "reb": 3.0,
+      "ast": 1.1,
+      "fga": 2.1,
+      "fgm": 1.0,
+      "tpa": 0.5,
+      "tpm": 0.1,
+      "fta": 1.1,
+      "ftm": 0.4,
+      "tov": 0.4,
+      "stl": 0.3,
+      "blk": 0.2
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 9.3,
+          "std": null,
+          "n": 37,
+          "source": "2025-26 stint with bulls"
+        },
+        "fga": {
+          "mean": 2.1,
+          "std": null,
+          "n": 37,
+          "source": "2025-26 stint with bulls"
+        },
+        "tpa": {
+          "mean": 0.5,
+          "std": null,
+          "n": 37,
+          "source": "2025-26 stint with bulls"
+        },
+        "pts": {
+          "mean": 2.4,
+          "std": null,
+          "n": 37,
+          "source": "2025-26 stint with bulls"
+        },
+        "reb": {
+          "mean": 3.0,
+          "std": null,
+          "n": 37,
+          "source": "2025-26 stint with bulls"
+        },
+        "ast": {
+          "mean": 1.1,
+          "std": null,
+          "n": 37,
+          "source": "2025-26 stint with bulls"
+        },
+        "tpm": {
+          "mean": 0.1,
+          "std": null,
+          "n": 37,
+          "source": "2025-26 stint with bulls"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612741 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.390631+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.390631+00:00",
+  "season_team_abbr": "CHI",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "bulls",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:39.068440+00:00"
+  }
+}

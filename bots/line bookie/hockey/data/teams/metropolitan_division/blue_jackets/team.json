@@ -1,0 +1,1618 @@
+{
+ "team_key": "blue_jackets",
+ "display_name": "Columbus Blue Jackets",
+ "abbrev": "CBJ",
+ "espn_team_id": "29",
+ "conference": "Eastern Conference",
+ "division": "Metropolitan Division",
+ "division_key": "metropolitan_division",
+ "location": "Columbus",
+ "roster_size": 25,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891781",
+   "week": null,
+   "date_utc": "2026-10-01T23:00Z",
+   "name": "Buffalo Sabres at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892436",
+   "week": null,
+   "date_utc": "2026-10-03T23:00Z",
+   "name": "Utah Mammoth at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892467",
+   "week": null,
+   "date_utc": "2026-10-09T23:00Z",
+   "name": "Pittsburgh Penguins at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892477",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Columbus Blue Jackets at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892489",
+   "week": null,
+   "date_utc": "2026-10-13T22:15Z",
+   "name": "Florida Panthers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "7",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892527",
+   "week": null,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "New York Rangers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892533",
+   "week": null,
+   "date_utc": "2026-10-18T22:00Z",
+   "name": "Columbus Blue Jackets at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892543",
+   "week": null,
+   "date_utc": "2026-10-20T23:00Z",
+   "name": "Toronto Maple Leafs at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892572",
+   "week": null,
+   "date_utc": "2026-10-24T23:00Z",
+   "name": "Vegas Golden Knights at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892585",
+   "week": null,
+   "date_utc": "2026-10-27T23:00Z",
+   "name": "Columbus Blue Jackets at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892603",
+   "week": null,
+   "date_utc": "2026-10-29T23:00Z",
+   "name": "Columbus Blue Jackets at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892622",
+   "week": null,
+   "date_utc": "2026-11-01T00:00Z",
+   "name": "Columbus Blue Jackets at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892641",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Colorado Avalanche at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892655",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Dallas Stars at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892659",
+   "week": null,
+   "date_utc": "2026-11-07T00:00Z",
+   "name": "Columbus Blue Jackets at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892686",
+   "week": null,
+   "date_utc": "2026-11-11T00:30Z",
+   "name": "Florida Panthers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892701",
+   "week": null,
+   "date_utc": "2026-11-13T00:00Z",
+   "name": "Tampa Bay Lightning at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892715",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Philadelphia Flyers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892731",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Columbus Blue Jackets at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892748",
+   "week": null,
+   "date_utc": "2026-11-20T01:00Z",
+   "name": "Columbus Blue Jackets at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892759",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "Columbus Blue Jackets at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892773",
+   "week": null,
+   "date_utc": "2026-11-24T00:00Z",
+   "name": "Columbus Blue Jackets at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892788",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "New Jersey Devils at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892802",
+   "week": null,
+   "date_utc": "2026-11-27T20:00Z",
+   "name": "Detroit Red Wings at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892827",
+   "week": null,
+   "date_utc": "2026-12-01T00:00Z",
+   "name": "Columbus Blue Jackets at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892848",
+   "week": null,
+   "date_utc": "2026-12-04T00:00Z",
+   "name": "Columbus Blue Jackets at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401892861",
+   "week": null,
+   "date_utc": "2026-12-05T19:00Z",
+   "name": "Columbus Blue Jackets at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892878",
+   "week": null,
+   "date_utc": "2026-12-08T00:00Z",
+   "name": "Columbus Blue Jackets at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401892900",
+   "week": null,
+   "date_utc": "2026-12-11T00:00Z",
+   "name": "Minnesota Wild at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892910",
+   "week": null,
+   "date_utc": "2026-12-12T18:00Z",
+   "name": "Montreal Canadiens at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401892923",
+   "week": null,
+   "date_utc": "2026-12-13T23:00Z",
+   "name": "Columbus Blue Jackets at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892936",
+   "week": null,
+   "date_utc": "2026-12-16T00:00Z",
+   "name": "Carolina Hurricanes at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401892951",
+   "week": null,
+   "date_utc": "2026-12-18T00:00Z",
+   "name": "Seattle Kraken at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401892966",
+   "week": null,
+   "date_utc": "2026-12-20T00:00Z",
+   "name": "Los Angeles Kings at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401892980",
+   "week": null,
+   "date_utc": "2026-12-22T00:00Z",
+   "name": "Columbus Blue Jackets at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401892987",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "Montreal Canadiens at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401892998",
+   "week": null,
+   "date_utc": "2026-12-27T01:00Z",
+   "name": "Columbus Blue Jackets at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893006",
+   "week": null,
+   "date_utc": "2026-12-27T23:00Z",
+   "name": "Edmonton Oilers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893019",
+   "week": null,
+   "date_utc": "2026-12-30T00:00Z",
+   "name": "Columbus Blue Jackets at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893038",
+   "week": null,
+   "date_utc": "2026-12-31T19:00Z",
+   "name": "Washington Capitals at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893052",
+   "week": null,
+   "date_utc": "2027-01-03T00:00Z",
+   "name": "Boston Bruins at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893062",
+   "week": null,
+   "date_utc": "2027-01-03T23:00Z",
+   "name": "Columbus Blue Jackets at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893074",
+   "week": null,
+   "date_utc": "2027-01-06T00:00Z",
+   "name": "New York Rangers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893087",
+   "week": null,
+   "date_utc": "2027-01-08T00:00Z",
+   "name": "Columbus Blue Jackets at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893096",
+   "week": null,
+   "date_utc": "2027-01-09T00:00Z",
+   "name": "Buffalo Sabres at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893127",
+   "week": null,
+   "date_utc": "2027-01-13T01:00Z",
+   "name": "Columbus Blue Jackets at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893148",
+   "week": null,
+   "date_utc": "2027-01-16T01:00Z",
+   "name": "Columbus Blue Jackets at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893162",
+   "week": null,
+   "date_utc": "2027-01-17T03:00Z",
+   "name": "Columbus Blue Jackets at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893174",
+   "week": null,
+   "date_utc": "2027-01-18T21:00Z",
+   "name": "Columbus Blue Jackets at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893196",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Calgary Flames at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893205",
+   "week": null,
+   "date_utc": "2027-01-23T20:30Z",
+   "name": "Columbus Blue Jackets at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893217",
+   "week": null,
+   "date_utc": "2027-01-24T22:00Z",
+   "name": "Anaheim Ducks at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893226",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Columbus Blue Jackets at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893244",
+   "week": null,
+   "date_utc": "2027-01-29T00:00Z",
+   "name": "Winnipeg Jets at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893265",
+   "week": null,
+   "date_utc": "2027-01-31T00:00Z",
+   "name": "Detroit Red Wings at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893287",
+   "week": null,
+   "date_utc": "2027-02-09T00:30Z",
+   "name": "Columbus Blue Jackets at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893289",
+   "week": null,
+   "date_utc": "2027-02-10T00:00Z",
+   "name": "Columbus Blue Jackets at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893295",
+   "week": null,
+   "date_utc": "2027-02-12T00:00Z",
+   "name": "Ottawa Senators at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893309",
+   "week": null,
+   "date_utc": "2027-02-14T00:00Z",
+   "name": "Columbus Blue Jackets at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893324",
+   "week": null,
+   "date_utc": "2027-02-15T20:00Z",
+   "name": "Columbus Blue Jackets at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893339",
+   "week": null,
+   "date_utc": "2027-02-18T02:00Z",
+   "name": "Columbus Blue Jackets at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893352",
+   "week": null,
+   "date_utc": "2027-02-19T03:00Z",
+   "name": "Columbus Blue Jackets at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893363",
+   "week": null,
+   "date_utc": "2027-02-20T22:00Z",
+   "name": "Nashville Predators at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893378",
+   "week": null,
+   "date_utc": "2027-02-23T00:00Z",
+   "name": "New York Islanders at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893405",
+   "week": null,
+   "date_utc": "2027-02-27T00:00Z",
+   "name": "New Jersey Devils at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893416",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "New York Islanders at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893429",
+   "week": null,
+   "date_utc": "2027-03-02T00:00Z",
+   "name": "Carolina Hurricanes at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401893446",
+   "week": null,
+   "date_utc": "2027-03-04T03:00Z",
+   "name": "Columbus Blue Jackets at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893460",
+   "week": null,
+   "date_utc": "2027-03-06T03:00Z",
+   "name": "Columbus Blue Jackets at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893478",
+   "week": null,
+   "date_utc": "2027-03-08T01:00Z",
+   "name": "Columbus Blue Jackets at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893501",
+   "week": null,
+   "date_utc": "2027-03-12T00:00Z",
+   "name": "Vancouver Canucks at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893521",
+   "week": null,
+   "date_utc": "2027-03-14T00:00Z",
+   "name": "San Jose Sharks at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893541",
+   "week": null,
+   "date_utc": "2027-03-16T23:00Z",
+   "name": "Pittsburgh Penguins at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893554",
+   "week": null,
+   "date_utc": "2027-03-18T23:00Z",
+   "name": "Columbus Blue Jackets at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893572",
+   "week": null,
+   "date_utc": "2027-03-20T23:00Z",
+   "name": "Columbus Blue Jackets at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893584",
+   "week": null,
+   "date_utc": "2027-03-22T23:00Z",
+   "name": "Columbus Blue Jackets at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893608",
+   "week": null,
+   "date_utc": "2027-03-25T23:00Z",
+   "name": "Chicago Blackhawks at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893626",
+   "week": null,
+   "date_utc": "2027-03-27T23:00Z",
+   "name": "St. Louis Blues at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893642",
+   "week": null,
+   "date_utc": "2027-03-30T23:00Z",
+   "name": "Columbus Blue Jackets at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893655",
+   "week": null,
+   "date_utc": "2027-04-01T23:00Z",
+   "name": "Columbus Blue Jackets at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893671",
+   "week": null,
+   "date_utc": "2027-04-03T21:00Z",
+   "name": "Columbus Blue Jackets at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893695",
+   "week": null,
+   "date_utc": "2027-04-06T23:45Z",
+   "name": "Washington Capitals at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893710",
+   "week": null,
+   "date_utc": "2027-04-08T23:30Z",
+   "name": "Philadelphia Flyers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893723",
+   "week": null,
+   "date_utc": "2027-04-10T21:00Z",
+   "name": "Columbus Blue Jackets at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

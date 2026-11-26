@@ -1,0 +1,319 @@
+{
+ "team_key": "commanders",
+ "display_name": "Washington Commanders",
+ "abbrev": "WSH",
+ "espn_team_id": "28",
+ "conference": "NFC",
+ "division": "NFC East",
+ "division_key": "nfc_east",
+ "location": "Washington",
+ "roster_size": 77,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872929",
+   "week": 1,
+   "date_utc": "2026-09-13T20:25Z",
+   "name": "Washington Commanders at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "22",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872944",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Washington Commanders at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "37",
+   "away_score": "20",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872955",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Seattle Seahawks at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872965",
+   "week": 4,
+   "date_utc": "2026-10-04T13:30Z",
+   "name": "Indianapolis Colts at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Tottenham Hotspur Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "30",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401872988",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "New York Giants at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "27",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873008",
+   "week": 6,
+   "date_utc": "2026-10-20T00:15Z",
+   "name": "Washington Commanders at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "17",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873035",
+   "week": 8,
+   "date_utc": "2026-11-02T01:20Z",
+   "name": "Philadelphia Eagles at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873043",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Los Angeles Rams at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873052",
+   "week": 10,
+   "date_utc": "2026-11-13T01:15Z",
+   "name": "Washington Commanders at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873078",
+   "week": 11,
+   "date_utc": "2026-11-24T01:15Z",
+   "name": "Cincinnati Bengals at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873092",
+   "week": 12,
+   "date_utc": "2026-11-29T21:25Z",
+   "name": "Washington Commanders at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873102",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Washington Commanders at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873113",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Houston Texans at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873127",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Atlanta Falcons at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873147",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Washington Commanders at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873160",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Washington Commanders at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873175",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Dallas Cowboys at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

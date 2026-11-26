@@ -1,0 +1,653 @@
+{
+ "team_key": "choisy_au_bac",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Choisy Au Bac",
+ "abbrev": "CHO",
+ "espn_team_id": "134091",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Leo Mariot",
+   "slug": "leo_mariot",
+   "espn_player_id": "5330620",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samuel Faria",
+   "slug": "samuel_faria",
+   "espn_player_id": "5330622",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tristan Bomy",
+   "slug": "tristan_bomy",
+   "espn_player_id": "5330588",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mickaël De Horta Pereira",
+   "slug": "mickael_de_horta_pereira",
+   "espn_player_id": "5330613",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathieu Garnier",
+   "slug": "mathieu_garnier",
+   "espn_player_id": "197238",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Damien Briatte",
+   "slug": "damien_briatte",
+   "espn_player_id": "5330186",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noah Duclovel",
+   "slug": "noah_duclovel",
+   "espn_player_id": "5330590",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Quentin Joly",
+   "slug": "quentin_joly",
+   "espn_player_id": "5330618",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Clément Bayard",
+   "slug": "clement_bayard",
+   "espn_player_id": "5330176",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ezio Pelleieux",
+   "slug": "ezio_pelleieux",
+   "espn_player_id": "5330589",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jocelyn Thiollier",
+   "slug": "jocelyn_thiollier",
+   "espn_player_id": "5330611",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexy Baar",
+   "slug": "alexy_baar",
+   "espn_player_id": "5330612",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Dimitri Debrigode",
+   "slug": "dimitri_debrigode",
+   "espn_player_id": "5330614",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Clément François",
+   "slug": "clement_francois",
+   "espn_player_id": "5330615",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gwendal Houbron",
+   "slug": "gwendal_houbron",
+   "espn_player_id": "5330616",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Mehdi Djehiche",
+   "slug": "mohamed_mehdi_djehiche",
+   "espn_player_id": "5330617",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ilan Barbat",
+   "slug": "ilan_barbat",
+   "espn_player_id": "5330619",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Guillaume Poiret",
+   "slug": "guillaume_poiret",
+   "espn_player_id": "5330175",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Chris Thuret",
+   "slug": "chris_thuret",
+   "espn_player_id": "5330189",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "El Hamid Belhadi",
+   "slug": "el_hamid_belhadi",
+   "espn_player_id": "5330605",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nathan Bivugou",
+   "slug": "nathan_bivugou",
+   "espn_player_id": "5330607",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lenny Bonga",
+   "slug": "lenny_bonga",
+   "espn_player_id": "5330610",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kylian Nilor",
+   "slug": "kylian_nilor",
+   "espn_player_id": "5330621",
+   "current_team": "choisy_au_bac",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Leo Mariot",
+   "position": ""
+  },
+  {
+   "name": "Samuel Faria",
+   "position": ""
+  },
+  {
+   "name": "Tristan Bomy",
+   "position": "G"
+  },
+  {
+   "name": "Mickaël De Horta Pereira",
+   "position": "G"
+  },
+  {
+   "name": "Mathieu Garnier",
+   "position": "D"
+  },
+  {
+   "name": "Damien Briatte",
+   "position": "D"
+  },
+  {
+   "name": "Noah Duclovel",
+   "position": "D"
+  },
+  {
+   "name": "Quentin Joly",
+   "position": "D"
+  },
+  {
+   "name": "Clément Bayard",
+   "position": "M"
+  },
+  {
+   "name": "Ezio Pelleieux",
+   "position": "M"
+  },
+  {
+   "name": "Jocelyn Thiollier",
+   "position": "M"
+  },
+  {
+   "name": "Alexy Baar",
+   "position": "M"
+  },
+  {
+   "name": "Dimitri Debrigode",
+   "position": "M"
+  },
+  {
+   "name": "Clément François",
+   "position": "M"
+  },
+  {
+   "name": "Gwendal Houbron",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Mehdi Djehiche",
+   "position": "M"
+  },
+  {
+   "name": "Ilan Barbat",
+   "position": "M"
+  },
+  {
+   "name": "Guillaume Poiret",
+   "position": "F"
+  },
+  {
+   "name": "Chris Thuret",
+   "position": "F"
+  },
+  {
+   "name": "El Hamid Belhadi",
+   "position": "F"
+  },
+  {
+   "name": "Nathan Bivugou",
+   "position": "F"
+  },
+  {
+   "name": "Lenny Bonga",
+   "position": "F"
+  },
+  {
+   "name": "Kylian Nilor",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Choisy Au Bac",
+  "built": "2026-11-12T19:01:22.226203-05:00"
+ },
+ "key_players": [
+  "Leo Mariot",
+  "Samuel Faria",
+  "Mathieu Garnier"
+ ],
+ "keeper": "Tristan Bomy",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:23.243956-05:00"
+}

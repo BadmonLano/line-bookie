@@ -1,0 +1,28 @@
+{
+  "team": "hornets",
+  "head_coach": "Charles Lee",
+  "staff_slots": [
+    {
+      "role": "Head Coach",
+      "source": "espn"
+    },
+    {
+      "role": "Lead Assistant",
+      "source": "needs_scrape"
+    },
+    {
+      "role": "Offensive Assistant",
+      "source": "needs_scrape"
+    },
+    {
+      "role": "Defensive Assistant",
+      "source": "needs_scrape"
+    },
+    {
+      "role": "Player Development",
+      "source": "needs_scrape"
+    }
+  ],
+  "note": "Assistant/coordinator names + scheme data come from the scraper pipeline. NBA has no formal DC title \u2014 the Defensive Assistant slot is the de-facto defensive architect, identified during curation.",
+  "last_synced": "2026-11-12T23:29:40.148530+00:00"
+}

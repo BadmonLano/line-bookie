@@ -1,0 +1,303 @@
+{
+ "game": {
+  "event_id": "401909286",
+  "home": "suns",
+  "away": "nuggets",
+  "tip_et": "2026-10-30T22:00-04:00",
+  "hours_to_tip": 0.06
+ },
+ "generated_at": "2026-10-30T21:57:03-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "b5e1e9421147",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alpha Diallo"
+   ],
+   "teams": [
+    "nuggets"
+   ],
+   "claim": "Alpha Diallo Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T00:42:00+00:00",
+   "games": [
+    "401909286"
+   ],
+   "player_teams": {
+    "Alpha Diallo": "nuggets"
+   },
+   "verify": {
+    "age_h": 1.2,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:53:38+00:00",
+   "games": [
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 0.1,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "13c1b7bab870",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dillon Brooks",
+    "Ja'Kobe Walter",
+    "Paul Reed",
+    "Terrence Shannon Jr"
+   ],
+   "teams": [
+    "pistons",
+    "raptors",
+    "suns",
+    "timberwolves"
+   ],
+   "claim": "Friday's fantasy basketball adds and bets to make in the NBA",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:03:01+00:00",
+   "games": [
+    "401909286",
+    "401909901"
+   ],
+   "player_teams": {
+    "Terrence Shannon Jr": "timberwolves",
+    "Paul Reed": "pistons",
+    "Ja'Kobe Walter": "raptors",
+    "Dillon Brooks": "suns"
+   },
+   "verify": {
+    "age_h": 8.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50324957/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "ffa886f295ae",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Khaman Maluach",
+    "Nikola Jokic"
+   ],
+   "teams": [
+    "nuggets",
+    "suns"
+   ],
+   "claim": "Game Preview: Suns open NBA Cup play against Nuggets",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:00:00+00:00",
+   "games": [
+    "401909286"
+   ],
+   "player_teams": {
+    "Nikola Jokic": "nuggets",
+    "Khaman Maluach": "suns"
+   },
+   "verify": {
+    "age_h": 5.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/game-preview-suns-open-nba-200000948.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "d2c19b6ec7d7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Green"
+   ],
+   "teams": [
+    "suns"
+   ],
+   "claim": "Jalen Green is a “New Hope” for the Phoenix Suns",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:00:00+00:00",
+   "games": [
+    "401909286"
+   ],
+   "player_teams": {
+    "Jalen Green": "suns"
+   },
+   "verify": {
+    "age_h": 8.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jalen-green-hope-phoenix-suns-170000678.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "33f64bf84dbe",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cameron Johnson"
+   ],
+   "teams": [
+    "nuggets",
+    "suns"
+   ],
+   "claim": "Cameron Johnson: Suiting up Friday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:09:00+00:00",
+   "games": [
+    "401909286"
+   ],
+   "player_teams": {
+    "Cameron Johnson": "nuggets"
+   },
+   "verify": {
+    "age_h": 15.8,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/cameron-johnson-4916",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 4,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

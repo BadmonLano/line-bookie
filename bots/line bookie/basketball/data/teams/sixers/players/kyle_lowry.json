@@ -1,0 +1,123 @@
+{
+  "name": "Kyle Lowry",
+  "slug": "kyle_lowry",
+  "espn_player_id": null,
+  "nba_player_id": 200768,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.618664+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.106,
+      "ts_pct": 0.308,
+      "efg_pct": 0.24,
+      "ast_pct": 0.131,
+      "reb_pct": 0.032,
+      "oreb_pct": 0.0,
+      "dreb_pct": 0.065,
+      "pie": 0.013,
+      "off_rating": 98.5,
+      "def_rating": 116.5,
+      "net_rating": -18.0,
+      "pace": 105.12,
+      "tov_pct": 9.3
+    },
+    "averages": {
+      "gp": 14,
+      "min": 8.4,
+      "pts": 1.2,
+      "reb": 0.6,
+      "ast": 0.8,
+      "fga": 1.8,
+      "fgm": 0.3,
+      "tpa": 1.8,
+      "tpm": 0.3,
+      "fta": 0.4,
+      "ftm": 0.4,
+      "tov": 0.3,
+      "stl": 0.1,
+      "blk": 0.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 8.4,
+          "std": null,
+          "n": 14,
+          "source": "2025-26 stint with sixers"
+        },
+        "fga": {
+          "mean": 1.8,
+          "std": null,
+          "n": 14,
+          "source": "2025-26 stint with sixers"
+        },
+        "tpa": {
+          "mean": 1.8,
+          "std": null,
+          "n": 14,
+          "source": "2025-26 stint with sixers"
+        },
+        "pts": {
+          "mean": 1.2,
+          "std": null,
+          "n": 14,
+          "source": "2025-26 stint with sixers"
+        },
+        "reb": {
+          "mean": 0.6,
+          "std": null,
+          "n": 14,
+          "source": "2025-26 stint with sixers"
+        },
+        "ast": {
+          "mean": 0.8,
+          "std": null,
+          "n": 14,
+          "source": "2025-26 stint with sixers"
+        },
+        "tpm": {
+          "mean": 0.3,
+          "std": null,
+          "n": 14,
+          "source": "2025-26 stint with sixers"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612755 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.618664+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.618664+00:00",
+  "season_team_abbr": "PHI",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "sixers",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:47.107658+00:00"
+  }
+}

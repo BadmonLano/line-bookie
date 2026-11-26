@@ -1,0 +1,788 @@
+{
+ "team_key": "castanet",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Castanet",
+ "abbrev": "CAS",
+ "espn_team_id": "134106",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Alan Crenn",
+   "slug": "alan_crenn",
+   "espn_player_id": "5330138",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sergi Tournié",
+   "slug": "sergi_tournie",
+   "espn_player_id": "5330120",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxence Vivares",
+   "slug": "maxence_vivares",
+   "espn_player_id": "5330152",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mehdi Espada",
+   "slug": "mehdi_espada",
+   "espn_player_id": "5330115",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hakim Basla",
+   "slug": "hakim_basla",
+   "espn_player_id": "5330122",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tijany Atallah",
+   "slug": "tijany_atallah",
+   "espn_player_id": "5330123",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Baptiste Drapier",
+   "slug": "baptiste_drapier",
+   "espn_player_id": "5330126",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Léo Forchino",
+   "slug": "leo_forchino",
+   "espn_player_id": "5330135",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexandre Yokessa",
+   "slug": "alexandre_yokessa",
+   "espn_player_id": "3136982",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loris Tait",
+   "slug": "loris_tait",
+   "espn_player_id": "5330112",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxence Villaescusa",
+   "slug": "maxence_villaescusa",
+   "espn_player_id": "5330113",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Erwan Jeanningros",
+   "slug": "erwan_jeanningros",
+   "espn_player_id": "5330119",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxan Bernat",
+   "slug": "maxan_bernat",
+   "espn_player_id": "5330132",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Mirouze",
+   "slug": "thomas_mirouze",
+   "espn_player_id": "5330136",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Militzer",
+   "slug": "enzo_militzer",
+   "espn_player_id": "5330142",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Benoït Commère",
+   "slug": "benoit_commere",
+   "espn_player_id": "5330144",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bilal El Harrani",
+   "slug": "bilal_el_harrani",
+   "espn_player_id": "5330148",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anthony Davaine",
+   "slug": "anthony_davaine",
+   "espn_player_id": "5330151",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Houcine Rabhi",
+   "slug": "houcine_rabhi",
+   "espn_player_id": "5330154",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Achile Mendes",
+   "slug": "achile_mendes",
+   "espn_player_id": "5332779",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yassine Amara",
+   "slug": "yassine_amara",
+   "espn_player_id": "5330116",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Remi Vaysse",
+   "slug": "remi_vaysse",
+   "espn_player_id": "5330117",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Annis Aouladchaib",
+   "slug": "annis_aouladchaib",
+   "espn_player_id": "5330129",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Camille Bonicatto",
+   "slug": "camille_bonicatto",
+   "espn_player_id": "5330133",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Grace Dikuta Ebale",
+   "slug": "grace_dikuta_ebale",
+   "espn_player_id": "5330140",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Oukoukes Jammes",
+   "slug": "hugo_oukoukes_jammes",
+   "espn_player_id": "5330149",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Matis Tait",
+   "slug": "matis_tait",
+   "espn_player_id": "5330150",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mehdi Rabhi",
+   "slug": "mehdi_rabhi",
+   "espn_player_id": "5330930",
+   "current_team": "castanet",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Alan Crenn",
+   "position": ""
+  },
+  {
+   "name": "Sergi Tournié",
+   "position": "G"
+  },
+  {
+   "name": "Maxence Vivares",
+   "position": "G"
+  },
+  {
+   "name": "Mehdi Espada",
+   "position": "D"
+  },
+  {
+   "name": "Hakim Basla",
+   "position": "D"
+  },
+  {
+   "name": "Tijany Atallah",
+   "position": "D"
+  },
+  {
+   "name": "Baptiste Drapier",
+   "position": "D"
+  },
+  {
+   "name": "Léo Forchino",
+   "position": "D"
+  },
+  {
+   "name": "Alexandre Yokessa",
+   "position": "M"
+  },
+  {
+   "name": "Loris Tait",
+   "position": "M"
+  },
+  {
+   "name": "Maxence Villaescusa",
+   "position": "M"
+  },
+  {
+   "name": "Erwan Jeanningros",
+   "position": "M"
+  },
+  {
+   "name": "Maxan Bernat",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Mirouze",
+   "position": "M"
+  },
+  {
+   "name": "Enzo Militzer",
+   "position": "M"
+  },
+  {
+   "name": "Benoït Commère",
+   "position": "M"
+  },
+  {
+   "name": "Bilal El Harrani",
+   "position": "M"
+  },
+  {
+   "name": "Anthony Davaine",
+   "position": "M"
+  },
+  {
+   "name": "Houcine Rabhi",
+   "position": "M"
+  },
+  {
+   "name": "Achile Mendes",
+   "position": "M"
+  },
+  {
+   "name": "Yassine Amara",
+   "position": "F"
+  },
+  {
+   "name": "Remi Vaysse",
+   "position": "F"
+  },
+  {
+   "name": "Annis Aouladchaib",
+   "position": "F"
+  },
+  {
+   "name": "Camille Bonicatto",
+   "position": "F"
+  },
+  {
+   "name": "Grace Dikuta Ebale",
+   "position": "F"
+  },
+  {
+   "name": "Hugo Oukoukes Jammes",
+   "position": "F"
+  },
+  {
+   "name": "Matis Tait",
+   "position": "F"
+  },
+  {
+   "name": "Mehdi Rabhi",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Castanet",
+  "built": "2026-11-12T19:03:06.349178-05:00"
+ },
+ "key_players": [
+  "Alan Crenn",
+  "Mehdi Espada",
+  "Hakim Basla"
+ ],
+ "keeper": "Sergi Tournié",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:03:07.473187-05:00"
+}

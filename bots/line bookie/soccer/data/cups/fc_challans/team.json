@@ -1,0 +1,707 @@
+{
+ "team_key": "fc_challans",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "FC Challans",
+ "abbrev": "CHA",
+ "espn_team_id": "20272",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Isaia Hubert",
+   "slug": "isaia_hubert",
+   "espn_player_id": "378135",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Viktor Sevrin",
+   "slug": "viktor_sevrin",
+   "espn_player_id": "5329331",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nolhan Praud Meunier",
+   "slug": "nolhan_praud_meunier",
+   "espn_player_id": "5331406",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Connan",
+   "slug": "hugo_connan",
+   "espn_player_id": "251357",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jonas Charpentier",
+   "slug": "jonas_charpentier",
+   "espn_player_id": "252183",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alex Merceron",
+   "slug": "alex_merceron",
+   "espn_player_id": "378142",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Clément Chotard",
+   "slug": "clement_chotard",
+   "espn_player_id": "378147",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Redouane Tbahriti",
+   "slug": "redouane_tbahriti",
+   "espn_player_id": "5329325",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Miroux",
+   "slug": "valentin_miroux",
+   "espn_player_id": "5329326",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Fillaudeau",
+   "slug": "tom_fillaudeau",
+   "espn_player_id": "5329329",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hermann Josué",
+   "slug": "hermann_josue",
+   "espn_player_id": "197835",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Timothée Ferand",
+   "slug": "timothee_ferand",
+   "espn_player_id": "252181",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathis Clerval",
+   "slug": "mathis_clerval",
+   "espn_player_id": "5329318",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marc-Antoine Porcher",
+   "slug": "marc_antoine_porcher",
+   "espn_player_id": "5329319",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noa Raballand",
+   "slug": "noa_raballand",
+   "espn_player_id": "5329320",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Donovan Delgado",
+   "slug": "donovan_delgado",
+   "espn_player_id": "5329322",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Konan Scherer",
+   "slug": "konan_scherer",
+   "espn_player_id": "5329327",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Zakaria Boutelioua",
+   "slug": "zakaria_boutelioua",
+   "espn_player_id": "5329328",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Jean Marie Albert Rémy",
+   "slug": "valentin_jean_marie_albert_remy",
+   "espn_player_id": "5329330",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ousmane Soumah",
+   "slug": "ousmane_soumah",
+   "espn_player_id": "7635",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 53,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Landry Niaore",
+   "slug": "landry_niaore",
+   "espn_player_id": "378163",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marthy Guillossou",
+   "slug": "marthy_guillossou",
+   "espn_player_id": "415979",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jimmy Chantel",
+   "slug": "jimmy_chantel",
+   "espn_player_id": "5329324",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mouhsine Fadil",
+   "slug": "mouhsine_fadil",
+   "espn_player_id": "5330336",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Prince Michael Gopio N’Guessan",
+   "slug": "prince_michael_gopio_nguessan",
+   "espn_player_id": "5331405",
+   "current_team": "fc_challans",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Isaia Hubert",
+   "position": "G"
+  },
+  {
+   "name": "Viktor Sevrin",
+   "position": "G"
+  },
+  {
+   "name": "Nolhan Praud Meunier",
+   "position": "G"
+  },
+  {
+   "name": "Hugo Connan",
+   "position": "D"
+  },
+  {
+   "name": "Jonas Charpentier",
+   "position": "D"
+  },
+  {
+   "name": "Alex Merceron",
+   "position": "D"
+  },
+  {
+   "name": "Clément Chotard",
+   "position": "D"
+  },
+  {
+   "name": "Redouane Tbahriti",
+   "position": "D"
+  },
+  {
+   "name": "Valentin Miroux",
+   "position": "D"
+  },
+  {
+   "name": "Tom Fillaudeau",
+   "position": "D"
+  },
+  {
+   "name": "Hermann Josué",
+   "position": "M"
+  },
+  {
+   "name": "Timothée Ferand",
+   "position": "M"
+  },
+  {
+   "name": "Mathis Clerval",
+   "position": "M"
+  },
+  {
+   "name": "Marc-Antoine Porcher",
+   "position": "M"
+  },
+  {
+   "name": "Noa Raballand",
+   "position": "M"
+  },
+  {
+   "name": "Donovan Delgado",
+   "position": "M"
+  },
+  {
+   "name": "Konan Scherer",
+   "position": "M"
+  },
+  {
+   "name": "Zakaria Boutelioua",
+   "position": "M"
+  },
+  {
+   "name": "Valentin Jean Marie Albert Rémy",
+   "position": "M"
+  },
+  {
+   "name": "Ousmane Soumah",
+   "position": "F"
+  },
+  {
+   "name": "Landry Niaore",
+   "position": "F"
+  },
+  {
+   "name": "Marthy Guillossou",
+   "position": "F"
+  },
+  {
+   "name": "Jimmy Chantel",
+   "position": "F"
+  },
+  {
+   "name": "Mouhsine Fadil",
+   "position": "F"
+  },
+  {
+   "name": "Prince Michael Gopio N’Guessan",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "FC Challans",
+  "built": "2026-11-12T19:03:16.774547-05:00"
+ },
+ "key_players": [
+  "Hugo Connan",
+  "Jonas Charpentier",
+  "Alex Merceron"
+ ],
+ "keeper": "Isaia Hubert",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:03:17.818820-05:00"
+}

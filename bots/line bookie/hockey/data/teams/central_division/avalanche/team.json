@@ -1,0 +1,1624 @@
+{
+ "team_key": "avalanche",
+ "display_name": "Colorado Avalanche",
+ "abbrev": "COL",
+ "espn_team_id": "17",
+ "conference": "Western Conference",
+ "division": "Central Division",
+ "division_key": "central_division",
+ "location": "Colorado",
+ "roster_size": 23,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401892439",
+   "week": null,
+   "date_utc": "2026-10-04T01:00Z",
+   "name": "St. Louis Blues at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892455",
+   "week": null,
+   "date_utc": "2026-10-07T23:30Z",
+   "name": "Colorado Avalanche at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892463",
+   "week": null,
+   "date_utc": "2026-10-09T01:00Z",
+   "name": "Colorado Avalanche at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "7",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892478",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Toronto Maple Leafs at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "6",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892498",
+   "week": null,
+   "date_utc": "2026-10-14T00:45Z",
+   "name": "Colorado Avalanche at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892505",
+   "week": null,
+   "date_utc": "2026-10-15T00:30Z",
+   "name": "Dallas Stars at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892517",
+   "week": null,
+   "date_utc": "2026-10-17T01:00Z",
+   "name": "Pittsburgh Penguins at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892536",
+   "week": null,
+   "date_utc": "2026-10-19T23:00Z",
+   "name": "Colorado Avalanche at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892540",
+   "week": null,
+   "date_utc": "2026-10-20T23:00Z",
+   "name": "Colorado Avalanche at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892565",
+   "week": null,
+   "date_utc": "2026-10-24T01:00Z",
+   "name": "Tampa Bay Lightning at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892580",
+   "week": null,
+   "date_utc": "2026-10-26T00:00Z",
+   "name": "Colorado Avalanche at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892598",
+   "week": null,
+   "date_utc": "2026-10-29T01:00Z",
+   "name": "New Jersey Devils at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892623",
+   "week": null,
+   "date_utc": "2026-11-01T02:00Z",
+   "name": "Calgary Flames at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892631",
+   "week": null,
+   "date_utc": "2026-11-03T01:00Z",
+   "name": "Colorado Avalanche at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892641",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Colorado Avalanche at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892658",
+   "week": null,
+   "date_utc": "2026-11-06T02:30Z",
+   "name": "Nashville Predators at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892671",
+   "week": null,
+   "date_utc": "2026-11-08T02:00Z",
+   "name": "Detroit Red Wings at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892683",
+   "week": null,
+   "date_utc": "2026-11-11T00:00Z",
+   "name": "Colorado Avalanche at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892698",
+   "week": null,
+   "date_utc": "2026-11-13T00:00Z",
+   "name": "Colorado Avalanche at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892711",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Colorado Avalanche at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892741",
+   "week": null,
+   "date_utc": "2026-11-19T02:00Z",
+   "name": "Colorado Avalanche at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892751",
+   "week": null,
+   "date_utc": "2026-11-20T02:00Z",
+   "name": "Anaheim Ducks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892792",
+   "week": null,
+   "date_utc": "2026-11-26T02:30Z",
+   "name": "Montreal Canadiens at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892803",
+   "week": null,
+   "date_utc": "2026-11-27T21:00Z",
+   "name": "Colorado Avalanche at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892820",
+   "week": null,
+   "date_utc": "2026-11-29T02:00Z",
+   "name": "San Jose Sharks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892835",
+   "week": null,
+   "date_utc": "2026-12-02T01:00Z",
+   "name": "Colorado Avalanche at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892845",
+   "week": null,
+   "date_utc": "2026-12-04T00:00Z",
+   "name": "Colorado Avalanche at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports",
+    "KTVD-TV (My20)"
+   ]
+  },
+  {
+   "event_id": "401892865",
+   "week": null,
+   "date_utc": "2026-12-06T00:00Z",
+   "name": "Colorado Avalanche at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892877",
+   "week": null,
+   "date_utc": "2026-12-07T18:00Z",
+   "name": "Colorado Avalanche at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892886",
+   "week": null,
+   "date_utc": "2026-12-09T01:00Z",
+   "name": "Colorado Avalanche at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892919",
+   "week": null,
+   "date_utc": "2026-12-13T02:00Z",
+   "name": "Washington Capitals at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MNMT2",
+    "MNMT"
+   ]
+  },
+  {
+   "event_id": "401892929",
+   "week": null,
+   "date_utc": "2026-12-15T02:00Z",
+   "name": "Utah Mammoth at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401892943",
+   "week": null,
+   "date_utc": "2026-12-17T02:00Z",
+   "name": "New York Islanders at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892959",
+   "week": null,
+   "date_utc": "2026-12-19T02:00Z",
+   "name": "Carolina Hurricanes at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401892977",
+   "week": null,
+   "date_utc": "2026-12-21T01:00Z",
+   "name": "Seattle Kraken at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893011",
+   "week": null,
+   "date_utc": "2026-12-28T01:00Z",
+   "name": "Colorado Avalanche at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KTTV",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893026",
+   "week": null,
+   "date_utc": "2026-12-30T02:00Z",
+   "name": "St. Louis Blues at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401891812",
+   "week": null,
+   "date_utc": "2026-12-31T23:00Z",
+   "name": "Colorado Avalanche at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Rice-Eccles Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893059",
+   "week": null,
+   "date_utc": "2027-01-03T03:00Z",
+   "name": "Colorado Avalanche at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893070",
+   "week": null,
+   "date_utc": "2027-01-05T02:00Z",
+   "name": "Vegas Golden Knights at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893083",
+   "week": null,
+   "date_utc": "2027-01-07T02:30Z",
+   "name": "Ottawa Senators at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893098",
+   "week": null,
+   "date_utc": "2027-01-09T02:00Z",
+   "name": "Seattle Kraken at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893115",
+   "week": null,
+   "date_utc": "2027-01-11T01:00Z",
+   "name": "Nashville Predators at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893122",
+   "week": null,
+   "date_utc": "2027-01-13T00:00Z",
+   "name": "Colorado Avalanche at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893136",
+   "week": null,
+   "date_utc": "2027-01-15T00:30Z",
+   "name": "Colorado Avalanche at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893157",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Colorado Avalanche at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude 2 Sports",
+    "KTVD-TV (My20)"
+   ]
+  },
+  {
+   "event_id": "401893171",
+   "week": null,
+   "date_utc": "2027-01-18T20:00Z",
+   "name": "Vancouver Canucks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893187",
+   "week": null,
+   "date_utc": "2027-01-21T02:00Z",
+   "name": "Boston Bruins at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports",
+    "KTVD-TV (My20)",
+    "KUSA-TV (9NEWS)"
+   ]
+  },
+  {
+   "event_id": "401893202",
+   "week": null,
+   "date_utc": "2027-01-23T01:00Z",
+   "name": "Colorado Avalanche at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893218",
+   "week": null,
+   "date_utc": "2027-01-24T22:00Z",
+   "name": "Dallas Stars at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893237",
+   "week": null,
+   "date_utc": "2027-01-27T02:00Z",
+   "name": "Edmonton Oilers at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports",
+    "KTVD-TV (My20)"
+   ]
+  },
+  {
+   "event_id": "401893245",
+   "week": null,
+   "date_utc": "2027-01-29T01:00Z",
+   "name": "Colorado Avalanche at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893260",
+   "week": null,
+   "date_utc": "2027-01-30T22:00Z",
+   "name": "Buffalo Sabres at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893290",
+   "week": null,
+   "date_utc": "2027-02-10T00:30Z",
+   "name": "Colorado Avalanche at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893300",
+   "week": null,
+   "date_utc": "2027-02-13T00:00Z",
+   "name": "Colorado Avalanche at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893311",
+   "week": null,
+   "date_utc": "2027-02-14T00:00Z",
+   "name": "Colorado Avalanche at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893324",
+   "week": null,
+   "date_utc": "2027-02-15T20:00Z",
+   "name": "Columbus Blue Jackets at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893341",
+   "week": null,
+   "date_utc": "2027-02-18T02:00Z",
+   "name": "Colorado Avalanche at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893366",
+   "week": null,
+   "date_utc": "2027-02-21T03:00Z",
+   "name": "Colorado Avalanche at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports",
+    "KTVD-TV (My20)"
+   ]
+  },
+  {
+   "event_id": "401893380",
+   "week": null,
+   "date_utc": "2027-02-23T02:00Z",
+   "name": "Vegas Golden Knights at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893402",
+   "week": null,
+   "date_utc": "2027-02-26T02:00Z",
+   "name": "Winnipeg Jets at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893417",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "Florida Panthers at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893424",
+   "week": null,
+   "date_utc": "2027-02-28T23:30Z",
+   "name": "Colorado Avalanche at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893438",
+   "week": null,
+   "date_utc": "2027-03-03T01:00Z",
+   "name": "Colorado Avalanche at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893461",
+   "week": null,
+   "date_utc": "2027-03-06T03:00Z",
+   "name": "Colorado Avalanche at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893475",
+   "week": null,
+   "date_utc": "2027-03-07T21:00Z",
+   "name": "Colorado Avalanche at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893492",
+   "week": null,
+   "date_utc": "2027-03-10T02:00Z",
+   "name": "Philadelphia Flyers at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893505",
+   "week": null,
+   "date_utc": "2027-03-12T02:00Z",
+   "name": "New York Rangers at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893514",
+   "week": null,
+   "date_utc": "2027-03-13T23:00Z",
+   "name": "Chicago Blackhawks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893534",
+   "week": null,
+   "date_utc": "2027-03-16T01:30Z",
+   "name": "Edmonton Oilers at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893547",
+   "week": null,
+   "date_utc": "2027-03-18T00:30Z",
+   "name": "Minnesota Wild at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893564",
+   "week": null,
+   "date_utc": "2027-03-20T02:00Z",
+   "name": "Colorado Avalanche at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893579",
+   "week": null,
+   "date_utc": "2027-03-21T21:00Z",
+   "name": "Chicago Blackhawks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893595",
+   "week": null,
+   "date_utc": "2027-03-24T01:30Z",
+   "name": "Utah Mammoth at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893610",
+   "week": null,
+   "date_utc": "2027-03-26T00:00Z",
+   "name": "Colorado Avalanche at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893627",
+   "week": null,
+   "date_utc": "2027-03-27T23:00Z",
+   "name": "Winnipeg Jets at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports",
+    "KTVD-TV (My20)"
+   ]
+  },
+  {
+   "event_id": "401893638",
+   "week": null,
+   "date_utc": "2027-03-30T02:00Z",
+   "name": "Colorado Avalanche at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893649",
+   "week": null,
+   "date_utc": "2027-03-31T02:00Z",
+   "name": "Colorado Avalanche at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893666",
+   "week": null,
+   "date_utc": "2027-04-03T01:00Z",
+   "name": "Los Angeles Kings at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893681",
+   "week": null,
+   "date_utc": "2027-04-04T18:00Z",
+   "name": "Colorado Avalanche at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893700",
+   "week": null,
+   "date_utc": "2027-04-07T02:00Z",
+   "name": "Colorado Avalanche at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893713",
+   "week": null,
+   "date_utc": "2027-04-09T01:00Z",
+   "name": "Colorado Avalanche at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude 2 Sports",
+    "KTVD-TV (My20)",
+    "KUSA-TV (9NEWS)"
+   ]
+  },
+  {
+   "event_id": "401893721",
+   "week": null,
+   "date_utc": "2027-04-10T19:00Z",
+   "name": "Minnesota Wild at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

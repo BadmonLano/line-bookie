@@ -1,0 +1,123 @@
+{
+  "name": "Tosan Evbuomwan",
+  "slug": "tosan_evbuomwan",
+  "espn_player_id": null,
+  "nba_player_id": 1641787,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.466146+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "off_roster",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.048,
+      "ts_pct": 0.0,
+      "efg_pct": 0.0,
+      "ast_pct": 0.0,
+      "reb_pct": 0.087,
+      "oreb_pct": 0.091,
+      "dreb_pct": 0.083,
+      "pie": -0.043,
+      "off_rating": 50.0,
+      "def_rating": 100.0,
+      "net_rating": -50.0,
+      "pace": 108.9,
+      "tov_pct": 0.0
+    },
+    "averages": {
+      "gp": 5,
+      "min": 1.5,
+      "pts": 0.0,
+      "reb": 0.4,
+      "ast": 0.0,
+      "fga": 0.2,
+      "fgm": 0.0,
+      "tpa": 0.0,
+      "tpm": 0.0,
+      "fta": 0.0,
+      "ftm": 0.0,
+      "tov": 0.0,
+      "stl": 0.0,
+      "blk": 0.0
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 1.5,
+          "std": null,
+          "n": 5,
+          "source": "season average"
+        },
+        "fga": {
+          "mean": 0.2,
+          "std": null,
+          "n": 5,
+          "source": "season average"
+        },
+        "tpa": {
+          "mean": 0.0,
+          "std": null,
+          "n": 5,
+          "source": "season average"
+        },
+        "pts": {
+          "mean": 0.0,
+          "std": null,
+          "n": 5,
+          "source": "season average"
+        },
+        "reb": {
+          "mean": 0.4,
+          "std": null,
+          "n": 5,
+          "source": "season average"
+        },
+        "ast": {
+          "mean": 0.0,
+          "std": null,
+          "n": 5,
+          "source": "season average"
+        },
+        "tpm": {
+          "mean": 0.0,
+          "std": null,
+          "n": 5,
+          "source": "season average"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "roster_repair leaguedashplayerstats 2025-26 Regular Season"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.466146+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.466146+00:00",
+  "season_team_abbr": "CHA",
+  "on_roster_season": null,
+  "off_roster_reason": "no 2025-26 minutes for hornets (leaguedashplayerstats TeamID=1610612766). Likely an offseason arrival whose stats belong to another team.",
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "hornets",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:38.753433+00:00"
+  }
+}

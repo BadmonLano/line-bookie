@@ -1,0 +1,653 @@
+{
+ "team_key": "ic_croix",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "IC Croix",
+ "abbrev": "ICC",
+ "espn_team_id": "16916",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Tanguy Vincent",
+   "slug": "tanguy_vincent",
+   "espn_player_id": "378088",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Guiliano Marchione",
+   "slug": "guiliano_marchione",
+   "espn_player_id": "415915",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Robert",
+   "slug": "hugo_robert",
+   "espn_player_id": "223377",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anzo Lesage",
+   "slug": "anzo_lesage",
+   "espn_player_id": "356772",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Arthur Garcia",
+   "slug": "arthur_garcia",
+   "espn_player_id": "415909",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kamil Ouraghi",
+   "slug": "kamil_ouraghi",
+   "espn_player_id": "415916",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxime Louchart",
+   "slug": "maxime_louchart",
+   "espn_player_id": "415918",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Lefebvre",
+   "slug": "thomas_lefebvre",
+   "espn_player_id": "5329521",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Sylla",
+   "slug": "theo_sylla",
+   "espn_player_id": "5329523",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Stephanas Kamondji Pandamabwe",
+   "slug": "stephanas_kamondji_pandamabwe",
+   "espn_player_id": "5329524",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noam Mohamed Ben Loucif",
+   "slug": "noam_mohamed_ben_loucif",
+   "espn_player_id": "5329525",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Brian Obino",
+   "slug": "brian_obino",
+   "espn_player_id": "121582",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lilian Lorthiois",
+   "slug": "lilian_lorthiois",
+   "espn_player_id": "197994",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sofiane Mihoubi",
+   "slug": "sofiane_mihoubi",
+   "espn_player_id": "284327",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Lachaab",
+   "slug": "mohamed_lachaab",
+   "espn_player_id": "332847",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adam Iquioussen",
+   "slug": "adam_iquioussen",
+   "espn_player_id": "415910",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Moustapha Fall",
+   "slug": "moustapha_fall",
+   "espn_player_id": "5329522",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Jean-Michel Vanbaleghem",
+   "slug": "valentin_jean_michel_vanbaleghem",
+   "espn_player_id": "5329526",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sékou Camara",
+   "slug": "sekou_camara",
+   "espn_player_id": "5329528",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ahmed Rachid Bouzar",
+   "slug": "ahmed_rachid_bouzar",
+   "espn_player_id": "5329530",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Rémi Burnel",
+   "slug": "remi_burnel",
+   "espn_player_id": "197995",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ryad Habbas",
+   "slug": "ryad_habbas",
+   "espn_player_id": "252381",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Fares Hassani",
+   "slug": "fares_hassani",
+   "espn_player_id": "5329529",
+   "current_team": "ic_croix",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Tanguy Vincent",
+   "position": "G"
+  },
+  {
+   "name": "Guiliano Marchione",
+   "position": "G"
+  },
+  {
+   "name": "Hugo Robert",
+   "position": "D"
+  },
+  {
+   "name": "Anzo Lesage",
+   "position": "D"
+  },
+  {
+   "name": "Arthur Garcia",
+   "position": "D"
+  },
+  {
+   "name": "Kamil Ouraghi",
+   "position": "D"
+  },
+  {
+   "name": "Maxime Louchart",
+   "position": "D"
+  },
+  {
+   "name": "Thomas Lefebvre",
+   "position": "D"
+  },
+  {
+   "name": "Théo Sylla",
+   "position": "D"
+  },
+  {
+   "name": "Stephanas Kamondji Pandamabwe",
+   "position": "D"
+  },
+  {
+   "name": "Noam Mohamed Ben Loucif",
+   "position": "D"
+  },
+  {
+   "name": "Brian Obino",
+   "position": "M"
+  },
+  {
+   "name": "Lilian Lorthiois",
+   "position": "M"
+  },
+  {
+   "name": "Sofiane Mihoubi",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Lachaab",
+   "position": "M"
+  },
+  {
+   "name": "Adam Iquioussen",
+   "position": "M"
+  },
+  {
+   "name": "Moustapha Fall",
+   "position": "M"
+  },
+  {
+   "name": "Valentin Jean-Michel Vanbaleghem",
+   "position": "M"
+  },
+  {
+   "name": "Sékou Camara",
+   "position": "M"
+  },
+  {
+   "name": "Ahmed Rachid Bouzar",
+   "position": "M"
+  },
+  {
+   "name": "Rémi Burnel",
+   "position": "F"
+  },
+  {
+   "name": "Ryad Habbas",
+   "position": "F"
+  },
+  {
+   "name": "Fares Hassani",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4761,
+  "def": 2.1003,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "IC Croix",
+  "built": "2026-11-12T19:01:32.547444-05:00"
+ },
+ "key_players": [
+  "Hugo Robert",
+  "Anzo Lesage",
+  "Arthur Garcia"
+ ],
+ "keeper": "Tanguy Vincent",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:33.542175-05:00"
+}

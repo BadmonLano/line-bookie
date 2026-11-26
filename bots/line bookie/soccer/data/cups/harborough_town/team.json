@@ -1,0 +1,869 @@
+{
+ "team_key": "harborough_town",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Harborough Town",
+ "abbrev": "HAR",
+ "espn_team_id": "22468",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Elliott Taylor",
+   "slug": "elliott_taylor",
+   "espn_player_id": "180415",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jake Laban",
+   "slug": "jake_laban",
+   "espn_player_id": "353438",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Beriszl Asante",
+   "slug": "beriszl_asante",
+   "espn_player_id": "3101272",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Alexander Fisher",
+   "slug": "alexander_fisher",
+   "espn_player_id": "3107299",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Mitchell Gary Kahan",
+   "slug": "mitchell_gary_kahan",
+   "espn_player_id": "3128312",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Alex Morris",
+   "slug": "alex_morris",
+   "espn_player_id": "24695",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 44,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Liam Dolman",
+   "slug": "liam_dolman",
+   "espn_player_id": "67496",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 39,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Rory Mcauley",
+   "slug": "rory_mcauley",
+   "espn_player_id": "125504",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Paul Malone",
+   "slug": "paul_malone",
+   "espn_player_id": "157439",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Eliot Putman",
+   "slug": "eliot_putman",
+   "espn_player_id": "353440",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Walsh",
+   "slug": "josh_walsh",
+   "espn_player_id": "394234",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Silvio Bello Olabode",
+   "slug": "silvio_bello_olabode",
+   "espn_player_id": "3107301",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Michael Jacobs",
+   "slug": "michael_jacobs",
+   "espn_player_id": "138626",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Rob Morgan",
+   "slug": "rob_morgan",
+   "espn_player_id": "146564",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Devon Kelly-Evans",
+   "slug": "devon_kelly_evans",
+   "espn_player_id": "223983",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Callum Powell",
+   "slug": "callum_powell",
+   "espn_player_id": "238483",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "George Carline",
+   "slug": "george_carline",
+   "espn_player_id": "250563",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Samuel Osborne",
+   "slug": "samuel_osborne",
+   "espn_player_id": "251500",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Dempsey Arlott-John",
+   "slug": "dempsey_arlott_john",
+   "espn_player_id": "298527",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Connor Kennedy",
+   "slug": "connor_kennedy",
+   "espn_player_id": "395531",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Archie O'Donnell",
+   "slug": "archie_o_donnell",
+   "espn_player_id": "3101273",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Bakari Furbert",
+   "slug": "bakari_furbert",
+   "espn_player_id": "3101275",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Prince Mancinelli",
+   "slug": "prince_mancinelli",
+   "espn_player_id": "3107300",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Lovell Edwards",
+   "slug": "lovell_edwards",
+   "espn_player_id": "3107404",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Leighton Mcwilliams",
+   "slug": "leighton_mcwilliams",
+   "espn_player_id": "3145372",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Britt Assombalonga",
+   "slug": "britt_assombalonga",
+   "espn_player_id": "157865",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Terell Pennant",
+   "slug": "terell_pennant",
+   "espn_player_id": "290743",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jutorre Burgess",
+   "slug": "jutorre_burgess",
+   "espn_player_id": "395541",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Riley O'Sullivan",
+   "slug": "riley_o_sullivan",
+   "espn_player_id": "395555",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "John Shamalo",
+   "slug": "john_shamalo",
+   "espn_player_id": "416553",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joshua Toluwaloju",
+   "slug": "joshua_toluwaloju",
+   "espn_player_id": "3124613",
+   "current_team": "harborough_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Elliott Taylor",
+   "position": "G"
+  },
+  {
+   "name": "Jake Laban",
+   "position": "G"
+  },
+  {
+   "name": "Beriszl Asante",
+   "position": "G"
+  },
+  {
+   "name": "Alexander Fisher",
+   "position": "G"
+  },
+  {
+   "name": "Mitchell Gary Kahan",
+   "position": "G"
+  },
+  {
+   "name": "Alex Morris",
+   "position": "D"
+  },
+  {
+   "name": "Liam Dolman",
+   "position": "D"
+  },
+  {
+   "name": "Rory Mcauley",
+   "position": "D"
+  },
+  {
+   "name": "Paul Malone",
+   "position": "D"
+  },
+  {
+   "name": "Eliot Putman",
+   "position": "D"
+  },
+  {
+   "name": "Josh Walsh",
+   "position": "D"
+  },
+  {
+   "name": "Silvio Bello Olabode",
+   "position": "D"
+  },
+  {
+   "name": "Michael Jacobs",
+   "position": "M"
+  },
+  {
+   "name": "Rob Morgan",
+   "position": "M"
+  },
+  {
+   "name": "Devon Kelly-Evans",
+   "position": "M"
+  },
+  {
+   "name": "Callum Powell",
+   "position": "M"
+  },
+  {
+   "name": "George Carline",
+   "position": "M"
+  },
+  {
+   "name": "Samuel Osborne",
+   "position": "M"
+  },
+  {
+   "name": "Dempsey Arlott-John",
+   "position": "M"
+  },
+  {
+   "name": "Connor Kennedy",
+   "position": "M"
+  },
+  {
+   "name": "Archie O'Donnell",
+   "position": "M"
+  },
+  {
+   "name": "Bakari Furbert",
+   "position": "M"
+  },
+  {
+   "name": "Prince Mancinelli",
+   "position": "M"
+  },
+  {
+   "name": "Lovell Edwards",
+   "position": "M"
+  },
+  {
+   "name": "Leighton Mcwilliams",
+   "position": "M"
+  },
+  {
+   "name": "Britt Assombalonga",
+   "position": "F"
+  },
+  {
+   "name": "Terell Pennant",
+   "position": "F"
+  },
+  {
+   "name": "Jutorre Burgess",
+   "position": "F"
+  },
+  {
+   "name": "Riley O'Sullivan",
+   "position": "F"
+  },
+  {
+   "name": "John Shamalo",
+   "position": "F"
+  },
+  {
+   "name": "Joshua Toluwaloju",
+   "position": "F"
+  }
+ ],
+ "roster_size": 31,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Harborough Town",
+  "built": "2026-10-26T17:20:55.615670-04:00"
+ },
+ "key_players": [
+  "Alex Morris",
+  "Liam Dolman",
+  "Rory Mcauley"
+ ],
+ "keeper": "Elliott Taylor",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:57.451455-04:00"
+}

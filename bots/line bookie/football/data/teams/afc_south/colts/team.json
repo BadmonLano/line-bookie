@@ -1,0 +1,320 @@
+{
+ "team_key": "colts",
+ "display_name": "Indianapolis Colts",
+ "abbrev": "IND",
+ "espn_team_id": "11",
+ "conference": "AFC",
+ "division": "AFC South",
+ "division_key": "afc_south",
+ "location": "Indianapolis",
+ "roster_size": 76,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872659",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Baltimore Ravens at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "41",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872945",
+   "week": 2,
+   "date_utc": "2026-09-21T00:20Z",
+   "name": "Indianapolis Colts at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "30",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872951",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Houston Texans at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "19",
+   "away_score": "17",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872965",
+   "week": 4,
+   "date_utc": "2026-10-04T13:30Z",
+   "name": "Indianapolis Colts at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Tottenham Hotspur Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "30",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401872985",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Indianapolis Colts at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "34",
+   "away_score": "22",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873003",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Tennessee Titans at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "26",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873014",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Indianapolis Colts at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "10",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873028",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Indianapolis Colts at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873040",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Dallas Cowboys at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873059",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Miami Dolphins at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873066",
+   "week": 11,
+   "date_utc": "2026-11-20T01:15Z",
+   "name": "Indianapolis Colts at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873088",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "New York Giants at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873114",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Indianapolis Colts at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873131",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Indianapolis Colts at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873145",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Cincinnati Bengals at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873162",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Indianapolis Colts at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873177",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Jacksonville Jaguars at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

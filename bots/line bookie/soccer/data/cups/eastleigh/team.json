@@ -1,0 +1,761 @@
+{
+ "team_key": "eastleigh",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Eastleigh",
+ "abbrev": "ELH",
+ "espn_team_id": "3897",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Nick Townsend",
+   "slug": "nick_townsend",
+   "espn_player_id": "181481",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Jeffries",
+   "slug": "josh_jeffries",
+   "espn_player_id": "199167",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "15",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "George Michael Bridi",
+   "slug": "george_michael_bridi",
+   "espn_player_id": "3141496",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "34",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jake Caprice",
+   "slug": "jake_caprice",
+   "espn_player_id": "162326",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Aaron Pierre",
+   "slug": "aaron_pierre",
+   "espn_player_id": "180568",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ibrahim Bakare",
+   "slug": "ibrahim_bakare",
+   "espn_player_id": "290862",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tommy Dobson-Ventura",
+   "slug": "tommy_dobson_ventura",
+   "espn_player_id": "355357",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Nicholas Akoto",
+   "slug": "nicholas_akoto",
+   "espn_player_id": "360296",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ben Drake",
+   "slug": "ben_drake",
+   "espn_player_id": "402937",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Reece Johnson",
+   "slug": "reece_johnson",
+   "espn_player_id": "408684",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Coby Killick",
+   "slug": "coby_killick",
+   "espn_player_id": "408766",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Abd-Al-Ali Morakinyo Olaposi Koiki",
+   "slug": "abd_al_ali_morakinyo_olaposi_koiki",
+   "espn_player_id": "5323854",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jonny Williams",
+   "slug": "jonny_williams",
+   "espn_player_id": "24675",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jordan Cousins",
+   "slug": "jordan_cousins",
+   "espn_player_id": "154330",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Will Randall",
+   "slug": "will_randall",
+   "espn_player_id": "201894",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Temitope Eweka",
+   "slug": "temitope_eweka",
+   "espn_player_id": "251515",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Lundstram",
+   "slug": "josh_lundstram",
+   "espn_player_id": "257375",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Nelson Khumbeni",
+   "slug": "nelson_khumbeni",
+   "espn_player_id": "294329",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Dion Rankine",
+   "slug": "dion_rankine",
+   "espn_player_id": "308220",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Harry Sidwell",
+   "slug": "harry_sidwell",
+   "espn_player_id": "387743",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Connor Underhill",
+   "slug": "connor_underhill",
+   "espn_player_id": "395995",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ilya Ihnatenko",
+   "slug": "ilya_ihnatenko",
+   "espn_player_id": "3145315",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "35",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Oliver Hawkins",
+   "slug": "oliver_hawkins",
+   "espn_player_id": "213538",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Hady Ghandour",
+   "slug": "hady_ghandour",
+   "espn_player_id": "308242",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Aaron Blair",
+   "slug": "aaron_blair",
+   "espn_player_id": "325414",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Dickov",
+   "slug": "max_dickov",
+   "espn_player_id": "409312",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Barney Stone",
+   "slug": "barney_stone",
+   "espn_player_id": "409822",
+   "current_team": "eastleigh",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Nick Townsend",
+   "position": "G"
+  },
+  {
+   "name": "Josh Jeffries",
+   "position": "G"
+  },
+  {
+   "name": "George Michael Bridi",
+   "position": "G"
+  },
+  {
+   "name": "Jake Caprice",
+   "position": "D"
+  },
+  {
+   "name": "Aaron Pierre",
+   "position": "D"
+  },
+  {
+   "name": "Ibrahim Bakare",
+   "position": "D"
+  },
+  {
+   "name": "Tommy Dobson-Ventura",
+   "position": "D"
+  },
+  {
+   "name": "Nicholas Akoto",
+   "position": "D"
+  },
+  {
+   "name": "Ben Drake",
+   "position": "D"
+  },
+  {
+   "name": "Reece Johnson",
+   "position": "D"
+  },
+  {
+   "name": "Coby Killick",
+   "position": "D"
+  },
+  {
+   "name": "Abd-Al-Ali Morakinyo Olaposi Koiki",
+   "position": "D"
+  },
+  {
+   "name": "Jonny Williams",
+   "position": "M"
+  },
+  {
+   "name": "Jordan Cousins",
+   "position": "M"
+  },
+  {
+   "name": "Will Randall",
+   "position": "M"
+  },
+  {
+   "name": "Temitope Eweka",
+   "position": "M"
+  },
+  {
+   "name": "Josh Lundstram",
+   "position": "M"
+  },
+  {
+   "name": "Nelson Khumbeni",
+   "position": "M"
+  },
+  {
+   "name": "Dion Rankine",
+   "position": "M"
+  },
+  {
+   "name": "Harry Sidwell",
+   "position": "M"
+  },
+  {
+   "name": "Connor Underhill",
+   "position": "M"
+  },
+  {
+   "name": "Ilya Ihnatenko",
+   "position": "M"
+  },
+  {
+   "name": "Oliver Hawkins",
+   "position": "F"
+  },
+  {
+   "name": "Hady Ghandour",
+   "position": "F"
+  },
+  {
+   "name": "Aaron Blair",
+   "position": "F"
+  },
+  {
+   "name": "Max Dickov",
+   "position": "F"
+  },
+  {
+   "name": "Barney Stone",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4767,
+  "def": 2.0979,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Eastleigh",
+  "built": "2026-10-26T17:20:25.800885-04:00"
+ },
+ "key_players": [
+  "Jake Caprice",
+  "Aaron Pierre",
+  "Ibrahim Bakare"
+ ],
+ "keeper": "Nick Townsend",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:27.812707-04:00"
+}

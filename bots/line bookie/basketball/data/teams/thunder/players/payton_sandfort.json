@@ -1,0 +1,123 @@
+{
+  "name": "Payton Sandfort",
+  "slug": "payton_sandfort",
+  "espn_player_id": null,
+  "nba_player_id": 1642362,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.654671+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.186,
+      "ts_pct": 0.63,
+      "efg_pct": 0.635,
+      "ast_pct": 0.0,
+      "reb_pct": 0.075,
+      "oreb_pct": 0.014,
+      "dreb_pct": 0.145,
+      "pie": 0.066,
+      "off_rating": 111.8,
+      "def_rating": 125.7,
+      "net_rating": -14.0,
+      "pace": 103.07,
+      "tov_pct": 3.4
+    },
+    "averages": {
+      "gp": 4,
+      "min": 15.8,
+      "pts": 8.8,
+      "reb": 2.5,
+      "ast": 0.0,
+      "fga": 6.5,
+      "fgm": 3.3,
+      "tpa": 4.3,
+      "tpm": 1.8,
+      "fta": 1.0,
+      "ftm": 0.5,
+      "tov": 0.3,
+      "stl": 0.3,
+      "blk": 0.0
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 15.8,
+          "std": null,
+          "n": 4,
+          "source": "2025-26 stint with thunder"
+        },
+        "fga": {
+          "mean": 6.5,
+          "std": null,
+          "n": 4,
+          "source": "2025-26 stint with thunder"
+        },
+        "tpa": {
+          "mean": 4.3,
+          "std": null,
+          "n": 4,
+          "source": "2025-26 stint with thunder"
+        },
+        "pts": {
+          "mean": 8.8,
+          "std": null,
+          "n": 4,
+          "source": "2025-26 stint with thunder"
+        },
+        "reb": {
+          "mean": 2.5,
+          "std": null,
+          "n": 4,
+          "source": "2025-26 stint with thunder"
+        },
+        "ast": {
+          "mean": 0.0,
+          "std": null,
+          "n": 4,
+          "source": "2025-26 stint with thunder"
+        },
+        "tpm": {
+          "mean": 1.8,
+          "std": null,
+          "n": 4,
+          "source": "2025-26 stint with thunder"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612760 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.654671+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.654671+00:00",
+  "season_team_abbr": "OKC",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "thunder",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:46.237667+00:00"
+  }
+}

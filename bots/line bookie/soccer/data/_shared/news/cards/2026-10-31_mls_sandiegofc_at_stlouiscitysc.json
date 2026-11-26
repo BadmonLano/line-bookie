@@ -1,0 +1,342 @@
+{
+ "fixture": {
+  "event_id": "761926",
+  "league": "mls",
+  "code": "usa.1",
+  "tip": "2026-10-31T19:00:00+00:00",
+  "hours_to_tip": 0.23,
+  "et_date": "2026-10-31",
+  "home": "St. Louis CITY SC",
+  "away": "San Diego FC",
+  "home_id": "21812",
+  "away_id": "22529"
+ },
+ "generated_at": "2026-10-31T14:50:08-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "St. Louis City unbeaten run reaches record 21 after draw with Whitecaps",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-15T02:58:34+00:00",
+   "verify": {
+    "age_h": 399.8,
+    "window_h": 720.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50185774/st-louis-unbeaten-run-record-21-whitecaps",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "St. Louis unbeaten run up to 20 games, tying Red Bulls' MLS record",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-12T18:51:18+00:00",
+   "verify": {
+    "age_h": 455.9,
+    "window_h": 720.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50167548/st-louis-unbeaten-20-games-tying-red-bulls-mls-record",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Roman Bürki is listed out under the concussion protocol for St. Louis CITY SC's match against San Diego FC.",
+   "players": [
+    "Roman Bürki"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.foxsports.com/articles/soccer/saint-louis-city-sc-looks-to-break-losing-streak-in-matchup-with-san-diego-fc",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Alex Matan is listed out with a lower-leg injury for St. Louis CITY SC against San Diego FC.",
+   "players": [
+    "Alex Matan"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.foxsports.com/articles/soccer/saint-louis-city-sc-looks-to-break-losing-streak-in-matchup-with-san-diego-fc",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Célio Pompeu is listed out with a knee injury for St. Louis CITY SC against San Diego FC.",
+   "players": [
+    "Célio Pompeu"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.foxsports.com/articles/soccer/saint-louis-city-sc-looks-to-break-losing-streak-in-matchup-with-san-diego-fc",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Elias Achouri is listed out with a lower-body injury for San Diego FC against St. Louis CITY SC.",
+   "players": [
+    "Elias Achouri"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:00:00+00:00",
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/mls-player-status-report-matchday-34-saturday-october-31-sunday-november-1",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.foxsports.com/articles/soccer/saint-louis-city-sc-looks-to-break-losing-streak-in-matchup-with-san-diego-fc",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "St. Louis CITY SC is on a three-game MLS losing streak and, with two matches left, trails FC Dallas by three points for the West's No. 2 seed while level with Houston.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-29T21:09:00+00:00",
+   "verify": {
+    "age_h": 45.6,
+    "window_h": 720.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/st-louis-city-seek-bounce-back-against-san-diego-fc",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-to-host-san-diego-fc-in-walmart-saturday-showdown-for-final-regular-season-match-at-energizer-park",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "San Diego FC was eliminated from Audi 2026 MLS Cup Playoff contention after a 4-1 loss at Vancouver Whitecaps FC on Wednesday and is playing out its final two regular-season matches.",
+   "players": [],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-29T21:09:00+00:00",
+   "verify": {
+    "age_h": 45.6,
+    "window_h": 720.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.mlssoccer.com/news/st-louis-city-seek-bounce-back-against-san-diego-fc",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.sandiegofc.com/news/match-preview-stl-2026",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "rest",
+   "status": "verified",
+   "claim": "San Diego FC is on the second leg of a two-match road trip, facing St. Louis CITY SC three days after Wednesday's match in Vancouver.",
+   "players": [],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T21:08:00+00:00",
+   "verify": {
+    "age_h": 21.6,
+    "window_h": 30.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sandiegofc.com/news/match-preview-stl-2026",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-to-host-san-diego-fc-in-walmart-saturday-showdown-for-final-regular-season-match-at-energizer-park",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "San Diego FC beat St. Louis CITY SC 2-0 on March 1, with Anders Dreyer and Marcus Ingvartsen scoring, in the clubs' only previous 2026 meeting.",
+   "players": [
+    "Anders Dreyer",
+    "Marcus Ingvartsen"
+   ],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-29T19:38:00+00:00",
+   "verify": {
+    "age_h": 47.1,
+    "window_h": 720.2,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.stlcitysc.com/news/match-preview-st-louis-city-sc-to-host-san-diego-fc-in-walmart-saturday-showdown-for-final-regular-season-match-at-energizer-park",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.sandiegofc.com/news/match-preview-stl-2026",
+     "tier": "reported"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "kind": "congestion",
+   "status": "unverified",
+   "claim": "Saturday is St. Louis CITY SC's seventh match in 21 days, and Yoann Damet said the team has often had only one or two days to prepare.",
+   "players": [],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T22:46:00+00:00",
+   "verify": {
+    "age_h": 20.0,
+    "window_h": 168.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://deadspin.com/st-louis-city-aims-to-get-momentum-back-vs-san-diego-fc/",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  },
+  {
+   "kind": "coach_comment",
+   "status": "unverified",
+   "claim": "Yoann Damet said St. Louis CITY SC's last three league results were disappointing and tied that slide to limited training time between matches.",
+   "players": [
+    "Yoann Damet"
+   ],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T22:46:00+00:00",
+   "verify": {
+    "age_h": 20.0,
+    "window_h": 48.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://deadspin.com/st-louis-city-aims-to-get-momentum-back-vs-san-diego-fc/",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  },
+  {
+   "kind": "role",
+   "status": "unverified",
+   "claim": "Mikey Varas said some San Diego FC players who have had fewer opportunities will get chances in this match so the club can evaluate what it has.",
+   "players": [],
+   "direction": null,
+   "stat": "min",
+   "published": "2026-10-30T22:46:00+00:00",
+   "verify": {
+    "age_h": 20.0,
+    "window_h": 72.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://deadspin.com/st-louis-city-aims-to-get-momentum-back-vs-san-diego-fc/",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  }
+ ],
+ "stale_count": 5
+}

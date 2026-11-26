@@ -1,0 +1,16 @@
+{
+ "season": "2026-27",
+ "what": "Static context for narrative.py. CONTEXT ONLY except the home-opener edge, which is computed from the schedule, not from this file. Keys for national_tv: 'YYYY-MM-DD|away_folder@home_folder' (ET date).",
+ "defending_champion": "knicks",
+ "defending_champion_source": "NBC Sports press release 2026-08-11 (Knicks 2026 champions, banner night Oct 20 vs PHI)",
+ "national_tv": {
+  "2026-10-20|celtics@pistons": "NBC/Peacock",
+  "2026-10-20|sixers@knicks": "NBC/Peacock",
+  "2026-10-20|thunder@spurs": "NBC/Peacock",
+  "2026-10-26|warriors@nuggets": "Peacock",
+  "2026-10-27|pistons@knicks": "NBC/Peacock",
+  "2026-10-27|trailblazers@lakers": "NBC/Peacock"
+ },
+ "national_tv_source": "nbc.com/nbc-insider/nba-on-nbc-schedule-2026-2027 (checked 2026-10-17)",
+ "updated_at": "2026-10-17"
+}

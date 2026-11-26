@@ -1,0 +1,1602 @@
+{
+ "team_key": "rangers",
+ "display_name": "New York Rangers",
+ "abbrev": "NYR",
+ "espn_team_id": "13",
+ "conference": "Eastern Conference",
+ "division": "Metropolitan Division",
+ "division_key": "metropolitan_division",
+ "location": "New York",
+ "roster_size": 30,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891819",
+   "week": null,
+   "date_utc": "2026-10-01T23:00Z",
+   "name": "Tampa Bay Lightning at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891803",
+   "week": null,
+   "date_utc": "2026-10-02T22:30Z",
+   "name": "New York Rangers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "2",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892443",
+   "week": null,
+   "date_utc": "2026-10-04T22:00Z",
+   "name": "Utah Mammoth at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892452",
+   "week": null,
+   "date_utc": "2026-10-06T23:30Z",
+   "name": "New York Islanders at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892466",
+   "week": null,
+   "date_utc": "2026-10-09T23:00Z",
+   "name": "New York Rangers at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "1",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892483",
+   "week": null,
+   "date_utc": "2026-10-11T22:00Z",
+   "name": "Vancouver Canucks at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892493",
+   "week": null,
+   "date_utc": "2026-10-13T23:15Z",
+   "name": "Tampa Bay Lightning at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892511",
+   "week": null,
+   "date_utc": "2026-10-15T23:00Z",
+   "name": "New York Rangers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892527",
+   "week": null,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "New York Rangers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892535",
+   "week": null,
+   "date_utc": "2026-10-19T23:00Z",
+   "name": "Anaheim Ducks at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892553",
+   "week": null,
+   "date_utc": "2026-10-22T23:00Z",
+   "name": "New York Rangers at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892569",
+   "week": null,
+   "date_utc": "2026-10-24T23:00Z",
+   "name": "New York Rangers at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "4",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892582",
+   "week": null,
+   "date_utc": "2026-10-26T23:00Z",
+   "name": "Los Angeles Kings at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "6",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892627",
+   "week": null,
+   "date_utc": "2026-11-01T23:00Z",
+   "name": "Edmonton Oilers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892637",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "St. Louis Blues at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892653",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Philadelphia Flyers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892664",
+   "week": null,
+   "date_utc": "2026-11-07T22:00Z",
+   "name": "New York Rangers at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892680",
+   "week": null,
+   "date_utc": "2026-11-10T01:00Z",
+   "name": "New York Rangers at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892691",
+   "week": null,
+   "date_utc": "2026-11-12T00:30Z",
+   "name": "New York Rangers at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892706",
+   "week": null,
+   "date_utc": "2026-11-14T02:00Z",
+   "name": "New York Rangers at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892726",
+   "week": null,
+   "date_utc": "2026-11-17T00:30Z",
+   "name": "Montreal Canadiens at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892768",
+   "week": null,
+   "date_utc": "2026-11-22T17:30Z",
+   "name": "Carolina Hurricanes at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892782",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "New York Rangers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892806",
+   "week": null,
+   "date_utc": "2026-11-27T22:30Z",
+   "name": "New York Rangers at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892814",
+   "week": null,
+   "date_utc": "2026-11-29T00:00Z",
+   "name": "Calgary Flames at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892826",
+   "week": null,
+   "date_utc": "2026-12-01T00:00Z",
+   "name": "Carolina Hurricanes at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892846",
+   "week": null,
+   "date_utc": "2026-12-04T00:00Z",
+   "name": "San Jose Sharks at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892865",
+   "week": null,
+   "date_utc": "2026-12-06T00:00Z",
+   "name": "Colorado Avalanche at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892879",
+   "week": null,
+   "date_utc": "2026-12-08T00:00Z",
+   "name": "New Jersey Devils at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892885",
+   "week": null,
+   "date_utc": "2026-12-09T00:00Z",
+   "name": "New York Rangers at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892905",
+   "week": null,
+   "date_utc": "2026-12-12T00:00Z",
+   "name": "New York Rangers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892923",
+   "week": null,
+   "date_utc": "2026-12-13T23:00Z",
+   "name": "Columbus Blue Jackets at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892934",
+   "week": null,
+   "date_utc": "2026-12-16T00:00Z",
+   "name": "New York Rangers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892942",
+   "week": null,
+   "date_utc": "2026-12-17T00:30Z",
+   "name": "New York Rangers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892955",
+   "week": null,
+   "date_utc": "2026-12-19T00:00Z",
+   "name": "Nashville Predators at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892975",
+   "week": null,
+   "date_utc": "2026-12-21T00:00Z",
+   "name": "New York Rangers at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892985",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "New Jersey Devils at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893007",
+   "week": null,
+   "date_utc": "2026-12-27T22:00Z",
+   "name": "New York Rangers at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893022",
+   "week": null,
+   "date_utc": "2026-12-30T00:00Z",
+   "name": "Detroit Red Wings at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893041",
+   "week": null,
+   "date_utc": "2027-01-01T02:00Z",
+   "name": "New York Rangers at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893062",
+   "week": null,
+   "date_utc": "2027-01-03T23:00Z",
+   "name": "Columbus Blue Jackets at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893074",
+   "week": null,
+   "date_utc": "2027-01-06T00:00Z",
+   "name": "New York Rangers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893088",
+   "week": null,
+   "date_utc": "2027-01-08T00:00Z",
+   "name": "Chicago Blackhawks at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893113",
+   "week": null,
+   "date_utc": "2027-01-10T03:00Z",
+   "name": "New York Rangers at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893119",
+   "week": null,
+   "date_utc": "2027-01-12T03:00Z",
+   "name": "New York Rangers at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893129",
+   "week": null,
+   "date_utc": "2027-01-13T03:00Z",
+   "name": "New York Rangers at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893150",
+   "week": null,
+   "date_utc": "2027-01-16T17:00Z",
+   "name": "Boston Bruins at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893165",
+   "week": null,
+   "date_utc": "2027-01-17T23:00Z",
+   "name": "Dallas Stars at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893180",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Philadelphia Flyers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893197",
+   "week": null,
+   "date_utc": "2027-01-22T01:00Z",
+   "name": "New York Rangers at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893213",
+   "week": null,
+   "date_utc": "2027-01-24T01:00Z",
+   "name": "New York Rangers at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893223",
+   "week": null,
+   "date_utc": "2027-01-26T00:00Z",
+   "name": "Seattle Kraken at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893239",
+   "week": null,
+   "date_utc": "2027-01-28T00:30Z",
+   "name": "Florida Panthers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893254",
+   "week": null,
+   "date_utc": "2027-01-30T00:00Z",
+   "name": "New York Rangers at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893262",
+   "week": null,
+   "date_utc": "2027-01-31T00:00Z",
+   "name": "New York Rangers at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893281",
+   "week": null,
+   "date_utc": "2027-02-04T00:30Z",
+   "name": "Winnipeg Jets at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893301",
+   "week": null,
+   "date_utc": "2027-02-13T00:00Z",
+   "name": "New York Islanders at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893319",
+   "week": null,
+   "date_utc": "2027-02-14T18:00Z",
+   "name": "New York Rangers at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893323",
+   "week": null,
+   "date_utc": "2027-02-15T23:00Z",
+   "name": "Buffalo Sabres at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893347",
+   "week": null,
+   "date_utc": "2027-02-19T00:00Z",
+   "name": "New York Rangers at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893359",
+   "week": null,
+   "date_utc": "2027-02-20T17:30Z",
+   "name": "New York Rangers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893368",
+   "week": null,
+   "date_utc": "2027-02-21T18:00Z",
+   "name": "New York Rangers at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893385",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "New York Rangers at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893404",
+   "week": null,
+   "date_utc": "2027-02-27T00:00Z",
+   "name": "Washington Capitals at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893422",
+   "week": null,
+   "date_utc": "2027-02-28T18:00Z",
+   "name": "New York Rangers at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401893440",
+   "week": null,
+   "date_utc": "2027-03-04T00:00Z",
+   "name": "Boston Bruins at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893463",
+   "week": null,
+   "date_utc": "2027-03-06T20:00Z",
+   "name": "New York Rangers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893477",
+   "week": null,
+   "date_utc": "2027-03-08T00:00Z",
+   "name": "Vegas Golden Knights at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893493",
+   "week": null,
+   "date_utc": "2027-03-10T02:00Z",
+   "name": "New York Rangers at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893505",
+   "week": null,
+   "date_utc": "2027-03-12T02:00Z",
+   "name": "New York Rangers at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893523",
+   "week": null,
+   "date_utc": "2027-03-14T03:00Z",
+   "name": "New York Rangers at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893539",
+   "week": null,
+   "date_utc": "2027-03-16T23:00Z",
+   "name": "Ottawa Senators at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893556",
+   "week": null,
+   "date_utc": "2027-03-18T23:00Z",
+   "name": "Toronto Maple Leafs at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893573",
+   "week": null,
+   "date_utc": "2027-03-21T00:00Z",
+   "name": "Pittsburgh Penguins at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893580",
+   "week": null,
+   "date_utc": "2027-03-22T00:00Z",
+   "name": "Washington Capitals at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893591",
+   "week": null,
+   "date_utc": "2027-03-24T00:00Z",
+   "name": "New York Rangers at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893605",
+   "week": null,
+   "date_utc": "2027-03-25T23:00Z",
+   "name": "New York Rangers at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893624",
+   "week": null,
+   "date_utc": "2027-03-27T23:00Z",
+   "name": "New York Rangers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893636",
+   "week": null,
+   "date_utc": "2027-03-29T23:00Z",
+   "name": "Minnesota Wild at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893654",
+   "week": null,
+   "date_utc": "2027-04-01T23:00Z",
+   "name": "New York Rangers at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893668",
+   "week": null,
+   "date_utc": "2027-04-03T16:30Z",
+   "name": "Florida Panthers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893697",
+   "week": null,
+   "date_utc": "2027-04-06T23:00Z",
+   "name": "Pittsburgh Penguins at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893730",
+   "week": null,
+   "date_utc": "2027-04-10T23:00Z",
+   "name": "Toronto Maple Leafs at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

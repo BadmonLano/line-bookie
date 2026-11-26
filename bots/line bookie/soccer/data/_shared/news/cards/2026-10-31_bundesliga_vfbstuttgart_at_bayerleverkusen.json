@@ -1,0 +1,41 @@
+{
+ "fixture": {
+  "event_id": "401884753",
+  "league": "bundesliga",
+  "code": "ger.1",
+  "tip": "2026-10-31T14:30:00+00:00",
+  "hours_to_tip": 2.78,
+  "et_date": "2026-10-31",
+  "home": "Bayer Leverkusen",
+  "away": "VfB Stuttgart",
+  "home_id": "131",
+  "away_id": "134"
+ },
+ "generated_at": "2026-10-31T07:47:39-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Global power ranking: The top 20 soccer teams in the world, ranked!",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:06:05+00:00",
+   "verify": {
+    "age_h": 23.6,
+    "window_h": 38.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 3
+}

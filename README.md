@@ -27,6 +27,8 @@ Line Bookie can be run by Grok Bot, Muse, or an agent from any of the larger SI 
 - [Glossary](#glossary)
 - [Features](#features)
 - [Quick start](#quick-start)
+- [Bundled data (works at boot)](#bundled-data-works-at-boot)
+- [Future updates](#future-updates)
 - [Keys: Kalshi and xAI](#keys-kalshi-and-xai)
 - [How confirmation works](#how-confirmation-works)
 - [Defaults](#defaults)
@@ -81,15 +83,54 @@ python line_bookie.py --help              # lists commands, starts nothing
 python line_bookie.py                     # the menu (also starts the sub-bots)
 ```
 
-Data folders start empty. First sync (see [SETUP.md](SETUP.md) for details):
+The fetched sports data ships with the repo (see Bundled data below), so the sims work at boot with no first sync:
+
+```
+cd "bots/line bookie/basketball" && python basketball.py sim celtics knicks
+```
+
+To refresh the data later, re-run the fetch (see [SETUP.md](SETUP.md)). NBA stats come from stats.nba.com, which
+blocks most cloud and VPN IPs: run the NBA refresh from a home connection.
+
+## Bundled data (works at boot)
+
+The data we fetched ships in the repo, so a fresh clone runs sims at boot with no first sync. It lives where the
+bookie already looks (`bots/line bookie/<sport>/data/`), so there is nothing to unpack.
+
+- **NBA** (`basketball/data/`, ~56 MB): 30 teams with rosters, player files, coaches and schemes, depth charts,
+  box-score logs, lineups, injuries snapshot, 2023-24 to 2026-27 game logs and priors, tracking and running data,
+  referees, rookie estimates, news cards, and the public play-by-play / shot archives (`_public/*.tar.xz`). Fetched
+  through 2026-11-13.
+- **Soccer** (`soccer/data/`, ~134 MB): EPL, La Liga, Bundesliga, Ligue 1, Serie A and MLS clubs, plus European and
+  domestic-cup clubs; matches, lineups, player stats, profiles, summaries and xG for 2025-26 and 2026-27, strength
+  ratings, transfers, injuries. Fetched through 2026-11-13.
+- **Weather** (`weather/data/`): the 24 Kalshi stations, neighbors and NWS grid points.
+- **NFL, MLB, NHL, college basketball, college football**: rosters and schedules (2026-10-27), data only (see Future updates).
+- **Soccer mismatch backtest** (`state/extra_patterns/soccer_mismatch_backtest.json`): derived model calibration.
+
+What never ships: our logs, bet / order / fill history, decisions, receipts, ledgers, account and balance state,
+comms and inboxes, autopsies, packets and diag output, per-team LEARNINGS notebooks (the bookie creates fresh ones),
+caches, backups and keys. Refresh the data any time with the same fetch commands (they overwrite in place):
 
 ```
 cd "bots/line bookie/soccer/micro" && python soccer_sim.py fetch --league epl
 cd "bots/line bookie/basketball"   && python micro/team_tracker.py --all
-python basketball.py sim celtics knicks
 ```
 
-NBA stats come from stats.nba.com, which blocks most cloud and VPN IPs: run the NBA sync from a home connection.
+## Future updates
+
+Data or code for these is referenced in the repo, but there is no sim, packet or Kalshi lane for them yet. They are
+coming in future updates; until then nothing in this list builds packets or tickets.
+
+- **NFL** (`bots/line bookie/football/`): rosters and the 2026 schedule ship (synced 2026-10-27). Sim not wired (`config/settings.json` `wired: false`).
+- **MLB** (`baseball/`): rosters and the 2027 schedule ship (synced 2026-10-27). Sim not wired.
+- **NHL** (`hockey/`): rosters and the 2026-27 schedule ship (synced 2026-10-27). Sim not wired.
+- **College basketball, men's D1** (`college_basketball/`): rosters and the 2026-27 schedule ship (synced 2026-10-27). Sim not wired.
+- **College football, FBS** (`college_football/`): rosters and the 2026 schedule ship (synced 2026-10-27). Sim not wired.
+- **More soccer competitions:** Liga MX, Leagues Cup, Concacaf Champions Cup and the MLS Cup playoffs are not fetched yet (MLS regular-season games are). Second divisions (Championship, Segunda, 2. Bundesliga, Serie B, Ligue 2) and other top flights (Eredivisie, Primeira Liga, Super Lig, Belgian Pro League, Scottish Premiership) appear only as cup or European opponents, with no league data or sims of their own.
+- **Kalshi weather beyond daily highs and lows:** rain, snow and other temperature markets (`KXRAIN`, `KXSNOW`, `KXTEMP`) are recognized but not simmed.
+- **Other Kalshi sectors:** WNBA (only a ticker-prefix rule exists today), and politics, economics, tennis, golf and MMA (not in the code yet).
+
 
 ## Keys: Kalshi and xAI
 
@@ -207,7 +248,7 @@ python tests/test_public_confirmation_gate.py         # the confirmation gate on
 python tests/test_sub_bots.py                         # the sub-bots can observe, never order
 ```
 
-The suite runs with network calls blocked and `LB_ORDERS_LOCK=1`. A few tests use synced sport data and skip when it is missing.
+The suite runs with network calls blocked and `LB_ORDERS_LOCK=1`. It runs against the bundled sport data; two tests skip because they need a sim packet from your own run (`basketball/packets/`, `soccer/packets/`), which never ships.
 
 ## Contributing
 
@@ -215,9 +256,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Security issues: [SECURITY.md](SECURITY.
 
 ## Versions and releases
 
-- Versions look like `v1.0.0`. Each one is a **Release** with notes on what changed (history in [`CHANGELOG.md`](CHANGELOG.md)).
+- Versions look like `v1.0.1`. Each one is a **Release** with notes on what changed (history in [`CHANGELOG.md`](CHANGELOG.md)).
 - **Forks and downloads don't auto-update.** Git clone: `git pull`. ZIP: download the new release and copy your `bots/.env`, `rules/` and `learnings/` across. Fork: click **Sync fork**.
-- Your `bots/.env`, logs, state and comms are kept on update (git ignores them).
+- Your `bots/.env`, logs, state and comms are kept on update (git ignores them). A `git pull` also updates the bundled sport data; your own refreshes of it show as local changes (keep them, or `git checkout -- "bots/line bookie/*/data"` to take ours).
 - Version history at a glance: [`TIMELINE.md`](TIMELINE.md).
 
 ## License

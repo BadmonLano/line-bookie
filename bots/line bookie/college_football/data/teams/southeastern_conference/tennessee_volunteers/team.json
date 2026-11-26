@@ -1,0 +1,240 @@
+{
+ "team_key": "tennessee_volunteers",
+ "display_name": "Tennessee Volunteers",
+ "abbrev": "TENN",
+ "espn_team_id": "2633",
+ "conference": "Southeastern Conference",
+ "conference_key": "southeastern_conference",
+ "location": "Tennessee",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401856666",
+   "week": 1,
+   "date_utc": "2026-09-05T19:30Z",
+   "name": "Furman Paladins at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "231",
+   "away": "FUR",
+   "venue": "Neyland Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "56",
+   "away_score": "9",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401856681",
+   "week": 2,
+   "date_utc": "2026-09-12T23:00Z",
+   "name": "Tennessee Volunteers at Georgia Tech Yellow Jackets",
+   "home_id": "59",
+   "home": "GT",
+   "away_id": "2633",
+   "away": "TENN",
+   "venue": "Bobby Dodd Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "45",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401856692",
+   "week": 3,
+   "date_utc": "2026-09-19T23:45Z",
+   "name": "Kennesaw State Owls at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "338",
+   "away": "KENN",
+   "venue": "Neyland Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "42",
+   "away_score": "9",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401856704",
+   "week": 4,
+   "date_utc": "2026-09-26T16:00Z",
+   "name": "Texas Longhorns at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "251",
+   "away": "TEX",
+   "venue": "Neyland Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "20",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401856710",
+   "week": 5,
+   "date_utc": "2026-10-03T19:30Z",
+   "name": "Auburn Tigers at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "2",
+   "away": "AUB",
+   "venue": "Neyland Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "14",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401856713",
+   "week": 6,
+   "date_utc": "2026-10-10T20:15Z",
+   "name": "Tennessee Volunteers at Arkansas Razorbacks",
+   "home_id": "8",
+   "home": "ARK",
+   "away_id": "2633",
+   "away": "TENN",
+   "venue": "Donald W. Reynolds Razorback Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "24",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401856723",
+   "week": 7,
+   "date_utc": "2026-10-17T19:30Z",
+   "name": "Alabama Crimson Tide at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "333",
+   "away": "ALA",
+   "venue": "Neyland Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "10",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401856731",
+   "week": 8,
+   "date_utc": "2026-10-24T19:30Z",
+   "name": "Tennessee Volunteers at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2633",
+   "away": "TENN",
+   "venue": "Williams-Brice Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "24",
+   "broadcast": [
+    "ESPN",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401856745",
+   "week": 10,
+   "date_utc": "2026-11-07T23:15Z",
+   "name": "Kentucky Wildcats at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "96",
+   "away": "UK",
+   "venue": "Neyland Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401856888",
+   "week": 11,
+   "date_utc": "2026-11-14T05:00Z",
+   "name": "Tennessee Volunteers at Texas A&M Aggies",
+   "home_id": "245",
+   "home": "TA&M",
+   "away_id": "2633",
+   "away": "TENN",
+   "venue": "Kyle Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401856754",
+   "week": 12,
+   "date_utc": "2026-11-21T05:00Z",
+   "name": "LSU Tigers at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Neyland Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401856765",
+   "week": 13,
+   "date_utc": "2026-11-28T05:00Z",
+   "name": "Tennessee Volunteers at Vanderbilt Commodores",
+   "home_id": "238",
+   "home": "VAN",
+   "away_id": "2633",
+   "away": "TENN",
+   "venue": "FirstBank Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

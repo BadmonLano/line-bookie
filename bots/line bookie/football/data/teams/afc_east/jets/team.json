@@ -1,0 +1,322 @@
+{
+ "team_key": "jets",
+ "display_name": "New York Jets",
+ "abbrev": "NYJ",
+ "espn_team_id": "20",
+ "conference": "AFC",
+ "division": "AFC East",
+ "division_key": "afc_east",
+ "location": "New York",
+ "roster_size": 82,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872924",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "New York Jets at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "23",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872936",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Green Bay Packers at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "20",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872954",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "New York Jets at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "24",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872972",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "New York Jets at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "12",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872983",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Cleveland Browns at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "12",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873001",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "New York Jets at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "19",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873015",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Miami Dolphins at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "25",
+   "away_score": "28",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873029",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Las Vegas Raiders at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873045",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "New York Jets at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873054",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Buffalo Bills at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873074",
+   "week": 11,
+   "date_utc": "2026-11-22T21:05Z",
+   "name": "New York Jets at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873089",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "New York Jets at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873112",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Denver Broncos at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873135",
+   "week": 15,
+   "date_utc": "2026-12-20T21:05Z",
+   "name": "New York Jets at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873151",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "New England Patriots at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873163",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Minnesota Vikings at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873181",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "New York Jets at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

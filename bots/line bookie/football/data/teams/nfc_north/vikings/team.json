@@ -1,0 +1,321 @@
+{
+ "team_key": "vikings",
+ "display_name": "Minnesota Vikings",
+ "abbrev": "MIN",
+ "espn_team_id": "16",
+ "conference": "NFC",
+ "division": "NFC North",
+ "division_key": "nfc_north",
+ "location": "Minnesota",
+ "roster_size": 76,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872927",
+   "week": 1,
+   "date_utc": "2026-09-13T20:25Z",
+   "name": "Green Bay Packers at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "39",
+   "away_score": "22",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872937",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Minnesota Vikings at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "9",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872959",
+   "week": 3,
+   "date_utc": "2026-09-27T20:05Z",
+   "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "23",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872974",
+   "week": 4,
+   "date_utc": "2026-10-04T20:05Z",
+   "name": "Miami Dolphins at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "15",
+   "away_score": "10",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872987",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Minnesota Vikings at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "23",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873014",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Indianapolis Colts at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "10",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873030",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Minnesota Vikings at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873051",
+   "week": 9,
+   "date_utc": "2026-11-10T01:15Z",
+   "name": "Buffalo Bills at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873060",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Minnesota Vikings at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873077",
+   "week": 11,
+   "date_utc": "2026-11-23T01:20Z",
+   "name": "Minnesota Vikings at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Estadio Banorte",
+   "neutral": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873084",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "Atlanta Falcons at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873106",
+   "week": 13,
+   "date_utc": "2026-12-06T21:25Z",
+   "name": "Carolina Panthers at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873109",
+   "week": 14,
+   "date_utc": "2026-12-11T01:15Z",
+   "name": "Minnesota Vikings at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873138",
+   "week": 15,
+   "date_utc": "2026-12-21T01:20Z",
+   "name": "Detroit Lions at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873147",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Washington Commanders at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873163",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Minnesota Vikings at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873173",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Chicago Bears at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,31 @@
+{
+  "team": "cavaliers",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +7.4 (off 114.7, def 107.3), pace 101.5"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net +16.6 over 7 games, off 112.7, TOV% 0.073"
+  ],
+  "situational": [
+    "transition 18% of possessions (-1 vs lg)",
+    "shot diet: rim 30%, mid 8%, 3PA 46% (corner 11%)",
+    "pull-up 22 / catch-and-shoot 31 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

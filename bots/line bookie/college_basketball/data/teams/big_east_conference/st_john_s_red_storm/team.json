@@ -1,0 +1,581 @@
+{
+ "team_key": "st_john_s_red_storm",
+ "display_name": "St. John's Red Storm",
+ "abbrev": "SJU",
+ "espn_team_id": "2599",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "St. John's",
+ "roster_size": 16,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401920679",
+   "week": null,
+   "date_utc": "2026-11-02T23:30Z",
+   "name": "Monmouth Hawks at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2405",
+   "away": "MONM",
+   "venue": "Carnesecca Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401924646",
+   "week": null,
+   "date_utc": "2026-11-08T17:00Z",
+   "name": "Iona Gaels at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "314",
+   "away": "IONA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920680",
+   "week": null,
+   "date_utc": "2026-11-12T00:00Z",
+   "name": "Colgate Raiders at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2142",
+   "away": "COLG",
+   "venue": "Carnesecca Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920681",
+   "week": null,
+   "date_utc": "2026-11-16T00:00Z",
+   "name": "Syracuse Orange at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920682",
+   "week": null,
+   "date_utc": "2026-11-19T00:00Z",
+   "name": "Siena Saints at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2561",
+   "away": "SIE",
+   "venue": "Carnesecca Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401915943",
+   "week": null,
+   "date_utc": "2026-11-25T03:30Z",
+   "name": "St. John's Red Storm at Oregon Ducks",
+   "home_id": "2483",
+   "home": "ORE",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Michelob ULTRA Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920683",
+   "week": null,
+   "date_utc": "2026-12-01T23:30Z",
+   "name": "Columbia Lions at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "171",
+   "away": "COLU",
+   "venue": "Carnesecca Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909745",
+   "week": null,
+   "date_utc": "2026-12-05T17:00Z",
+   "name": "Arizona Wildcats at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920684",
+   "week": null,
+   "date_utc": "2026-12-08T23:30Z",
+   "name": "Wagner Seahawks at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2681",
+   "away": "WAG",
+   "venue": "Carnesecca Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401906765",
+   "week": null,
+   "date_utc": "2026-12-12T20:30Z",
+   "name": "St. John's Red Storm at Alabama Crimson Tide",
+   "home_id": "333",
+   "home": "ALA",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Legacy Arena at BJCC",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401920466",
+   "week": null,
+   "date_utc": "2026-12-20T01:30Z",
+   "name": "DePaul Blue Demons at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920577",
+   "week": null,
+   "date_utc": "2026-12-24T01:00Z",
+   "name": "St. John's Red Storm at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920581",
+   "week": null,
+   "date_utc": "2026-12-30T23:00Z",
+   "name": "St. John's Red Storm at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920587",
+   "week": null,
+   "date_utc": "2027-01-03T22:00Z",
+   "name": "St. John's Red Storm at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920592",
+   "week": null,
+   "date_utc": "2027-01-07T00:00Z",
+   "name": "Georgetown Hoyas at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920602",
+   "week": null,
+   "date_utc": "2027-01-14T00:00Z",
+   "name": "Providence Friars at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920607",
+   "week": null,
+   "date_utc": "2027-01-16T20:30Z",
+   "name": "St. John's Red Storm at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920610",
+   "week": null,
+   "date_utc": "2027-01-20T00:30Z",
+   "name": "St. John's Red Storm at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920618",
+   "week": null,
+   "date_utc": "2027-01-23T17:00Z",
+   "name": "Seton Hall Pirates at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920620",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "St. John's Red Storm at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920624",
+   "week": null,
+   "date_utc": "2027-01-30T01:00Z",
+   "name": "UConn Huskies at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920629",
+   "week": null,
+   "date_utc": "2027-02-03T00:30Z",
+   "name": "St. John's Red Storm at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920635",
+   "week": null,
+   "date_utc": "2027-02-06T17:30Z",
+   "name": "St. John's Red Storm at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920641",
+   "week": null,
+   "date_utc": "2027-02-10T23:30Z",
+   "name": "Creighton Bluejays at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920646",
+   "week": null,
+   "date_utc": "2027-02-13T18:00Z",
+   "name": "Xavier Musketeers at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401920651",
+   "week": null,
+   "date_utc": "2027-02-18T00:00Z",
+   "name": "Marquette Golden Eagles at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920658",
+   "week": null,
+   "date_utc": "2027-02-20T18:00Z",
+   "name": "St. John's Red Storm at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920661",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "Villanova Wildcats at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920665",
+   "week": null,
+   "date_utc": "2027-02-27T18:00Z",
+   "name": "Butler Bulldogs at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920670",
+   "week": null,
+   "date_utc": "2027-03-03T00:30Z",
+   "name": "St. John's Red Storm at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,682 @@
+{
+ "game": {
+  "event_id": "401909296",
+  "home": "pacers",
+  "away": "knicks",
+  "tip_et": "2026-11-13T19:00-05:00",
+  "hours_to_tip": 17.02
+ },
+ "generated_at": "2026-11-13T01:58:47-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "3fe10eb4e380",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "pacers",
+    "pistons",
+    "wizards"
+   ],
+   "claim": "Recap: Wizards down Pistons in 2OT, 144-140",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T03:14:52+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.7,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/recap-wizards-down-pistons-2ot-031452368.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "bb71e480405a",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tyrese Haliburton"
+   ],
+   "teams": [
+    "pacers",
+    "pistons",
+    "wizards"
+   ],
+   "claim": "Wizards vs. Pistons Discussion",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T22:30:00+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {
+    "Tyrese Haliburton": "pacers"
+   },
+   "verify": {
+    "age_h": 8.5,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/wizards-vs-pistons-discussion-223000105.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "dc885d16fc73",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "T.J. McConnell"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "T.J. McConnell Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T23:08:00+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {
+    "T.J. McConnell": "pacers"
+   },
+   "verify": {
+    "age_h": 7.8,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c682749a75e5",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Aaron Nesmith"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Aaron Nesmith Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T23:02:00+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {
+    "Aaron Nesmith": "pacers"
+   },
+   "verify": {
+    "age_h": 7.9,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "70b51ef1a251",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tyrese Haliburton"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Tyrese Haliburton Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T22:29:00+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {
+    "Tyrese Haliburton": "pacers"
+   },
+   "verify": {
+    "age_h": 32.5,
+    "window_h": 47.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "863630005a0b",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "James Harden"
+   ],
+   "teams": [
+    "cavaliers",
+    "knicks"
+   ],
+   "claim": "James Harden ends slow start with season-high 32 points to lead Cavs past Knicks",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T05:06:09+00:00",
+   "games": [
+    "401909296",
+    "401909298"
+   ],
+   "player_teams": {
+    "James Harden": "cavaliers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 37.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50458667/cavaliers-james-harden-ends-slow-start-season-high-32-points-beat-knicks",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4a43db22e328",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Mikal Bridges"
+   ],
+   "teams": [
+    "knicks"
+   ],
+   "claim": "Mike Brown not ready to make a Mikal Bridges role change despite offensive struggles",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T23:16:54+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {
+    "Mikal Bridges": "knicks"
+   },
+   "verify": {
+    "age_h": 7.7,
+    "window_h": 37.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/mike-brown-not-ready-mikal-231654915.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "116a61e2465e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Amen Thompson",
+    "Andrew Nembhard",
+    "Anthony Black",
+    "Ayo Dosunmu",
+    "Darius Acuff Jr",
+    "Davion Mitchell",
+    "Evan Mobley",
+    "Franz Wagner",
+    "Jalen Green",
+    "Kel'el Ware",
+    "Kyshawn George",
+    "Matas Buzelis",
+    "Norman Powell",
+    "Paul George",
+    "Precious Achiuwa",
+    "Rudy Gobert",
+    "Ty Jerome",
+    "Victor Wembanyama",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "grizzlies",
+    "heat",
+    "kings",
+    "magic",
+    "pacers",
+    "rockets",
+    "spurs",
+    "suns",
+    "timberwolves",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "Expert fantasy hoops roundtable: Is Wemby No. 1? Plus early surprises and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T13:38:46+00:00",
+   "games": [
+    "401909296",
+    "401909297",
+    "401909298",
+    "401909299",
+    "401909300",
+    "401909301",
+    "401909302",
+    "401909303"
+   ],
+   "player_teams": {
+    "Ayo Dosunmu": "timberwolves",
+    "Victor Wembanyama": "spurs",
+    "Kyshawn George": "wizards",
+    "Franz Wagner": "magic",
+    "Precious Achiuwa": "kings",
+    "Andrew Nembhard": "pacers",
+    "Paul George": "celtics",
+    "Yaxel Lendeborg": "warriors",
+    "Kel'el Ware": "bucks",
+    "Matas Buzelis": "bulls",
+    "Ty Jerome": "grizzlies",
+    "Rudy Gobert": "timberwolves",
+    "Davion Mitchell": "heat",
+    "Amen Thompson": "rockets",
+    "Norman Powell": "bulls",
+    "Darius Acuff Jr": "kings",
+    "Anthony Black": "magic",
+    "Jalen Green": "suns",
+    "Evan Mobley": "cavaliers"
+   },
+   "verify": {
+    "age_h": 17.3,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50456190/fantasy-basketball-early-season-takeaways-nba",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "3ad21fe06ace",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "pacers"
+   ],
+   "claim": "Pacers and Knicks meet Friday in NBA Cup group stage",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T07:04:40+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 23.9,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909296",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "69a2be625967",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Brunson"
+   ],
+   "teams": [
+    "cavaliers",
+    "knicks"
+   ],
+   "claim": "Knicks' Mike Brown questions FT disparity, Jalen Brunson's zero attempts in loss",
+   "also": [
+    "No FT attempts for Brunson in loss 'pretty alarming,' says Brown"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T03:44:44+00:00",
+   "games": [
+    "401909296",
+    "401909298"
+   ],
+   "player_teams": {
+    "Jalen Brunson": "knicks"
+   },
+   "verify": {
+    "age_h": 3.2,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50459253/knicks-mike-brown-questions-jalen-brunson-zero-ft-tries",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "0125170aa5aa",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "James Harden"
+   ],
+   "teams": [
+    "cavaliers",
+    "knicks"
+   ],
+   "claim": "Harden brushes off early-season criticism as throwback 32-point effort leads Cavs",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T03:44:44+00:00",
+   "games": [
+    "401909296",
+    "401909298"
+   ],
+   "player_teams": {
+    "James Harden": "cavaliers"
+   },
+   "verify": {
+    "age_h": 3.2,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50458667/cavaliers-james-harden-ends-slow-start-season-high-32-points-beat-knicks",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e164bb79deb9",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "pacers",
+    "wizards"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Wizards vs. Pacers, Sacramento St. vs. Central Michigan and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T20:30:51+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 34.5,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-wizards-vs-pacers-sacramento-st-vs-central-michigan-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "9586226459ad",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "cavaliers",
+    "celtics",
+    "knicks",
+    "lakers",
+    "pistons",
+    "rockets",
+    "sixers",
+    "spurs",
+    "thunder",
+    "timberwolves"
+   ],
+   "claim": "NBA trade deadline: Big questions for Knicks, Thunder and other top teams",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T16:08:05+00:00",
+   "games": [
+    "401909296",
+    "401909298",
+    "401909301",
+    "401909302",
+    "401909304"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 14.8,
+    "window_h": 521.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50434044/early-nba-trade-deadline-questions-top-contenders",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "dd58c574995c",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "thunder"
+   ],
+   "claim": "Early trade deadline questions: Knicks, Thunder and other contenders' next steps",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T15:07:13+00:00",
+   "games": [
+    "401909296",
+    "401909304"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.9,
+    "window_h": 521.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50434044/early-nba-trade-deadline-questions-top-contenders",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e44de80ab8b0",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Miles McBride"
+   ],
+   "teams": [
+    "knicks"
+   ],
+   "claim": "Miles McBride’s resurgence could change Knicks’ trade plans",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T02:21:56+00:00",
+   "games": [
+    "401909296"
+   ],
+   "player_teams": {
+    "Miles McBride": "knicks"
+   },
+   "verify": {
+    "age_h": 4.6,
+    "window_h": 521.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/miles-mcbride-resurgence-could-change-022156341.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 3,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

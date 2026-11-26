@@ -1,0 +1,470 @@
+{
+ "game": {
+  "event_id": "401909304",
+  "home": "clippers",
+  "away": "thunder",
+  "tip_et": "2026-11-13T22:30-05:00",
+  "hours_to_tip": 20.52
+ },
+ "generated_at": "2026-11-13T01:58:47-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "409ffae12c81",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Brandon Ingram"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Brandon Ingram Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T21:05:00+00:00",
+   "games": [
+    "401909304"
+   ],
+   "player_teams": {
+    "Brandon Ingram": "clippers"
+   },
+   "verify": {
+    "age_h": 9.9,
+    "window_h": 50.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "770e4532ea2d",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Thomas Sorber"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Thomas Sorber Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T01:07:00+00:00",
+   "games": [
+    "401909304"
+   ],
+   "player_teams": {
+    "Thomas Sorber": "thunder"
+   },
+   "verify": {
+    "age_h": 5.9,
+    "window_h": 50.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "5182e1cdd0ac",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ajay Mitchell"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Ajay Mitchell Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T01:03:00+00:00",
+   "games": [
+    "401909304"
+   ],
+   "player_teams": {
+    "Ajay Mitchell": "thunder"
+   },
+   "verify": {
+    "age_h": 5.9,
+    "window_h": 50.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "254e5e978d0d",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylin Williams"
+   ],
+   "teams": [
+    "thunder"
+   ],
+   "claim": "Jaylin Williams Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T21:19:00+00:00",
+   "games": [
+    "401909304"
+   ],
+   "player_teams": {
+    "Jaylin Williams": "thunder"
+   },
+   "verify": {
+    "age_h": 33.7,
+    "window_h": 50.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "15f57f27c8d5",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "clippers",
+    "thunder"
+   ],
+   "claim": "Clippers and Thunder meet Friday in NBA Cup group stage",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T07:04:43+00:00",
+   "games": [
+    "401909304"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 23.9,
+    "window_h": 56.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909304",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "753d16bb9aa6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Damian Lillard",
+    "Deni Avdija"
+   ],
+   "teams": [
+    "thunder",
+    "trailblazers"
+   ],
+   "claim": "Trail Blazers sweep the Thunder with a 118-108 win",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T05:55:35+00:00",
+   "games": [
+    "401909303",
+    "401909304"
+   ],
+   "player_teams": {
+    "Damian Lillard": "trailblazers",
+    "Deni Avdija": "trailblazers"
+   },
+   "verify": {
+    "age_h": 25.1,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909975",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a04d18c58b75",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Deni Avdija",
+    "Isaiah Hartenstein",
+    "Shai Gilgeous-Alexander"
+   ],
+   "teams": [
+    "thunder",
+    "trailblazers"
+   ],
+   "claim": "Oklahoma City Thunder vs. Portland Trail Blazers: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T05:40:57+00:00",
+   "games": [
+    "401909303",
+    "401909304"
+   ],
+   "player_teams": {
+    "Shai Gilgeous-Alexander": "thunder",
+    "Deni Avdija": "trailblazers",
+    "Isaiah Hartenstein": "thunder"
+   },
+   "verify": {
+    "age_h": 25.3,
+    "window_h": 56.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50459273/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "0da10a56aa6f",
+   "kind": "signing",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Warriors G-League affiliate re-signs Dalen Terry after Thunder stint",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T21:50:27+00:00",
+   "games": [
+    "401909302",
+    "401909304"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 9.1,
+    "window_h": 523.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-g-league-affiliate-signs-215027878.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "9586226459ad",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "cavaliers",
+    "celtics",
+    "knicks",
+    "lakers",
+    "pistons",
+    "rockets",
+    "sixers",
+    "spurs",
+    "thunder",
+    "timberwolves"
+   ],
+   "claim": "NBA trade deadline: Big questions for Knicks, Thunder and other top teams",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T16:08:05+00:00",
+   "games": [
+    "401909296",
+    "401909298",
+    "401909301",
+    "401909302",
+    "401909304"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 14.8,
+    "window_h": 521.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50434044/early-nba-trade-deadline-questions-top-contenders",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "dd58c574995c",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "thunder"
+   ],
+   "claim": "Early trade deadline questions: Knicks, Thunder and other contenders' next steps",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T15:07:13+00:00",
+   "games": [
+    "401909296",
+    "401909304"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.9,
+    "window_h": 521.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50434044/early-nba-trade-deadline-questions-top-contenders",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "bb4dfcef194c",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Nique Clifford"
+   ],
+   "teams": [
+    "kings",
+    "thunder"
+   ],
+   "claim": "Thunder trade grades: OKC swipes promising young wing Nique Clifford from the rebuilding Kings",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-08T19:33:51+00:00",
+   "games": [
+    "401909303",
+    "401909304"
+   ],
+   "player_teams": {
+    "Nique Clifford": "thunder"
+   },
+   "verify": {
+    "age_h": 107.4,
+    "window_h": 524.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/thunder-trade-grades-nique-clifford-kings/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 6,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

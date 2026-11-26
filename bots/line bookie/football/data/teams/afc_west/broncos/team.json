@@ -1,0 +1,321 @@
+{
+ "team_key": "broncos",
+ "display_name": "Denver Broncos",
+ "abbrev": "DEN",
+ "espn_team_id": "7",
+ "conference": "AFC",
+ "division": "AFC West",
+ "division_key": "afc_west",
+ "location": "Denver",
+ "roster_size": 79,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872931",
+   "week": 1,
+   "date_utc": "2026-09-15T00:15Z",
+   "name": "Denver Broncos at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "10",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401872940",
+   "week": 2,
+   "date_utc": "2026-09-20T20:05Z",
+   "name": "Jacksonville Jaguars at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "13",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872962",
+   "week": 3,
+   "date_utc": "2026-09-28T00:20Z",
+   "name": "Los Angeles Rams at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "26",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872975",
+   "week": 4,
+   "date_utc": "2026-10-04T20:25Z",
+   "name": "Denver Broncos at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "14",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872989",
+   "week": 5,
+   "date_utc": "2026-10-11T20:05Z",
+   "name": "Denver Broncos at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "23",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872995",
+   "week": 6,
+   "date_utc": "2026-10-16T00:15Z",
+   "name": "Seattle Seahawks at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "14",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873019",
+   "week": 7,
+   "date_utc": "2026-10-25T20:05Z",
+   "name": "Denver Broncos at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "30",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873033",
+   "week": 8,
+   "date_utc": "2026-11-01T21:25Z",
+   "name": "Kansas City Chiefs at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873041",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Denver Broncos at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873075",
+   "week": 11,
+   "date_utc": "2026-11-22T21:25Z",
+   "name": "Las Vegas Raiders at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873083",
+   "week": 12,
+   "date_utc": "2026-11-27T20:00Z",
+   "name": "Denver Broncos at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873103",
+   "week": 13,
+   "date_utc": "2026-12-06T21:05Z",
+   "name": "Miami Dolphins at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873112",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Denver Broncos at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873137",
+   "week": 15,
+   "date_utc": "2026-12-20T21:25Z",
+   "name": "Denver Broncos at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873142",
+   "week": 16,
+   "date_utc": "2026-12-25T21:30Z",
+   "name": "Buffalo Bills at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401873157",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Denver Broncos at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873179",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Los Angeles Chargers at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

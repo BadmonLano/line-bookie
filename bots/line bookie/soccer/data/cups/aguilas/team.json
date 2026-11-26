@@ -1,0 +1,734 @@
+{
+ "team_key": "aguilas",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Aguilas",
+ "abbrev": "AGU",
+ "espn_team_id": "21299",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Jose Antonio Salcedo",
+   "slug": "jose_antonio_salcedo",
+   "espn_player_id": "155774",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Carlos Rodríguez Fernández",
+   "slug": "juan_carlos_rodriguez_fernandez",
+   "espn_player_id": "3106677",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Héctor Martínez",
+   "slug": "hector_martinez",
+   "espn_player_id": "228387",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Johan Terranova",
+   "slug": "johan_terranova",
+   "espn_player_id": "279733",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Mas",
+   "slug": "jose_mas",
+   "espn_player_id": "300169",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Antonio Sánchez López",
+   "slug": "antonio_sanchez_lopez",
+   "espn_player_id": "317434",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Revuelta",
+   "slug": "alex_revuelta",
+   "espn_player_id": "347513",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fromsa Lillo",
+   "slug": "fromsa_lillo",
+   "espn_player_id": "368820",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Merchán Úbeda",
+   "slug": "daniel_merchan_ubeda",
+   "espn_player_id": "3103829",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sunday Ocheche",
+   "slug": "sunday_ocheche",
+   "espn_player_id": "3133103",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto Collado",
+   "slug": "alberto_collado",
+   "espn_player_id": "150813",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Abenza",
+   "slug": "mario_abenza",
+   "espn_player_id": "277721",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Carrillo",
+   "slug": "jesus_carrillo",
+   "espn_player_id": "279518",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Yasser El Arbaoui",
+   "slug": "yasser_el_arbaoui",
+   "espn_player_id": "311279",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ismael Medina",
+   "slug": "ismael_medina",
+   "espn_player_id": "376171",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Pérez",
+   "slug": "adrian_perez",
+   "espn_player_id": "412954",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Heredia",
+   "slug": "adrian_heredia",
+   "espn_player_id": "413514",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alonso Nyada Villacañas",
+   "slug": "alonso_nyada_villacanas",
+   "espn_player_id": "3106679",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Manuel Raigal",
+   "slug": "jose_manuel_raigal",
+   "espn_player_id": "280526",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Christian Martínez",
+   "slug": "christian_martinez",
+   "espn_player_id": "300648",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gonzalo Serrano",
+   "slug": "gonzalo_serrano",
+   "espn_player_id": "353814",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Castejo Castillejo",
+   "slug": "javier_castejo_castillejo",
+   "espn_player_id": "375691",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Sanchís",
+   "slug": "sergio_sanchis",
+   "espn_player_id": "375795",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Usher Lobede",
+   "slug": "usher_lobede",
+   "espn_player_id": "413651",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mathieu Seyran",
+   "slug": "mathieu_seyran",
+   "espn_player_id": "420151",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Emilio De Teresa Sánchez",
+   "slug": "emilio_de_teresa_sanchez",
+   "espn_player_id": "3133104",
+   "current_team": "aguilas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Jose Antonio Salcedo",
+   "position": "G"
+  },
+  {
+   "name": "Juan Carlos Rodríguez Fernández",
+   "position": "G"
+  },
+  {
+   "name": "Héctor Martínez",
+   "position": "D"
+  },
+  {
+   "name": "Johan Terranova",
+   "position": "D"
+  },
+  {
+   "name": "José Mas",
+   "position": "D"
+  },
+  {
+   "name": "Antonio Sánchez López",
+   "position": "D"
+  },
+  {
+   "name": "Álex Revuelta",
+   "position": "D"
+  },
+  {
+   "name": "Fromsa Lillo",
+   "position": "D"
+  },
+  {
+   "name": "Daniel Merchán Úbeda",
+   "position": "D"
+  },
+  {
+   "name": "Sunday Ocheche",
+   "position": "D"
+  },
+  {
+   "name": "Alberto Collado",
+   "position": "M"
+  },
+  {
+   "name": "Mario Abenza",
+   "position": "M"
+  },
+  {
+   "name": "Jesús Carrillo",
+   "position": "M"
+  },
+  {
+   "name": "Yasser El Arbaoui",
+   "position": "M"
+  },
+  {
+   "name": "Ismael Medina",
+   "position": "M"
+  },
+  {
+   "name": "Adrián Pérez",
+   "position": "M"
+  },
+  {
+   "name": "Adrián Heredia",
+   "position": "M"
+  },
+  {
+   "name": "Alonso Nyada Villacañas",
+   "position": "M"
+  },
+  {
+   "name": "José Manuel Raigal",
+   "position": "F"
+  },
+  {
+   "name": "Christian Martínez",
+   "position": "F"
+  },
+  {
+   "name": "Gonzalo Serrano",
+   "position": "F"
+  },
+  {
+   "name": "Javier Castejo Castillejo",
+   "position": "F"
+  },
+  {
+   "name": "Sergio Sanchís",
+   "position": "F"
+  },
+  {
+   "name": "Usher Lobede",
+   "position": "F"
+  },
+  {
+   "name": "Mathieu Seyran",
+   "position": "F"
+  },
+  {
+   "name": "Emilio De Teresa Sánchez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Aguilas",
+  "built": "2026-10-26T17:18:45.444882-04:00"
+ },
+ "key_players": [
+  "Héctor Martínez",
+  "Johan Terranova",
+  "José Mas"
+ ],
+ "keeper": "Jose Antonio Salcedo",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:46.492612-04:00"
+}

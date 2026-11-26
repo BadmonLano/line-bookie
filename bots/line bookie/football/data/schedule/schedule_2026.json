@@ -1,0 +1,4867 @@
+{
+ "season": 2026,
+ "season_type": "regular",
+ "weeks": 18,
+ "synced": "2026-10-27T18:00:19+00:00",
+ "source": "espn site api scoreboard",
+ "games": [
+  {
+   "event_id": "401872656",
+   "week": 1,
+   "date_utc": "2026-09-10T00:20Z",
+   "name": "New England Patriots at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "10",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872657",
+   "week": 1,
+   "date_utc": "2026-09-11T00:35Z",
+   "name": "San Francisco 49ers at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Melbourne Cricket Ground",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "27",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401872925",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Tampa Bay Buccaneers at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "27",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872923",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "New Orleans Saints at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "30",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872924",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "New York Jets at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "23",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872659",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Baltimore Ravens at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "41",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872658",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Atlanta Falcons at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "13",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872661",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Chicago Bears at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "37",
+   "away_score": "59",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872922",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Cleveland Browns at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "34",
+   "away_score": "10",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872660",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Buffalo Bills at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "36",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872928",
+   "week": 1,
+   "date_utc": "2026-09-13T20:25Z",
+   "name": "Miami Dolphins at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "13",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872927",
+   "week": 1,
+   "date_utc": "2026-09-13T20:25Z",
+   "name": "Green Bay Packers at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "39",
+   "away_score": "22",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872929",
+   "week": 1,
+   "date_utc": "2026-09-13T20:25Z",
+   "name": "Washington Commanders at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "22",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872926",
+   "week": 1,
+   "date_utc": "2026-09-13T20:25Z",
+   "name": "Arizona Cardinals at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "26",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872930",
+   "week": 1,
+   "date_utc": "2026-09-14T00:20Z",
+   "name": "Dallas Cowboys at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "20",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872931",
+   "week": 1,
+   "date_utc": "2026-09-15T00:15Z",
+   "name": "Denver Broncos at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "10",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401872932",
+   "week": 2,
+   "date_utc": "2026-09-18T00:15Z",
+   "name": "Detroit Lions at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "41",
+   "away_score": "31",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401872933",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Carolina Panthers at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "34",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872937",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Minnesota Vikings at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "9",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872939",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Philadelphia Eagles at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "24",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872946",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Pittsburgh Steelers at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "3",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872936",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Green Bay Packers at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "20",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872935",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Cleveland Browns at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "19",
+   "away_score": "23",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872938",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "New Orleans Saints at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "24",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872934",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Cincinnati Bengals at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "20",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872940",
+   "week": 2,
+   "date_utc": "2026-09-20T20:05Z",
+   "name": "Jacksonville Jaguars at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "13",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872941",
+   "week": 2,
+   "date_utc": "2026-09-20T20:05Z",
+   "name": "Las Vegas Raiders at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "26",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872944",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Washington Commanders at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "37",
+   "away_score": "20",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872943",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Seattle Seahawks at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872942",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Miami Dolphins at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "13",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872945",
+   "week": 2,
+   "date_utc": "2026-09-21T00:20Z",
+   "name": "Indianapolis Colts at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "30",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872947",
+   "week": 2,
+   "date_utc": "2026-09-22T00:15Z",
+   "name": "New York Giants at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401872948",
+   "week": 3,
+   "date_utc": "2026-09-25T00:15Z",
+   "name": "Atlanta Falcons at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "35",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401872953",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Los Angeles Chargers at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "16",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872949",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Carolina Panthers at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "18",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872954",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "New York Jets at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "24",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872951",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Houston Texans at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "19",
+   "away_score": "17",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872952",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Kansas City Chiefs at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "24",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872956",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Tennessee Titans at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "12",
+   "away_score": "7",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872950",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Cincinnati Bengals at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "27",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872955",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Seattle Seahawks at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872957",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "New England Patriots at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "6",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872958",
+   "week": 3,
+   "date_utc": "2026-09-27T20:05Z",
+   "name": "Arizona Cardinals at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "36",
+   "away_score": "30",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872959",
+   "week": 3,
+   "date_utc": "2026-09-27T20:05Z",
+   "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "23",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872960",
+   "week": 3,
+   "date_utc": "2026-09-27T20:25Z",
+   "name": "Baltimore Ravens at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Maracan\u00e3 Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "34",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872961",
+   "week": 3,
+   "date_utc": "2026-09-27T20:25Z",
+   "name": "Las Vegas Raiders at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "35",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872962",
+   "week": 3,
+   "date_utc": "2026-09-28T00:20Z",
+   "name": "Los Angeles Rams at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "26",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872963",
+   "week": 3,
+   "date_utc": "2026-09-29T00:15Z",
+   "name": "Philadelphia Eagles at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "7",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401872964",
+   "week": 4,
+   "date_utc": "2026-10-02T00:15Z",
+   "name": "Pittsburgh Steelers at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "24",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401872965",
+   "week": 4,
+   "date_utc": "2026-10-04T13:30Z",
+   "name": "Indianapolis Colts at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Tottenham Hotspur Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "30",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401872971",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "New England Patriots at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "29",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872972",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "New York Jets at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "12",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872969",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Jacksonville Jaguars at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "22",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872966",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Arizona Cardinals at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "36",
+   "away_score": "24",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872970",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Los Angeles Rams at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "24",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872968",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Green Bay Packers at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "17",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872973",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Tennessee Titans at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "18",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872967",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Dallas Cowboys at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "34",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872974",
+   "week": 4,
+   "date_utc": "2026-10-04T20:05Z",
+   "name": "Miami Dolphins at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "15",
+   "away_score": "10",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872976",
+   "week": 4,
+   "date_utc": "2026-10-04T20:25Z",
+   "name": "Kansas City Chiefs at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "30",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872975",
+   "week": 4,
+   "date_utc": "2026-10-04T20:25Z",
+   "name": "Denver Broncos at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "14",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872977",
+   "week": 4,
+   "date_utc": "2026-10-04T20:25Z",
+   "name": "Los Angeles Chargers at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "23",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872978",
+   "week": 4,
+   "date_utc": "2026-10-05T00:20Z",
+   "name": "Detroit Lions at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "32",
+   "away_score": "26",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872979",
+   "week": 4,
+   "date_utc": "2026-10-06T00:15Z",
+   "name": "Atlanta Falcons at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "45",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401872980",
+   "week": 5,
+   "date_utc": "2026-10-09T00:15Z",
+   "name": "Tampa Bay Buccaneers at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "24",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401872981",
+   "week": 5,
+   "date_utc": "2026-10-11T13:30Z",
+   "name": "Philadelphia Eagles at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Tottenham Hotspur Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "19",
+   "away_score": "17",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401872990",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Chicago Bears at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "7",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872984",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Houston Texans at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "26",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872982",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Cincinnati Bengals at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872986",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Las Vegas Raiders at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "45",
+   "away_score": "17",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872987",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Minnesota Vikings at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "23",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872983",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Cleveland Browns at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "12",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872985",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Indianapolis Colts at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "34",
+   "away_score": "22",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872988",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "New York Giants at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "27",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872989",
+   "week": 5,
+   "date_utc": "2026-10-11T20:05Z",
+   "name": "Denver Broncos at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "23",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872991",
+   "week": 5,
+   "date_utc": "2026-10-11T20:25Z",
+   "name": "Detroit Lions at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "45",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872992",
+   "week": 5,
+   "date_utc": "2026-10-11T20:25Z",
+   "name": "San Francisco 49ers at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "29",
+   "away_score": "32",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872993",
+   "week": 5,
+   "date_utc": "2026-10-12T00:20Z",
+   "name": "Baltimore Ravens at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "30",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872994",
+   "week": 5,
+   "date_utc": "2026-10-13T00:15Z",
+   "name": "Buffalo Bills at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "34",
+   "away_score": "37",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401872995",
+   "week": 6,
+   "date_utc": "2026-10-16T00:15Z",
+   "name": "Seattle Seahawks at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "14",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401872996",
+   "week": 6,
+   "date_utc": "2026-10-18T13:30Z",
+   "name": "Houston Texans at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Wembley Stadium",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "34",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401872999",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Chicago Bears at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872997",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Baltimore Ravens at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "10",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873003",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Tennessee Titans at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "26",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873001",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "New York Jets at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "19",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873000",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "New Orleans Saints at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "34",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872998",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Carolina Panthers at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "25",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873002",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Pittsburgh Steelers at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "19",
+   "away_score": "26",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873004",
+   "week": 6,
+   "date_utc": "2026-10-18T20:05Z",
+   "name": "Arizona Cardinals at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "18",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873006",
+   "week": 6,
+   "date_utc": "2026-10-18T20:25Z",
+   "name": "Los Angeles Chargers at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "22",
+   "away_score": "6",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873005",
+   "week": 6,
+   "date_utc": "2026-10-18T20:25Z",
+   "name": "Buffalo Bills at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "33",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873007",
+   "week": 6,
+   "date_utc": "2026-10-19T00:20Z",
+   "name": "Dallas Cowboys at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "13",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873008",
+   "week": 6,
+   "date_utc": "2026-10-20T00:15Z",
+   "name": "Washington Commanders at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "17",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873010",
+   "week": 7,
+   "date_utc": "2026-10-23T00:15Z",
+   "name": "New England Patriots at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "24",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873011",
+   "week": 7,
+   "date_utc": "2026-10-25T13:30Z",
+   "name": "Pittsburgh Steelers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Stade de France",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "16",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401873017",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "San Francisco 49ers at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "29",
+   "away_score": "20",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873013",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Cleveland Browns at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "27",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873014",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Indianapolis Colts at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "10",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873015",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Miami Dolphins at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "25",
+   "away_score": "28",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873018",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Tampa Bay Buccaneers at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "43",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873012",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Cincinnati Bengals at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "35",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873016",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "New York Giants at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "27",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873019",
+   "week": 7,
+   "date_utc": "2026-10-25T20:05Z",
+   "name": "Denver Broncos at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "30",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873020",
+   "week": 7,
+   "date_utc": "2026-10-25T20:25Z",
+   "name": "Green Bay Packers at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "17",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873021",
+   "week": 7,
+   "date_utc": "2026-10-25T20:25Z",
+   "name": "Los Angeles Rams at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "35",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873022",
+   "week": 7,
+   "date_utc": "2026-10-26T00:20Z",
+   "name": "Kansas City Chiefs at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "3",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873009",
+   "week": 7,
+   "date_utc": "2026-10-27T00:15Z",
+   "name": "Dallas Cowboys at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "38",
+   "broadcast": [
+    "ESPN",
+    "ABC",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401873023",
+   "week": 8,
+   "date_utc": "2026-10-30T00:15Z",
+   "name": "Carolina Panthers at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873026",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Baltimore Ravens at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873031",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Tennessee Titans at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873024",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Arizona Cardinals at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873030",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Minnesota Vikings at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873029",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Las Vegas Raiders at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873027",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Cleveland Browns at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873025",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Atlanta Falcons at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873028",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Indianapolis Colts at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873032",
+   "week": 8,
+   "date_utc": "2026-11-01T21:05Z",
+   "name": "Los Angeles Chargers at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873033",
+   "week": 8,
+   "date_utc": "2026-11-01T21:25Z",
+   "name": "Kansas City Chiefs at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873034",
+   "week": 8,
+   "date_utc": "2026-11-01T21:25Z",
+   "name": "New England Patriots at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873035",
+   "week": 8,
+   "date_utc": "2026-11-02T01:20Z",
+   "name": "Philadelphia Eagles at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873036",
+   "week": 8,
+   "date_utc": "2026-11-03T01:15Z",
+   "name": "Chicago Bears at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873037",
+   "week": 9,
+   "date_utc": "2026-11-06T01:15Z",
+   "name": "Jacksonville Jaguars at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873038",
+   "week": 9,
+   "date_utc": "2026-11-08T14:30Z",
+   "name": "Cincinnati Bengals at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Santiago Bernab\u00e9u",
+   "neutral": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401873040",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Dallas Cowboys at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873045",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "New York Jets at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873042",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Detroit Lions at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873039",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Cleveland Browns at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873044",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "New York Giants at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873043",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Los Angeles Rams at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873041",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Denver Broncos at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873046",
+   "week": 9,
+   "date_utc": "2026-11-08T21:05Z",
+   "name": "Houston Texans at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873049",
+   "week": 9,
+   "date_utc": "2026-11-08T21:25Z",
+   "name": "Green Bay Packers at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873047",
+   "week": 9,
+   "date_utc": "2026-11-08T21:25Z",
+   "name": "Las Vegas Raiders at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873048",
+   "week": 9,
+   "date_utc": "2026-11-08T21:25Z",
+   "name": "Arizona Cardinals at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873050",
+   "week": 9,
+   "date_utc": "2026-11-09T01:20Z",
+   "name": "Tampa Bay Buccaneers at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873051",
+   "week": 9,
+   "date_utc": "2026-11-10T01:15Z",
+   "name": "Buffalo Bills at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873052",
+   "week": 10,
+   "date_utc": "2026-11-13T01:15Z",
+   "name": "Washington Commanders at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873053",
+   "week": 10,
+   "date_utc": "2026-11-15T14:30Z",
+   "name": "New England Patriots at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "FC Bayern Munich Stadium",
+   "neutral": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873058",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Kansas City Chiefs at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873056",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Houston Texans at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873060",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Minnesota Vikings at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873057",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Jacksonville Jaguars at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873059",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Miami Dolphins at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873055",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Carolina Panthers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873054",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Buffalo Bills at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873062",
+   "week": 10,
+   "date_utc": "2026-11-15T21:05Z",
+   "name": "Seattle Seahawks at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873061",
+   "week": 10,
+   "date_utc": "2026-11-15T21:05Z",
+   "name": "Los Angeles Rams at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873063",
+   "week": 10,
+   "date_utc": "2026-11-15T21:25Z",
+   "name": "San Francisco 49ers at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873064",
+   "week": 10,
+   "date_utc": "2026-11-16T01:20Z",
+   "name": "Pittsburgh Steelers at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873065",
+   "week": 10,
+   "date_utc": "2026-11-17T01:15Z",
+   "name": "Los Angeles Chargers at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873066",
+   "week": 11,
+   "date_utc": "2026-11-20T01:15Z",
+   "name": "Indianapolis Colts at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873070",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Miami Dolphins at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873071",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "New Orleans Saints at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873073",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Tennessee Titans at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873072",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Tampa Bay Buccaneers at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873067",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Arizona Cardinals at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873069",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Jacksonville Jaguars at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873068",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Baltimore Ravens at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873074",
+   "week": 11,
+   "date_utc": "2026-11-22T21:05Z",
+   "name": "New York Jets at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873075",
+   "week": 11,
+   "date_utc": "2026-11-22T21:25Z",
+   "name": "Las Vegas Raiders at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873076",
+   "week": 11,
+   "date_utc": "2026-11-22T21:25Z",
+   "name": "Pittsburgh Steelers at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873077",
+   "week": 11,
+   "date_utc": "2026-11-23T01:20Z",
+   "name": "Minnesota Vikings at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Estadio Banorte",
+   "neutral": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873078",
+   "week": 11,
+   "date_utc": "2026-11-24T01:15Z",
+   "name": "Cincinnati Bengals at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873079",
+   "week": 12,
+   "date_utc": "2026-11-26T01:00Z",
+   "name": "Green Bay Packers at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401873081",
+   "week": 12,
+   "date_utc": "2026-11-26T18:00Z",
+   "name": "Chicago Bears at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873080",
+   "week": 12,
+   "date_utc": "2026-11-26T21:30Z",
+   "name": "Philadelphia Eagles at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873082",
+   "week": 12,
+   "date_utc": "2026-11-27T01:20Z",
+   "name": "Kansas City Chiefs at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873083",
+   "week": 12,
+   "date_utc": "2026-11-27T20:00Z",
+   "name": "Denver Broncos at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873087",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "New Orleans Saints at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873086",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "Las Vegas Raiders at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873088",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "New York Giants at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873089",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "New York Jets at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873084",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "Atlanta Falcons at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873085",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "Baltimore Ravens at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873090",
+   "week": 12,
+   "date_utc": "2026-11-29T21:05Z",
+   "name": "Tennessee Titans at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873092",
+   "week": 12,
+   "date_utc": "2026-11-29T21:25Z",
+   "name": "Washington Commanders at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873091",
+   "week": 12,
+   "date_utc": "2026-11-29T21:25Z",
+   "name": "Seattle Seahawks at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873093",
+   "week": 12,
+   "date_utc": "2026-11-30T01:20Z",
+   "name": "New England Patriots at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873094",
+   "week": 12,
+   "date_utc": "2026-12-01T01:15Z",
+   "name": "Carolina Panthers at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873096",
+   "week": 13,
+   "date_utc": "2026-12-04T01:15Z",
+   "name": "Kansas City Chiefs at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873098",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Detroit Lions at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873100",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Jacksonville Jaguars at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873097",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Cincinnati Bengals at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873102",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Washington Commanders at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873099",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Green Bay Packers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873095",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "San Francisco 49ers at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873101",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873103",
+   "week": 13,
+   "date_utc": "2026-12-06T21:05Z",
+   "name": "Miami Dolphins at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873104",
+   "week": 13,
+   "date_utc": "2026-12-06T21:05Z",
+   "name": "Philadelphia Eagles at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873106",
+   "week": 13,
+   "date_utc": "2026-12-06T21:25Z",
+   "name": "Carolina Panthers at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873105",
+   "week": 13,
+   "date_utc": "2026-12-06T21:25Z",
+   "name": "Buffalo Bills at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873107",
+   "week": 13,
+   "date_utc": "2026-12-07T01:20Z",
+   "name": "Houston Texans at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873108",
+   "week": 13,
+   "date_utc": "2026-12-08T01:15Z",
+   "name": "Dallas Cowboys at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873109",
+   "week": 14,
+   "date_utc": "2026-12-11T01:15Z",
+   "name": "Minnesota Vikings at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873110",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Atlanta Falcons at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873117",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Tennessee Titans at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873111",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Chicago Bears at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873112",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Denver Broncos at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873114",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Indianapolis Colts at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873113",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Houston Texans at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873115",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "New Orleans Saints at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873116",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Tampa Bay Buccaneers at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873118",
+   "week": 14,
+   "date_utc": "2026-12-13T21:05Z",
+   "name": "Los Angeles Chargers at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873119",
+   "week": 14,
+   "date_utc": "2026-12-13T21:25Z",
+   "name": "Kansas City Chiefs at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873120",
+   "week": 14,
+   "date_utc": "2026-12-13T21:25Z",
+   "name": "Los Angeles Rams at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873121",
+   "week": 14,
+   "date_utc": "2026-12-13T21:25Z",
+   "name": "New York Giants at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873122",
+   "week": 14,
+   "date_utc": "2026-12-14T01:20Z",
+   "name": "Buffalo Bills at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873123",
+   "week": 14,
+   "date_utc": "2026-12-15T01:15Z",
+   "name": "Pittsburgh Steelers at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873124",
+   "week": 15,
+   "date_utc": "2026-12-18T01:15Z",
+   "name": "San Francisco 49ers at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873125",
+   "week": 15,
+   "date_utc": "2026-12-19T22:00Z",
+   "name": "Seattle Seahawks at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873126",
+   "week": 15,
+   "date_utc": "2026-12-20T01:20Z",
+   "name": "Chicago Bears at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873133",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Miami Dolphins at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873131",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Indianapolis Colts at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873130",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Cleveland Browns at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873128",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Baltimore Ravens at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873134",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "New Orleans Saints at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873127",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Atlanta Falcons at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873129",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Cincinnati Bengals at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873132",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Jacksonville Jaguars at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873135",
+   "week": 15,
+   "date_utc": "2026-12-20T21:05Z",
+   "name": "New York Jets at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873137",
+   "week": 15,
+   "date_utc": "2026-12-20T21:25Z",
+   "name": "Denver Broncos at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873136",
+   "week": 15,
+   "date_utc": "2026-12-20T21:25Z",
+   "name": "Dallas Cowboys at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873138",
+   "week": 15,
+   "date_utc": "2026-12-21T01:20Z",
+   "name": "Detroit Lions at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873139",
+   "week": 15,
+   "date_utc": "2026-12-22T01:15Z",
+   "name": "New England Patriots at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873140",
+   "week": 16,
+   "date_utc": "2026-12-25T01:15Z",
+   "name": "Houston Texans at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873141",
+   "week": 16,
+   "date_utc": "2026-12-25T18:00Z",
+   "name": "Green Bay Packers at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401873142",
+   "week": 16,
+   "date_utc": "2026-12-25T21:30Z",
+   "name": "Buffalo Bills at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401873143",
+   "week": 16,
+   "date_utc": "2026-12-26T01:15Z",
+   "name": "Los Angeles Rams at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873146",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Tampa Bay Buccaneers at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873145",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Cincinnati Bengals at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873147",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Washington Commanders at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873144",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Carolina Panthers at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873150",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "Los Angeles Chargers at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873148",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "Arizona Cardinals at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873151",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "New England Patriots at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873149",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "Cleveland Browns at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873152",
+   "week": 16,
+   "date_utc": "2026-12-27T21:05Z",
+   "name": "Tennessee Titans at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873153",
+   "week": 16,
+   "date_utc": "2026-12-27T21:25Z",
+   "name": "San Francisco 49ers at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873154",
+   "week": 16,
+   "date_utc": "2026-12-28T01:20Z",
+   "name": "Jacksonville Jaguars at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873155",
+   "week": 16,
+   "date_utc": "2026-12-29T01:15Z",
+   "name": "New York Giants at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873156",
+   "week": 17,
+   "date_utc": "2027-01-01T01:15Z",
+   "name": "Baltimore Ravens at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873157",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Denver Broncos at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873158",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Kansas City Chiefs at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873159",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Los Angeles Rams at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873160",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Washington Commanders at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873164",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "New Orleans Saints at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873162",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Indianapolis Colts at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "11",
+   "away": "IND",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873165",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "New York Giants at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873166",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Pittsburgh Steelers at Tennessee Titans",
+   "home_id": "10",
+   "home": "TEN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Nissan Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873161",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Buffalo Bills at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873163",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Minnesota Vikings at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873167",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Seattle Seahawks at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873168",
+   "week": 17,
+   "date_utc": "2027-01-03T21:05Z",
+   "name": "Las Vegas Raiders at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873169",
+   "week": 17,
+   "date_utc": "2027-01-03T21:25Z",
+   "name": "Detroit Lions at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873170",
+   "week": 17,
+   "date_utc": "2027-01-04T01:20Z",
+   "name": "Philadelphia Eagles at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873171",
+   "week": 17,
+   "date_utc": "2027-01-05T01:15Z",
+   "name": "Houston Texans at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "34",
+   "away": "HOU",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873181",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "New York Jets at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873174",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Cleveland Browns at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873179",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Los Angeles Chargers at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873176",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Detroit Lions at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873177",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Jacksonville Jaguars at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873178",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Las Vegas Raiders at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873185",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Seattle Seahawks at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873173",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Chicago Bears at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873180",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Miami Dolphins at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873186",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Tampa Bay Buccaneers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873182",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Philadelphia Eagles at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873184",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "San Francisco 49ers at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873175",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Dallas Cowboys at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873172",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Atlanta Falcons at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873183",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Pittsburgh Steelers at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873187",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Tennessee Titans at Houston Texans",
+   "home_id": "34",
+   "home": "HOU",
+   "away_id": "10",
+   "away": "TEN",
+   "venue": "Reliant Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ]
+}

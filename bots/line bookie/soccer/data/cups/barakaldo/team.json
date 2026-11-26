@@ -1,0 +1,734 @@
+{
+ "team_key": "barakaldo",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Barakaldo",
+ "abbrev": "BAR",
+ "espn_team_id": "5421",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Xabier Sanz Bancalero",
+   "slug": "xabier_sanz_bancalero",
+   "espn_player_id": "3136173",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gaizka Campos",
+   "slug": "gaizka_campos",
+   "espn_player_id": "261165",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ibon Ispizua",
+   "slug": "ibon_ispizua",
+   "espn_player_id": "331752",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Camus",
+   "slug": "sergio_camus",
+   "espn_player_id": "219753",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Trigueros",
+   "slug": "pablo_trigueros",
+   "espn_player_id": "268342",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Zoilo",
+   "slug": "ander_zoilo",
+   "espn_player_id": "321117",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aritz Muguruza",
+   "slug": "aritz_muguruza",
+   "espn_player_id": "353449",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marotías",
+   "slug": "marotias",
+   "espn_player_id": "354276",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Sustatxa",
+   "slug": "ander_sustatxa",
+   "espn_player_id": "411984",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samuel Calera",
+   "slug": "samuel_calera",
+   "espn_player_id": "414073",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Beñat Gómez Vara",
+   "slug": "benat_gomez_vara",
+   "espn_player_id": "3124874",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ivan Castillo",
+   "slug": "ivan_castillo",
+   "espn_player_id": "47999",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Peña",
+   "slug": "alvaro_pena",
+   "espn_player_id": "180925",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Xemi",
+   "slug": "xemi",
+   "espn_player_id": "213330",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Julen Huidobro",
+   "slug": "julen_huidobro",
+   "espn_player_id": "248857",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ángel Troncho",
+   "slug": "angel_troncho",
+   "espn_player_id": "324950",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jon Cabo",
+   "slug": "jon_cabo",
+   "espn_player_id": "374606",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Unai Naveira",
+   "slug": "unai_naveira",
+   "espn_player_id": "393756",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Markel Ruiz",
+   "slug": "markel_ruiz",
+   "espn_player_id": "413508",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aitzol Urueña Vega",
+   "slug": "aitzol_uruena_vega",
+   "espn_player_id": "3133497",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ekain Lizarazu Godoy",
+   "slug": "ekain_lizarazu_godoy",
+   "espn_player_id": "3133498",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Xabier Sola",
+   "slug": "xabier_sola",
+   "espn_player_id": "300902",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Endika Mateos",
+   "slug": "endika_mateos",
+   "espn_player_id": "402348",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Urko Collado",
+   "slug": "urko_collado",
+   "espn_player_id": "411950",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ager Badiola",
+   "slug": "ager_badiola",
+   "espn_player_id": "411970",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Mattheus",
+   "slug": "carlos_mattheus",
+   "espn_player_id": "412105",
+   "current_team": "barakaldo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Xabier Sanz Bancalero",
+   "position": ""
+  },
+  {
+   "name": "Gaizka Campos",
+   "position": "G"
+  },
+  {
+   "name": "Ibon Ispizua",
+   "position": "G"
+  },
+  {
+   "name": "Sergio Camus",
+   "position": "D"
+  },
+  {
+   "name": "Pablo Trigueros",
+   "position": "D"
+  },
+  {
+   "name": "Ander Zoilo",
+   "position": "D"
+  },
+  {
+   "name": "Aritz Muguruza",
+   "position": "D"
+  },
+  {
+   "name": "Marotías",
+   "position": "D"
+  },
+  {
+   "name": "Ander Sustatxa",
+   "position": "D"
+  },
+  {
+   "name": "Samuel Calera",
+   "position": "D"
+  },
+  {
+   "name": "Beñat Gómez Vara",
+   "position": "D"
+  },
+  {
+   "name": "Ivan Castillo",
+   "position": "M"
+  },
+  {
+   "name": "Álvaro Peña",
+   "position": "M"
+  },
+  {
+   "name": "Xemi",
+   "position": "M"
+  },
+  {
+   "name": "Julen Huidobro",
+   "position": "M"
+  },
+  {
+   "name": "Ángel Troncho",
+   "position": "M"
+  },
+  {
+   "name": "Jon Cabo",
+   "position": "M"
+  },
+  {
+   "name": "Unai Naveira",
+   "position": "M"
+  },
+  {
+   "name": "Markel Ruiz",
+   "position": "M"
+  },
+  {
+   "name": "Aitzol Urueña Vega",
+   "position": "M"
+  },
+  {
+   "name": "Ekain Lizarazu Godoy",
+   "position": "M"
+  },
+  {
+   "name": "Xabier Sola",
+   "position": "F"
+  },
+  {
+   "name": "Endika Mateos",
+   "position": "F"
+  },
+  {
+   "name": "Urko Collado",
+   "position": "F"
+  },
+  {
+   "name": "Ager Badiola",
+   "position": "F"
+  },
+  {
+   "name": "Carlos Mattheus",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Barakaldo",
+  "built": "2026-11-12T19:06:17.749383-05:00"
+ },
+ "key_players": [
+  "Xabier Sanz Bancalero",
+  "Sergio Camus",
+  "Pablo Trigueros"
+ ],
+ "keeper": "Gaizka Campos",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:06:18.784286-05:00"
+}

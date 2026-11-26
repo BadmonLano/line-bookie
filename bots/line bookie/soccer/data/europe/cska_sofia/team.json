@@ -1,0 +1,1050 @@
+{
+ "team_key": "cska_sofia",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "CSKA Sofia",
+ "abbrev": "CSKA",
+ "espn_team_id": "10834",
+ "espn_slug": "uefa.cska_sofia",
+ "domestic_league": null,
+ "domestic_league_name": "UEFA Conference League",
+ "comps": [
+  "UECL"
+ ],
+ "squad": [
+  {
+   "name": "Dimitar Evtimov",
+   "slug": "dimitar_evtimov",
+   "espn_player_id": "177293",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Fedor Lapoukhov",
+   "slug": "fedor_lapoukhov",
+   "espn_player_id": "343364",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "21",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 17.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Daniel Nikolaev Nikolov",
+   "slug": "daniel_nikolaev_nikolov",
+   "espn_player_id": "3102494",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "31",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Facundo Rodríguez",
+   "slug": "facundo_rodriguez",
+   "espn_player_id": "118680",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Dinis Almeida",
+   "slug": "dinis_almeida",
+   "espn_player_id": "219280",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Ángelo Martino",
+   "slug": "angelo_martino",
+   "espn_player_id": "249304",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Barry Cotter",
+   "slug": "barry_cotter",
+   "espn_player_id": "270531",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Pastor",
+   "slug": "pastor",
+   "espn_player_id": "314648",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Tamimou Ouorou",
+   "slug": "tamimou_ouorou",
+   "espn_player_id": "370502",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Andrey Yordanov",
+   "slug": "andrey_yordanov",
+   "espn_player_id": "382456",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Teodor Ivanov",
+   "slug": "teodor_ivanov",
+   "espn_player_id": "387642",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Aleks Aleksandrov Tunchev",
+   "slug": "aleks_aleksandrov_tunchev",
+   "espn_player_id": "3098680",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "91",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Stefano Sensi",
+   "slug": "stefano_sensi",
+   "espn_player_id": "180927",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 3.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Jean-Philippe Gbamin",
+   "slug": "jean_philippe_gbamin",
+   "espn_player_id": "186151",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Bruno Jordão",
+   "slug": "bruno_jordao",
+   "espn_player_id": "258439",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Max Ebong",
+   "slug": "max_ebong",
+   "espn_player_id": "274583",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Catalin Itu",
+   "slug": "catalin_itu",
+   "espn_player_id": "287328",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "67",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "James Eto'o",
+   "slug": "james_eto_o",
+   "espn_player_id": "315217",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "99",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Georgi Brankov Chorbadzhiyski",
+   "slug": "georgi_brankov_chorbadzhiyski",
+   "espn_player_id": "332412",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "80",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Mohamed Amine Brahimi",
+   "slug": "mohamed_amine_brahimi",
+   "espn_player_id": "342970",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Isaac Solet",
+   "slug": "isaac_solet",
+   "espn_player_id": "376797",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "94",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Petko Panayotov",
+   "slug": "petko_panayotov",
+   "espn_player_id": "410382",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Santiago Godoy",
+   "slug": "santiago_godoy",
+   "espn_player_id": "147012",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 12.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Ioannis Pittas",
+   "slug": "ioannis_pittas",
+   "espn_player_id": "221149",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Joël Zwarts",
+   "slug": "joel_zwarts",
+   "espn_player_id": "272030",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Léo Pereira",
+   "slug": "leo_pereira",
+   "espn_player_id": "299742",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "38",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Martin Sorakov",
+   "slug": "martin_sorakov",
+   "espn_player_id": "326582",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Vasil Stanislavov Kaymakanov",
+   "slug": "vasil_stanislavov_kaymakanov",
+   "espn_player_id": "3098686",
+   "current_team": "cska_sofia",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Dimitar Evtimov",
+   "position": "G"
+  },
+  {
+   "name": "Fedor Lapoukhov",
+   "position": "G"
+  },
+  {
+   "name": "Daniel Nikolaev Nikolov",
+   "position": "G"
+  },
+  {
+   "name": "Facundo Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "Dinis Almeida",
+   "position": "D"
+  },
+  {
+   "name": "Ángelo Martino",
+   "position": "D"
+  },
+  {
+   "name": "Barry Cotter",
+   "position": "D"
+  },
+  {
+   "name": "Pastor",
+   "position": "D"
+  },
+  {
+   "name": "Tamimou Ouorou",
+   "position": "D"
+  },
+  {
+   "name": "Andrey Yordanov",
+   "position": "D"
+  },
+  {
+   "name": "Teodor Ivanov",
+   "position": "D"
+  },
+  {
+   "name": "Aleks Aleksandrov Tunchev",
+   "position": "D"
+  },
+  {
+   "name": "Stefano Sensi",
+   "position": "M"
+  },
+  {
+   "name": "Jean-Philippe Gbamin",
+   "position": "M"
+  },
+  {
+   "name": "Bruno Jordão",
+   "position": "M"
+  },
+  {
+   "name": "Max Ebong",
+   "position": "M"
+  },
+  {
+   "name": "Catalin Itu",
+   "position": "M"
+  },
+  {
+   "name": "James Eto'o",
+   "position": "M"
+  },
+  {
+   "name": "Georgi Brankov Chorbadzhiyski",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Amine Brahimi",
+   "position": "M"
+  },
+  {
+   "name": "Isaac Solet",
+   "position": "M"
+  },
+  {
+   "name": "Petko Panayotov",
+   "position": "M"
+  },
+  {
+   "name": "Santiago Godoy",
+   "position": "F"
+  },
+  {
+   "name": "Ioannis Pittas",
+   "position": "F"
+  },
+  {
+   "name": "Joël Zwarts",
+   "position": "F"
+  },
+  {
+   "name": "Léo Pereira",
+   "position": "F"
+  },
+  {
+   "name": "Martin Sorakov",
+   "position": "F"
+  },
+  {
+   "name": "Vasil Stanislavov Kaymakanov",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "roster_source": "uefa.europa.conf",
+ "key_players": [
+  "Santiago Godoy",
+  "Stefano Sensi",
+  "Joël Zwarts"
+ ],
+ "keeper": "Fedor Lapoukhov",
+ "venue": {
+  "stadium": "Vasil Levski National Stadium",
+  "city": "Sofia",
+  "country": "Bulgaria",
+  "lat": 42.698,
+  "lon": 23.324,
+  "tz": "Europe/Sofia",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:33.137574+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

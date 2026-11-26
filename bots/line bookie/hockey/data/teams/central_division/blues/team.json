@@ -1,0 +1,1658 @@
+{
+ "team_key": "blues",
+ "display_name": "St. Louis Blues",
+ "abbrev": "STL",
+ "espn_team_id": "19",
+ "conference": "Western Conference",
+ "division": "Central Division",
+ "division_key": "central_division",
+ "location": "St. Louis",
+ "roster_size": 29,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891782",
+   "week": null,
+   "date_utc": "2026-10-03T01:00Z",
+   "name": "St. Louis Blues at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "4",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892439",
+   "week": null,
+   "date_utc": "2026-10-04T01:00Z",
+   "name": "St. Louis Blues at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891779",
+   "week": null,
+   "date_utc": "2026-10-07T00:00Z",
+   "name": "St. Louis Blues at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891825",
+   "week": null,
+   "date_utc": "2026-10-09T00:00Z",
+   "name": "San Jose Sharks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892477",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Columbus Blue Jackets at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892494",
+   "week": null,
+   "date_utc": "2026-10-13T23:30Z",
+   "name": "St. Louis Blues at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "7",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892514",
+   "week": null,
+   "date_utc": "2026-10-16T00:00Z",
+   "name": "St. Louis Blues at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892529",
+   "week": null,
+   "date_utc": "2026-10-18T00:00Z",
+   "name": "St. Louis Blues at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892544",
+   "week": null,
+   "date_utc": "2026-10-21T00:00Z",
+   "name": "Winnipeg Jets at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892558",
+   "week": null,
+   "date_utc": "2026-10-23T00:00Z",
+   "name": "Vegas Golden Knights at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892573",
+   "week": null,
+   "date_utc": "2026-10-24T23:00Z",
+   "name": "Carolina Hurricanes at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892588",
+   "week": null,
+   "date_utc": "2026-10-28T00:00Z",
+   "name": "Montreal Canadiens at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892604",
+   "week": null,
+   "date_utc": "2026-10-30T00:00Z",
+   "name": "Boston Bruins at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892615",
+   "week": null,
+   "date_utc": "2026-10-31T17:00Z",
+   "name": "St. Louis Blues at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892637",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "St. Louis Blues at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892651",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "St. Louis Blues at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892663",
+   "week": null,
+   "date_utc": "2026-11-07T18:00Z",
+   "name": "St. Louis Blues at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892687",
+   "week": null,
+   "date_utc": "2026-11-11T01:00Z",
+   "name": "Detroit Red Wings at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892704",
+   "week": null,
+   "date_utc": "2026-11-13T02:00Z",
+   "name": "St. Louis Blues at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892716",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Florida Panthers at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892734",
+   "week": null,
+   "date_utc": "2026-11-18T01:00Z",
+   "name": "Anaheim Ducks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892745",
+   "week": null,
+   "date_utc": "2026-11-20T00:00Z",
+   "name": "St. Louis Blues at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892763",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "New Jersey Devils at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892770",
+   "week": null,
+   "date_utc": "2026-11-23T00:00Z",
+   "name": "Edmonton Oilers at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892785",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "St. Louis Blues at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892798",
+   "week": null,
+   "date_utc": "2026-11-27T19:00Z",
+   "name": "Dallas Stars at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892817",
+   "week": null,
+   "date_utc": "2026-11-29T00:00Z",
+   "name": "Washington Capitals at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892841",
+   "week": null,
+   "date_utc": "2026-12-03T01:00Z",
+   "name": "Pittsburgh Penguins at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401892856",
+   "week": null,
+   "date_utc": "2026-12-05T01:00Z",
+   "name": "Chicago Blackhawks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401892872",
+   "week": null,
+   "date_utc": "2026-12-06T22:00Z",
+   "name": "Nashville Predators at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892886",
+   "week": null,
+   "date_utc": "2026-12-09T01:00Z",
+   "name": "Colorado Avalanche at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892902",
+   "week": null,
+   "date_utc": "2026-12-11T02:00Z",
+   "name": "St. Louis Blues at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401892918",
+   "week": null,
+   "date_utc": "2026-12-13T01:00Z",
+   "name": "St. Louis Blues at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401892925",
+   "week": null,
+   "date_utc": "2026-12-14T01:00Z",
+   "name": "Tampa Bay Lightning at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892937",
+   "week": null,
+   "date_utc": "2026-12-16T01:00Z",
+   "name": "Winnipeg Jets at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401892946",
+   "week": null,
+   "date_utc": "2026-12-18T00:00Z",
+   "name": "St. Louis Blues at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401892965",
+   "week": null,
+   "date_utc": "2026-12-20T00:00Z",
+   "name": "St. Louis Blues at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401892979",
+   "week": null,
+   "date_utc": "2026-12-22T00:00Z",
+   "name": "St. Louis Blues at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892983",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "St. Louis Blues at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893007",
+   "week": null,
+   "date_utc": "2026-12-27T22:00Z",
+   "name": "New York Rangers at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893026",
+   "week": null,
+   "date_utc": "2026-12-30T02:00Z",
+   "name": "St. Louis Blues at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893039",
+   "week": null,
+   "date_utc": "2026-12-31T20:00Z",
+   "name": "St. Louis Blues at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893053",
+   "week": null,
+   "date_utc": "2027-01-03T00:00Z",
+   "name": "St. Louis Blues at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893063",
+   "week": null,
+   "date_utc": "2027-01-04T00:00Z",
+   "name": "Calgary Flames at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893073",
+   "week": null,
+   "date_utc": "2027-01-06T00:00Z",
+   "name": "St. Louis Blues at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893097",
+   "week": null,
+   "date_utc": "2027-01-09T01:00Z",
+   "name": "Ottawa Senators at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893134",
+   "week": null,
+   "date_utc": "2027-01-14T03:00Z",
+   "name": "St. Louis Blues at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893145",
+   "week": null,
+   "date_utc": "2027-01-15T03:00Z",
+   "name": "St. Louis Blues at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893159",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Minnesota Wild at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTC"
+   ]
+  },
+  {
+   "event_id": "401893175",
+   "week": null,
+   "date_utc": "2027-01-19T00:30Z",
+   "name": "St. Louis Blues at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893191",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "St. Louis Blues at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893210",
+   "week": null,
+   "date_utc": "2027-01-24T00:00Z",
+   "name": "Toronto Maple Leafs at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893233",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "Chicago Blackhawks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893245",
+   "week": null,
+   "date_utc": "2027-01-29T01:00Z",
+   "name": "Colorado Avalanche at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893257",
+   "week": null,
+   "date_utc": "2027-01-30T20:30Z",
+   "name": "Vancouver Canucks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893291",
+   "week": null,
+   "date_utc": "2027-02-10T01:00Z",
+   "name": "Los Angeles Kings at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893302",
+   "week": null,
+   "date_utc": "2027-02-13T01:00Z",
+   "name": "St. Louis Blues at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893318",
+   "week": null,
+   "date_utc": "2027-02-14T03:00Z",
+   "name": "St. Louis Blues at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893328",
+   "week": null,
+   "date_utc": "2027-02-16T01:00Z",
+   "name": "Philadelphia Flyers at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893337",
+   "week": null,
+   "date_utc": "2027-02-18T00:30Z",
+   "name": "St. Louis Blues at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893355",
+   "week": null,
+   "date_utc": "2027-02-20T01:00Z",
+   "name": "St. Louis Blues at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893373",
+   "week": null,
+   "date_utc": "2027-02-21T23:00Z",
+   "name": "Utah Mammoth at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893399",
+   "week": null,
+   "date_utc": "2027-02-26T01:00Z",
+   "name": "Vancouver Canucks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893412",
+   "week": null,
+   "date_utc": "2027-02-27T21:00Z",
+   "name": "Minnesota Wild at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893426",
+   "week": null,
+   "date_utc": "2027-03-01T02:00Z",
+   "name": "Dallas Stars at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893447",
+   "week": null,
+   "date_utc": "2027-03-05T00:00Z",
+   "name": "St. Louis Blues at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893472",
+   "week": null,
+   "date_utc": "2027-03-07T20:30Z",
+   "name": "St. Louis Blues at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893488",
+   "week": null,
+   "date_utc": "2027-03-10T01:00Z",
+   "name": "Nashville Predators at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893502",
+   "week": null,
+   "date_utc": "2027-03-12T01:00Z",
+   "name": "San Jose Sharks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893515",
+   "week": null,
+   "date_utc": "2027-03-13T23:30Z",
+   "name": "Anaheim Ducks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893536",
+   "week": null,
+   "date_utc": "2027-03-16T01:40Z",
+   "name": "St. Louis Blues at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893559",
+   "week": null,
+   "date_utc": "2027-03-19T01:00Z",
+   "name": "St. Louis Blues at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893574",
+   "week": null,
+   "date_utc": "2027-03-21T02:00Z",
+   "name": "St. Louis Blues at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893581",
+   "week": null,
+   "date_utc": "2027-03-22T00:00Z",
+   "name": "St. Louis Blues at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893594",
+   "week": null,
+   "date_utc": "2027-03-24T00:00Z",
+   "name": "St. Louis Blues at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893609",
+   "week": null,
+   "date_utc": "2027-03-26T00:00Z",
+   "name": "New York Islanders at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893626",
+   "week": null,
+   "date_utc": "2027-03-27T23:00Z",
+   "name": "St. Louis Blues at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893634",
+   "week": null,
+   "date_utc": "2027-03-29T00:30Z",
+   "name": "Buffalo Sabres at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893660",
+   "week": null,
+   "date_utc": "2027-04-02T00:00Z",
+   "name": "Calgary Flames at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893680",
+   "week": null,
+   "date_utc": "2027-04-04T02:30Z",
+   "name": "St. Louis Blues at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893686",
+   "week": null,
+   "date_utc": "2027-04-05T01:30Z",
+   "name": "St. Louis Blues at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893701",
+   "week": null,
+   "date_utc": "2027-04-07T02:30Z",
+   "name": "St. Louis Blues at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893712",
+   "week": null,
+   "date_utc": "2027-04-09T00:00Z",
+   "name": "Seattle Kraken at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893731",
+   "week": null,
+   "date_utc": "2027-04-10T23:00Z",
+   "name": "Utah Mammoth at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

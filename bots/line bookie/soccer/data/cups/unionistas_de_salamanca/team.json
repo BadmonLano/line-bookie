@@ -1,0 +1,815 @@
+{
+ "team_key": "unionistas_de_salamanca",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Unionistas de Salamanca",
+ "abbrev": "SAL",
+ "espn_team_id": "19294",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Emilio Bernad",
+   "slug": "emilio_bernad",
+   "espn_player_id": "331425",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alex Daza",
+   "slug": "alex_daza",
+   "espn_player_id": "332241",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Victor Diez Encinas",
+   "slug": "victor_diez_encinas",
+   "espn_player_id": "3139279",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ramiro Mayor Ruiz",
+   "slug": "ramiro_mayor_ruiz",
+   "espn_player_id": "169173",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Arnau Casas",
+   "slug": "arnau_casas",
+   "espn_player_id": "213368",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Caballo",
+   "slug": "diego_caballo",
+   "espn_player_id": "233804",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Dani Morer",
+   "slug": "dani_morer",
+   "espn_player_id": "261467",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gorka Rivera",
+   "slug": "gorka_rivera",
+   "espn_player_id": "347511",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Retu",
+   "slug": "retu",
+   "espn_player_id": "354452",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mikel Serrano",
+   "slug": "mikel_serrano",
+   "espn_player_id": "375760",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Abderrezzek Saidi",
+   "slug": "abderrezzek_saidi",
+   "espn_player_id": "400239",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eloy Alonso Morales",
+   "slug": "eloy_alonso_morales",
+   "espn_player_id": "3111602",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joel Fortes Mellado",
+   "slug": "joel_fortes_mellado",
+   "espn_player_id": "3121755",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ismael Hernando Ortega",
+   "slug": "ismael_hernando_ortega",
+   "espn_player_id": "3132943",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Alcalde",
+   "slug": "luis_alcalde",
+   "espn_player_id": "264047",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Gil",
+   "slug": "alejandro_gil",
+   "espn_player_id": "350916",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juanma Lendínez",
+   "slug": "juanma_lendinez",
+   "espn_player_id": "392474",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Willy Chatiliez",
+   "slug": "willy_chatiliez",
+   "espn_player_id": "395343",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gonzalo Pastor",
+   "slug": "gonzalo_pastor",
+   "espn_player_id": "395627",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Christian Mutilva",
+   "slug": "christian_mutilva",
+   "espn_player_id": "412104",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo Martín González",
+   "slug": "hugo_martin_gonzalez",
+   "espn_player_id": "3132947",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Asier Berzal Vallejo",
+   "slug": "asier_berzal_vallejo",
+   "espn_player_id": "3141932",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Gómez",
+   "slug": "alvaro_gomez",
+   "espn_player_id": "271153",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos de la Nava",
+   "slug": "carlos_de_la_nava",
+   "espn_player_id": "279749",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Marcelo",
+   "slug": "alejandro_marcelo",
+   "espn_player_id": "300352",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Dani González",
+   "slug": "dani_gonzalez",
+   "espn_player_id": "331973",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo De Bustos",
+   "slug": "hugo_de_bustos",
+   "espn_player_id": "374619",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pau",
+   "slug": "pau",
+   "espn_player_id": "376057",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Leo López Prados",
+   "slug": "leo_lopez_prados",
+   "espn_player_id": "3144189",
+   "current_team": "unionistas_de_salamanca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Emilio Bernad",
+   "position": "G"
+  },
+  {
+   "name": "Alex Daza",
+   "position": "G"
+  },
+  {
+   "name": "Victor Diez Encinas",
+   "position": "G"
+  },
+  {
+   "name": "Ramiro Mayor Ruiz",
+   "position": "D"
+  },
+  {
+   "name": "Arnau Casas",
+   "position": "D"
+  },
+  {
+   "name": "Diego Caballo",
+   "position": "D"
+  },
+  {
+   "name": "Dani Morer",
+   "position": "D"
+  },
+  {
+   "name": "Gorka Rivera",
+   "position": "D"
+  },
+  {
+   "name": "Retu",
+   "position": "D"
+  },
+  {
+   "name": "Mikel Serrano",
+   "position": "D"
+  },
+  {
+   "name": "Abderrezzek Saidi",
+   "position": "D"
+  },
+  {
+   "name": "Eloy Alonso Morales",
+   "position": "D"
+  },
+  {
+   "name": "Joel Fortes Mellado",
+   "position": "D"
+  },
+  {
+   "name": "Ismael Hernando Ortega",
+   "position": "D"
+  },
+  {
+   "name": "Luis Alcalde",
+   "position": "M"
+  },
+  {
+   "name": "Alejandro Gil",
+   "position": "M"
+  },
+  {
+   "name": "Juanma Lendínez",
+   "position": "M"
+  },
+  {
+   "name": "Willy Chatiliez",
+   "position": "M"
+  },
+  {
+   "name": "Gonzalo Pastor",
+   "position": "M"
+  },
+  {
+   "name": "Christian Mutilva",
+   "position": "M"
+  },
+  {
+   "name": "Hugo Martín González",
+   "position": "M"
+  },
+  {
+   "name": "Asier Berzal Vallejo",
+   "position": "M"
+  },
+  {
+   "name": "Álvaro Gómez",
+   "position": "F"
+  },
+  {
+   "name": "Carlos de la Nava",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Marcelo",
+   "position": "F"
+  },
+  {
+   "name": "Dani González",
+   "position": "F"
+  },
+  {
+   "name": "Hugo De Bustos",
+   "position": "F"
+  },
+  {
+   "name": "Pau",
+   "position": "F"
+  },
+  {
+   "name": "Leo López Prados",
+   "position": "F"
+  }
+ ],
+ "roster_size": 29,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Unionistas de Salamanca",
+  "built": "2026-10-26T17:19:01.618981-04:00"
+ },
+ "key_players": [
+  "Ramiro Mayor Ruiz",
+  "Arnau Casas",
+  "Diego Caballo"
+ ],
+ "keeper": "Emilio Bernad",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:19:02.633348-04:00"
+}

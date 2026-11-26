@@ -1,0 +1,123 @@
+{
+  "name": "Curtis Jones",
+  "slug": "curtis_jones",
+  "espn_player_id": null,
+  "nba_player_id": 1642938,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.562145+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.142,
+      "ts_pct": 0.52,
+      "efg_pct": 0.519,
+      "ast_pct": 0.147,
+      "reb_pct": 0.053,
+      "oreb_pct": 0.022,
+      "dreb_pct": 0.077,
+      "pie": 0.075,
+      "off_rating": 117.9,
+      "def_rating": 104.4,
+      "net_rating": 13.6,
+      "pace": 100.41,
+      "tov_pct": 5.0
+    },
+    "averages": {
+      "gp": 10,
+      "min": 8.8,
+      "pts": 2.9,
+      "reb": 1.1,
+      "ast": 1.0,
+      "fga": 2.7,
+      "fgm": 1.1,
+      "tpa": 1.8,
+      "tpm": 0.6,
+      "fta": 0.2,
+      "ftm": 0.1,
+      "tov": 0.2,
+      "stl": 0.4,
+      "blk": 0.0
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 8.8,
+          "std": null,
+          "n": 10,
+          "source": "2025-26 stint with nuggets"
+        },
+        "fga": {
+          "mean": 2.7,
+          "std": null,
+          "n": 10,
+          "source": "2025-26 stint with nuggets"
+        },
+        "tpa": {
+          "mean": 1.8,
+          "std": null,
+          "n": 10,
+          "source": "2025-26 stint with nuggets"
+        },
+        "pts": {
+          "mean": 2.9,
+          "std": null,
+          "n": 10,
+          "source": "2025-26 stint with nuggets"
+        },
+        "reb": {
+          "mean": 1.1,
+          "std": null,
+          "n": 10,
+          "source": "2025-26 stint with nuggets"
+        },
+        "ast": {
+          "mean": 1.0,
+          "std": null,
+          "n": 10,
+          "source": "2025-26 stint with nuggets"
+        },
+        "tpm": {
+          "mean": 0.6,
+          "std": null,
+          "n": 10,
+          "source": "2025-26 stint with nuggets"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612743 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.562145+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.562145+00:00",
+  "season_team_abbr": "DEN",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "nuggets",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:40.348456+00:00"
+  }
+}

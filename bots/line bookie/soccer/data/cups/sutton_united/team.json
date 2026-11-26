@@ -1,0 +1,707 @@
+{
+ "team_key": "sutton_united",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Sutton United",
+ "abbrev": "SUT",
+ "espn_team_id": "3231",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Chris Haigh",
+   "slug": "chris_haigh",
+   "espn_player_id": "227017",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Spike Brits",
+   "slug": "spike_brits",
+   "espn_player_id": "372017",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Agustín Bustinduy",
+   "slug": "agustin_bustinduy",
+   "espn_player_id": "408183",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jordan Moore",
+   "slug": "jordan_moore",
+   "espn_player_id": "177344",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Will Nightingale",
+   "slug": "will_nightingale",
+   "espn_player_id": "198188",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Alex Kirk",
+   "slug": "alex_kirk",
+   "espn_player_id": "307173",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Besart Topalloj",
+   "slug": "besart_topalloj",
+   "espn_player_id": "333023",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ben Brooks",
+   "slug": "ben_brooks",
+   "espn_player_id": "358433",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kwaku Donkor",
+   "slug": "kwaku_donkor",
+   "espn_player_id": "370051",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Adam Reeves",
+   "slug": "adam_reeves",
+   "espn_player_id": "388636",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Daniel Urpens",
+   "slug": "daniel_urpens",
+   "espn_player_id": "410982",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Toby Byron",
+   "slug": "toby_byron",
+   "espn_player_id": "421062",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Omar Mussa",
+   "slug": "omar_mussa",
+   "espn_player_id": "9324",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Emma Osaoabe",
+   "slug": "emma_osaoabe",
+   "espn_player_id": "223834",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Carter",
+   "slug": "charlie_carter",
+   "espn_player_id": "238852",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Bell",
+   "slug": "charlie_bell",
+   "espn_player_id": "310303",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Bobby Amartey",
+   "slug": "bobby_amartey",
+   "espn_player_id": "360369",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jermaine Francis",
+   "slug": "jermaine_francis",
+   "espn_player_id": "370167",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joe Knight",
+   "slug": "joe_knight",
+   "espn_player_id": "374056",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ronny Ruiz",
+   "slug": "ronny_ruiz",
+   "espn_player_id": "421268",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Noah Nzuzi",
+   "slug": "noah_nzuzi",
+   "espn_player_id": "3121528",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Sam Folarin",
+   "slug": "sam_folarin",
+   "espn_player_id": "306533",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Temi Babalola",
+   "slug": "temi_babalola",
+   "espn_player_id": "309697",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "David Ogbonna",
+   "slug": "david_ogbonna",
+   "espn_player_id": "374707",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Brandon Njoku",
+   "slug": "brandon_njoku",
+   "espn_player_id": "378640",
+   "current_team": "sutton_united",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Chris Haigh",
+   "position": "G"
+  },
+  {
+   "name": "Spike Brits",
+   "position": "G"
+  },
+  {
+   "name": "Agustín Bustinduy",
+   "position": "G"
+  },
+  {
+   "name": "Jordan Moore",
+   "position": "F"
+  },
+  {
+   "name": "Will Nightingale",
+   "position": "D"
+  },
+  {
+   "name": "Alex Kirk",
+   "position": "D"
+  },
+  {
+   "name": "Besart Topalloj",
+   "position": "D"
+  },
+  {
+   "name": "Ben Brooks",
+   "position": "D"
+  },
+  {
+   "name": "Kwaku Donkor",
+   "position": "D"
+  },
+  {
+   "name": "Adam Reeves",
+   "position": "D"
+  },
+  {
+   "name": "Daniel Urpens",
+   "position": "D"
+  },
+  {
+   "name": "Toby Byron",
+   "position": "D"
+  },
+  {
+   "name": "Omar Mussa",
+   "position": "M"
+  },
+  {
+   "name": "Emma Osaoabe",
+   "position": "M"
+  },
+  {
+   "name": "Charlie Carter",
+   "position": "M"
+  },
+  {
+   "name": "Charlie Bell",
+   "position": "M"
+  },
+  {
+   "name": "Bobby Amartey",
+   "position": "M"
+  },
+  {
+   "name": "Jermaine Francis",
+   "position": "M"
+  },
+  {
+   "name": "Joe Knight",
+   "position": "M"
+  },
+  {
+   "name": "Ronny Ruiz",
+   "position": "M"
+  },
+  {
+   "name": "Noah Nzuzi",
+   "position": "M"
+  },
+  {
+   "name": "Sam Folarin",
+   "position": "F"
+  },
+  {
+   "name": "Temi Babalola",
+   "position": "F"
+  },
+  {
+   "name": "David Ogbonna",
+   "position": "F"
+  },
+  {
+   "name": "Brandon Njoku",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4419,
+  "def": 2.2628,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WL",
+  "name": "Sutton United",
+  "built": "2026-10-26T17:20:38.769282-04:00"
+ },
+ "key_players": [
+  "Jordan Moore",
+  "Will Nightingale",
+  "Alex Kirk"
+ ],
+ "keeper": "Chris Haigh",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:40.605983-04:00"
+}

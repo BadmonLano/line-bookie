@@ -1,0 +1,842 @@
+{
+ "team_key": "rayo_majadahonda",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Rayo Majadahonda",
+ "abbrev": "MAJ",
+ "espn_team_id": "9028",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Toni Fuidias",
+   "slug": "toni_fuidias",
+   "espn_player_id": "291957",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Prieto",
+   "slug": "miguel_prieto",
+   "espn_player_id": "382302",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Dylan Miguel Bosoko",
+   "slug": "dylan_miguel_bosoko",
+   "espn_player_id": "3143638",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "32",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Óscar Mesa",
+   "slug": "oscar_mesa",
+   "espn_player_id": "145336",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Gallardo",
+   "slug": "daniel_gallardo",
+   "espn_player_id": "229252",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Ramos",
+   "slug": "daniel_ramos",
+   "espn_player_id": "231813",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Sotillos",
+   "slug": "alejandro_sotillos",
+   "espn_player_id": "264169",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Díez Salomon",
+   "slug": "alejandro_diez_salomon",
+   "espn_player_id": "276633",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Durán",
+   "slug": "juan_duran",
+   "espn_player_id": "332039",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bema Sina",
+   "slug": "bema_sina",
+   "espn_player_id": "395235",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Miguez Fraguas",
+   "slug": "sergio_miguez_fraguas",
+   "espn_player_id": "3135729",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Tarsi",
+   "slug": "tarsi",
+   "espn_player_id": "181726",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Del Pozo",
+   "slug": "david_del_pozo",
+   "espn_player_id": "279667",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Yuya Yoshimura",
+   "slug": "yuya_yoshimura",
+   "espn_player_id": "311932",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rubén Quintanilla",
+   "slug": "ruben_quintanilla",
+   "espn_player_id": "362904",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jeremy Jorge",
+   "slug": "jeremy_jorge",
+   "espn_player_id": "375786",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Neco Celorio",
+   "slug": "neco_celorio",
+   "espn_player_id": "377555",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Antonio Amaro Mendo",
+   "slug": "antonio_amaro_mendo",
+   "espn_player_id": "394747",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iñigo Ramos",
+   "slug": "inigo_ramos",
+   "espn_player_id": "412026",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fabio Lopez Perez",
+   "slug": "fabio_lopez_perez",
+   "espn_player_id": "3135730",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guillermo Martin Lopez",
+   "slug": "guillermo_martin_lopez",
+   "espn_player_id": "3140858",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Raúl Hernández",
+   "slug": "raul_hernandez",
+   "espn_player_id": "279506",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gonzalo Calçada",
+   "slug": "gonzalo_calcada",
+   "espn_player_id": "331589",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Cambra",
+   "slug": "jose_cambra",
+   "espn_player_id": "348744",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joshua Farrell",
+   "slug": "joshua_farrell",
+   "espn_player_id": "353654",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manin Gonzaga",
+   "slug": "manin_gonzaga",
+   "espn_player_id": "354256",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Jesús Morales Silva",
+   "slug": "juan_jesus_morales_silva",
+   "espn_player_id": "376212",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ismael Álvarez Martín",
+   "slug": "ismael_alvarez_martin",
+   "espn_player_id": "403295",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Ariza Íñigo",
+   "slug": "manuel_ariza_inigo",
+   "espn_player_id": "3133469",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sandro Silva Seco",
+   "slug": "sandro_silva_seco",
+   "espn_player_id": "5324144",
+   "current_team": "rayo_majadahonda",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Toni Fuidias",
+   "position": "G"
+  },
+  {
+   "name": "Miguel Prieto",
+   "position": "G"
+  },
+  {
+   "name": "Dylan Miguel Bosoko",
+   "position": "G"
+  },
+  {
+   "name": "Óscar Mesa",
+   "position": "D"
+  },
+  {
+   "name": "Daniel Gallardo",
+   "position": "D"
+  },
+  {
+   "name": "Daniel Ramos",
+   "position": "D"
+  },
+  {
+   "name": "Alejandro Sotillos",
+   "position": "D"
+  },
+  {
+   "name": "Alejandro Díez Salomon",
+   "position": "D"
+  },
+  {
+   "name": "Juan Durán",
+   "position": "D"
+  },
+  {
+   "name": "Bema Sina",
+   "position": "D"
+  },
+  {
+   "name": "Sergio Miguez Fraguas",
+   "position": "D"
+  },
+  {
+   "name": "Tarsi",
+   "position": "M"
+  },
+  {
+   "name": "David Del Pozo",
+   "position": "M"
+  },
+  {
+   "name": "Yuya Yoshimura",
+   "position": "M"
+  },
+  {
+   "name": "Rubén Quintanilla",
+   "position": "M"
+  },
+  {
+   "name": "Jeremy Jorge",
+   "position": "M"
+  },
+  {
+   "name": "Neco Celorio",
+   "position": "M"
+  },
+  {
+   "name": "Antonio Amaro Mendo",
+   "position": "M"
+  },
+  {
+   "name": "Iñigo Ramos",
+   "position": "M"
+  },
+  {
+   "name": "Fabio Lopez Perez",
+   "position": "M"
+  },
+  {
+   "name": "Guillermo Martin Lopez",
+   "position": "M"
+  },
+  {
+   "name": "Raúl Hernández",
+   "position": "F"
+  },
+  {
+   "name": "Gonzalo Calçada",
+   "position": "F"
+  },
+  {
+   "name": "José Cambra",
+   "position": "F"
+  },
+  {
+   "name": "Joshua Farrell",
+   "position": "F"
+  },
+  {
+   "name": "Manin Gonzaga",
+   "position": "F"
+  },
+  {
+   "name": "Juan Jesús Morales Silva",
+   "position": "F"
+  },
+  {
+   "name": "Ismael Álvarez Martín",
+   "position": "F"
+  },
+  {
+   "name": "Manuel Ariza Íñigo",
+   "position": "F"
+  },
+  {
+   "name": "Sandro Silva Seco",
+   "position": "F"
+  }
+ ],
+ "roster_size": 30,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4757,
+  "def": 2.1023,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Rayo Majadahonda",
+  "built": "2026-10-26T17:16:35.529697-04:00"
+ },
+ "key_players": [
+  "Óscar Mesa",
+  "Daniel Gallardo",
+  "Daniel Ramos"
+ ],
+ "keeper": "Toni Fuidias",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:36.563004-04:00"
+}

@@ -1,0 +1,3096 @@
+{
+ "team_key": "cubs",
+ "display_name": "Chicago Cubs",
+ "abbrev": "CHC",
+ "espn_team_id": "16",
+ "conference": "National League",
+ "division": "National League Central",
+ "division_key": "national_league_central",
+ "location": "Chicago",
+ "roster_size": 40,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401893772",
+   "week": null,
+   "date_utc": "2027-03-25T04:00Z",
+   "name": "Cleveland Guardians at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893792",
+   "week": null,
+   "date_utc": "2027-03-27T04:00Z",
+   "name": "Cleveland Guardians at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893805",
+   "week": null,
+   "date_utc": "2027-03-28T04:00Z",
+   "name": "Cleveland Guardians at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893824",
+   "week": null,
+   "date_utc": "2027-03-29T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893839",
+   "week": null,
+   "date_utc": "2027-03-30T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893853",
+   "week": null,
+   "date_utc": "2027-03-31T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893865",
+   "week": null,
+   "date_utc": "2027-04-02T04:00Z",
+   "name": "Chicago Cubs at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893877",
+   "week": null,
+   "date_utc": "2027-04-03T04:00Z",
+   "name": "Chicago Cubs at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893892",
+   "week": null,
+   "date_utc": "2027-04-04T04:00Z",
+   "name": "Chicago Cubs at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893907",
+   "week": null,
+   "date_utc": "2027-04-05T04:00Z",
+   "name": "Chicago Cubs at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893920",
+   "week": null,
+   "date_utc": "2027-04-06T04:00Z",
+   "name": "Chicago Cubs at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893935",
+   "week": null,
+   "date_utc": "2027-04-07T04:00Z",
+   "name": "Chicago Cubs at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893967",
+   "week": null,
+   "date_utc": "2027-04-09T04:00Z",
+   "name": "Texas Rangers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893982",
+   "week": null,
+   "date_utc": "2027-04-10T04:00Z",
+   "name": "Texas Rangers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893997",
+   "week": null,
+   "date_utc": "2027-04-11T04:00Z",
+   "name": "Texas Rangers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894013",
+   "week": null,
+   "date_utc": "2027-04-13T04:00Z",
+   "name": "Philadelphia Phillies at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894028",
+   "week": null,
+   "date_utc": "2027-04-14T04:00Z",
+   "name": "Philadelphia Phillies at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894043",
+   "week": null,
+   "date_utc": "2027-04-15T04:00Z",
+   "name": "Philadelphia Phillies at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894050",
+   "week": null,
+   "date_utc": "2027-04-16T04:00Z",
+   "name": "Chicago Cubs at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894065",
+   "week": null,
+   "date_utc": "2027-04-17T04:00Z",
+   "name": "Chicago Cubs at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894080",
+   "week": null,
+   "date_utc": "2027-04-18T04:00Z",
+   "name": "Chicago Cubs at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894093",
+   "week": null,
+   "date_utc": "2027-04-19T04:00Z",
+   "name": "Chicago Cubs at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894102",
+   "week": null,
+   "date_utc": "2027-04-20T04:00Z",
+   "name": "Chicago Cubs at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894117",
+   "week": null,
+   "date_utc": "2027-04-21T04:00Z",
+   "name": "Chicago Cubs at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894150",
+   "week": null,
+   "date_utc": "2027-04-23T04:00Z",
+   "name": "Pittsburgh Pirates at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894165",
+   "week": null,
+   "date_utc": "2027-04-24T04:00Z",
+   "name": "Pittsburgh Pirates at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894180",
+   "week": null,
+   "date_utc": "2027-04-25T04:00Z",
+   "name": "Pittsburgh Pirates at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894192",
+   "week": null,
+   "date_utc": "2027-04-26T04:00Z",
+   "name": "Milwaukee Brewers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894205",
+   "week": null,
+   "date_utc": "2027-04-27T04:00Z",
+   "name": "Milwaukee Brewers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894220",
+   "week": null,
+   "date_utc": "2027-04-28T04:00Z",
+   "name": "Milwaukee Brewers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894236",
+   "week": null,
+   "date_utc": "2027-04-30T04:00Z",
+   "name": "Chicago Cubs at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894251",
+   "week": null,
+   "date_utc": "2027-05-01T04:00Z",
+   "name": "Chicago Cubs at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894266",
+   "week": null,
+   "date_utc": "2027-05-02T04:00Z",
+   "name": "Chicago Cubs at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894279",
+   "week": null,
+   "date_utc": "2027-05-03T04:00Z",
+   "name": "Chicago Cubs at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894292",
+   "week": null,
+   "date_utc": "2027-05-04T04:00Z",
+   "name": "Chicago Cubs at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894307",
+   "week": null,
+   "date_utc": "2027-05-05T04:00Z",
+   "name": "Chicago Cubs at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894321",
+   "week": null,
+   "date_utc": "2027-05-06T04:00Z",
+   "name": "Chicago Cubs at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894340",
+   "week": null,
+   "date_utc": "2027-05-07T04:00Z",
+   "name": "Seattle Mariners at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894355",
+   "week": null,
+   "date_utc": "2027-05-08T04:00Z",
+   "name": "Seattle Mariners at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894370",
+   "week": null,
+   "date_utc": "2027-05-09T04:00Z",
+   "name": "Seattle Mariners at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894390",
+   "week": null,
+   "date_utc": "2027-05-11T04:00Z",
+   "name": "Miami Marlins at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894405",
+   "week": null,
+   "date_utc": "2027-05-12T04:00Z",
+   "name": "Miami Marlins at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894418",
+   "week": null,
+   "date_utc": "2027-05-13T04:00Z",
+   "name": "Miami Marlins at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894426",
+   "week": null,
+   "date_utc": "2027-05-14T04:00Z",
+   "name": "Chicago Cubs at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894441",
+   "week": null,
+   "date_utc": "2027-05-15T04:00Z",
+   "name": "Chicago Cubs at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894456",
+   "week": null,
+   "date_utc": "2027-05-16T04:00Z",
+   "name": "Chicago Cubs at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894469",
+   "week": null,
+   "date_utc": "2027-05-17T04:00Z",
+   "name": "Chicago Cubs at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894480",
+   "week": null,
+   "date_utc": "2027-05-18T04:00Z",
+   "name": "Chicago Cubs at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894495",
+   "week": null,
+   "date_utc": "2027-05-19T04:00Z",
+   "name": "Chicago Cubs at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894510",
+   "week": null,
+   "date_utc": "2027-05-20T04:00Z",
+   "name": "Chicago Cubs at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894531",
+   "week": null,
+   "date_utc": "2027-05-21T04:00Z",
+   "name": "Washington Nationals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894546",
+   "week": null,
+   "date_utc": "2027-05-22T04:00Z",
+   "name": "Washington Nationals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894561",
+   "week": null,
+   "date_utc": "2027-05-23T04:00Z",
+   "name": "Washington Nationals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894579",
+   "week": null,
+   "date_utc": "2027-05-25T04:00Z",
+   "name": "Kansas City Royals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894594",
+   "week": null,
+   "date_utc": "2027-05-26T04:00Z",
+   "name": "Kansas City Royals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894603",
+   "week": null,
+   "date_utc": "2027-05-27T04:00Z",
+   "name": "Kansas City Royals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894612",
+   "week": null,
+   "date_utc": "2027-05-28T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894627",
+   "week": null,
+   "date_utc": "2027-05-29T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894642",
+   "week": null,
+   "date_utc": "2027-05-30T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894655",
+   "week": null,
+   "date_utc": "2027-05-31T04:00Z",
+   "name": "Chicago Cubs at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894670",
+   "week": null,
+   "date_utc": "2027-06-01T04:00Z",
+   "name": "Chicago Cubs at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894685",
+   "week": null,
+   "date_utc": "2027-06-02T04:00Z",
+   "name": "Chicago Cubs at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894700",
+   "week": null,
+   "date_utc": "2027-06-03T04:00Z",
+   "name": "Los Angeles Dodgers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894708",
+   "week": null,
+   "date_utc": "2027-06-04T04:00Z",
+   "name": "Los Angeles Dodgers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894723",
+   "week": null,
+   "date_utc": "2027-06-05T04:00Z",
+   "name": "Los Angeles Dodgers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894737",
+   "week": null,
+   "date_utc": "2027-06-06T04:00Z",
+   "name": "Los Angeles Dodgers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894749",
+   "week": null,
+   "date_utc": "2027-06-07T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894762",
+   "week": null,
+   "date_utc": "2027-06-08T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894777",
+   "week": null,
+   "date_utc": "2027-06-09T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894801",
+   "week": null,
+   "date_utc": "2027-06-11T04:00Z",
+   "name": "Colorado Rockies at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894816",
+   "week": null,
+   "date_utc": "2027-06-12T04:00Z",
+   "name": "Colorado Rockies at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894831",
+   "week": null,
+   "date_utc": "2027-06-13T04:00Z",
+   "name": "Colorado Rockies at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894842",
+   "week": null,
+   "date_utc": "2027-06-14T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894855",
+   "week": null,
+   "date_utc": "2027-06-15T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894870",
+   "week": null,
+   "date_utc": "2027-06-16T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894892",
+   "week": null,
+   "date_utc": "2027-06-18T04:00Z",
+   "name": "Chicago Cubs at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894907",
+   "week": null,
+   "date_utc": "2027-06-19T04:00Z",
+   "name": "Chicago Cubs at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894922",
+   "week": null,
+   "date_utc": "2027-06-20T04:00Z",
+   "name": "Chicago Cubs at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894936",
+   "week": null,
+   "date_utc": "2027-06-21T04:00Z",
+   "name": "Chicago Cubs at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894948",
+   "week": null,
+   "date_utc": "2027-06-22T04:00Z",
+   "name": "Chicago Cubs at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894949",
+   "week": null,
+   "date_utc": "2027-06-22T04:00Z",
+   "name": "Chicago Cubs at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894975",
+   "week": null,
+   "date_utc": "2027-06-24T04:00Z",
+   "name": "Chicago Cubs at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894984",
+   "week": null,
+   "date_utc": "2027-06-25T04:00Z",
+   "name": "Chicago Cubs at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894999",
+   "week": null,
+   "date_utc": "2027-06-26T04:00Z",
+   "name": "Chicago Cubs at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895014",
+   "week": null,
+   "date_utc": "2027-06-27T04:00Z",
+   "name": "Chicago Cubs at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895031",
+   "week": null,
+   "date_utc": "2027-06-28T04:00Z",
+   "name": "San Diego Padres at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895046",
+   "week": null,
+   "date_utc": "2027-06-29T04:00Z",
+   "name": "San Diego Padres at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895061",
+   "week": null,
+   "date_utc": "2027-06-30T04:00Z",
+   "name": "San Diego Padres at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895077",
+   "week": null,
+   "date_utc": "2027-07-01T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895090",
+   "week": null,
+   "date_utc": "2027-07-02T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895105",
+   "week": null,
+   "date_utc": "2027-07-03T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895120",
+   "week": null,
+   "date_utc": "2027-07-04T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895131",
+   "week": null,
+   "date_utc": "2027-07-06T04:00Z",
+   "name": "Chicago Cubs at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895146",
+   "week": null,
+   "date_utc": "2027-07-07T04:00Z",
+   "name": "Chicago Cubs at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895161",
+   "week": null,
+   "date_utc": "2027-07-08T04:00Z",
+   "name": "Chicago Cubs at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895175",
+   "week": null,
+   "date_utc": "2027-07-09T04:00Z",
+   "name": "Chicago Cubs at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895190",
+   "week": null,
+   "date_utc": "2027-07-10T04:00Z",
+   "name": "Chicago Cubs at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895206",
+   "week": null,
+   "date_utc": "2027-07-11T04:00Z",
+   "name": "Chicago Cubs at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895221",
+   "week": null,
+   "date_utc": "2027-07-16T04:00Z",
+   "name": "Chicago White Sox at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895236",
+   "week": null,
+   "date_utc": "2027-07-17T04:00Z",
+   "name": "Chicago White Sox at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895251",
+   "week": null,
+   "date_utc": "2027-07-18T04:00Z",
+   "name": "Chicago White Sox at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895273",
+   "week": null,
+   "date_utc": "2027-07-19T04:00Z",
+   "name": "Pittsburgh Pirates at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895288",
+   "week": null,
+   "date_utc": "2027-07-20T04:00Z",
+   "name": "Pittsburgh Pirates at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895303",
+   "week": null,
+   "date_utc": "2027-07-21T04:00Z",
+   "name": "Pittsburgh Pirates at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895319",
+   "week": null,
+   "date_utc": "2027-07-23T04:00Z",
+   "name": "Chicago Cubs at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895334",
+   "week": null,
+   "date_utc": "2027-07-24T04:00Z",
+   "name": "Chicago Cubs at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895349",
+   "week": null,
+   "date_utc": "2027-07-25T04:00Z",
+   "name": "Chicago Cubs at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895361",
+   "week": null,
+   "date_utc": "2027-07-26T04:00Z",
+   "name": "Chicago Cubs at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895375",
+   "week": null,
+   "date_utc": "2027-07-27T04:00Z",
+   "name": "Chicago Cubs at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895390",
+   "week": null,
+   "date_utc": "2027-07-28T04:00Z",
+   "name": "Chicago Cubs at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895415",
+   "week": null,
+   "date_utc": "2027-07-30T04:00Z",
+   "name": "Boston Red Sox at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895430",
+   "week": null,
+   "date_utc": "2027-07-31T04:00Z",
+   "name": "Boston Red Sox at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895445",
+   "week": null,
+   "date_utc": "2027-08-01T04:00Z",
+   "name": "Boston Red Sox at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895460",
+   "week": null,
+   "date_utc": "2027-08-02T04:00Z",
+   "name": "San Francisco Giants at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895474",
+   "week": null,
+   "date_utc": "2027-08-03T04:00Z",
+   "name": "San Francisco Giants at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895489",
+   "week": null,
+   "date_utc": "2027-08-04T04:00Z",
+   "name": "San Francisco Giants at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895505",
+   "week": null,
+   "date_utc": "2027-08-06T04:00Z",
+   "name": "Chicago Cubs at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895520",
+   "week": null,
+   "date_utc": "2027-08-07T04:00Z",
+   "name": "Chicago Cubs at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895535",
+   "week": null,
+   "date_utc": "2027-08-08T04:00Z",
+   "name": "Chicago Cubs at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895551",
+   "week": null,
+   "date_utc": "2027-08-09T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895564",
+   "week": null,
+   "date_utc": "2027-08-10T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895579",
+   "week": null,
+   "date_utc": "2027-08-11T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895607",
+   "week": null,
+   "date_utc": "2027-08-13T04:00Z",
+   "name": "Tampa Bay Rays at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895622",
+   "week": null,
+   "date_utc": "2027-08-14T04:00Z",
+   "name": "Tampa Bay Rays at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895637",
+   "week": null,
+   "date_utc": "2027-08-15T04:00Z",
+   "name": "Tampa Bay Rays at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895641",
+   "week": null,
+   "date_utc": "2027-08-16T04:00Z",
+   "name": "Arizona Diamondbacks at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895653",
+   "week": null,
+   "date_utc": "2027-08-17T04:00Z",
+   "name": "Arizona Diamondbacks at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895668",
+   "week": null,
+   "date_utc": "2027-08-18T04:00Z",
+   "name": "Arizona Diamondbacks at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895692",
+   "week": null,
+   "date_utc": "2027-08-19T23:10Z",
+   "name": "Chicago Cubs at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Journey Bank Ballpark at Historic Bowman Field",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401895707",
+   "week": null,
+   "date_utc": "2027-08-21T04:00Z",
+   "name": "Chicago Cubs at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895722",
+   "week": null,
+   "date_utc": "2027-08-22T04:00Z",
+   "name": "Chicago Cubs at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895734",
+   "week": null,
+   "date_utc": "2027-08-23T04:00Z",
+   "name": "Chicago Cubs at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895744",
+   "week": null,
+   "date_utc": "2027-08-24T04:00Z",
+   "name": "Chicago Cubs at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895759",
+   "week": null,
+   "date_utc": "2027-08-25T04:00Z",
+   "name": "Chicago Cubs at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895780",
+   "week": null,
+   "date_utc": "2027-08-27T04:00Z",
+   "name": "Atlanta Braves at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895795",
+   "week": null,
+   "date_utc": "2027-08-28T04:00Z",
+   "name": "Atlanta Braves at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895810",
+   "week": null,
+   "date_utc": "2027-08-29T04:00Z",
+   "name": "Atlanta Braves at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895830",
+   "week": null,
+   "date_utc": "2027-08-30T04:00Z",
+   "name": "Milwaukee Brewers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895841",
+   "week": null,
+   "date_utc": "2027-08-31T04:00Z",
+   "name": "Milwaukee Brewers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895856",
+   "week": null,
+   "date_utc": "2027-09-01T04:00Z",
+   "name": "Milwaukee Brewers at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895876",
+   "week": null,
+   "date_utc": "2027-09-03T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895891",
+   "week": null,
+   "date_utc": "2027-09-04T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895906",
+   "week": null,
+   "date_utc": "2027-09-05T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895918",
+   "week": null,
+   "date_utc": "2027-09-06T04:00Z",
+   "name": "Chicago Cubs at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895933",
+   "week": null,
+   "date_utc": "2027-09-07T04:00Z",
+   "name": "Chicago Cubs at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895948",
+   "week": null,
+   "date_utc": "2027-09-08T04:00Z",
+   "name": "Chicago Cubs at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895962",
+   "week": null,
+   "date_utc": "2027-09-09T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895966",
+   "week": null,
+   "date_utc": "2027-09-10T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895981",
+   "week": null,
+   "date_utc": "2027-09-11T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895996",
+   "week": null,
+   "date_utc": "2027-09-12T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896020",
+   "week": null,
+   "date_utc": "2027-09-14T04:00Z",
+   "name": "Baltimore Orioles at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896035",
+   "week": null,
+   "date_utc": "2027-09-15T04:00Z",
+   "name": "Baltimore Orioles at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896050",
+   "week": null,
+   "date_utc": "2027-09-16T04:00Z",
+   "name": "Baltimore Orioles at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896070",
+   "week": null,
+   "date_utc": "2027-09-17T04:00Z",
+   "name": "New York Mets at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896085",
+   "week": null,
+   "date_utc": "2027-09-18T04:00Z",
+   "name": "New York Mets at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896100",
+   "week": null,
+   "date_utc": "2027-09-19T04:00Z",
+   "name": "New York Mets at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896107",
+   "week": null,
+   "date_utc": "2027-09-21T04:00Z",
+   "name": "Chicago Cubs at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896122",
+   "week": null,
+   "date_utc": "2027-09-22T04:00Z",
+   "name": "Chicago Cubs at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896137",
+   "week": null,
+   "date_utc": "2027-09-23T04:00Z",
+   "name": "Chicago Cubs at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896150",
+   "week": null,
+   "date_utc": "2027-09-24T04:00Z",
+   "name": "Chicago Cubs at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896165",
+   "week": null,
+   "date_utc": "2027-09-25T04:00Z",
+   "name": "Chicago Cubs at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896180",
+   "week": null,
+   "date_utc": "2027-09-26T04:00Z",
+   "name": "Chicago Cubs at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

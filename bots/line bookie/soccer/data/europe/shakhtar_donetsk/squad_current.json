@@ -1,0 +1,993 @@
+{
+ "built": "2026-10-23T18:13:35.874500-04:00",
+ "source": "team.json squad (uefa.champions) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Dmytro Riznyk",
+   "slug": "dmytro_riznyk",
+   "espn_player_id": "276081",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "31",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 7.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Kiril Fesiun",
+   "slug": "kiril_fesiun",
+   "espn_player_id": "323228",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "23",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Denys Tvardovskyi",
+   "slug": "denys_tvardovskyi",
+   "espn_player_id": "365668",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "48",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Rostyslav Bahlai",
+   "slug": "rostyslav_bahlai",
+   "espn_player_id": "407170",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Marlon",
+   "slug": "marlon",
+   "espn_player_id": "200651",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Mykola Matviyenko",
+   "slug": "mykola_matviyenko",
+   "espn_player_id": "226181",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Valeriy Bondar",
+   "slug": "valeriy_bondar",
+   "espn_player_id": "276070",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Irakli Azarovi",
+   "slug": "irakli_azarovi",
+   "espn_player_id": "289554",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Vinícius Tobias",
+   "slug": "vinicius_tobias",
+   "espn_player_id": "307928",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Pedrinho",
+   "slug": "pedrinho",
+   "espn_player_id": "313078",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Alaa Ghram",
+   "slug": "alaa_ghram",
+   "espn_player_id": "314433",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Alan Matturro",
+   "slug": "alan_matturro",
+   "espn_player_id": "341774",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Oleksandr Karavaev",
+   "slug": "oleksandr_karavaev",
+   "espn_player_id": "208788",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Yehor Nazaryna",
+   "slug": "yehor_nazaryna",
+   "espn_player_id": "235680",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Pedrinho",
+   "slug": "pedrinho",
+   "espn_player_id": "253821",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Marlon Gomes",
+   "slug": "marlon_gomes",
+   "espn_player_id": "314851",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Dmytro Kryskiv",
+   "slug": "dmytro_kryskiv",
+   "espn_player_id": "326670",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Oleh Ocheretko",
+   "slug": "oleh_ocheretko",
+   "espn_player_id": "338311",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Eguinaldo",
+   "slug": "eguinaldo",
+   "espn_player_id": "345648",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Alisson Santana",
+   "slug": "alisson_santana",
+   "espn_player_id": "359420",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Newertton",
+   "slug": "newertton",
+   "espn_player_id": "361629",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Prosper Obah",
+   "slug": "prosper_obah",
+   "espn_player_id": "365817",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "68",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Viktor Tsukanov",
+   "slug": "viktor_tsukanov",
+   "espn_player_id": "380420",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Gleiker Mendoza",
+   "slug": "gleiker_mendoza",
+   "espn_player_id": "382379",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Isaque",
+   "slug": "isaque",
+   "espn_player_id": "382970",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Lucas Ferreira",
+   "slug": "lucas_ferreira",
+   "espn_player_id": "383068",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "37",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Bruninho",
+   "slug": "bruninho",
+   "espn_player_id": "417344",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "99",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Denys Smetana",
+   "slug": "denys_smetana",
+   "espn_player_id": "420713",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Gabriel Teixeira",
+   "slug": "gabriel_teixeira",
+   "espn_player_id": "361399",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Kauã Elias",
+   "slug": "kaua_elias",
+   "espn_player_id": "361432",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Luca Meirelles",
+   "slug": "luca_meirelles",
+   "espn_player_id": "396504",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "49",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  },
+  {
+   "name": "Ryan Roberto",
+   "slug": "ryan_roberto",
+   "espn_player_id": "417559",
+   "current_team": "shakhtar_donetsk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.champions",
+    "season_display": "2026-27 UEFA Champions League"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Lassina Traoré",
+   "id": "268019",
+   "pos": "F",
+   "why": "ESPN current team 21173 is not a club we hold"
+  }
+ ],
+ "added": [],
+ "owner_enforced": "2026-11-10T01:13:26.378367-05:00"
+}

@@ -1,0 +1,815 @@
+{
+ "team_key": "badajoz",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Badajoz",
+ "abbrev": "BDJ",
+ "espn_team_id": "5535",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Alberto Cerro Floriano",
+   "slug": "alberto_cerro_floriano",
+   "espn_player_id": "5324309",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Morales",
+   "slug": "ivan_morales",
+   "espn_player_id": "242437",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Tienza Valverde",
+   "slug": "sergio_tienza_valverde",
+   "espn_player_id": "3142118",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alonso Pérez Viniegra",
+   "slug": "alonso_perez_viniegra",
+   "espn_player_id": "3142122",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Emmanuel González",
+   "slug": "emmanuel_gonzalez",
+   "espn_player_id": "3291",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Gómez",
+   "slug": "mario_gomez",
+   "espn_player_id": "209607",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eduardo López",
+   "slug": "eduardo_lopez",
+   "espn_player_id": "284696",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Lobato",
+   "slug": "javier_lobato",
+   "espn_player_id": "300358",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Ocaña",
+   "slug": "jesus_ocana",
+   "espn_player_id": "331445",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Calles",
+   "slug": "david_calles",
+   "espn_player_id": "332033",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Franc Mateu",
+   "slug": "franc_mateu",
+   "espn_player_id": "411957",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aquiles Valentin Mansilla",
+   "slug": "aquiles_valentin_mansilla",
+   "espn_player_id": "3142120",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker Guarrotxena",
+   "slug": "iker_guarrotxena",
+   "espn_player_id": "207732",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gustavo Quezada",
+   "slug": "gustavo_quezada",
+   "espn_player_id": "251073",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Beitia",
+   "slug": "carlos_beitia",
+   "espn_player_id": "265989",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guille Perero",
+   "slug": "guille_perero",
+   "espn_player_id": "300173",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Barba",
+   "slug": "jorge_barba",
+   "espn_player_id": "331650",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Julen Agirre",
+   "slug": "julen_agirre",
+   "espn_player_id": "375686",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bermúdez",
+   "slug": "bermudez",
+   "espn_player_id": "376023",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Sánchez Carrasco",
+   "slug": "jesus_sanchez_carrasco",
+   "espn_player_id": "3142116",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Hernández Suárez",
+   "slug": "manuel_hernandez_suarez",
+   "espn_player_id": "3142117",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Ollero Gómez",
+   "slug": "pablo_ollero_gomez",
+   "espn_player_id": "3142121",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ángel Guerrero González",
+   "slug": "angel_guerrero_gonzalez",
+   "espn_player_id": "3142123",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Alegría",
+   "slug": "alex_alegria",
+   "espn_player_id": "215252",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nacho Sánchez",
+   "slug": "nacho_sanchez",
+   "espn_player_id": "225224",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Bravo",
+   "slug": "carlos_bravo",
+   "espn_player_id": "290224",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Francisco De Borja Domingo",
+   "slug": "francisco_de_borja_domingo",
+   "espn_player_id": "311833",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Martin Galapero Bermejo",
+   "slug": "martin_galapero_bermejo",
+   "espn_player_id": "3142115",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gustavo Francisco Gasperini",
+   "slug": "gustavo_francisco_gasperini",
+   "espn_player_id": "3142119",
+   "current_team": "badajoz",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Alberto Cerro Floriano",
+   "position": ""
+  },
+  {
+   "name": "Iván Morales",
+   "position": "F"
+  },
+  {
+   "name": "Sergio Tienza Valverde",
+   "position": "G"
+  },
+  {
+   "name": "Alonso Pérez Viniegra",
+   "position": "G"
+  },
+  {
+   "name": "Emmanuel González",
+   "position": "D"
+  },
+  {
+   "name": "Mario Gómez",
+   "position": "D"
+  },
+  {
+   "name": "Eduardo López",
+   "position": "D"
+  },
+  {
+   "name": "Javier Lobato",
+   "position": "D"
+  },
+  {
+   "name": "Jesús Ocaña",
+   "position": "D"
+  },
+  {
+   "name": "David Calles",
+   "position": "D"
+  },
+  {
+   "name": "Franc Mateu",
+   "position": "D"
+  },
+  {
+   "name": "Aquiles Valentin Mansilla",
+   "position": "D"
+  },
+  {
+   "name": "Iker Guarrotxena",
+   "position": "M"
+  },
+  {
+   "name": "Gustavo Quezada",
+   "position": "M"
+  },
+  {
+   "name": "Carlos Beitia",
+   "position": "M"
+  },
+  {
+   "name": "Guille Perero",
+   "position": "M"
+  },
+  {
+   "name": "Jorge Barba",
+   "position": "M"
+  },
+  {
+   "name": "Julen Agirre",
+   "position": "M"
+  },
+  {
+   "name": "Bermúdez",
+   "position": "M"
+  },
+  {
+   "name": "Jesús Sánchez Carrasco",
+   "position": "M"
+  },
+  {
+   "name": "Manuel Hernández Suárez",
+   "position": "M"
+  },
+  {
+   "name": "Pablo Ollero Gómez",
+   "position": "M"
+  },
+  {
+   "name": "Ángel Guerrero González",
+   "position": "M"
+  },
+  {
+   "name": "Álex Alegría",
+   "position": "F"
+  },
+  {
+   "name": "Nacho Sánchez",
+   "position": "F"
+  },
+  {
+   "name": "Carlos Bravo",
+   "position": "F"
+  },
+  {
+   "name": "Francisco De Borja Domingo",
+   "position": "F"
+  },
+  {
+   "name": "Martin Galapero Bermejo",
+   "position": "F"
+  },
+  {
+   "name": "Gustavo Francisco Gasperini",
+   "position": "F"
+  }
+ ],
+ "roster_size": 29,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Badajoz",
+  "built": "2026-11-12T19:06:09.904140-05:00"
+ },
+ "key_players": [
+  "Alberto Cerro Floriano",
+  "Iván Morales",
+  "Emmanuel González"
+ ],
+ "keeper": "Sergio Tienza Valverde",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:06:10.949134-05:00"
+}

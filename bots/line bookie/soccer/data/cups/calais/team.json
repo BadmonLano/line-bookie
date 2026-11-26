@@ -1,0 +1,788 @@
+{
+ "team_key": "calais",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Calais",
+ "abbrev": "CAL",
+ "espn_team_id": "4744",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Julian Szydlowski",
+   "slug": "julian_szydlowski",
+   "espn_player_id": "5332490",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Clément Moulun",
+   "slug": "clement_moulun",
+   "espn_player_id": "416264",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Clément Pétrel",
+   "slug": "clement_petrel",
+   "espn_player_id": "5332341",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Theo Comyn",
+   "slug": "theo_comyn",
+   "espn_player_id": "5332420",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Junior Senneville",
+   "slug": "junior_senneville",
+   "espn_player_id": "215122",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Loridan",
+   "slug": "theo_loridan",
+   "espn_player_id": "312973",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Robin Denquin",
+   "slug": "robin_denquin",
+   "espn_player_id": "397836",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sean Belvalette",
+   "slug": "sean_belvalette",
+   "espn_player_id": "397839",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sacha Ferouelle",
+   "slug": "sacha_ferouelle",
+   "espn_player_id": "397840",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Medhy John Varane",
+   "slug": "medhy_john_varane",
+   "espn_player_id": "5327954",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Wojtkowiak",
+   "slug": "valentin_wojtkowiak",
+   "espn_player_id": "5332382",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Julien Framery",
+   "slug": "julien_framery",
+   "espn_player_id": "5332383",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Chauvin",
+   "slug": "theo_chauvin",
+   "espn_player_id": "5332386",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Romain Jannequin",
+   "slug": "romain_jannequin",
+   "espn_player_id": "5332389",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adrien Ducrocq",
+   "slug": "adrien_ducrocq",
+   "espn_player_id": "5330369",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdoulaye Diawo",
+   "slug": "abdoulaye_diawo",
+   "espn_player_id": "5332379",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Louka Miftah",
+   "slug": "louka_miftah",
+   "espn_player_id": "5332380",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nicolas Bruneel",
+   "slug": "nicolas_bruneel",
+   "espn_player_id": "5332381",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Roetynck",
+   "slug": "thomas_roetynck",
+   "espn_player_id": "5332385",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "William Seys",
+   "slug": "william_seys",
+   "espn_player_id": "5332387",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Emmanuel Debordeaux",
+   "slug": "emmanuel_debordeaux",
+   "espn_player_id": "5332390",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kyllian Carpentier",
+   "slug": "kyllian_carpentier",
+   "espn_player_id": "5332418",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nevdor Brejnev Bondzo",
+   "slug": "nevdor_brejnev_bondzo",
+   "espn_player_id": "5332419",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Romain Merlen",
+   "slug": "romain_merlen",
+   "espn_player_id": "284412",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Rudy Varane",
+   "slug": "rudy_varane",
+   "espn_player_id": "390964",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdelwahab Baala",
+   "slug": "abdelwahab_baala",
+   "espn_player_id": "5332384",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Clement Maison",
+   "slug": "clement_maison",
+   "espn_player_id": "5332391",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loucas Lesage",
+   "slug": "loucas_lesage",
+   "espn_player_id": "5332417",
+   "current_team": "calais",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Julian Szydlowski",
+   "position": ""
+  },
+  {
+   "name": "Clément Moulun",
+   "position": "G"
+  },
+  {
+   "name": "Clément Pétrel",
+   "position": "G"
+  },
+  {
+   "name": "Theo Comyn",
+   "position": "G"
+  },
+  {
+   "name": "Junior Senneville",
+   "position": "D"
+  },
+  {
+   "name": "Théo Loridan",
+   "position": "D"
+  },
+  {
+   "name": "Robin Denquin",
+   "position": "D"
+  },
+  {
+   "name": "Sean Belvalette",
+   "position": "D"
+  },
+  {
+   "name": "Sacha Ferouelle",
+   "position": "D"
+  },
+  {
+   "name": "Medhy John Varane",
+   "position": "D"
+  },
+  {
+   "name": "Valentin Wojtkowiak",
+   "position": "D"
+  },
+  {
+   "name": "Julien Framery",
+   "position": "D"
+  },
+  {
+   "name": "Théo Chauvin",
+   "position": "D"
+  },
+  {
+   "name": "Romain Jannequin",
+   "position": "D"
+  },
+  {
+   "name": "Adrien Ducrocq",
+   "position": "M"
+  },
+  {
+   "name": "Abdoulaye Diawo",
+   "position": "M"
+  },
+  {
+   "name": "Louka Miftah",
+   "position": "M"
+  },
+  {
+   "name": "Nicolas Bruneel",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Roetynck",
+   "position": "M"
+  },
+  {
+   "name": "William Seys",
+   "position": "M"
+  },
+  {
+   "name": "Emmanuel Debordeaux",
+   "position": "M"
+  },
+  {
+   "name": "Kyllian Carpentier",
+   "position": "M"
+  },
+  {
+   "name": "Nevdor Brejnev Bondzo",
+   "position": "M"
+  },
+  {
+   "name": "Romain Merlen",
+   "position": "F"
+  },
+  {
+   "name": "Rudy Varane",
+   "position": "F"
+  },
+  {
+   "name": "Abdelwahab Baala",
+   "position": "F"
+  },
+  {
+   "name": "Clement Maison",
+   "position": "F"
+  },
+  {
+   "name": "Loucas Lesage",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Calais",
+  "built": "2026-11-12T19:05:40.575097-05:00"
+ },
+ "key_players": [
+  "Julian Szydlowski",
+  "Junior Senneville",
+  "Théo Loridan"
+ ],
+ "keeper": "Clément Moulun",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:05:41.648746-05:00"
+}

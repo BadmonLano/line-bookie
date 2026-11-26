@@ -1,0 +1,142 @@
+{
+ "fixture": {
+  "event_id": "401879249",
+  "league": "epl",
+  "code": "eng.1",
+  "tip": "2026-10-31T15:00:00+00:00",
+  "hours_to_tip": 4.38,
+  "et_date": "2026-10-31",
+  "home": "Brentford",
+  "away": "Nottingham Forest",
+  "home_id": "337",
+  "away_id": "393"
+ },
+ "generated_at": "2026-10-31T06:39:22-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Global power ranking: The top 20 soccer teams in the world, ranked!",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:06:05+00:00",
+   "verify": {
+    "age_h": 22.5,
+    "window_h": 40.4,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Keith Andrews said Fabio Carvalho picked up a knock about 10 days to two weeks ago and will be out until after the November international break.",
+   "players": [
+    "Fabio Carvalho"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T14:08:00+00:00",
+   "verify": {
+    "age_h": 20.5,
+    "window_h": 34.4,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-nottingham-forest-team-news-fabio-carvalho-injury",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.bbc.com/sport/football/articles/cm15j2ljvyexo",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "Keith Andrews said Antoni Milambo and Josh Dasilva have trained with the group and are in and around the squad, but neither is confirmed to start.",
+   "players": [
+    "Antoni Milambo",
+    "Josh Dasilva"
+   ],
+   "direction": "null",
+   "stat": "min",
+   "published": "2026-10-30T15:40:00+00:00",
+   "verify": {
+    "age_h": 19.0,
+    "window_h": 34.4,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.bbc.com/sport/football/articles/cm15j2ljvyexo",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "congestion",
+   "status": "verified",
+   "claim": "Brentford lost 3-2 at Sunderland in the Carabao Cup on Wednesday, and Keith Andrews said everyone came through that game fine.",
+   "players": [],
+   "direction": "null",
+   "stat": null,
+   "published": "2026-10-30T14:08:00+00:00",
+   "verify": {
+    "age_h": 20.5,
+    "window_h": 172.4,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.brentfordfc.com/en/news/first-team-brentford-v-nottingham-forest-team-news-fabio-carvalho-injury",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.bbc.com/sport/football/articles/cm15j2ljvyexo",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "Nottingham Forest sit in the relegation zone and are trying to end a four-match league winless run.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-29T15:36:00+00:00",
+   "verify": {
+    "age_h": 43.0,
+    "window_h": 724.4,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/brentford/team-news/brentford-vs-nottm-forest-injury-suspension-list-predicted-xis_607883.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.bbc.com/sport/football/articles/cm15j2ljvyexo",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 9
+}

@@ -1,0 +1,356 @@
+{
+ "game": {
+  "event_id": "401909278",
+  "home": "celtics",
+  "away": "bulls",
+  "tip_et": "2026-10-30T19:30-04:00",
+  "hours_to_tip": 0.26
+ },
+ "generated_at": "2026-10-30T19:17:34-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "ccaf9fd23e5c",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dailyn Swain"
+   ],
+   "teams": [
+    "bulls"
+   ],
+   "claim": "Dailyn Swain Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:50:00+00:00",
+   "games": [
+    "401909278"
+   ],
+   "player_teams": {
+    "Dailyn Swain": "bulls"
+   },
+   "verify": {
+    "age_h": 1.4,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:55:06+00:00",
+   "games": [
+    "401909278",
+    "401909279",
+    "401909280",
+    "401909281",
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.3,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1f808c83657e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Giannis Antetokounmpo",
+    "Jalen Williams",
+    "Jimmy Butler III",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "grizzlies",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "spurs",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season NBA overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T20:10:00+00:00",
+   "games": [
+    "401909278",
+    "401909280",
+    "401909282",
+    "401909285",
+    "401909896",
+    "401909897",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {
+    "Jimmy Butler III": "warriors",
+    "Giannis Antetokounmpo": "heat",
+    "Cason Wallace": "thunder",
+    "Jalen Williams": "thunder",
+    "Walker Kessler": "lakers"
+   },
+   "verify": {
+    "age_h": 27.1,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "276cf5c30381",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bulls",
+    "celtics"
+   ],
+   "claim": "Chicago Bulls (1-4) at Boston Celtics (3-1) Game #5 10/30/26",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:30:00+00:00",
+   "games": [
+    "401909278"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.7,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/chicago-bulls-1-4-boston-203000980.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "1a7aef2a39af",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "celtics"
+   ],
+   "claim": "The 2026 Celtics NBA Cup Preview",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:00:00+00:00",
+   "games": [
+    "401909278"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.2,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/2026-celtics-nba-cup-preview-200000805.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "00d3b59c2f78",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "celtics"
+   ],
+   "claim": "Boston Celtics Daily Links 10/30/26",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:13:53+00:00",
+   "games": [
+    "401909278"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 5.0,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/boston-celtics-daily-links-10-181353869.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "2544cd4143d6",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Jaylen Brown insists he never demanded Celtics trade, pushes back on 'false allegations' from Brian Scalabrine",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T14:01:59+00:00",
+   "games": [
+    "401909278",
+    "401909280",
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 33.2,
+    "window_h": 504.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jaylen-brown-never-demanded-celtics-trade-false-allegations-brian-scalabrine/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 4,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

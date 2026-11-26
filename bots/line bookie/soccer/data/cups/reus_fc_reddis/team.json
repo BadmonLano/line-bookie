@@ -1,0 +1,680 @@
+{
+ "team_key": "reus_fc_reddis",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Reus FC Reddis",
+ "abbrev": "REUS",
+ "espn_team_id": "131470",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Gerard Banús Pizarroso",
+   "slug": "gerard_banus_pizarroso",
+   "espn_player_id": "5332018",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Parra",
+   "slug": "daniel_parra",
+   "espn_player_id": "240560",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guiu Escobar Muñoz",
+   "slug": "guiu_escobar_munoz",
+   "espn_player_id": "3134358",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Agustín Gutiérrez",
+   "slug": "agustin_gutierrez",
+   "espn_player_id": "180867",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto Benito",
+   "slug": "alberto_benito",
+   "espn_player_id": "230845",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Vitalie Pentelei",
+   "slug": "vitalie_pentelei",
+   "espn_player_id": "311994",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Lluís Recasens",
+   "slug": "lluis_recasens",
+   "espn_player_id": "327900",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pol Fernández",
+   "slug": "pol_fernandez",
+   "espn_player_id": "412848",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Andy Alarcón",
+   "slug": "andy_alarcon",
+   "espn_player_id": "412849",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergi Casals",
+   "slug": "sergi_casals",
+   "espn_player_id": "412853",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marc Fe Crusat",
+   "slug": "marc_fe_crusat",
+   "espn_player_id": "3139685",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ricardo Vaz",
+   "slug": "ricardo_vaz",
+   "espn_player_id": "124413",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Vincent Koziello",
+   "slug": "vincent_koziello",
+   "espn_player_id": "207361",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alexandro Daniel Toscano",
+   "slug": "alexandro_daniel_toscano",
+   "espn_player_id": "209673",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Unai Rementeria",
+   "slug": "unai_rementeria",
+   "espn_player_id": "300199",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miquel Ustrell",
+   "slug": "miquel_ustrell",
+   "espn_player_id": "412973",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bruno Alberto Calcagno Gil",
+   "slug": "bruno_alberto_calcagno_gil",
+   "espn_player_id": "3132294",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marc Canteras León",
+   "slug": "marc_canteras_leon",
+   "espn_player_id": "3134349",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fidel Rey Sanchís",
+   "slug": "fidel_rey_sanchis",
+   "espn_player_id": "3139011",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mlađan Ivanković",
+   "slug": "mlaan_ivankovic",
+   "espn_player_id": "3139684",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Xavi Jaime",
+   "slug": "xavi_jaime",
+   "espn_player_id": "412846",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aitor Serrano",
+   "slug": "aitor_serrano",
+   "espn_player_id": "412854",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alya Camara",
+   "slug": "alya_camara",
+   "espn_player_id": "413049",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Óscar Jiménez Rodríguez",
+   "slug": "oscar_jimenez_rodriguez",
+   "espn_player_id": "3119641",
+   "current_team": "reus_fc_reddis",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Gerard Banús Pizarroso",
+   "position": "M"
+  },
+  {
+   "name": "Daniel Parra",
+   "position": "G"
+  },
+  {
+   "name": "Guiu Escobar Muñoz",
+   "position": "G"
+  },
+  {
+   "name": "Agustín Gutiérrez",
+   "position": "D"
+  },
+  {
+   "name": "Alberto Benito",
+   "position": "D"
+  },
+  {
+   "name": "Vitalie Pentelei",
+   "position": "D"
+  },
+  {
+   "name": "Lluís Recasens",
+   "position": "D"
+  },
+  {
+   "name": "Pol Fernández",
+   "position": "D"
+  },
+  {
+   "name": "Andy Alarcón",
+   "position": "D"
+  },
+  {
+   "name": "Sergi Casals",
+   "position": "D"
+  },
+  {
+   "name": "Marc Fe Crusat",
+   "position": "D"
+  },
+  {
+   "name": "Ricardo Vaz",
+   "position": "M"
+  },
+  {
+   "name": "Vincent Koziello",
+   "position": "M"
+  },
+  {
+   "name": "Alexandro Daniel Toscano",
+   "position": "M"
+  },
+  {
+   "name": "Unai Rementeria",
+   "position": "M"
+  },
+  {
+   "name": "Miquel Ustrell",
+   "position": "M"
+  },
+  {
+   "name": "Bruno Alberto Calcagno Gil",
+   "position": "M"
+  },
+  {
+   "name": "Marc Canteras León",
+   "position": "M"
+  },
+  {
+   "name": "Fidel Rey Sanchís",
+   "position": "M"
+  },
+  {
+   "name": "Mlađan Ivanković",
+   "position": "M"
+  },
+  {
+   "name": "Xavi Jaime",
+   "position": "F"
+  },
+  {
+   "name": "Aitor Serrano",
+   "position": "F"
+  },
+  {
+   "name": "Alya Camara",
+   "position": "F"
+  },
+  {
+   "name": "Óscar Jiménez Rodríguez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4486,
+  "def": 2.2292,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "DL",
+  "name": "Reus FC Reddis",
+  "built": "2026-11-12T19:06:16.101457-05:00"
+ },
+ "key_players": [
+  "Gerard Banús Pizarroso",
+  "Agustín Gutiérrez",
+  "Alberto Benito"
+ ],
+ "keeper": "Daniel Parra",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:06:17.183209-05:00"
+}

@@ -1,0 +1,31 @@
+{
+  "team": "pelicans",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net -8.7 (off 107.7, def 116.4), pace 103.67"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -9.3 over 6 games, off 114.7, TOV% 0.107"
+  ],
+  "situational": [
+    "transition 20% of possessions (+1 vs lg)",
+    "shot diet: rim 41%, mid 8%, 3PA 33% (corner 8%)",
+    "pull-up 19 / catch-and-shoot 20 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

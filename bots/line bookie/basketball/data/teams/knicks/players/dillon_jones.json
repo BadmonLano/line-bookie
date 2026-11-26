@@ -1,0 +1,123 @@
+{
+  "name": "Dillon Jones",
+  "slug": "dillon_jones",
+  "espn_player_id": null,
+  "nba_player_id": 1641794,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.503146+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.111,
+      "ts_pct": 0.418,
+      "efg_pct": 0.278,
+      "ast_pct": 0.108,
+      "reb_pct": 0.091,
+      "oreb_pct": 0.05,
+      "dreb_pct": 0.135,
+      "pie": 0.053,
+      "off_rating": 114.0,
+      "def_rating": 109.8,
+      "net_rating": 4.2,
+      "pace": 102.37,
+      "tov_pct": 0.0
+    },
+    "averages": {
+      "gp": 7,
+      "min": 5.6,
+      "pts": 1.3,
+      "reb": 1.0,
+      "ast": 0.6,
+      "fga": 1.3,
+      "fgm": 0.3,
+      "tpa": 0.7,
+      "tpm": 0.1,
+      "fta": 0.6,
+      "ftm": 0.6,
+      "tov": 0.0,
+      "stl": 0.4,
+      "blk": 0.0
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 5.6,
+          "std": null,
+          "n": 7,
+          "source": "2025-26 stint with knicks"
+        },
+        "fga": {
+          "mean": 1.3,
+          "std": null,
+          "n": 7,
+          "source": "2025-26 stint with knicks"
+        },
+        "tpa": {
+          "mean": 0.7,
+          "std": null,
+          "n": 7,
+          "source": "2025-26 stint with knicks"
+        },
+        "pts": {
+          "mean": 1.3,
+          "std": null,
+          "n": 7,
+          "source": "2025-26 stint with knicks"
+        },
+        "reb": {
+          "mean": 1.0,
+          "std": null,
+          "n": 7,
+          "source": "2025-26 stint with knicks"
+        },
+        "ast": {
+          "mean": 0.6,
+          "std": null,
+          "n": 7,
+          "source": "2025-26 stint with knicks"
+        },
+        "tpm": {
+          "mean": 0.1,
+          "std": null,
+          "n": 7,
+          "source": "2025-26 stint with knicks"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612752 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.503146+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.503146+00:00",
+  "season_team_abbr": "NYK",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "knicks",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:45.649638+00:00"
+  }
+}

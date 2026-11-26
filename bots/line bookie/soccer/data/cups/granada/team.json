@@ -1,0 +1,1009 @@
+{
+ "team_key": "granada",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Granada",
+ "abbrev": "GRA",
+ "espn_team_id": "3747",
+ "domestic_league": "esp.2",
+ "squad": [
+  {
+   "name": "Raúl Lizoain",
+   "slug": "raul_lizoain",
+   "espn_player_id": "153481",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 11.0,
+    "saves": 27.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Alberto Flores",
+   "slug": "alberto_flores",
+   "espn_player_id": "185100",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 18.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Íker García",
+   "slug": "iker_garcia",
+   "espn_player_id": "392986",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "37",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Sergio López",
+   "slug": "sergio_lopez",
+   "espn_player_id": "173611",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 6.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Benedikt Gimber",
+   "slug": "benedikt_gimber",
+   "espn_player_id": "220716",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Diego Pampín",
+   "slug": "diego_pampin",
+   "espn_player_id": "264488",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Manu Lama",
+   "slug": "manu_lama",
+   "espn_player_id": "312144",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 9.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Baila Diallo",
+   "slug": "baila_diallo",
+   "espn_player_id": "313347",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Pau Casadesús",
+   "slug": "pau_casadesus",
+   "espn_player_id": "332011",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Diego Hormigo",
+   "slug": "diego_hormigo",
+   "espn_player_id": "356227",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Juanjo",
+   "slug": "juanjo",
+   "espn_player_id": "412251",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Bourama Dembelé",
+   "slug": "bourama_dembele",
+   "espn_player_id": "423021",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "35",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Ángelo García Hidalgo",
+   "slug": "angelo_garcia_hidalgo",
+   "espn_player_id": "3128636",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Gerard Gumbau",
+   "slug": "gerard_gumbau",
+   "espn_player_id": "186181",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 14.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Rubén Alcaraz",
+   "slug": "ruben_alcaraz",
+   "espn_player_id": "214317",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 14.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Pedro Alemañ",
+   "slug": "pedro_aleman",
+   "espn_player_id": "330246",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 15.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Mario Jiménez Gambin",
+   "slug": "mario_jimenez_gambin",
+   "espn_player_id": "409385",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Dylan Rodríguez Vellisca",
+   "slug": "dylan_rodriguez_vellisca",
+   "espn_player_id": "3094331",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Manuel Maza Barranco",
+   "slug": "manuel_maza_barranco",
+   "espn_player_id": "3140846",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "José Arnaiz",
+   "slug": "jose_arnaiz",
+   "espn_player_id": "229522",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 23.0,
+    "shots_on_target": 13.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Kader Bamba",
+   "slug": "kader_bamba",
+   "espn_player_id": "269263",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Alejandro Marqués",
+   "slug": "alejandro_marques",
+   "espn_player_id": "271900",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Jorge Pascual Medina",
+   "slug": "jorge_pascual_medina",
+   "espn_player_id": "343634",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 20.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Sergio Rodelas",
+   "slug": "sergio_rodelas",
+   "espn_player_id": "384447",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 3.0,
+    "shots": 14.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Owen Mira Chukwuemeka",
+   "slug": "owen_mira_chukwuemeka",
+   "espn_player_id": "3094492",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "36",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Chinaza Marvellous Onouha Okonyia",
+   "slug": "chinaza_marvellous_onouha_okonyia",
+   "espn_player_id": "3128637",
+   "current_team": "granada",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Raúl Lizoain",
+   "position": "G"
+  },
+  {
+   "name": "Alberto Flores",
+   "position": "G"
+  },
+  {
+   "name": "Íker García",
+   "position": "G"
+  },
+  {
+   "name": "Sergio López",
+   "position": "D"
+  },
+  {
+   "name": "Benedikt Gimber",
+   "position": "D"
+  },
+  {
+   "name": "Diego Pampín",
+   "position": "D"
+  },
+  {
+   "name": "Manu Lama",
+   "position": "D"
+  },
+  {
+   "name": "Baila Diallo",
+   "position": "D"
+  },
+  {
+   "name": "Pau Casadesús",
+   "position": "D"
+  },
+  {
+   "name": "Diego Hormigo",
+   "position": "D"
+  },
+  {
+   "name": "Juanjo",
+   "position": "D"
+  },
+  {
+   "name": "Bourama Dembelé",
+   "position": "D"
+  },
+  {
+   "name": "Ángelo García Hidalgo",
+   "position": "D"
+  },
+  {
+   "name": "Gerard Gumbau",
+   "position": "M"
+  },
+  {
+   "name": "Rubén Alcaraz",
+   "position": "M"
+  },
+  {
+   "name": "Pedro Alemañ",
+   "position": "M"
+  },
+  {
+   "name": "Mario Jiménez Gambin",
+   "position": "M"
+  },
+  {
+   "name": "Dylan Rodríguez Vellisca",
+   "position": "M"
+  },
+  {
+   "name": "Manuel Maza Barranco",
+   "position": "M"
+  },
+  {
+   "name": "José Arnaiz",
+   "position": "F"
+  },
+  {
+   "name": "Kader Bamba",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Marqués",
+   "position": "F"
+  },
+  {
+   "name": "Jorge Pascual Medina",
+   "position": "F"
+  },
+  {
+   "name": "Sergio Rodelas",
+   "position": "F"
+  },
+  {
+   "name": "Owen Mira Chukwuemeka",
+   "position": "F"
+  },
+  {
+   "name": "Chinaza Marvellous Onouha Okonyia",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5468,
+  "def": 1.8355,
+  "source": "strength model (78 ESPN results, esp.2)",
+  "form": "LWWWW",
+  "name": "Granada",
+  "built": "2026-10-26T17:18:02.770958-04:00"
+ },
+ "key_players": [
+  "Jorge Pascual Medina",
+  "José Arnaiz",
+  "Sergio Rodelas"
+ ],
+ "keeper": "Raúl Lizoain",
+ "venue": {
+  "stadium": "Nuevo Estadio de Los Cármenes",
+  "city": "Granada",
+  "country": "Spain",
+  "lat": 37.188,
+  "lon": -3.607,
+  "tz": "Europe/Madrid",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule esp.2"
+ },
+ "schedule": [],
+ "built": "2026-10-26T17:18:03.854296-04:00"
+}

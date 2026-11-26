@@ -1,0 +1,1184 @@
+{
+ "built": "2026-10-23T18:13:35.901504-04:00",
+ "source": "team.json squad (nor.1) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Arild Østbø",
+   "slug": "arild_stb",
+   "espn_player_id": "149479",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 10.0,
+    "saves": 36.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Elrend Jacobsen",
+   "slug": "elrend_jacobsen",
+   "espn_player_id": "256889",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "12",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Lubomir Belko",
+   "slug": "lubomir_belko",
+   "espn_player_id": "304956",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 12.0,
+    "saves": 23.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Kristoffer Haugen",
+   "slug": "kristoffer_haugen",
+   "espn_player_id": "173356",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 17.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 18.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Viljar Vevatne",
+   "slug": "viljar_vevatne",
+   "espn_player_id": "186071",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Martin Ove Roseth",
+   "slug": "martin_ove_roseth",
+   "espn_player_id": "224720",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Anders Baertelsen",
+   "slug": "anders_baertelsen",
+   "espn_player_id": "272701",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Gianni Stensness",
+   "slug": "gianni_stensness",
+   "espn_player_id": "286826",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 21.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 28.0,
+    "shots_on_target": 11.0,
+    "goals_conceded": 21.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Sondre Flem Bjørnshol",
+   "slug": "sondre_flem_bjrnshol",
+   "espn_player_id": "287265",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 8.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Jesper Daland",
+   "slug": "jesper_daland",
+   "espn_player_id": "300089",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Herman Haugen",
+   "slug": "herman_haugen",
+   "espn_player_id": "303105",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 18.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Henrik Falchener",
+   "slug": "henrik_falchener",
+   "espn_player_id": "303281",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 16.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 10.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Henrik Heggheim",
+   "slug": "henrik_heggheim",
+   "espn_player_id": "303977",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 22.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 6.0,
+    "assists": 3.0,
+    "shots": 17.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 18.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Essien Bassey",
+   "slug": "essien_bassey",
+   "espn_player_id": "365392",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Vetle Auklend",
+   "slug": "vetle_auklend",
+   "espn_player_id": "377601",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 16.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Mats Sekse Johannesen",
+   "slug": "mats_sekse_johannesen",
+   "espn_player_id": "3139065",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Anders Fiskum Larsen",
+   "slug": "anders_fiskum_larsen",
+   "espn_player_id": "3139066",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Jonathan Røksund Debes",
+   "slug": "jonathan_rksund_debes",
+   "espn_player_id": "3139067",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Henrik Rorvik Bjordal",
+   "slug": "henrik_rorvik_bjordal",
+   "espn_player_id": "186172",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 2.0,
+    "shots": 8.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Kristoffer Askildsen",
+   "slug": "kristoffer_askildsen",
+   "espn_player_id": "280963",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 21.0,
+    "yellow_cards": 7.0,
+    "red_cards": 1.0,
+    "goals": 5.0,
+    "assists": 1.0,
+    "shots": 37.0,
+    "shots_on_target": 9.0,
+    "goals_conceded": 19.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Simen Kvia-Egeskog",
+   "slug": "simen_kvia_egeskog",
+   "espn_player_id": "320678",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 23.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 9.0,
+    "assists": 3.0,
+    "shots": 24.0,
+    "shots_on_target": 13.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Jakob Segadal Hansen",
+   "slug": "jakob_segadal_hansen",
+   "espn_player_id": "380299",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Tobias Moi",
+   "slug": "tobias_moi",
+   "espn_player_id": "392602",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 16.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Jacob Middelthon",
+   "slug": "jacob_middelthon",
+   "espn_player_id": "423020",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Sondre Tveiten",
+   "slug": "sondre_tveiten",
+   "espn_player_id": "3139064",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Elias Dahman",
+   "slug": "elias_dahman",
+   "espn_player_id": "3139071",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Henrik Kvelvane",
+   "slug": "henrik_kvelvane",
+   "espn_player_id": "3139072",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "52",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Peter Christiansen",
+   "slug": "peter_christiansen",
+   "espn_player_id": "9167",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 22.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 14.0,
+    "assists": 7.0,
+    "shots": 61.0,
+    "shots_on_target": 27.0,
+    "goals_conceded": 20.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Veton Berisha",
+   "slug": "veton_berisha",
+   "espn_player_id": "162495",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Zlatko Tripic",
+   "slug": "zlatko_tripic",
+   "espn_player_id": "164279",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 22.0,
+    "yellow_cards": 7.0,
+    "red_cards": 0.0,
+    "goals": 6.0,
+    "assists": 19.0,
+    "shots": 36.0,
+    "shots_on_target": 13.0,
+    "goals_conceded": 17.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Nicholas D'Agostino",
+   "slug": "nicholas_d_agostino",
+   "espn_player_id": "217096",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Erik Botheim",
+   "slug": "erik_botheim",
+   "espn_player_id": "239925",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 19.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Romano Postema",
+   "slug": "romano_postema",
+   "espn_player_id": "292270",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Niklas Fuglestad",
+   "slug": "niklas_fuglestad",
+   "espn_player_id": "386923",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 19.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 2.0,
+    "shots": 24.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Kelvin Frimpong",
+   "slug": "kelvin_frimpong",
+   "espn_player_id": "420707",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "42",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Amin Cosic",
+   "slug": "amin_cosic",
+   "espn_player_id": "420982",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Christopher Salvesen-Svenning",
+   "slug": "christopher_salvesen_svenning",
+   "espn_player_id": "3139068",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "51",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Sondre Bakken",
+   "slug": "sondre_bakken",
+   "espn_player_id": "3139069",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  },
+  {
+   "name": "Rasmus Gjelsvik Steigen",
+   "slug": "rasmus_gjelsvik_steigen",
+   "espn_player_id": "3139070",
+   "current_team": "viking_fk",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_nor.1",
+    "season_display": "2026 Norwegian Eliteserien"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Joe Bell",
+   "id": "228294",
+   "pos": "M",
+   "why": "ESPN current team 132224 is not a club we hold"
+  }
+ ],
+ "added": [],
+ "owner_enforced": "2026-10-26T20:31:05.588220-04:00"
+}

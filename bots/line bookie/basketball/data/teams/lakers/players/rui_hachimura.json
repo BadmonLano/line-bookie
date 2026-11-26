@@ -1,0 +1,123 @@
+{
+  "name": "Rui Hachimura",
+  "slug": "rui_hachimura",
+  "espn_player_id": null,
+  "nba_player_id": 1629060,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.522149+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.149,
+      "ts_pct": 0.62,
+      "efg_pct": 0.611,
+      "ast_pct": 0.041,
+      "reb_pct": 0.06,
+      "oreb_pct": 0.023,
+      "dreb_pct": 0.094,
+      "pie": 0.073,
+      "off_rating": 116.4,
+      "def_rating": 114.4,
+      "net_rating": 2.0,
+      "pace": 100.83,
+      "tov_pct": 5.8
+    },
+    "averages": {
+      "gp": 68,
+      "min": 28.3,
+      "pts": 11.5,
+      "reb": 3.3,
+      "ast": 0.8,
+      "fga": 8.8,
+      "fgm": 4.5,
+      "tpa": 3.9,
+      "tpm": 1.7,
+      "fta": 1.1,
+      "ftm": 0.7,
+      "tov": 0.6,
+      "stl": 0.6,
+      "blk": 0.3
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 28.3,
+          "std": null,
+          "n": 68,
+          "source": "2025-26 stint with lakers"
+        },
+        "fga": {
+          "mean": 8.8,
+          "std": null,
+          "n": 68,
+          "source": "2025-26 stint with lakers"
+        },
+        "tpa": {
+          "mean": 3.9,
+          "std": null,
+          "n": 68,
+          "source": "2025-26 stint with lakers"
+        },
+        "pts": {
+          "mean": 11.5,
+          "std": null,
+          "n": 68,
+          "source": "2025-26 stint with lakers"
+        },
+        "reb": {
+          "mean": 3.3,
+          "std": null,
+          "n": 68,
+          "source": "2025-26 stint with lakers"
+        },
+        "ast": {
+          "mean": 0.8,
+          "std": null,
+          "n": 68,
+          "source": "2025-26 stint with lakers"
+        },
+        "tpm": {
+          "mean": 1.7,
+          "std": null,
+          "n": 68,
+          "source": "2025-26 stint with lakers"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612747 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.522149+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.522149+00:00",
+  "season_team_abbr": "LAL",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "lakers",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:43.054500+00:00"
+  }
+}

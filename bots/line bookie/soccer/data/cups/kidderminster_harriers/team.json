@@ -1,0 +1,707 @@
+{
+ "team_key": "kidderminster_harriers",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Kidderminster Harriers",
+ "abbrev": "KID",
+ "espn_team_id": "319",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Josh Bishop",
+   "slug": "josh_bishop",
+   "espn_player_id": "366486",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jack Wint",
+   "slug": "jack_wint",
+   "espn_player_id": "379583",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Angus MacDonald",
+   "slug": "angus_macdonald",
+   "espn_player_id": "165835",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cian Harries",
+   "slug": "cian_harries",
+   "espn_player_id": "223981",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Reece Devine",
+   "slug": "reece_devine",
+   "espn_player_id": "296619",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Oliver Tipton",
+   "slug": "oliver_tipton",
+   "espn_player_id": "308020",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ben Crompton",
+   "slug": "ben_crompton",
+   "espn_player_id": "367448",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luey Giles",
+   "slug": "luey_giles",
+   "espn_player_id": "373511",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Reece Hall",
+   "slug": "reece_hall",
+   "espn_player_id": "378595",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Louis Francis",
+   "slug": "louis_francis",
+   "espn_player_id": "388840",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Zachary Willis",
+   "slug": "zachary_willis",
+   "espn_player_id": "3110053",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "David Davis",
+   "slug": "david_davis",
+   "espn_player_id": "138914",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cameron Hargreaves",
+   "slug": "cameron_hargreaves",
+   "espn_player_id": "261497",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Zak Brown",
+   "slug": "zak_brown",
+   "espn_player_id": "266431",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Brogan",
+   "slug": "max_brogan",
+   "espn_player_id": "357483",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Owen Jarrett Evans",
+   "slug": "owen_jarrett_evans",
+   "espn_player_id": "365452",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Arthur Squire",
+   "slug": "arthur_squire",
+   "espn_player_id": "3101069",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Richard Faakye",
+   "slug": "richard_faakye",
+   "espn_player_id": "3101070",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Lewis Walker",
+   "slug": "lewis_walker",
+   "espn_player_id": "121435",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Callum Stewart",
+   "slug": "callum_stewart",
+   "espn_player_id": "122082",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Connor Mahoney",
+   "slug": "connor_mahoney",
+   "espn_player_id": "193269",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Levi Amantchi",
+   "slug": "levi_amantchi",
+   "espn_player_id": "278039",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Callum Dolan",
+   "slug": "callum_dolan",
+   "espn_player_id": "291247",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Michael Reindorf",
+   "slug": "michael_reindorf",
+   "espn_player_id": "388832",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Bruce Minaker",
+   "slug": "bruce_minaker",
+   "espn_player_id": "3101066",
+   "current_team": "kidderminster_harriers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Josh Bishop",
+   "position": "G"
+  },
+  {
+   "name": "Jack Wint",
+   "position": "G"
+  },
+  {
+   "name": "Angus MacDonald",
+   "position": "D"
+  },
+  {
+   "name": "Cian Harries",
+   "position": "D"
+  },
+  {
+   "name": "Reece Devine",
+   "position": "D"
+  },
+  {
+   "name": "Oliver Tipton",
+   "position": "D"
+  },
+  {
+   "name": "Ben Crompton",
+   "position": "D"
+  },
+  {
+   "name": "Luey Giles",
+   "position": "D"
+  },
+  {
+   "name": "Reece Hall",
+   "position": "D"
+  },
+  {
+   "name": "Louis Francis",
+   "position": "D"
+  },
+  {
+   "name": "Zachary Willis",
+   "position": "D"
+  },
+  {
+   "name": "David Davis",
+   "position": "M"
+  },
+  {
+   "name": "Cameron Hargreaves",
+   "position": "M"
+  },
+  {
+   "name": "Zak Brown",
+   "position": "M"
+  },
+  {
+   "name": "Max Brogan",
+   "position": "M"
+  },
+  {
+   "name": "Owen Jarrett Evans",
+   "position": "M"
+  },
+  {
+   "name": "Arthur Squire",
+   "position": "M"
+  },
+  {
+   "name": "Richard Faakye",
+   "position": "M"
+  },
+  {
+   "name": "Lewis Walker",
+   "position": "F"
+  },
+  {
+   "name": "Callum Stewart",
+   "position": "F"
+  },
+  {
+   "name": "Connor Mahoney",
+   "position": "F"
+  },
+  {
+   "name": "Levi Amantchi",
+   "position": "F"
+  },
+  {
+   "name": "Callum Dolan",
+   "position": "F"
+  },
+  {
+   "name": "Michael Reindorf",
+   "position": "F"
+  },
+  {
+   "name": "Bruce Minaker",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Kidderminster Harriers",
+  "built": "2026-10-26T17:20:50.693575-04:00"
+ },
+ "key_players": [
+  "Angus MacDonald",
+  "Cian Harries",
+  "Reece Devine"
+ ],
+ "keeper": "Josh Bishop",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:52.435975-04:00"
+}

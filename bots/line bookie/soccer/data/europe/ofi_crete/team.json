@@ -1,0 +1,1296 @@
+{
+ "team_key": "ofi_crete",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "OFI Crete",
+ "abbrev": "OFI",
+ "espn_team_id": "1010",
+ "espn_slug": "gre.ofi_crete",
+ "domestic_league": "gre.1",
+ "domestic_league_name": "Greek Super League",
+ "comps": [
+  "UEL"
+ ],
+ "squad": [
+  {
+   "name": "Panagiotis Katsikas",
+   "slug": "panagiotis_katsikas",
+   "espn_player_id": "278919",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Nikos Christogeorgos",
+   "slug": "nikos_christogeorgos",
+   "espn_player_id": "283144",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "31",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 9.0,
+    "saves": 23.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Klidman Lilo",
+   "slug": "klidman_lilo",
+   "espn_player_id": "369489",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 13.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Manouel Kalafatis",
+   "slug": "manouel_kalafatis",
+   "espn_player_id": "374225",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "23",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Nikolaos Marinakis",
+   "slug": "nikolaos_marinakis",
+   "espn_player_id": "183189",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Lorenzo Dickmann",
+   "slug": "lorenzo_dickmann",
+   "espn_player_id": "204769",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 9.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Achilleas Poungouras",
+   "slug": "achilleas_poungouras",
+   "espn_player_id": "219762",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Dimitris Nikolaou",
+   "slug": "dimitris_nikolaou",
+   "espn_player_id": "226179",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "43",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Borja González",
+   "slug": "borja_gonzalez",
+   "espn_player_id": "231338",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Christos Shelis",
+   "slug": "christos_shelis",
+   "espn_player_id": "261078",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Nicolaos Athanasiou",
+   "slug": "nicolaos_athanasiou",
+   "espn_player_id": "312967",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 3.0,
+    "shots": 5.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Kresimir Krizmanic",
+   "slug": "kresimir_krizmanic",
+   "espn_player_id": "316646",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Konstantinos Kostoulas",
+   "slug": "konstantinos_kostoulas",
+   "espn_player_id": "387672",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Konstantinos Lagoudakis",
+   "slug": "konstantinos_lagoudakis",
+   "espn_player_id": "389322",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "52",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Pavlos Kainourgiakis",
+   "slug": "pavlos_kainourgiakis",
+   "espn_player_id": "409600",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Konstantinos Papadakis",
+   "slug": "konstantinos_papadakis",
+   "espn_player_id": "3130341",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Andreas Bouchalakis",
+   "slug": "andreas_bouchalakis",
+   "espn_player_id": "187897",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "41",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 6.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Thanasis Androutsos",
+   "slug": "thanasis_androutsos",
+   "espn_player_id": "241991",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Zisis Karachalios",
+   "slug": "zisis_karachalios",
+   "espn_player_id": "243191",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Anastasios Chatzigiovanis",
+   "slug": "anastasios_chatzigiovanis",
+   "espn_player_id": "248784",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Giorgos Kanellopoulos",
+   "slug": "giorgos_kanellopoulos",
+   "espn_player_id": "262563",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Giannis Apostolakis",
+   "slug": "giannis_apostolakis",
+   "espn_player_id": "354903",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Fotis Koutsoupias",
+   "slug": "fotis_koutsoupias",
+   "espn_player_id": "387740",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "79",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Manolis Chnaris",
+   "slug": "manolis_chnaris",
+   "espn_player_id": "389321",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "91",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Eleftherios Kontekas",
+   "slug": "eleftherios_kontekas",
+   "espn_player_id": "409598",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Thanos Asmarianakis",
+   "slug": "thanos_asmarianakis",
+   "espn_player_id": "409601",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "47",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Christos Tsalpatouros",
+   "slug": "christos_tsalpatouros",
+   "espn_player_id": "417946",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "83",
+   "age": 16,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Taxiarchis Fountas",
+   "slug": "taxiarchis_fountas",
+   "espn_player_id": "183154",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 17.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Kenan Kodro",
+   "slug": "kenan_kodro",
+   "espn_player_id": "208027",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Aaron Leya Iseka",
+   "slug": "aaron_leya_iseka",
+   "espn_player_id": "210822",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Aitor Cantalapiedra",
+   "slug": "aitor_cantalapiedra",
+   "espn_player_id": "229392",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Thiago Thomas Nuss",
+   "slug": "thiago_thomas_nuss",
+   "espn_player_id": "310785",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 14.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Giannis Theodosoulakis",
+   "slug": "giannis_theodosoulakis",
+   "espn_player_id": "348126",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "46",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Charalambos Antonakakis",
+   "slug": "charalambos_antonakakis",
+   "espn_player_id": "409599",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "74",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Thanasis Sitmalidis",
+   "slug": "thanasis_sitmalidis",
+   "espn_player_id": "409602",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "71",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Thiago Romano",
+   "slug": "thiago_romano",
+   "espn_player_id": "418785",
+   "current_team": "ofi_crete",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Panagiotis Katsikas",
+   "position": "G"
+  },
+  {
+   "name": "Nikos Christogeorgos",
+   "position": "G"
+  },
+  {
+   "name": "Klidman Lilo",
+   "position": "G"
+  },
+  {
+   "name": "Manouel Kalafatis",
+   "position": "G"
+  },
+  {
+   "name": "Nikolaos Marinakis",
+   "position": "D"
+  },
+  {
+   "name": "Lorenzo Dickmann",
+   "position": "D"
+  },
+  {
+   "name": "Achilleas Poungouras",
+   "position": "D"
+  },
+  {
+   "name": "Dimitris Nikolaou",
+   "position": "D"
+  },
+  {
+   "name": "Borja González",
+   "position": "D"
+  },
+  {
+   "name": "Christos Shelis",
+   "position": "D"
+  },
+  {
+   "name": "Nicolaos Athanasiou",
+   "position": "D"
+  },
+  {
+   "name": "Kresimir Krizmanic",
+   "position": "D"
+  },
+  {
+   "name": "Konstantinos Kostoulas",
+   "position": "D"
+  },
+  {
+   "name": "Konstantinos Lagoudakis",
+   "position": "D"
+  },
+  {
+   "name": "Pavlos Kainourgiakis",
+   "position": "D"
+  },
+  {
+   "name": "Konstantinos Papadakis",
+   "position": "D"
+  },
+  {
+   "name": "Andreas Bouchalakis",
+   "position": "M"
+  },
+  {
+   "name": "Thanasis Androutsos",
+   "position": "M"
+  },
+  {
+   "name": "Zisis Karachalios",
+   "position": "M"
+  },
+  {
+   "name": "Anastasios Chatzigiovanis",
+   "position": "M"
+  },
+  {
+   "name": "Giorgos Kanellopoulos",
+   "position": "M"
+  },
+  {
+   "name": "Giannis Apostolakis",
+   "position": "M"
+  },
+  {
+   "name": "Fotis Koutsoupias",
+   "position": "M"
+  },
+  {
+   "name": "Manolis Chnaris",
+   "position": "M"
+  },
+  {
+   "name": "Eleftherios Kontekas",
+   "position": "M"
+  },
+  {
+   "name": "Thanos Asmarianakis",
+   "position": "M"
+  },
+  {
+   "name": "Christos Tsalpatouros",
+   "position": "M"
+  },
+  {
+   "name": "Taxiarchis Fountas",
+   "position": "F"
+  },
+  {
+   "name": "Kenan Kodro",
+   "position": "F"
+  },
+  {
+   "name": "Aaron Leya Iseka",
+   "position": "F"
+  },
+  {
+   "name": "Aitor Cantalapiedra",
+   "position": "F"
+  },
+  {
+   "name": "Thiago Thomas Nuss",
+   "position": "F"
+  },
+  {
+   "name": "Giannis Theodosoulakis",
+   "position": "F"
+  },
+  {
+   "name": "Charalambos Antonakakis",
+   "position": "F"
+  },
+  {
+   "name": "Thanasis Sitmalidis",
+   "position": "F"
+  },
+  {
+   "name": "Thiago Romano",
+   "position": "F"
+  }
+ ],
+ "roster_size": 36,
+ "roster_source": "gre.1",
+ "key_players": [
+  "Kenan Kodro",
+  "Thiago Thomas Nuss",
+  "Nicolaos Athanasiou"
+ ],
+ "keeper": "Nikos Christogeorgos",
+ "venue": {
+  "stadium": "Pankritio Stadium",
+  "city": "Crete",
+  "country": "Greece",
+  "lat": 35.205,
+  "lon": 24.903,
+  "tz": "Europe/Athens",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:28.639050+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

@@ -1,0 +1,1611 @@
+{
+ "team_key": "blackhawks",
+ "display_name": "Chicago Blackhawks",
+ "abbrev": "CHI",
+ "espn_team_id": "4",
+ "conference": "Western Conference",
+ "division": "Central Division",
+ "division_key": "central_division",
+ "location": "Chicago",
+ "roster_size": 25,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891828",
+   "week": null,
+   "date_utc": "2026-10-02T01:30Z",
+   "name": "Chicago Blackhawks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401891776",
+   "week": null,
+   "date_utc": "2026-10-03T23:00Z",
+   "name": "Chicago Blackhawks at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891779",
+   "week": null,
+   "date_utc": "2026-10-07T00:00Z",
+   "name": "St. Louis Blues at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892462",
+   "week": null,
+   "date_utc": "2026-10-08T23:30Z",
+   "name": "Chicago Blackhawks at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892476",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Carolina Hurricanes at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892496",
+   "week": null,
+   "date_utc": "2026-10-14T00:00Z",
+   "name": "Pittsburgh Penguins at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892512",
+   "week": null,
+   "date_utc": "2026-10-16T00:00Z",
+   "name": "Winnipeg Jets at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892528",
+   "week": null,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "Dallas Stars at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892564",
+   "week": null,
+   "date_utc": "2026-10-24T00:00Z",
+   "name": "Montreal Canadiens at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892578",
+   "week": null,
+   "date_utc": "2026-10-25T19:00Z",
+   "name": "Florida Panthers at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892587",
+   "week": null,
+   "date_utc": "2026-10-28T00:00Z",
+   "name": "Los Angeles Kings at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892600",
+   "week": null,
+   "date_utc": "2026-10-29T23:30Z",
+   "name": "Chicago Blackhawks at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892614",
+   "week": null,
+   "date_utc": "2026-10-31T17:00Z",
+   "name": "Chicago Blackhawks at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892631",
+   "week": null,
+   "date_utc": "2026-11-03T01:00Z",
+   "name": "Colorado Avalanche at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892645",
+   "week": null,
+   "date_utc": "2026-11-05T00:30Z",
+   "name": "Chicago Blackhawks at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892650",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Chicago Blackhawks at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892668",
+   "week": null,
+   "date_utc": "2026-11-08T01:00Z",
+   "name": "Chicago Blackhawks at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892702",
+   "week": null,
+   "date_utc": "2026-11-13T01:00Z",
+   "name": "Buffalo Sabres at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892708",
+   "week": null,
+   "date_utc": "2026-11-14T20:30Z",
+   "name": "Winnipeg Jets at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892733",
+   "week": null,
+   "date_utc": "2026-11-18T00:30Z",
+   "name": "Toronto Maple Leafs at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892748",
+   "week": null,
+   "date_utc": "2026-11-20T01:00Z",
+   "name": "Columbus Blue Jackets at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892755",
+   "week": null,
+   "date_utc": "2026-11-21T20:30Z",
+   "name": "Chicago Blackhawks at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892772",
+   "week": null,
+   "date_utc": "2026-11-23T01:00Z",
+   "name": "Chicago Blackhawks at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892794",
+   "week": null,
+   "date_utc": "2026-11-26T02:40Z",
+   "name": "Chicago Blackhawks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892806",
+   "week": null,
+   "date_utc": "2026-11-27T22:30Z",
+   "name": "New York Rangers at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892823",
+   "week": null,
+   "date_utc": "2026-11-29T19:00Z",
+   "name": "Minnesota Wild at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892829",
+   "week": null,
+   "date_utc": "2026-12-01T00:30Z",
+   "name": "Chicago Blackhawks at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892849",
+   "week": null,
+   "date_utc": "2026-12-04T01:00Z",
+   "name": "Chicago Blackhawks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401892856",
+   "week": null,
+   "date_utc": "2026-12-05T01:00Z",
+   "name": "Chicago Blackhawks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401892874",
+   "week": null,
+   "date_utc": "2026-12-07T00:00Z",
+   "name": "Edmonton Oilers at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401892884",
+   "week": null,
+   "date_utc": "2026-12-09T00:30Z",
+   "name": "Chicago Blackhawks at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401892901",
+   "week": null,
+   "date_utc": "2026-12-11T01:00Z",
+   "name": "Chicago Blackhawks at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401892917",
+   "week": null,
+   "date_utc": "2026-12-13T00:00Z",
+   "name": "Utah Mammoth at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401891810",
+   "week": null,
+   "date_utc": "2026-12-18T18:00Z",
+   "name": "Chicago Blackhawks at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "PSD Bank Dome",
+   "neutral": true,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401891811",
+   "week": null,
+   "date_utc": "2026-12-20T13:00Z",
+   "name": "Chicago Blackhawks at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "PSD Bank Dome",
+   "neutral": true,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893005",
+   "week": null,
+   "date_utc": "2026-12-27T20:00Z",
+   "name": "Philadelphia Flyers at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893024",
+   "week": null,
+   "date_utc": "2026-12-30T01:00Z",
+   "name": "Vegas Golden Knights at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893043",
+   "week": null,
+   "date_utc": "2027-01-01T20:00Z",
+   "name": "Boston Bruins at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893056",
+   "week": null,
+   "date_utc": "2027-01-03T01:00Z",
+   "name": "Chicago Blackhawks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893067",
+   "week": null,
+   "date_utc": "2027-01-05T00:30Z",
+   "name": "Chicago Blackhawks at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893088",
+   "week": null,
+   "date_utc": "2027-01-08T00:00Z",
+   "name": "Chicago Blackhawks at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893101",
+   "week": null,
+   "date_utc": "2027-01-09T17:00Z",
+   "name": "Chicago Blackhawks at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893114",
+   "week": null,
+   "date_utc": "2027-01-11T00:30Z",
+   "name": "Chicago Blackhawks at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893124",
+   "week": null,
+   "date_utc": "2027-01-13T01:00Z",
+   "name": "Utah Mammoth at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893137",
+   "week": null,
+   "date_utc": "2027-01-15T00:00Z",
+   "name": "Chicago Blackhawks at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893158",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Detroit Red Wings at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893177",
+   "week": null,
+   "date_utc": "2027-01-19T01:30Z",
+   "name": "Calgary Flames at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893188",
+   "week": null,
+   "date_utc": "2027-01-21T00:30Z",
+   "name": "Dallas Stars at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401893201",
+   "week": null,
+   "date_utc": "2027-01-23T01:00Z",
+   "name": "Vancouver Canucks at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893221",
+   "week": null,
+   "date_utc": "2027-01-25T00:00Z",
+   "name": "Vegas Golden Knights at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893233",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "Chicago Blackhawks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893251",
+   "week": null,
+   "date_utc": "2027-01-29T03:00Z",
+   "name": "Chicago Blackhawks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893259",
+   "week": null,
+   "date_utc": "2027-01-30T21:00Z",
+   "name": "Chicago Blackhawks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893294",
+   "week": null,
+   "date_utc": "2027-02-11T03:00Z",
+   "name": "Chicago Blackhawks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893297",
+   "week": null,
+   "date_utc": "2027-02-12T03:00Z",
+   "name": "Chicago Blackhawks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893308",
+   "week": null,
+   "date_utc": "2027-02-13T23:00Z",
+   "name": "Chicago Blackhawks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893337",
+   "week": null,
+   "date_utc": "2027-02-18T00:30Z",
+   "name": "St. Louis Blues at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893361",
+   "week": null,
+   "date_utc": "2027-02-20T20:00Z",
+   "name": "Minnesota Wild at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893370",
+   "week": null,
+   "date_utc": "2027-02-21T23:00Z",
+   "name": "New Jersey Devils at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893386",
+   "week": null,
+   "date_utc": "2027-02-24T01:00Z",
+   "name": "New York Islanders at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893407",
+   "week": null,
+   "date_utc": "2027-02-27T01:00Z",
+   "name": "Los Angeles Kings at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893424",
+   "week": null,
+   "date_utc": "2027-02-28T23:30Z",
+   "name": "Colorado Avalanche at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893431",
+   "week": null,
+   "date_utc": "2027-03-02T01:30Z",
+   "name": "Edmonton Oilers at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893444",
+   "week": null,
+   "date_utc": "2027-03-04T03:00Z",
+   "name": "Chicago Blackhawks at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893458",
+   "week": null,
+   "date_utc": "2027-03-06T01:00Z",
+   "name": "Chicago Blackhawks at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893469",
+   "week": null,
+   "date_utc": "2027-03-07T03:00Z",
+   "name": "Chicago Blackhawks at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893482",
+   "week": null,
+   "date_utc": "2027-03-09T01:00Z",
+   "name": "Tampa Bay Lightning at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893496",
+   "week": null,
+   "date_utc": "2027-03-11T01:00Z",
+   "name": "Washington Capitals at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893514",
+   "week": null,
+   "date_utc": "2027-03-13T23:00Z",
+   "name": "Chicago Blackhawks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893526",
+   "week": null,
+   "date_utc": "2027-03-14T20:30Z",
+   "name": "Anaheim Ducks at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893542",
+   "week": null,
+   "date_utc": "2027-03-17T00:00Z",
+   "name": "San Jose Sharks at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893563",
+   "week": null,
+   "date_utc": "2027-03-20T02:00Z",
+   "name": "Chicago Blackhawks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893579",
+   "week": null,
+   "date_utc": "2027-03-21T21:00Z",
+   "name": "Chicago Blackhawks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893593",
+   "week": null,
+   "date_utc": "2027-03-24T00:00Z",
+   "name": "Chicago Blackhawks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893608",
+   "week": null,
+   "date_utc": "2027-03-25T23:00Z",
+   "name": "Chicago Blackhawks at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893616",
+   "week": null,
+   "date_utc": "2027-03-27T00:00Z",
+   "name": "Nashville Predators at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893631",
+   "week": null,
+   "date_utc": "2027-03-28T18:00Z",
+   "name": "Seattle Kraken at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893645",
+   "week": null,
+   "date_utc": "2027-03-30T23:00Z",
+   "name": "Chicago Blackhawks at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893661",
+   "week": null,
+   "date_utc": "2027-04-02T00:00Z",
+   "name": "Chicago Blackhawks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893673",
+   "week": null,
+   "date_utc": "2027-04-03T22:00Z",
+   "name": "Chicago Blackhawks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893699",
+   "week": null,
+   "date_utc": "2027-04-07T00:00Z",
+   "name": "Chicago Blackhawks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893711",
+   "week": null,
+   "date_utc": "2027-04-09T00:00Z",
+   "name": "Nashville Predators at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893727",
+   "week": null,
+   "date_utc": "2027-04-10T22:00Z",
+   "name": "Seattle Kraken at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

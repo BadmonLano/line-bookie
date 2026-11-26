@@ -1,0 +1,224 @@
+{
+ "game": {
+  "event_id": "401909899",
+  "home": "grizzlies",
+  "away": "kings",
+  "tip_et": "2026-10-31T20:00-04:00",
+  "hours_to_tip": 0.28
+ },
+ "generated_at": "2026-10-31T19:44:24-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "ba65d02f6249",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ja Morant"
+   ],
+   "teams": [
+    "grizzlies",
+    "trailblazers"
+   ],
+   "claim": "Ja Morant out at least 4 weeks with hamstring strain suffered against Grizzlies",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:54:53+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Ja Morant": "trailblazers"
+   },
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50329588/ja-morant-least-four-weeks-injury-vs-grizzlies",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2d47833e2f0b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ty Jerome"
+   ],
+   "teams": [
+    "grizzlies"
+   ],
+   "claim": "Ty Jerome Out",
+   "also": [
+    "Ty Jerome: Ruled out Saturday"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:23:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Ty Jerome": "grizzlies"
+   },
+   "verify": {
+    "age_h": 0.3,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.rotowire.com//basketball/player/ty-jerome-4774",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "278a4940d0b5",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Scotty Pippen Jr."
+   ],
+   "teams": [
+    "grizzlies"
+   ],
+   "claim": "Scotty Pippen Jr. Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:22:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Scotty Pippen Jr.": "grizzlies"
+   },
+   "verify": {
+    "age_h": 0.4,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "9d0ce6c05593",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Quinten Post"
+   ],
+   "teams": [
+    "grizzlies"
+   ],
+   "claim": "Quinten Post Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:21:00+00:00",
+   "games": [
+    "401909899"
+   ],
+   "player_teams": {
+    "Quinten Post": "grizzlies"
+   },
+   "verify": {
+    "age_h": 0.4,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "41ebe3475eeb",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "kings",
+    "pelicans",
+    "thunder"
+   ],
+   "claim": "A trade? More cost-cutting? Where OKC could be headed this season",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:26:56+00:00",
+   "games": [
+    "401909899",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 22.3,
+    "window_h": 504.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50322550/thunder-trade-jalen-williams-cason-wallace",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 6,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

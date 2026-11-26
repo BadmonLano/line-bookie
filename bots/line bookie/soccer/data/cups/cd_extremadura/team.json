@@ -1,0 +1,788 @@
+{
+ "team_key": "cd_extremadura",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "CD Extremadura",
+ "abbrev": "EXT",
+ "espn_team_id": "22430",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "David Pinto Robador",
+   "slug": "david_pinto_robador",
+   "espn_player_id": "331877",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alfonso Liceras",
+   "slug": "alfonso_liceras",
+   "espn_player_id": "332566",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Cordero",
+   "slug": "carlos_cordero",
+   "espn_player_id": "92514",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rober Correa",
+   "slug": "rober_correa",
+   "espn_player_id": "173034",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergi Molina",
+   "slug": "sergi_molina",
+   "espn_player_id": "353686",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alex Macías",
+   "slug": "alex_macias",
+   "espn_player_id": "354339",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Edu Sánchez",
+   "slug": "edu_sanchez",
+   "espn_player_id": "383082",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fran Rosales",
+   "slug": "fran_rosales",
+   "espn_player_id": "394908",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Espejo",
+   "slug": "diego_espejo",
+   "espn_player_id": "395855",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ismael Bekhoucha",
+   "slug": "ismael_bekhoucha",
+   "espn_player_id": "398720",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Giovanni Zarfino",
+   "slug": "jorge_giovanni_zarfino",
+   "espn_player_id": "224099",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Yael Ballesteros",
+   "slug": "yael_ballesteros",
+   "espn_player_id": "264180",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Imanol Barace",
+   "slug": "imanol_barace",
+   "espn_player_id": "279639",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luka Lecic",
+   "slug": "luka_lecic",
+   "espn_player_id": "399532",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Morcillo",
+   "slug": "luis_morcillo",
+   "espn_player_id": "413561",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Antonio Moltó Castrellón",
+   "slug": "juan_antonio_molto_castrellon",
+   "espn_player_id": "3131173",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Saúl Álvarez",
+   "slug": "saul_alvarez",
+   "espn_player_id": "3136894",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo Marin Cabezas",
+   "slug": "hugo_marin_cabezas",
+   "espn_player_id": "5325996",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Enrique Márquez",
+   "slug": "enrique_marquez",
+   "espn_player_id": "152699",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Díaz",
+   "slug": "diego_diaz",
+   "espn_player_id": "198740",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rodrigo Escudero",
+   "slug": "rodrigo_escudero",
+   "espn_player_id": "300175",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nordin Al Lal",
+   "slug": "nordin_al_lal",
+   "espn_player_id": "368877",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Villar",
+   "slug": "jesus_villar",
+   "espn_player_id": "375145",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marco",
+   "slug": "marco",
+   "espn_player_id": "394912",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alfred Gøthler",
+   "slug": "alfred_gthler",
+   "espn_player_id": "3099572",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Héctor Areosa Pan",
+   "slug": "hector_areosa_pan",
+   "espn_player_id": "3119352",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker Burgos López",
+   "slug": "iker_burgos_lopez",
+   "espn_player_id": "3131176",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ángel Rodríguez",
+   "slug": "angel_rodriguez",
+   "espn_player_id": "3136893",
+   "current_team": "cd_extremadura",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "David Pinto Robador",
+   "position": "G"
+  },
+  {
+   "name": "Alfonso Liceras",
+   "position": "G"
+  },
+  {
+   "name": "Carlos Cordero",
+   "position": "D"
+  },
+  {
+   "name": "Rober Correa",
+   "position": "D"
+  },
+  {
+   "name": "Sergi Molina",
+   "position": "D"
+  },
+  {
+   "name": "Alex Macías",
+   "position": "D"
+  },
+  {
+   "name": "Edu Sánchez",
+   "position": "D"
+  },
+  {
+   "name": "Fran Rosales",
+   "position": "D"
+  },
+  {
+   "name": "Diego Espejo",
+   "position": "D"
+  },
+  {
+   "name": "Ismael Bekhoucha",
+   "position": "D"
+  },
+  {
+   "name": "Jorge Giovanni Zarfino",
+   "position": "M"
+  },
+  {
+   "name": "Yael Ballesteros",
+   "position": "M"
+  },
+  {
+   "name": "Imanol Barace",
+   "position": "M"
+  },
+  {
+   "name": "Luka Lecic",
+   "position": "M"
+  },
+  {
+   "name": "Luis Morcillo",
+   "position": "M"
+  },
+  {
+   "name": "Juan Antonio Moltó Castrellón",
+   "position": "M"
+  },
+  {
+   "name": "Saúl Álvarez",
+   "position": "M"
+  },
+  {
+   "name": "Hugo Marin Cabezas",
+   "position": "M"
+  },
+  {
+   "name": "Enrique Márquez",
+   "position": "F"
+  },
+  {
+   "name": "Diego Díaz",
+   "position": "F"
+  },
+  {
+   "name": "Rodrigo Escudero",
+   "position": "F"
+  },
+  {
+   "name": "Nordin Al Lal",
+   "position": "F"
+  },
+  {
+   "name": "Jesús Villar",
+   "position": "F"
+  },
+  {
+   "name": "Marco",
+   "position": "F"
+  },
+  {
+   "name": "Alfred Gøthler",
+   "position": "F"
+  },
+  {
+   "name": "Héctor Areosa Pan",
+   "position": "F"
+  },
+  {
+   "name": "Iker Burgos López",
+   "position": "F"
+  },
+  {
+   "name": "Ángel Rodríguez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4601,
+  "def": 2.1736,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WL",
+  "name": "CD Extremadura",
+  "built": "2026-10-26T17:16:45.152316-04:00"
+ },
+ "key_players": [
+  "Carlos Cordero",
+  "Rober Correa",
+  "Sergi Molina"
+ ],
+ "keeper": "David Pinto Robador",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:46.134535-04:00"
+}

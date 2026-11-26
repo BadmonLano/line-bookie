@@ -1,0 +1,1229 @@
+{
+ "team_key": "hapoel_be_er",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Hapoel Be'er",
+ "abbrev": "HBE",
+ "espn_team_id": "13083",
+ "espn_slug": "esp.hapoel_beer_sheva",
+ "domestic_league": "isr.1",
+ "domestic_league_name": "Israeli Premier League",
+ "comps": [
+  "UEL"
+ ],
+ "squad": [
+  {
+   "name": "Ofir Marciano",
+   "slug": "ofir_marciano",
+   "espn_player_id": "193721",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 8.0,
+    "saves": 18.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Marco Wolff",
+   "slug": "marco_wolff",
+   "espn_player_id": "268810",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "34",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Jonathan Shani",
+   "slug": "jonathan_shani",
+   "espn_player_id": "366476",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "36",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Miguel Vítor",
+   "slug": "miguel_vitor",
+   "espn_player_id": "165422",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Ofir Davidadze",
+   "slug": "ofir_davidadze",
+   "espn_player_id": "179527",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Matan Baltaksa",
+   "slug": "matan_baltaksa",
+   "espn_player_id": "264447",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Djibril Diop",
+   "slug": "djibril_diop",
+   "espn_player_id": "274394",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Pedro Amador",
+   "slug": "pedro_amador",
+   "espn_player_id": "303125",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Idan Nachmias",
+   "slug": "idan_nachmias",
+   "espn_player_id": "308784",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Guy Mizrahi",
+   "slug": "guy_mizrahi",
+   "espn_player_id": "324228",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Itay Rotman",
+   "slug": "itay_rotman",
+   "espn_player_id": "3097934",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Yinon Elharar",
+   "slug": "yinon_elharar",
+   "espn_player_id": "3128677",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Dan Biton",
+   "slug": "dan_biton",
+   "espn_player_id": "237240",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Eliel Peretz",
+   "slug": "eliel_peretz",
+   "espn_player_id": "237712",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Lucas Ventura",
+   "slug": "lucas_ventura",
+   "espn_player_id": "252683",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Forson Amankwah",
+   "slug": "forson_amankwah",
+   "espn_player_id": "324191",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Yoan Stoyanov",
+   "slug": "yoan_stoyanov",
+   "espn_player_id": "338226",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Niv Yehoshua",
+   "slug": "niv_yehoshua",
+   "espn_player_id": "385090",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Lior Shugar",
+   "slug": "lior_shugar",
+   "espn_player_id": "385939",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Idan Vaknin",
+   "slug": "idan_vaknin",
+   "espn_player_id": "387426",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "David Pilnick",
+   "slug": "david_pilnick",
+   "espn_player_id": "3127402",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Jonathan Greenbaum",
+   "slug": "jonathan_greenbaum",
+   "espn_player_id": "3128676",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Tomer Shimoni",
+   "slug": "tomer_shimoni",
+   "espn_player_id": "3128678",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Adrián Ugarriza",
+   "slug": "adrian_ugarriza",
+   "espn_player_id": "177355",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Javon East",
+   "slug": "javon_east",
+   "espn_player_id": "229655",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Igor Zlatanovic",
+   "slug": "igor_zlatanovic",
+   "espn_player_id": "272185",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "66",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Yonas Malede",
+   "slug": "yonas_malede",
+   "espn_player_id": "312660",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Mohammad Knaan",
+   "slug": "mohammad_knaan",
+   "espn_player_id": "316757",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "João Victor",
+   "slug": "joao_victor",
+   "espn_player_id": "318256",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "70",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Amir Ganah",
+   "slug": "amir_ganah",
+   "espn_player_id": "352322",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Mohamad Abu Rumi",
+   "slug": "mohamad_abu_rumi",
+   "espn_player_id": "363454",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "45",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Zahi Ahmed",
+   "slug": "zahi_ahmed",
+   "espn_player_id": "365734",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 7.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Amit Ohana",
+   "slug": "amit_ohana",
+   "espn_player_id": "409570",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Shlomo Dahan",
+   "slug": "shlomo_dahan",
+   "espn_player_id": "3102679",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "50",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Yonatan Gilboa",
+   "slug": "yonatan_gilboa",
+   "espn_player_id": "3128679",
+   "current_team": "hapoel_be_er",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "60",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ofir Marciano",
+   "position": "G"
+  },
+  {
+   "name": "Marco Wolff",
+   "position": "G"
+  },
+  {
+   "name": "Jonathan Shani",
+   "position": "G"
+  },
+  {
+   "name": "Miguel Vítor",
+   "position": "D"
+  },
+  {
+   "name": "Ofir Davidadze",
+   "position": "D"
+  },
+  {
+   "name": "Matan Baltaksa",
+   "position": "D"
+  },
+  {
+   "name": "Djibril Diop",
+   "position": "D"
+  },
+  {
+   "name": "Pedro Amador",
+   "position": "D"
+  },
+  {
+   "name": "Idan Nachmias",
+   "position": "D"
+  },
+  {
+   "name": "Guy Mizrahi",
+   "position": "D"
+  },
+  {
+   "name": "Itay Rotman",
+   "position": "D"
+  },
+  {
+   "name": "Yinon Elharar",
+   "position": "D"
+  },
+  {
+   "name": "Dan Biton",
+   "position": "M"
+  },
+  {
+   "name": "Eliel Peretz",
+   "position": "M"
+  },
+  {
+   "name": "Lucas Ventura",
+   "position": "M"
+  },
+  {
+   "name": "Forson Amankwah",
+   "position": "M"
+  },
+  {
+   "name": "Yoan Stoyanov",
+   "position": "M"
+  },
+  {
+   "name": "Niv Yehoshua",
+   "position": "M"
+  },
+  {
+   "name": "Lior Shugar",
+   "position": "M"
+  },
+  {
+   "name": "Idan Vaknin",
+   "position": "M"
+  },
+  {
+   "name": "David Pilnick",
+   "position": "M"
+  },
+  {
+   "name": "Jonathan Greenbaum",
+   "position": "M"
+  },
+  {
+   "name": "Tomer Shimoni",
+   "position": "M"
+  },
+  {
+   "name": "Adrián Ugarriza",
+   "position": "F"
+  },
+  {
+   "name": "Javon East",
+   "position": "F"
+  },
+  {
+   "name": "Igor Zlatanovic",
+   "position": "F"
+  },
+  {
+   "name": "Yonas Malede",
+   "position": "F"
+  },
+  {
+   "name": "Mohammad Knaan",
+   "position": "F"
+  },
+  {
+   "name": "João Victor",
+   "position": "F"
+  },
+  {
+   "name": "Amir Ganah",
+   "position": "F"
+  },
+  {
+   "name": "Mohamad Abu Rumi",
+   "position": "F"
+  },
+  {
+   "name": "Zahi Ahmed",
+   "position": "F"
+  },
+  {
+   "name": "Amit Ohana",
+   "position": "F"
+  },
+  {
+   "name": "Shlomo Dahan",
+   "position": "F"
+  },
+  {
+   "name": "Yonatan Gilboa",
+   "position": "F"
+  }
+ ],
+ "roster_size": 35,
+ "roster_source": "uefa.europa",
+ "key_players": [
+  "Forson Amankwah",
+  "Zahi Ahmed",
+  "Igor Zlatanovic"
+ ],
+ "keeper": "Ofir Marciano",
+ "venue": {
+  "stadium": "Giulesti Stadium",
+  "city": "Bucuresti",
+  "country": "Romania",
+  "lat": 44.491,
+  "lon": 26.035,
+  "tz": "Europe/Bucharest",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:25.763058+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

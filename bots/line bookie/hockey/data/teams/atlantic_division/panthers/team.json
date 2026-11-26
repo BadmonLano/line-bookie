@@ -1,0 +1,1607 @@
+{
+ "team_key": "panthers",
+ "display_name": "Florida Panthers",
+ "abbrev": "FLA",
+ "espn_team_id": "26",
+ "conference": "Eastern Conference",
+ "division": "Atlantic Division",
+ "division_key": "atlantic_division",
+ "location": "Florida",
+ "roster_size": 26,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891823",
+   "week": null,
+   "date_utc": "2026-10-02T02:00Z",
+   "name": "Florida Panthers at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891778",
+   "week": null,
+   "date_utc": "2026-10-05T00:00Z",
+   "name": "Florida Panthers at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891806",
+   "week": null,
+   "date_utc": "2026-10-07T02:20Z",
+   "name": "Florida Panthers at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401891805",
+   "week": null,
+   "date_utc": "2026-10-10T22:00Z",
+   "name": "Minnesota Wild at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892485",
+   "week": null,
+   "date_utc": "2026-10-12T17:00Z",
+   "name": "Florida Panthers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892489",
+   "week": null,
+   "date_utc": "2026-10-13T22:15Z",
+   "name": "Florida Panthers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "7",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892510",
+   "week": null,
+   "date_utc": "2026-10-15T23:00Z",
+   "name": "Vancouver Canucks at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892522",
+   "week": null,
+   "date_utc": "2026-10-17T22:00Z",
+   "name": "Seattle Kraken at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "8",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892551",
+   "week": null,
+   "date_utc": "2026-10-21T23:30Z",
+   "name": "Florida Panthers at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892556",
+   "week": null,
+   "date_utc": "2026-10-22T23:00Z",
+   "name": "Florida Panthers at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892578",
+   "week": null,
+   "date_utc": "2026-10-25T19:00Z",
+   "name": "Florida Panthers at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892591",
+   "week": null,
+   "date_utc": "2026-10-28T00:00Z",
+   "name": "Florida Panthers at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892612",
+   "week": null,
+   "date_utc": "2026-10-30T23:00Z",
+   "name": "Winnipeg Jets at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892630",
+   "week": null,
+   "date_utc": "2026-11-03T00:00Z",
+   "name": "Detroit Red Wings at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892645",
+   "week": null,
+   "date_utc": "2026-11-05T00:30Z",
+   "name": "Chicago Blackhawks at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892662",
+   "week": null,
+   "date_utc": "2026-11-07T17:30Z",
+   "name": "Florida Panthers at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892674",
+   "week": null,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Florida Panthers at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892686",
+   "week": null,
+   "date_utc": "2026-11-11T00:30Z",
+   "name": "Florida Panthers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892699",
+   "week": null,
+   "date_utc": "2026-11-13T00:30Z",
+   "name": "Detroit Red Wings at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892716",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Florida Panthers at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892722",
+   "week": null,
+   "date_utc": "2026-11-16T01:00Z",
+   "name": "Florida Panthers at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892730",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Edmonton Oilers at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892756",
+   "week": null,
+   "date_utc": "2026-11-21T23:00Z",
+   "name": "Buffalo Sabres at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892784",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "Ottawa Senators at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892801",
+   "week": null,
+   "date_utc": "2026-11-27T20:00Z",
+   "name": "Florida Panthers at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892811",
+   "week": null,
+   "date_utc": "2026-11-28T23:00Z",
+   "name": "Tampa Bay Lightning at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892833",
+   "week": null,
+   "date_utc": "2026-12-02T00:00Z",
+   "name": "Florida Panthers at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892843",
+   "week": null,
+   "date_utc": "2026-12-04T00:00Z",
+   "name": "Florida Panthers at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892860",
+   "week": null,
+   "date_utc": "2026-12-05T18:00Z",
+   "name": "Florida Panthers at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892883",
+   "week": null,
+   "date_utc": "2026-12-09T00:00Z",
+   "name": "Boston Bruins at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892898",
+   "week": null,
+   "date_utc": "2026-12-11T00:00Z",
+   "name": "Pittsburgh Penguins at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892916",
+   "week": null,
+   "date_utc": "2026-12-13T00:00Z",
+   "name": "Florida Panthers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892927",
+   "week": null,
+   "date_utc": "2026-12-15T00:00Z",
+   "name": "Florida Panthers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892931",
+   "week": null,
+   "date_utc": "2026-12-16T00:00Z",
+   "name": "Florida Panthers at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892962",
+   "week": null,
+   "date_utc": "2026-12-19T18:00Z",
+   "name": "Calgary Flames at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892979",
+   "week": null,
+   "date_utc": "2026-12-22T00:00Z",
+   "name": "St. Louis Blues at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892994",
+   "week": null,
+   "date_utc": "2026-12-26T23:00Z",
+   "name": "Tampa Bay Lightning at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893014",
+   "week": null,
+   "date_utc": "2026-12-29T00:00Z",
+   "name": "Nashville Predators at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893031",
+   "week": null,
+   "date_utc": "2026-12-31T00:00Z",
+   "name": "Buffalo Sabres at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893042",
+   "week": null,
+   "date_utc": "2027-01-01T19:00Z",
+   "name": "Florida Panthers at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893048",
+   "week": null,
+   "date_utc": "2027-01-02T18:00Z",
+   "name": "Montreal Canadiens at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893077",
+   "week": null,
+   "date_utc": "2027-01-06T01:00Z",
+   "name": "Florida Panthers at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893093",
+   "week": null,
+   "date_utc": "2027-01-08T01:00Z",
+   "name": "Florida Panthers at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893111",
+   "week": null,
+   "date_utc": "2027-01-10T03:00Z",
+   "name": "Florida Panthers at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893128",
+   "week": null,
+   "date_utc": "2027-01-13T02:40Z",
+   "name": "Florida Panthers at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893143",
+   "week": null,
+   "date_utc": "2027-01-15T02:30Z",
+   "name": "Florida Panthers at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893152",
+   "week": null,
+   "date_utc": "2027-01-16T23:00Z",
+   "name": "Vegas Golden Knights at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893176",
+   "week": null,
+   "date_utc": "2027-01-19T00:30Z",
+   "name": "Ottawa Senators at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893192",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Carolina Hurricanes at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893219",
+   "week": null,
+   "date_utc": "2027-01-24T23:00Z",
+   "name": "Los Angeles Kings at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893231",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Florida Panthers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893239",
+   "week": null,
+   "date_utc": "2027-01-28T00:30Z",
+   "name": "Florida Panthers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893253",
+   "week": null,
+   "date_utc": "2027-01-30T00:00Z",
+   "name": "Florida Panthers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893273",
+   "week": null,
+   "date_utc": "2027-02-01T19:00Z",
+   "name": "New York Islanders at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893280",
+   "week": null,
+   "date_utc": "2027-02-04T00:00Z",
+   "name": "Washington Capitals at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893300",
+   "week": null,
+   "date_utc": "2027-02-13T00:00Z",
+   "name": "Colorado Avalanche at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893307",
+   "week": null,
+   "date_utc": "2027-02-13T23:00Z",
+   "name": "Dallas Stars at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893332",
+   "week": null,
+   "date_utc": "2027-02-17T00:30Z",
+   "name": "Florida Panthers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893346",
+   "week": null,
+   "date_utc": "2027-02-19T00:00Z",
+   "name": "New Jersey Devils at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893362",
+   "week": null,
+   "date_utc": "2027-02-20T22:00Z",
+   "name": "Anaheim Ducks at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893371",
+   "week": null,
+   "date_utc": "2027-02-21T23:00Z",
+   "name": "San Jose Sharks at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893392",
+   "week": null,
+   "date_utc": "2027-02-25T02:30Z",
+   "name": "Florida Panthers at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893408",
+   "week": null,
+   "date_utc": "2027-02-27T02:00Z",
+   "name": "Florida Panthers at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893417",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "Florida Panthers at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893435",
+   "week": null,
+   "date_utc": "2027-03-03T00:00Z",
+   "name": "Utah Mammoth at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893451",
+   "week": null,
+   "date_utc": "2027-03-05T01:30Z",
+   "name": "Pittsburgh Penguins at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893467",
+   "week": null,
+   "date_utc": "2027-03-07T00:00Z",
+   "name": "Toronto Maple Leafs at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893484",
+   "week": null,
+   "date_utc": "2027-03-10T00:00Z",
+   "name": "New Jersey Devils at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893509",
+   "week": null,
+   "date_utc": "2027-03-13T00:00Z",
+   "name": "New York Islanders at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893532",
+   "week": null,
+   "date_utc": "2027-03-15T23:30Z",
+   "name": "Florida Panthers at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893538",
+   "week": null,
+   "date_utc": "2027-03-16T23:00Z",
+   "name": "Florida Panthers at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893553",
+   "week": null,
+   "date_utc": "2027-03-18T23:00Z",
+   "name": "Florida Panthers at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893565",
+   "week": null,
+   "date_utc": "2027-03-20T17:00Z",
+   "name": "Florida Panthers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893588",
+   "week": null,
+   "date_utc": "2027-03-23T23:00Z",
+   "name": "Florida Panthers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893605",
+   "week": null,
+   "date_utc": "2027-03-25T23:00Z",
+   "name": "New York Rangers at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893621",
+   "week": null,
+   "date_utc": "2027-03-27T22:00Z",
+   "name": "Philadelphia Flyers at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893642",
+   "week": null,
+   "date_utc": "2027-03-30T23:00Z",
+   "name": "Columbus Blue Jackets at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893656",
+   "week": null,
+   "date_utc": "2027-04-01T23:00Z",
+   "name": "Toronto Maple Leafs at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893668",
+   "week": null,
+   "date_utc": "2027-04-03T16:30Z",
+   "name": "Florida Panthers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893682",
+   "week": null,
+   "date_utc": "2027-04-04T20:30Z",
+   "name": "Florida Panthers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893693",
+   "week": null,
+   "date_utc": "2027-04-06T23:15Z",
+   "name": "Montreal Canadiens at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893717",
+   "week": null,
+   "date_utc": "2027-04-09T23:00Z",
+   "name": "Boston Bruins at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893725",
+   "week": null,
+   "date_utc": "2027-04-10T22:00Z",
+   "name": "Carolina Hurricanes at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,1009 @@
+{
+ "game": {
+  "event_id": "401909901",
+  "home": "spurs",
+  "away": "timberwolves",
+  "tip_et": "2026-10-31T20:00-04:00",
+  "hours_to_tip": 0.28
+ },
+ "generated_at": "2026-10-31T19:44:24-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "b5f92daf3f0e",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Minnesota is playing the second night of a back-to-back after beating the Clippers 127-101 on Friday.",
+   "also": [],
+   "status_word": null,
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-31T20:24:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.3,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/Twolves_PR/status/2116627270454419895",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Twolves_PR"
+    },
+    {
+     "url": "https://www.nba.com/game/min-vs-sas-0022600152",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    }
+   ]
+  },
+  {
+   "id": "5eb85a3ae832",
+   "kind": "coach_comment",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tobias Harris"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Spurs coach Mitch Johnson said the team is handling Tobias Harris's left calf rehab very methodically, signaling his debut could still be weeks away.",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T22:55:47+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Tobias Harris": "spurs"
+   },
+   "verify": {
+    "age_h": 0.8,
+    "window_h": 48.3,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/tom_orsborn/status/2116665464516645365",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/tom_orsborn"
+    },
+    {
+     "url": "https://x.com/JMcDonald_SAEN/status/2116670689340277204",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/JMcDonald_SAEN"
+    }
+   ]
+  },
+  {
+   "id": "a8c50cb37ff6",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaden McDaniels",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "Timberwolves blow out Clippers 127-101 behind Ball's 24 points for 1st win without Edwards",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T03:19:46+00:00",
+   "games": [
+    "401909901",
+    "401909905"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Jaden McDaniels": "timberwolves"
+   },
+   "verify": {
+    "age_h": 20.4,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909284",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "ed9403a9a1c2",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Rudy Gobert"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Rudy Gobert Out",
+   "also": [
+    "Rudy Gobert has been ruled out for tonight's game at the Spurs with low back spasms after earlier being listed questionable."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "reb",
+   "published": "2026-10-31T22:18:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Rudy Gobert": "timberwolves"
+   },
+   "verify": {
+    "age_h": 1.4,
+    "window_h": 30.3,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/Twolves_PR/status/2116654097159909646",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Twolves_PR"
+    },
+    {
+     "url": "https://www.rotowire.com/basketball/headlines/rudy-gobert-injury-wont-play-saturday-536994",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "4357f3b9744a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tobias Harris"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Tobias Harris Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:44:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Tobias Harris": "spurs"
+   },
+   "verify": {
+    "age_h": 26.0,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c3a60a876b5d",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Who Are The Minnesota Timberwolves: What The First Five Games Tell Us",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T12:00:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 11.7,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/minnesota-timberwolves-first-five-games-120000220.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "6d656fd18a78",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Rudy Gobert"
+   ],
+   "teams": [
+    "spurs",
+    "timberwolves"
+   ],
+   "claim": "Rudy Gobert: Won't play Saturday",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T07:18:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Rudy Gobert": "timberwolves"
+   },
+   "verify": {
+    "age_h": 16.4,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/rudy-gobert-3440",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "0c55f70bb21c",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tobias Harris"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Tobias Harris remains out with a left calf strain and has yet to make his Spurs debut this season.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-31T17:45:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Tobias Harris": "spurs"
+   },
+   "verify": {
+    "age_h": 6.0,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_01_45PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://www.nba.com/spurs/player/202699/tobias-harris",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    }
+   ]
+  },
+  {
+   "id": "7421f9b93fe1",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jayden Quaintance"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Jayden Quaintance remains out while recovering from right knee surgery and has yet to make his NBA debut.",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:45:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Jayden Quaintance": "spurs"
+   },
+   "verify": {
+    "age_h": 6.0,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_01_45PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "43f1fb388dc4",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joan Beringer"
+   ],
+   "teams": [
+    "spurs",
+    "timberwolves"
+   ],
+   "claim": "Joan Beringer: Starting Saturday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T08:32:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Joan Beringer": "timberwolves"
+   },
+   "verify": {
+    "age_h": 15.2,
+    "window_h": 20.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/joan-beringer-6576",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "eed3231f3f94",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Tonight is a rematch of last season's Western Conference semifinals, which the Spurs won 4-2.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T08:23:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.3,
+    "window_h": 720.3,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/basketball/minnesota-timberwolves/preview/minnesota-timberwolves-vs-san-antonio-spurs-player-props-injury-report-and-prediction--nba_608127.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "sportsmole.co.uk"
+    },
+    {
+     "url": "https://www.poundingtherock.com/spurs-free-agency-rumors-news/109163/game-preview-san-antonio-spurs-vs-minnesota-timberwolves",
+     "via": "grok",
+     "tier": "reported",
+     "key": "poundingtherock.com"
+    }
+   ]
+  },
+  {
+   "id": "d507f6a250b4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Victor Wembanyama"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Victor Wembanyama's Halloween costume trend returns with 'The Witcher' look",
+   "also": [
+    "Victor Wembanyama on 60 Minutes: Spurs star explains why 'villain' label didn't bother him during NBA Finals"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T22:40:15+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Victor Wembanyama": "spurs"
+   },
+   "verify": {
+    "age_h": 1.1,
+    "window_h": 36.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/46775071/victor-wembanyama-halloween-costume-arrivals-years",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/victor-wembanyama-60-minutes-interview-villain-label-nba-finals/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "7d56e54e40dd",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "spurs",
+    "timberwolves"
+   ],
+   "claim": "San Antonio hosts Minnesota after overtime win against Utah",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T06:03:47+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 17.7,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909901",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d6d13e568d58",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Darius Garland",
+    "Derrick Jones Jr",
+    "Jaden McDaniels",
+    "LaMelo Ball",
+    "Rudy Gobert"
+   ],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "LA Clippers vs. Minnesota Timberwolves: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:44:34+00:00",
+   "games": [
+    "401909901",
+    "401909905"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Derrick Jones Jr": "clippers",
+    "Darius Garland": "clippers",
+    "Rudy Gobert": "timberwolves",
+    "Jaden McDaniels": "timberwolves"
+   },
+   "verify": {
+    "age_h": 21.0,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50332874/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "13c1b7bab870",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dillon Brooks",
+    "Ja'Kobe Walter",
+    "Paul Reed",
+    "Terrence Shannon Jr"
+   ],
+   "teams": [
+    "pistons",
+    "raptors",
+    "suns",
+    "timberwolves"
+   ],
+   "claim": "Friday's fantasy basketball adds and bets to make in the NBA",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:03:01+00:00",
+   "games": [
+    "401909901",
+    "401909906"
+   ],
+   "player_teams": {
+    "Dillon Brooks": "suns",
+    "Ja'Kobe Walter": "raptors",
+    "Terrence Shannon Jr": "timberwolves",
+    "Paul Reed": "pistons"
+   },
+   "verify": {
+    "age_h": 30.7,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50324957/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "66e1566ecf01",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "HalloWemby continues Halloween trend dressing as Geralt from 'The Witcher'",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:47:50+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": -0.1,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/46775071/victor-wembanyama-halloween-costume-arrivals-years",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6bf9554428d7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "sixers",
+    "timberwolves"
+   ],
+   "claim": "NBA's five biggest X-Factors for 2026-27 season: Hopes hinge on Joel Embiid, LaMelo Ball and others",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:25:51+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 31.3,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/nba-five-biggest-x-factors-2026-27-season-joel-embiid-lamelo-ball/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "5e268a762dca",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Game Preview #7: Wolves vs Spurs Game Thread",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:30:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.2,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/game-preview-7-wolves-vs-173000632.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "f091a0182511",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "spurs",
+    "timberwolves"
+   ],
+   "claim": "Game Preview: San Antonio Spurs vs Minnesota Timberwolves",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T07:00:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 16.7,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/game-preview-san-antonio-spurs-070000436.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "d218c90ccd29",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephon Castle"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Stephon Castle: Cleared to play versus Minnesota",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T08:06:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Stephon Castle": "spurs"
+   },
+   "verify": {
+    "age_h": 15.6,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "65660768095f",
+   "kind": "role",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joan Beringer",
+    "Trey Lyles"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "With Rudy Gobert ruled out, Joan Beringer is the top candidate to start and Trey Lyles could see a bump in minutes.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T22:18:00+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Trey Lyles": "timberwolves",
+    "Joan Beringer": "timberwolves"
+   },
+   "verify": {
+    "age_h": 1.4,
+    "window_h": 72.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com/basketball/headlines/rudy-gobert-injury-wont-play-saturday-536994",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    },
+    {
+     "url": "https://www.nba.com/player/203497/rudy-gobert",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    }
+   ]
+  },
+  {
+   "id": "69930972ce6d",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephon Castle"
+   ],
+   "teams": [
+    "spurs"
+   ],
+   "claim": "Stephon Castle, listed questionable with a migraine, has been cleared and is available to play tonight against the Timberwolves.",
+   "also": [],
+   "status_word": "available",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:01:17+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Stephon Castle": "spurs"
+   },
+   "verify": {
+    "age_h": 0.7,
+    "window_h": 30.3,
+    "sources": 3,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/PaulGarciaNBA/status/2116666851728187788",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/PaulGarciaNBA"
+    },
+    {
+     "url": "https://x.com/JMcDonald_SAEN/status/2116670408137007355",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/JMcDonald_SAEN"
+    },
+    {
+     "url": "https://x.com/mattgzman/status/2116667937625129043",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/mattgzman"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "a7db46f62158",
+   "kind": "injury",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Donte DiVincenzo"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Donte DiVincenzo remains out while recovering from right Achilles tendon repair surgery.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-31T22:10:36+00:00",
+   "games": [
+    "401909901"
+   ],
+   "player_teams": {
+    "Donte DiVincenzo": "timberwolves"
+   },
+   "verify": {
+    "age_h": 1.5,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/Twolves_PR/status/2116654097159909646",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Twolves_PR"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 6,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

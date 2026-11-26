@@ -1,0 +1,83 @@
+{
+ "fixture": {
+  "event_id": "401879250",
+  "league": "epl",
+  "code": "eng.1",
+  "tip": "2026-10-31T20:00:00+00:00",
+  "hours_to_tip": 1.23,
+  "et_date": "2026-10-31",
+  "home": "Aston Villa",
+  "away": "Fulham",
+  "home_id": "362",
+  "away_id": "370"
+ },
+ "generated_at": "2026-10-31T14:46:15-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Transfer rumors, news: Man United look to Fulham's Bassey to bolster defense",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:39:41+00:00",
+   "verify": {
+    "age_h": 0.1,
+    "window_h": 37.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50334181/transfer-rumors-news-man-united-replace-bruno-fernandes-fermin-lopez",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Jamie Carragher apologises for 'clumsy' Aston Villa comments after club threaten legal action",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:21:33+00:00",
+   "verify": {
+    "age_h": 3.4,
+    "window_h": 37.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50335489/jamie-carragher-apologises-aston-villa-club-threaten-legal-action",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Global power ranking: The top 20 soccer teams in the world, ranked!",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:06:05+00:00",
+   "verify": {
+    "age_h": 30.7,
+    "window_h": 37.2,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 1
+}

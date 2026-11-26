@@ -1,0 +1,734 @@
+{
+ "team_key": "fc_chambly",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "FC Chambly",
+ "abbrev": "CHA",
+ "espn_team_id": "11880",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Simon Pontdemé",
+   "slug": "simon_pontdeme",
+   "espn_player_id": "138548",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yannick Etilé",
+   "slug": "yannick_etile",
+   "espn_player_id": "332830",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sacha Cortes",
+   "slug": "sacha_cortes",
+   "espn_player_id": "416020",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Rosario Latouchent",
+   "slug": "rosario_latouchent",
+   "espn_player_id": "207671",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thibault Jacques",
+   "slug": "thibault_jacques",
+   "espn_player_id": "215641",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Andrea Marques",
+   "slug": "andrea_marques",
+   "espn_player_id": "315150",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ababacar Paye",
+   "slug": "ababacar_paye",
+   "espn_player_id": "315152",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sadia Diakhabi",
+   "slug": "sadia_diakhabi",
+   "espn_player_id": "356545",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anderson Goncalves",
+   "slug": "anderson_goncalves",
+   "espn_player_id": "3117069",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Edgar Santiago Adame Rodríguez",
+   "slug": "edgar_santiago_adame_rodriguez",
+   "espn_player_id": "3131731",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youri Yann Tabet",
+   "slug": "youri_yann_tabet",
+   "espn_player_id": "3131732",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yanis Klitim",
+   "slug": "yanis_klitim",
+   "espn_player_id": "3131785",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Scotty Wutezi",
+   "slug": "scotty_wutezi",
+   "espn_player_id": "3134537",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Ossart",
+   "slug": "tom_ossart",
+   "espn_player_id": "3140679",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierre Lavenant",
+   "slug": "pierre_lavenant",
+   "espn_player_id": "195804",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samba Dembele",
+   "slug": "samba_dembele",
+   "espn_player_id": "285269",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Johan Rotsen",
+   "slug": "johan_rotsen",
+   "espn_player_id": "323190",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Leon Delpech",
+   "slug": "leon_delpech",
+   "espn_player_id": "323932",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kemy Amiche",
+   "slug": "kemy_amiche",
+   "espn_player_id": "350527",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Trinker",
+   "slug": "theo_trinker",
+   "espn_player_id": "361979",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Billal Mehadji",
+   "slug": "billal_mehadji",
+   "espn_player_id": "3130549",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jared Khasa",
+   "slug": "jared_khasa",
+   "espn_player_id": "282391",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noah Randazzo",
+   "slug": "noah_randazzo",
+   "espn_player_id": "397725",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Esteban Goncalves",
+   "slug": "esteban_goncalves",
+   "espn_player_id": "397845",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Khalil Gannoun",
+   "slug": "khalil_gannoun",
+   "espn_player_id": "3112453",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anthony George",
+   "slug": "anthony_george",
+   "espn_player_id": "3131733",
+   "current_team": "fc_chambly",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Simon Pontdemé",
+   "position": "G"
+  },
+  {
+   "name": "Yannick Etilé",
+   "position": "G"
+  },
+  {
+   "name": "Sacha Cortes",
+   "position": "G"
+  },
+  {
+   "name": "Rosario Latouchent",
+   "position": "D"
+  },
+  {
+   "name": "Thibault Jacques",
+   "position": "D"
+  },
+  {
+   "name": "Andrea Marques",
+   "position": "D"
+  },
+  {
+   "name": "Ababacar Paye",
+   "position": "D"
+  },
+  {
+   "name": "Sadia Diakhabi",
+   "position": "D"
+  },
+  {
+   "name": "Anderson Goncalves",
+   "position": "D"
+  },
+  {
+   "name": "Edgar Santiago Adame Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "Youri Yann Tabet",
+   "position": "D"
+  },
+  {
+   "name": "Yanis Klitim",
+   "position": "D"
+  },
+  {
+   "name": "Scotty Wutezi",
+   "position": "D"
+  },
+  {
+   "name": "Tom Ossart",
+   "position": "D"
+  },
+  {
+   "name": "Pierre Lavenant",
+   "position": "M"
+  },
+  {
+   "name": "Samba Dembele",
+   "position": "M"
+  },
+  {
+   "name": "Johan Rotsen",
+   "position": "M"
+  },
+  {
+   "name": "Leon Delpech",
+   "position": "M"
+  },
+  {
+   "name": "Kemy Amiche",
+   "position": "M"
+  },
+  {
+   "name": "Théo Trinker",
+   "position": "M"
+  },
+  {
+   "name": "Billal Mehadji",
+   "position": "M"
+  },
+  {
+   "name": "Jared Khasa",
+   "position": "F"
+  },
+  {
+   "name": "Noah Randazzo",
+   "position": "F"
+  },
+  {
+   "name": "Esteban Goncalves",
+   "position": "F"
+  },
+  {
+   "name": "Khalil Gannoun",
+   "position": "F"
+  },
+  {
+   "name": "Anthony George",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "FC Chambly",
+  "built": "2026-11-12T19:02:00.003334-05:00"
+ },
+ "key_players": [
+  "Rosario Latouchent",
+  "Thibault Jacques",
+  "Andrea Marques"
+ ],
+ "keeper": "Simon Pontdemé",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:02:00.915525-05:00"
+}

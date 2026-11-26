@@ -1,0 +1,240 @@
+{
+ "team_key": "louisville_cardinals",
+ "display_name": "Louisville Cardinals",
+ "abbrev": "LOU",
+ "espn_team_id": "97",
+ "conference": "Atlantic Coast Conference",
+ "conference_key": "atlantic_coast_conference",
+ "location": "Louisville",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401856661",
+   "week": 1,
+   "date_utc": "2026-09-06T23:30Z",
+   "name": "Louisville Cardinals at Ole Miss Rebels",
+   "home_id": "145",
+   "home": "MISS",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "Nissan Stadium",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "41",
+   "away_score": "38",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401858215",
+   "week": 2,
+   "date_utc": "2026-09-11T23:00Z",
+   "name": "Villanova Wildcats at Louisville Cardinals",
+   "home_id": "97",
+   "home": "LOU",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "L&N Federal Credit Union Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "59",
+   "away_score": "13",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858230",
+   "week": 3,
+   "date_utc": "2026-09-19T19:30Z",
+   "name": "SMU Mustangs at Louisville Cardinals",
+   "home_id": "97",
+   "home": "LOU",
+   "away_id": "2567",
+   "away": "SMU",
+   "venue": "L&N Federal Credit Union Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "41",
+   "away_score": "31",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401858243",
+   "week": 4,
+   "date_utc": "2026-09-26T16:00Z",
+   "name": "Wake Forest Demon Deacons at Louisville Cardinals",
+   "home_id": "97",
+   "home": "LOU",
+   "away_id": "154",
+   "away": "WAKE",
+   "venue": "L&N Federal Credit Union Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "30",
+   "broadcast": [
+    "ESPN",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401858248",
+   "week": 5,
+   "date_utc": "2026-10-03T19:30Z",
+   "name": "Louisville Cardinals at NC State Wolfpack",
+   "home_id": "152",
+   "home": "NCSU",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "Carter-Finley Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "28",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858254",
+   "week": 6,
+   "date_utc": "2026-10-09T23:00Z",
+   "name": "Florida State Seminoles at Louisville Cardinals",
+   "home_id": "97",
+   "home": "LOU",
+   "away_id": "52",
+   "away": "FSU",
+   "venue": "L&N Federal Credit Union Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "44",
+   "away_score": "20",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401858265",
+   "week": 7,
+   "date_utc": "2026-10-17T23:30Z",
+   "name": "Louisville Cardinals at Syracuse Orange",
+   "home_id": "183",
+   "home": "SYR",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "JMA Wireless Dome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "34",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858283",
+   "week": 9,
+   "date_utc": "2026-10-31T19:15Z",
+   "name": "Stanford Cardinal at Louisville Cardinals",
+   "home_id": "97",
+   "home": "LOU",
+   "away_id": "24",
+   "away": "STAN",
+   "venue": "L&N Federal Credit Union Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858287",
+   "week": 10,
+   "date_utc": "2026-11-08T00:30Z",
+   "name": "Louisville Cardinals at Georgia Tech Yellow Jackets",
+   "home_id": "59",
+   "home": "GT",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "Bobby Dodd Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401858298",
+   "week": 11,
+   "date_utc": "2026-11-14T05:00Z",
+   "name": "Louisville Cardinals at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "Kenan Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401858306",
+   "week": 12,
+   "date_utc": "2026-11-21T05:00Z",
+   "name": "Pittsburgh Panthers at Louisville Cardinals",
+   "home_id": "97",
+   "home": "LOU",
+   "away_id": "221",
+   "away": "PITT",
+   "venue": "L&N Federal Credit Union Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401856761",
+   "week": 13,
+   "date_utc": "2026-11-28T05:00Z",
+   "name": "Louisville Cardinals at Kentucky Wildcats",
+   "home_id": "96",
+   "home": "UK",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "Kroger Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

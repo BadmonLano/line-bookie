@@ -1,0 +1,761 @@
+{
+ "team_key": "plabennec",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Plabennec",
+ "abbrev": "PLA",
+ "espn_team_id": "10693",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Rheda Nekrous",
+   "slug": "rheda_nekrous",
+   "espn_player_id": "5331893",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anthony Laurent",
+   "slug": "anthony_laurent",
+   "espn_player_id": "355326",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marvin Dossche",
+   "slug": "marvin_dossche",
+   "espn_player_id": "5331874",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jérémy Pinvidic",
+   "slug": "jeremy_pinvidic",
+   "espn_player_id": "355261",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 39,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathis Abily",
+   "slug": "mathis_abily",
+   "espn_player_id": "356645",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Axel Cuiec",
+   "slug": "axel_cuiec",
+   "espn_player_id": "5328369",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jules Masakidi",
+   "slug": "jules_masakidi",
+   "espn_player_id": "5328622",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kristen Boulouard",
+   "slug": "kristen_boulouard",
+   "espn_player_id": "5328629",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathéo Da Silva",
+   "slug": "matheo_da_silva",
+   "espn_player_id": "5328634",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marc Ferreira Carneiro Da Silva",
+   "slug": "marc_ferreira_carneiro_da_silva",
+   "espn_player_id": "5331807",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Teva Lossec",
+   "slug": "teva_lossec",
+   "espn_player_id": "5331834",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Atsoumana Sacko",
+   "slug": "atsoumana_sacko",
+   "espn_player_id": "5331873",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jules Lannuzel",
+   "slug": "jules_lannuzel",
+   "espn_player_id": "5331878",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Benoît Matte",
+   "slug": "benoit_matte",
+   "espn_player_id": "215002",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Victor Gaulmin",
+   "slug": "victor_gaulmin",
+   "espn_player_id": "5328621",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexandre Lengrand",
+   "slug": "alexandre_lengrand",
+   "espn_player_id": "5328625",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Lannuzel",
+   "slug": "hugo_lannuzel",
+   "espn_player_id": "5328632",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Wesley Bawa Samba",
+   "slug": "wesley_bawa_samba",
+   "espn_player_id": "5331835",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maël Perrot",
+   "slug": "mael_perrot",
+   "espn_player_id": "5331875",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nicolas Pellen",
+   "slug": "nicolas_pellen",
+   "espn_player_id": "355331",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nathan Madec",
+   "slug": "nathan_madec",
+   "espn_player_id": "356650",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yahya Kujabi",
+   "slug": "yahya_kujabi",
+   "espn_player_id": "5327339",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Antoine Bergot",
+   "slug": "antoine_bergot",
+   "espn_player_id": "5328627",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adam Saïd",
+   "slug": "adam_said",
+   "espn_player_id": "5328635",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tony Barry",
+   "slug": "tony_barry",
+   "espn_player_id": "5328637",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lucas Gelebart",
+   "slug": "lucas_gelebart",
+   "espn_player_id": "5331876",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Matthieu Puren",
+   "slug": "matthieu_puren",
+   "espn_player_id": "5331877",
+   "current_team": "plabennec",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Rheda Nekrous",
+   "position": ""
+  },
+  {
+   "name": "Anthony Laurent",
+   "position": "G"
+  },
+  {
+   "name": "Marvin Dossche",
+   "position": "G"
+  },
+  {
+   "name": "Jérémy Pinvidic",
+   "position": "D"
+  },
+  {
+   "name": "Mathis Abily",
+   "position": "D"
+  },
+  {
+   "name": "Axel Cuiec",
+   "position": "D"
+  },
+  {
+   "name": "Jules Masakidi",
+   "position": "D"
+  },
+  {
+   "name": "Kristen Boulouard",
+   "position": "D"
+  },
+  {
+   "name": "Mathéo Da Silva",
+   "position": "D"
+  },
+  {
+   "name": "Marc Ferreira Carneiro Da Silva",
+   "position": "D"
+  },
+  {
+   "name": "Teva Lossec",
+   "position": "D"
+  },
+  {
+   "name": "Atsoumana Sacko",
+   "position": "D"
+  },
+  {
+   "name": "Jules Lannuzel",
+   "position": "D"
+  },
+  {
+   "name": "Benoît Matte",
+   "position": "M"
+  },
+  {
+   "name": "Victor Gaulmin",
+   "position": "M"
+  },
+  {
+   "name": "Alexandre Lengrand",
+   "position": "M"
+  },
+  {
+   "name": "Hugo Lannuzel",
+   "position": "M"
+  },
+  {
+   "name": "Wesley Bawa Samba",
+   "position": "M"
+  },
+  {
+   "name": "Maël Perrot",
+   "position": "M"
+  },
+  {
+   "name": "Nicolas Pellen",
+   "position": "F"
+  },
+  {
+   "name": "Nathan Madec",
+   "position": "F"
+  },
+  {
+   "name": "Yahya Kujabi",
+   "position": "F"
+  },
+  {
+   "name": "Antoine Bergot",
+   "position": "F"
+  },
+  {
+   "name": "Adam Saïd",
+   "position": "F"
+  },
+  {
+   "name": "Tony Barry",
+   "position": "F"
+  },
+  {
+   "name": "Lucas Gelebart",
+   "position": "F"
+  },
+  {
+   "name": "Matthieu Puren",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Plabennec",
+  "built": "2026-11-12T19:05:15.166433-05:00"
+ },
+ "key_players": [
+  "Rheda Nekrous",
+  "Jérémy Pinvidic",
+  "Mathis Abily"
+ ],
+ "keeper": "Anthony Laurent",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:05:16.146723-05:00"
+}

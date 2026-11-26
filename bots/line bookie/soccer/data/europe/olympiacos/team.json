@@ -1,0 +1,1286 @@
+{
+ "team_key": "olympiacos",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Olympiacos",
+ "abbrev": "OLY",
+ "espn_team_id": "435",
+ "espn_slug": "gre.olympiacos",
+ "domestic_league": "gre.1",
+ "domestic_league_name": "Greek Super League",
+ "comps": [
+  "UEL"
+ ],
+ "squad": [
+  {
+   "name": "Stefan Ortega",
+   "slug": "stefan_ortega",
+   "espn_player_id": "151855",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 23.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Dimitrios Stournaras",
+   "slug": "dimitrios_stournaras",
+   "espn_player_id": "308834",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "91",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Alexandros Tsompanidis",
+   "slug": "alexandros_tsompanidis",
+   "espn_player_id": "365708",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "76",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Balsa Popovic",
+   "slug": "balsa_popovic",
+   "espn_player_id": "379510",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "31",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Georgios Kouraklis",
+   "slug": "georgios_kouraklis",
+   "espn_player_id": "387671",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "61",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Iason Georgakopoulos",
+   "slug": "iason_georgakopoulos",
+   "espn_player_id": "3126810",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Marcus Holmgren Pedersen",
+   "slug": "marcus_holmgren_pedersen",
+   "espn_player_id": "129285",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Manolis Saliakas",
+   "slug": "manolis_saliakas",
+   "espn_player_id": "202696",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 1.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Panagiotis Retsos",
+   "slug": "panagiotis_retsos",
+   "espn_player_id": "233973",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "45",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "David Carmo",
+   "slug": "david_carmo",
+   "espn_player_id": "236301",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Nayair Tiknizyan",
+   "slug": "nayair_tiknizyan",
+   "espn_player_id": "266070",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "71",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Lorenzo Pirola",
+   "slug": "lorenzo_pirola",
+   "espn_player_id": "290069",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Bruno Onyemaechi",
+   "slug": "bruno_onyemaechi",
+   "espn_player_id": "347628",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "70",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Zinedin Smajlovic",
+   "slug": "zinedin_smajlovic",
+   "espn_player_id": "365771",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Nikloaos Avramulis",
+   "slug": "nikloaos_avramulis",
+   "espn_player_id": "422718",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Remo Freuler",
+   "slug": "remo_freuler",
+   "espn_player_id": "152600",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 3.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Kostas Fortounis",
+   "slug": "kostas_fortounis",
+   "espn_player_id": "160020",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 14.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Gelson Martins",
+   "slug": "gelson_martins",
+   "espn_player_id": "215319",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Chiquinho",
+   "slug": "chiquinho",
+   "espn_player_id": "275935",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 11.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Santiago Hezze",
+   "slug": "santiago_hezze",
+   "espn_player_id": "290539",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Joel Roca",
+   "slug": "joel_roca",
+   "espn_player_id": "333232",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "73",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 16.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Lorenzo Scipioni",
+   "slug": "lorenzo_scipioni",
+   "espn_player_id": "340198",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Gustavo Puerta",
+   "slug": "gustavo_puerta",
+   "espn_player_id": "341736",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Gustavo Sá",
+   "slug": "gustavo_sa",
+   "espn_player_id": "347406",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Theofanis Bakoulas",
+   "slug": "theofanis_bakoulas",
+   "espn_player_id": "387654",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Athanasios Koutsogoulas",
+   "slug": "athanasios_koutsogoulas",
+   "espn_player_id": "387676",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Paschalis Toufakis",
+   "slug": "paschalis_toufakis",
+   "espn_player_id": "387684",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Christos Filis",
+   "slug": "christos_filis",
+   "espn_player_id": "3102535",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Roman Yaremchuk",
+   "slug": "roman_yaremchuk",
+   "espn_player_id": "219543",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Leon Bailey",
+   "slug": "leon_bailey",
+   "espn_player_id": "224809",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Yusuf Yazici",
+   "slug": "yusuf_yazici",
+   "espn_player_id": "236158",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "97",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Ayoub El Kaabi",
+   "slug": "ayoub_el_kaabi",
+   "espn_player_id": "269562",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Marius Mouandilmadji",
+   "slug": "marius_mouandilmadji",
+   "espn_player_id": "276831",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "99",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 9.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Clayton",
+   "slug": "clayton",
+   "espn_player_id": "301209",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Jota Silva",
+   "slug": "jota_silva",
+   "espn_player_id": "344692",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 5.0,
+    "assists": 1.0,
+    "shots": 22.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Armando González",
+   "slug": "armando_gonzalez",
+   "espn_player_id": "376110",
+   "current_team": "olympiacos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Stefan Ortega",
+   "position": "G"
+  },
+  {
+   "name": "Dimitrios Stournaras",
+   "position": "G"
+  },
+  {
+   "name": "Alexandros Tsompanidis",
+   "position": "G"
+  },
+  {
+   "name": "Balsa Popovic",
+   "position": "G"
+  },
+  {
+   "name": "Georgios Kouraklis",
+   "position": "G"
+  },
+  {
+   "name": "Iason Georgakopoulos",
+   "position": "G"
+  },
+  {
+   "name": "Marcus Holmgren Pedersen",
+   "position": "D"
+  },
+  {
+   "name": "Manolis Saliakas",
+   "position": "D"
+  },
+  {
+   "name": "Panagiotis Retsos",
+   "position": "D"
+  },
+  {
+   "name": "David Carmo",
+   "position": "D"
+  },
+  {
+   "name": "Nayair Tiknizyan",
+   "position": "D"
+  },
+  {
+   "name": "Lorenzo Pirola",
+   "position": "D"
+  },
+  {
+   "name": "Bruno Onyemaechi",
+   "position": "D"
+  },
+  {
+   "name": "Zinedin Smajlovic",
+   "position": "D"
+  },
+  {
+   "name": "Nikloaos Avramulis",
+   "position": "D"
+  },
+  {
+   "name": "Remo Freuler",
+   "position": "M"
+  },
+  {
+   "name": "Kostas Fortounis",
+   "position": "M"
+  },
+  {
+   "name": "Gelson Martins",
+   "position": "M"
+  },
+  {
+   "name": "Chiquinho",
+   "position": "M"
+  },
+  {
+   "name": "Santiago Hezze",
+   "position": "M"
+  },
+  {
+   "name": "Joel Roca",
+   "position": "M"
+  },
+  {
+   "name": "Lorenzo Scipioni",
+   "position": "M"
+  },
+  {
+   "name": "Gustavo Puerta",
+   "position": "M"
+  },
+  {
+   "name": "Gustavo Sá",
+   "position": "M"
+  },
+  {
+   "name": "Theofanis Bakoulas",
+   "position": "M"
+  },
+  {
+   "name": "Athanasios Koutsogoulas",
+   "position": "M"
+  },
+  {
+   "name": "Paschalis Toufakis",
+   "position": "M"
+  },
+  {
+   "name": "Christos Filis",
+   "position": "M"
+  },
+  {
+   "name": "Roman Yaremchuk",
+   "position": "F"
+  },
+  {
+   "name": "Leon Bailey",
+   "position": "F"
+  },
+  {
+   "name": "Yusuf Yazici",
+   "position": "F"
+  },
+  {
+   "name": "Ayoub El Kaabi",
+   "position": "F"
+  },
+  {
+   "name": "Marius Mouandilmadji",
+   "position": "F"
+  },
+  {
+   "name": "Clayton",
+   "position": "F"
+  },
+  {
+   "name": "Jota Silva",
+   "position": "F"
+  },
+  {
+   "name": "Armando González",
+   "position": "F"
+  }
+ ],
+ "roster_size": 36,
+ "roster_source": "gre.1",
+ "key_players": [
+  "Jota Silva",
+  "Chiquinho",
+  "Joel Roca"
+ ],
+ "keeper": "Stefan Ortega",
+ "venue": {
+  "stadium": "Georgios Karaiskakis Stadium",
+  "city": "Piraeus",
+  "country": "Greece",
+  "lat": 37.942,
+  "lon": 23.646,
+  "tz": "Europe/Athens",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:28.886332+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

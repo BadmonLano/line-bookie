@@ -1,0 +1,123 @@
+{
+  "name": "Aaron Wiggins",
+  "slug": "aaron_wiggins",
+  "espn_player_id": null,
+  "nba_player_id": 1630598,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.652670+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.194,
+      "ts_pct": 0.538,
+      "efg_pct": 0.521,
+      "ast_pct": 0.11,
+      "reb_pct": 0.066,
+      "oreb_pct": 0.028,
+      "dreb_pct": 0.101,
+      "pie": 0.082,
+      "off_rating": 112.8,
+      "def_rating": 106.7,
+      "net_rating": 6.2,
+      "pace": 101.47,
+      "tov_pct": 10.7
+    },
+    "averages": {
+      "gp": 65,
+      "min": 21.8,
+      "pts": 9.4,
+      "reb": 3.1,
+      "ast": 1.7,
+      "fga": 8.2,
+      "fgm": 3.6,
+      "tpa": 4.2,
+      "tpm": 1.5,
+      "fta": 1.1,
+      "ftm": 0.8,
+      "tov": 1.2,
+      "stl": 0.9,
+      "blk": 0.4
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 21.8,
+          "std": null,
+          "n": 65,
+          "source": "2025-26 stint with thunder"
+        },
+        "fga": {
+          "mean": 8.2,
+          "std": null,
+          "n": 65,
+          "source": "2025-26 stint with thunder"
+        },
+        "tpa": {
+          "mean": 4.2,
+          "std": null,
+          "n": 65,
+          "source": "2025-26 stint with thunder"
+        },
+        "pts": {
+          "mean": 9.4,
+          "std": null,
+          "n": 65,
+          "source": "2025-26 stint with thunder"
+        },
+        "reb": {
+          "mean": 3.1,
+          "std": null,
+          "n": 65,
+          "source": "2025-26 stint with thunder"
+        },
+        "ast": {
+          "mean": 1.7,
+          "std": null,
+          "n": 65,
+          "source": "2025-26 stint with thunder"
+        },
+        "tpm": {
+          "mean": 1.5,
+          "std": null,
+          "n": 65,
+          "source": "2025-26 stint with thunder"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612760 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.652670+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.652670+00:00",
+  "season_team_abbr": "OKC",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "thunder",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:46.079642+00:00"
+  }
+}

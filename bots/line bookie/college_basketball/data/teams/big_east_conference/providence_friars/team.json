@@ -1,0 +1,581 @@
+{
+ "team_key": "providence_friars",
+ "display_name": "Providence Friars",
+ "abbrev": "PROV",
+ "espn_team_id": "2507",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "Providence",
+ "roster_size": 13,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401909531",
+   "week": null,
+   "date_utc": "2026-11-03T00:00Z",
+   "name": "Maine Black Bears at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "311",
+   "away": "ME",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909532",
+   "week": null,
+   "date_utc": "2026-11-08T00:00Z",
+   "name": "Providence Friars at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Mohegan Sun Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401909533",
+   "week": null,
+   "date_utc": "2026-11-11T00:00Z",
+   "name": "Bryant Bulldogs at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2803",
+   "away": "BRY",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909534",
+   "week": null,
+   "date_utc": "2026-11-14T23:00Z",
+   "name": "Colorado Buffaloes at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "38",
+   "away": "COLO",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909535",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Sacred Heart Pioneers at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2529",
+   "away": "SHU",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909536",
+   "week": null,
+   "date_utc": "2026-11-24T02:00Z",
+   "name": "VCU Rams at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2670",
+   "away": "VCU",
+   "venue": "Lahaina Civic Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401909537",
+   "week": null,
+   "date_utc": "2026-12-02T00:00Z",
+   "name": "Stonehill Skyhawks at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "284",
+   "away": "STO",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909538",
+   "week": null,
+   "date_utc": "2026-12-05T17:00Z",
+   "name": "Providence Friars at Rhode Island Rams",
+   "home_id": "227",
+   "home": "URI",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Thomas M. Ryan Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909539",
+   "week": null,
+   "date_utc": "2026-12-09T00:00Z",
+   "name": "Fairfield Stags at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2217",
+   "away": "FAIR",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920465",
+   "week": null,
+   "date_utc": "2026-12-12T19:00Z",
+   "name": "Butler Bulldogs at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909540",
+   "week": null,
+   "date_utc": "2026-12-19T17:00Z",
+   "name": "Syracuse Orange at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "TD Garden",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920575",
+   "week": null,
+   "date_utc": "2026-12-22T23:30Z",
+   "name": "Providence Friars at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920581",
+   "week": null,
+   "date_utc": "2026-12-30T23:00Z",
+   "name": "St. John's Red Storm at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920584",
+   "week": null,
+   "date_utc": "2027-01-02T19:00Z",
+   "name": "Providence Friars at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920589",
+   "week": null,
+   "date_utc": "2027-01-06T01:00Z",
+   "name": "Providence Friars at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920598",
+   "week": null,
+   "date_utc": "2027-01-09T18:00Z",
+   "name": "Xavier Musketeers at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920602",
+   "week": null,
+   "date_utc": "2027-01-14T00:00Z",
+   "name": "Providence Friars at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920613",
+   "week": null,
+   "date_utc": "2027-01-21T00:00Z",
+   "name": "UConn Huskies at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920617",
+   "week": null,
+   "date_utc": "2027-01-23T23:00Z",
+   "name": "Providence Friars at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920623",
+   "week": null,
+   "date_utc": "2027-01-28T00:00Z",
+   "name": "Providence Friars at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920627",
+   "week": null,
+   "date_utc": "2027-01-30T17:00Z",
+   "name": "Seton Hall Pirates at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920630",
+   "week": null,
+   "date_utc": "2027-02-04T02:00Z",
+   "name": "Providence Friars at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920642",
+   "week": null,
+   "date_utc": "2027-02-11T00:00Z",
+   "name": "Marquette Golden Eagles at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920645",
+   "week": null,
+   "date_utc": "2027-02-13T17:00Z",
+   "name": "DePaul Blue Demons at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920653",
+   "week": null,
+   "date_utc": "2027-02-17T23:30Z",
+   "name": "Villanova Wildcats at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920657",
+   "week": null,
+   "date_utc": "2027-02-21T01:30Z",
+   "name": "Providence Friars at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920659",
+   "week": null,
+   "date_utc": "2027-02-24T01:00Z",
+   "name": "Georgetown Hoyas at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920667",
+   "week": null,
+   "date_utc": "2027-02-28T01:00Z",
+   "name": "Providence Friars at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920673",
+   "week": null,
+   "date_utc": "2027-03-04T00:00Z",
+   "name": "Providence Friars at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920675",
+   "week": null,
+   "date_utc": "2027-03-07T01:00Z",
+   "name": "Creighton Bluejays at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,761 @@
+{
+ "team_key": "cd_artistico_navalcarnero",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "CD Artistico Navalcarnero",
+ "abbrev": "NAV",
+ "espn_team_id": "19288",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Óscar López",
+   "slug": "oscar_lopez",
+   "espn_player_id": "280589",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Calado",
+   "slug": "alvaro_calado",
+   "espn_player_id": "413336",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Ríos Cuevas",
+   "slug": "alvaro_rios_cuevas",
+   "espn_player_id": "3119637",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ricardo de Souza Rojas",
+   "slug": "ricardo_de_souza_rojas",
+   "espn_player_id": "192911",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eneko Azurmendi",
+   "slug": "eneko_azurmendi",
+   "espn_player_id": "374623",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Roberto Esteban",
+   "slug": "roberto_esteban",
+   "espn_player_id": "413381",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Jimeno Pérez",
+   "slug": "luis_jimeno_perez",
+   "espn_player_id": "3128324",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aitor Larrañaga Barrena",
+   "slug": "aitor_larranaga_barrena",
+   "espn_player_id": "3133550",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Víctor Rodríguez Bravo",
+   "slug": "victor_rodriguez_bravo",
+   "espn_player_id": "3138756",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Miranda Fernández",
+   "slug": "manuel_miranda_fernandez",
+   "espn_player_id": "3140064",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Jiménez",
+   "slug": "mario_jimenez",
+   "espn_player_id": "131492",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Cruz",
+   "slug": "jesus_cruz",
+   "espn_player_id": "300951",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javi Álvarez",
+   "slug": "javi_alvarez",
+   "espn_player_id": "331813",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Asier Ortiz De Guinea",
+   "slug": "asier_ortiz_de_guinea",
+   "espn_player_id": "367992",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Varo",
+   "slug": "varo",
+   "espn_player_id": "395000",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Núñez",
+   "slug": "diego_nunez",
+   "espn_player_id": "395601",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Peque",
+   "slug": "peque",
+   "espn_player_id": "413377",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Diz",
+   "slug": "javier_diz",
+   "espn_player_id": "414165",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Agustín Bargallo",
+   "slug": "pablo_agustin_bargallo",
+   "espn_player_id": "3138757",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Sánchez",
+   "slug": "mario_sanchez",
+   "espn_player_id": "354275",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aarón Fernández",
+   "slug": "aaron_fernandez",
+   "espn_player_id": "394298",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Kensly Vázquez Cervera",
+   "slug": "kensly_vazquez_cervera",
+   "espn_player_id": "394361",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Denis Corceovei",
+   "slug": "denis_corceovei",
+   "espn_player_id": "413359",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marcos Moraga",
+   "slug": "marcos_moraga",
+   "espn_player_id": "413374",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rober",
+   "slug": "rober",
+   "espn_player_id": "413379",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Domínguez Pérez",
+   "slug": "alvaro_dominguez_perez",
+   "espn_player_id": "3138754",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Marcos Rivero",
+   "slug": "alvaro_marcos_rivero",
+   "espn_player_id": "3138755",
+   "current_team": "cd_artistico_navalcarnero",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Óscar López",
+   "position": "G"
+  },
+  {
+   "name": "Álvaro Calado",
+   "position": "G"
+  },
+  {
+   "name": "Álvaro Ríos Cuevas",
+   "position": "G"
+  },
+  {
+   "name": "Ricardo de Souza Rojas",
+   "position": "D"
+  },
+  {
+   "name": "Eneko Azurmendi",
+   "position": "D"
+  },
+  {
+   "name": "Roberto Esteban",
+   "position": "D"
+  },
+  {
+   "name": "Luis Jimeno Pérez",
+   "position": "D"
+  },
+  {
+   "name": "Aitor Larrañaga Barrena",
+   "position": "D"
+  },
+  {
+   "name": "Víctor Rodríguez Bravo",
+   "position": "D"
+  },
+  {
+   "name": "Manuel Miranda Fernández",
+   "position": "D"
+  },
+  {
+   "name": "Mario Jiménez",
+   "position": "M"
+  },
+  {
+   "name": "Jesús Cruz",
+   "position": "M"
+  },
+  {
+   "name": "Javi Álvarez",
+   "position": "M"
+  },
+  {
+   "name": "Asier Ortiz De Guinea",
+   "position": "M"
+  },
+  {
+   "name": "Varo",
+   "position": "M"
+  },
+  {
+   "name": "Diego Núñez",
+   "position": "M"
+  },
+  {
+   "name": "Peque",
+   "position": "M"
+  },
+  {
+   "name": "Javier Diz",
+   "position": "M"
+  },
+  {
+   "name": "Pablo Agustín Bargallo",
+   "position": "M"
+  },
+  {
+   "name": "Mario Sánchez",
+   "position": "F"
+  },
+  {
+   "name": "Aarón Fernández",
+   "position": "F"
+  },
+  {
+   "name": "Kensly Vázquez Cervera",
+   "position": "F"
+  },
+  {
+   "name": "Denis Corceovei",
+   "position": "F"
+  },
+  {
+   "name": "Marcos Moraga",
+   "position": "F"
+  },
+  {
+   "name": "Rober",
+   "position": "F"
+  },
+  {
+   "name": "Álvaro Domínguez Pérez",
+   "position": "F"
+  },
+  {
+   "name": "Álvaro Marcos Rivero",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4557,
+  "def": 2.1944,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WL",
+  "name": "CD Artistico Navalcarnero",
+  "built": "2026-10-26T17:18:24.495855-04:00"
+ },
+ "key_players": [
+  "Ricardo de Souza Rojas",
+  "Eneko Azurmendi",
+  "Roberto Esteban"
+ ],
+ "keeper": "Óscar López",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:25.511304-04:00"
+}

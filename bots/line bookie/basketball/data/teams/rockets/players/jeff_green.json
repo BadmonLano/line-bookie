@@ -1,0 +1,123 @@
+{
+  "name": "Jeff Green",
+  "slug": "jeff_green",
+  "espn_player_id": null,
+  "nba_player_id": 201145,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.610665+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.171,
+      "ts_pct": 0.477,
+      "efg_pct": 0.456,
+      "ast_pct": 0.07,
+      "reb_pct": 0.066,
+      "oreb_pct": 0.036,
+      "dreb_pct": 0.098,
+      "pie": 0.061,
+      "off_rating": 103.6,
+      "def_rating": 111.7,
+      "net_rating": -8.1,
+      "pace": 98.71,
+      "tov_pct": 4.9
+    },
+    "averages": {
+      "gp": 30,
+      "min": 5.8,
+      "pts": 2.2,
+      "reb": 0.8,
+      "ast": 0.3,
+      "fga": 2.3,
+      "fgm": 0.8,
+      "tpa": 1.5,
+      "tpm": 0.4,
+      "fta": 0.2,
+      "ftm": 0.2,
+      "tov": 0.1,
+      "stl": 0.1,
+      "blk": 0.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 5.8,
+          "std": null,
+          "n": 30,
+          "source": "2025-26 stint with rockets"
+        },
+        "fga": {
+          "mean": 2.3,
+          "std": null,
+          "n": 30,
+          "source": "2025-26 stint with rockets"
+        },
+        "tpa": {
+          "mean": 1.5,
+          "std": null,
+          "n": 30,
+          "source": "2025-26 stint with rockets"
+        },
+        "pts": {
+          "mean": 2.2,
+          "std": null,
+          "n": 30,
+          "source": "2025-26 stint with rockets"
+        },
+        "reb": {
+          "mean": 0.8,
+          "std": null,
+          "n": 30,
+          "source": "2025-26 stint with rockets"
+        },
+        "ast": {
+          "mean": 0.3,
+          "std": null,
+          "n": 30,
+          "source": "2025-26 stint with rockets"
+        },
+        "tpm": {
+          "mean": 0.4,
+          "std": null,
+          "n": 30,
+          "source": "2025-26 stint with rockets"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612745 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.610665+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.610665+00:00",
+  "season_team_abbr": "HOU",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "rockets",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:41.689507+00:00"
+  }
+}

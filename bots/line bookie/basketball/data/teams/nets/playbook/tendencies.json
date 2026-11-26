@@ -1,0 +1,31 @@
+{
+  "team": "nets",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +5.1 (off 109.4, def 104.3), pace 100.36"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -22.8 over 3 games, off 102.9, TOV% 0.114"
+  ],
+  "situational": [
+    "transition 16% of possessions (-2 vs lg)",
+    "shot diet: rim 28%, mid 7%, 3PA 48% (corner 12%)",
+    "pull-up 16 / catch-and-shoot 31 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

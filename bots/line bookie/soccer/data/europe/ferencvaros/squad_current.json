@@ -1,0 +1,894 @@
+{
+ "built": "2026-10-23T18:13:35.791986-04:00",
+ "source": "team.json squad (uefa.europa) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Gergo Szecsi",
+   "slug": "gergo_szecsi",
+   "espn_player_id": "153954",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "29",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Dénes Dibusz",
+   "slug": "denes_dibusz",
+   "espn_player_id": "205496",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "90",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Ádam Varga",
+   "slug": "adam_varga",
+   "espn_player_id": "239414",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 3.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Levente Ori",
+   "slug": "levente_ori",
+   "espn_player_id": "309842",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "33",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Attila Osvath",
+   "slug": "attila_osvath",
+   "espn_player_id": "219448",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Endre Botka",
+   "slug": "endre_botka",
+   "espn_player_id": "226111",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Mariano Gómez",
+   "slug": "mariano_gomez",
+   "espn_player_id": "266937",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Nathan Zohoré",
+   "slug": "nathan_zohore",
+   "espn_player_id": "304742",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Toon Raemaekers",
+   "slug": "toon_raemaekers",
+   "espn_player_id": "304752",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Olivér Nagy",
+   "slug": "oliver_nagy",
+   "espn_player_id": "344763",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "54",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Barnabás Nagy",
+   "slug": "barnabas_nagy",
+   "espn_player_id": "345322",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Callum O'Dowda",
+   "slug": "callum_o_dowda",
+   "espn_player_id": "181525",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "47",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Matús Bero",
+   "slug": "matus_bero",
+   "espn_player_id": "191945",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Habib Maïga",
+   "slug": "habib_maiga",
+   "espn_player_id": "194721",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "80",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Philippe Rommens",
+   "slug": "philippe_rommens",
+   "espn_player_id": "212345",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "88",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Ádám Nagy",
+   "slug": "adam_nagy",
+   "espn_player_id": "219449",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Kristoffer Zachariassen",
+   "slug": "kristoffer_zachariassen",
+   "espn_player_id": "253991",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 8.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Marius Dumitru Corbu",
+   "slug": "marius_dumitru_corbu",
+   "espn_player_id": "306354",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Bence Otvos",
+   "slug": "bence_otvos",
+   "espn_player_id": "342858",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Cadu",
+   "slug": "cadu",
+   "espn_player_id": "345270",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Ádám Madarász",
+   "slug": "adam_madarasz",
+   "espn_player_id": "402680",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "72",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Daniel Arzani",
+   "slug": "daniel_arzani",
+   "espn_player_id": "225510",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Veljko Birmancevic",
+   "slug": "veljko_birmancevic",
+   "espn_player_id": "238991",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Franko Kovacevic",
+   "slug": "franko_kovacevic",
+   "espn_player_id": "262604",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Lenny Joseph",
+   "slug": "lenny_joseph",
+   "espn_player_id": "301093",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "75",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Bamidele Isa Yusuf",
+   "slug": "bamidele_isa_yusuf",
+   "espn_player_id": "322421",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Krisztián Lisztes",
+   "slug": "krisztian_lisztes",
+   "espn_player_id": "345485",
+   "current_team": "ferencvaros",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "76",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Dániel Radnóti",
+   "id": "368585",
+   "pos": "G",
+   "why": "ESPN current team 133477 is not a club we hold"
+  },
+  {
+   "name": "Csongor Lakatos",
+   "id": "399227",
+   "pos": "D",
+   "why": "ESPN current team 133477 is not a club we hold"
+  },
+  {
+   "name": "Naby Keïta",
+   "id": "196567",
+   "pos": "M",
+   "why": "ESPN current team 18606 is not a club we hold"
+  },
+  {
+   "name": "Zétény Varga",
+   "id": "353772",
+   "pos": "F",
+   "why": "ESPN current team 133477 is not a club we hold"
+  },
+  {
+   "name": "Szilárd Szabó",
+   "id": "407754",
+   "pos": "F",
+   "why": "ESPN current team 133477 is not a club we hold"
+  },
+  {
+   "name": "Jonathan Levi",
+   "id": "206847",
+   "pos": "F",
+   "why": "ESPN current team 18159 is not a club we hold"
+  },
+  {
+   "name": "Ádám Bagi",
+   "id": "353771",
+   "pos": "F",
+   "why": "ESPN current team 133477 is not a club we hold"
+  }
+ ],
+ "added": [],
+ "owner_enforced": "2026-11-10T01:13:26.346311-05:00"
+}

@@ -1,0 +1,1626 @@
+{
+ "team_key": "sharks",
+ "display_name": "San Jose Sharks",
+ "abbrev": "SJ",
+ "espn_team_id": "18",
+ "conference": "Western Conference",
+ "division": "Pacific Division",
+ "division_key": "pacific_division",
+ "location": "San Jose",
+ "roster_size": 29,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891823",
+   "week": null,
+   "date_utc": "2026-10-02T02:00Z",
+   "name": "Florida Panthers at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892441",
+   "week": null,
+   "date_utc": "2026-10-04T02:00Z",
+   "name": "Los Angeles Kings at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892448",
+   "week": null,
+   "date_utc": "2026-10-06T00:00Z",
+   "name": "San Jose Sharks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891825",
+   "week": null,
+   "date_utc": "2026-10-09T00:00Z",
+   "name": "San Jose Sharks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892471",
+   "week": null,
+   "date_utc": "2026-10-10T20:00Z",
+   "name": "Edmonton Oilers at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892503",
+   "week": null,
+   "date_utc": "2026-10-14T03:15Z",
+   "name": "Boston Bruins at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892513",
+   "week": null,
+   "date_utc": "2026-10-16T00:00Z",
+   "name": "San Jose Sharks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892525",
+   "week": null,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "San Jose Sharks at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892537",
+   "week": null,
+   "date_utc": "2026-10-19T23:30Z",
+   "name": "San Jose Sharks at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892539",
+   "week": null,
+   "date_utc": "2026-10-20T23:00Z",
+   "name": "San Jose Sharks at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892554",
+   "week": null,
+   "date_utc": "2026-10-22T23:00Z",
+   "name": "San Jose Sharks at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892568",
+   "week": null,
+   "date_utc": "2026-10-24T23:00Z",
+   "name": "San Jose Sharks at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892595",
+   "week": null,
+   "date_utc": "2026-10-28T02:30Z",
+   "name": "Buffalo Sabres at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892610",
+   "week": null,
+   "date_utc": "2026-10-30T02:00Z",
+   "name": "Vancouver Canucks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892619",
+   "week": null,
+   "date_utc": "2026-10-31T20:00Z",
+   "name": "Ottawa Senators at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892632",
+   "week": null,
+   "date_utc": "2026-11-03T02:00Z",
+   "name": "Calgary Flames at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892646",
+   "week": null,
+   "date_utc": "2026-11-05T03:00Z",
+   "name": "San Jose Sharks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892660",
+   "week": null,
+   "date_utc": "2026-11-07T01:00Z",
+   "name": "San Jose Sharks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892669",
+   "week": null,
+   "date_utc": "2026-11-08T01:00Z",
+   "name": "San Jose Sharks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892682",
+   "week": null,
+   "date_utc": "2026-11-10T03:00Z",
+   "name": "New York Islanders at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892695",
+   "week": null,
+   "date_utc": "2026-11-12T03:00Z",
+   "name": "Pittsburgh Penguins at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892718",
+   "week": null,
+   "date_utc": "2026-11-15T02:00Z",
+   "name": "San Jose Sharks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892725",
+   "week": null,
+   "date_utc": "2026-11-16T02:00Z",
+   "name": "Nashville Predators at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892738",
+   "week": null,
+   "date_utc": "2026-11-18T03:00Z",
+   "name": "Calgary Flames at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892767",
+   "week": null,
+   "date_utc": "2026-11-22T03:00Z",
+   "name": "Seattle Kraken at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892779",
+   "week": null,
+   "date_utc": "2026-11-24T03:00Z",
+   "name": "Minnesota Wild at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892793",
+   "week": null,
+   "date_utc": "2026-11-26T03:00Z",
+   "name": "San Jose Sharks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892805",
+   "week": null,
+   "date_utc": "2026-11-27T21:00Z",
+   "name": "Vegas Golden Knights at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892820",
+   "week": null,
+   "date_utc": "2026-11-29T02:00Z",
+   "name": "San Jose Sharks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892832",
+   "week": null,
+   "date_utc": "2026-12-02T00:30Z",
+   "name": "San Jose Sharks at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892846",
+   "week": null,
+   "date_utc": "2026-12-04T00:00Z",
+   "name": "San Jose Sharks at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892855",
+   "week": null,
+   "date_utc": "2026-12-05T00:00Z",
+   "name": "San Jose Sharks at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892871",
+   "week": null,
+   "date_utc": "2026-12-06T20:00Z",
+   "name": "San Jose Sharks at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892890",
+   "week": null,
+   "date_utc": "2026-12-09T03:00Z",
+   "name": "Seattle Kraken at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892893",
+   "week": null,
+   "date_utc": "2026-12-10T02:30Z",
+   "name": "San Jose Sharks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892908",
+   "week": null,
+   "date_utc": "2026-12-12T03:00Z",
+   "name": "Los Angeles Kings at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892930",
+   "week": null,
+   "date_utc": "2026-12-15T03:00Z",
+   "name": "Vancouver Canucks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892945",
+   "week": null,
+   "date_utc": "2026-12-17T03:00Z",
+   "name": "San Jose Sharks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892969",
+   "week": null,
+   "date_utc": "2026-12-20T03:00Z",
+   "name": "San Jose Sharks at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401892992",
+   "week": null,
+   "date_utc": "2026-12-23T02:40Z",
+   "name": "San Jose Sharks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893004",
+   "week": null,
+   "date_utc": "2026-12-27T03:00Z",
+   "name": "Vegas Golden Knights at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893017",
+   "week": null,
+   "date_utc": "2026-12-29T00:30Z",
+   "name": "San Jose Sharks at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893025",
+   "week": null,
+   "date_utc": "2026-12-30T01:00Z",
+   "name": "San Jose Sharks at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893045",
+   "week": null,
+   "date_utc": "2027-01-01T21:00Z",
+   "name": "Philadelphia Flyers at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893055",
+   "week": null,
+   "date_utc": "2027-01-03T00:00Z",
+   "name": "Toronto Maple Leafs at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893072",
+   "week": null,
+   "date_utc": "2027-01-05T03:00Z",
+   "name": "New Jersey Devils at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893085",
+   "week": null,
+   "date_utc": "2027-01-07T03:00Z",
+   "name": "Dallas Stars at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893100",
+   "week": null,
+   "date_utc": "2027-01-09T03:00Z",
+   "name": "Washington Capitals at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MNMT2"
+   ]
+  },
+  {
+   "event_id": "401893113",
+   "week": null,
+   "date_utc": "2027-01-10T03:00Z",
+   "name": "New York Rangers at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893133",
+   "week": null,
+   "date_utc": "2027-01-14T02:00Z",
+   "name": "San Jose Sharks at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893142",
+   "week": null,
+   "date_utc": "2027-01-15T01:00Z",
+   "name": "San Jose Sharks at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893163",
+   "week": null,
+   "date_utc": "2027-01-17T03:00Z",
+   "name": "San Jose Sharks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893173",
+   "week": null,
+   "date_utc": "2027-01-18T21:00Z",
+   "name": "Utah Mammoth at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893215",
+   "week": null,
+   "date_utc": "2027-01-24T03:00Z",
+   "name": "Edmonton Oilers at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893252",
+   "week": null,
+   "date_utc": "2027-01-29T03:00Z",
+   "name": "Nashville Predators at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893259",
+   "week": null,
+   "date_utc": "2027-01-30T21:00Z",
+   "name": "Chicago Blackhawks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893294",
+   "week": null,
+   "date_utc": "2027-02-11T03:00Z",
+   "name": "Chicago Blackhawks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893306",
+   "week": null,
+   "date_utc": "2027-02-13T21:00Z",
+   "name": "Detroit Red Wings at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893327",
+   "week": null,
+   "date_utc": "2027-02-16T00:30Z",
+   "name": "Winnipeg Jets at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893353",
+   "week": null,
+   "date_utc": "2027-02-20T00:00Z",
+   "name": "San Jose Sharks at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893371",
+   "week": null,
+   "date_utc": "2027-02-21T23:00Z",
+   "name": "San Jose Sharks at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893383",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "San Jose Sharks at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893397",
+   "week": null,
+   "date_utc": "2027-02-26T00:00Z",
+   "name": "San Jose Sharks at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893414",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "San Jose Sharks at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893433",
+   "week": null,
+   "date_utc": "2027-03-02T03:00Z",
+   "name": "Montreal Canadiens at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893446",
+   "week": null,
+   "date_utc": "2027-03-04T03:00Z",
+   "name": "Columbus Blue Jackets at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893461",
+   "week": null,
+   "date_utc": "2027-03-06T03:00Z",
+   "name": "Colorado Avalanche at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893470",
+   "week": null,
+   "date_utc": "2027-03-07T03:00Z",
+   "name": "Tampa Bay Lightning at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893494",
+   "week": null,
+   "date_utc": "2027-03-10T03:30Z",
+   "name": "San Jose Sharks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893502",
+   "week": null,
+   "date_utc": "2027-03-12T01:00Z",
+   "name": "San Jose Sharks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893521",
+   "week": null,
+   "date_utc": "2027-03-14T00:00Z",
+   "name": "San Jose Sharks at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893531",
+   "week": null,
+   "date_utc": "2027-03-15T23:00Z",
+   "name": "San Jose Sharks at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893542",
+   "week": null,
+   "date_utc": "2027-03-17T00:00Z",
+   "name": "San Jose Sharks at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893558",
+   "week": null,
+   "date_utc": "2027-03-19T00:00Z",
+   "name": "San Jose Sharks at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893576",
+   "week": null,
+   "date_utc": "2027-03-21T02:30Z",
+   "name": "Carolina Hurricanes at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893586",
+   "week": null,
+   "date_utc": "2027-03-23T02:00Z",
+   "name": "San Jose Sharks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893601",
+   "week": null,
+   "date_utc": "2027-03-25T02:00Z",
+   "name": "Anaheim Ducks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893617",
+   "week": null,
+   "date_utc": "2027-03-27T01:00Z",
+   "name": "San Jose Sharks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893638",
+   "week": null,
+   "date_utc": "2027-03-30T02:00Z",
+   "name": "Colorado Avalanche at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893651",
+   "week": null,
+   "date_utc": "2027-04-01T00:30Z",
+   "name": "San Jose Sharks at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893678",
+   "week": null,
+   "date_utc": "2027-04-04T02:00Z",
+   "name": "San Jose Sharks at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893686",
+   "week": null,
+   "date_utc": "2027-04-05T01:30Z",
+   "name": "St. Louis Blues at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893714",
+   "week": null,
+   "date_utc": "2027-04-09T02:00Z",
+   "name": "Minnesota Wild at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893722",
+   "week": null,
+   "date_utc": "2027-04-10T20:00Z",
+   "name": "Anaheim Ducks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

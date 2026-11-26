@@ -1,0 +1,31 @@
+{
+  "team": "sixers",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net -9.9 (off 102.9, def 112.9), pace 101.67"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net +40.8 over 8 games, off 138.6, TOV% 0.07"
+  ],
+  "situational": [
+    "transition 18% of possessions (-0 vs lg)",
+    "shot diet: rim 31%, mid 15%, 3PA 38% (corner 10%)",
+    "pull-up 23 / catch-and-shoot 28 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

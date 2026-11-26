@@ -1,0 +1,252 @@
+{
+ "game": {
+  "event_id": "401909903",
+  "home": "magic",
+  "away": "celtics",
+  "tip_et": "2026-11-01T15:30-05:00",
+  "hours_to_tip": 13.05
+ },
+ "generated_at": "2026-11-01T02:26:59-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "763f4755091a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Mitchell Robinson"
+   ],
+   "teams": [
+    "celtics"
+   ],
+   "claim": "Mitchell Robinson Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T20:32:00+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Mitchell Robinson": "celtics"
+   },
+   "verify": {
+    "age_h": 10.9,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2f804442c6dd",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Mitchell Robinson"
+   ],
+   "teams": [
+    "celtics",
+    "magic"
+   ],
+   "claim": "Celtics injury report against Magic lists one key player",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:00:41+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Mitchell Robinson": "celtics"
+   },
+   "verify": {
+    "age_h": 8.4,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/celtics-injury-report-against-magic-230041252.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "6f3f2a9c77ad",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "celtics",
+    "magic"
+   ],
+   "claim": "Celtics play the Magic, look for 5th straight victory",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T06:02:58+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 25.4,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909903",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6a776079af38",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "celtics"
+   ],
+   "claim": "Boston Celtics Daily Links 10/31/26",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:37:52+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.8,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/boston-celtics-daily-links-10-183752782.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "49cd44643301",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Payton Pritchard"
+   ],
+   "teams": [
+    "bulls",
+    "celtics"
+   ],
+   "claim": "One Possession: The secret to unlocking hugs from Joe Mazzulla",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T14:53:54+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Payton Pritchard": "celtics"
+   },
+   "verify": {
+    "age_h": 16.6,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/one-possession-secret-unlocking-hugs-145354281.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "2544cd4143d6",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Jaylen Brown insists he never demanded Celtics trade, pushes back on 'false allegations' from Brian Scalabrine",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T14:01:59+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 65.4,
+    "window_h": 517.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jaylen-brown-never-demanded-celtics-trade-false-allegations-brian-scalabrine/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 7,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

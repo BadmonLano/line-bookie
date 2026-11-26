@@ -1,0 +1,207 @@
+{
+ "game": {
+  "event_id": "401909900",
+  "home": "bucks",
+  "away": "cavaliers",
+  "tip_et": "2026-10-31T20:00-04:00",
+  "hours_to_tip": 0.28
+ },
+ "generated_at": "2026-10-31T19:44:24-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "3deca015fe31",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylon Tyson"
+   ],
+   "teams": [
+    "cavaliers"
+   ],
+   "claim": "Jaylon Tyson Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:52:00+00:00",
+   "games": [
+    "401909900"
+   ],
+   "player_teams": {
+    "Jaylon Tyson": "cavaliers"
+   },
+   "verify": {
+    "age_h": 26.9,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "3922cbe73b90",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks"
+   ],
+   "claim": "Cavs at Bucks: How to watch, odds, and injury report",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T11:00:00+00:00",
+   "games": [
+    "401909900"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.7,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/cavs-bucks-watch-odds-injury-110000513.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "239005162fd9",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "AJ Dybantsa"
+   ],
+   "teams": [
+    "cavaliers",
+    "hornets",
+    "wizards"
+   ],
+   "claim": "Watch AJ Dybantsa’s home debut highlights with the Wizards",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:23:16+00:00",
+   "games": [
+    "401909900"
+   ],
+   "player_teams": {
+    "AJ Dybantsa": "wizards"
+   },
+   "verify": {
+    "age_h": 5.3,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/watch-aj-dybantsa-home-debut-182316568.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "54839893213b",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "cavaliers"
+   ],
+   "claim": "Milwaukee Bucks vs. Cleveland Cavaliers Preview & Game Thread: Response needed",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:00:00+00:00",
+   "games": [
+    "401909900"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 10.7,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/milwaukee-bucks-vs-cleveland-cavaliers-130000278.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "b29d89811145",
+   "kind": "role",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks"
+   ],
+   "claim": "Bucks Reacts Survey Results: Fans are down with—not on—Jenkins’ rotations",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T12:00:00+00:00",
+   "games": [
+    "401909900"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 11.7,
+    "window_h": 72.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/bucks-reacts-survey-results-fans-120000529.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 0,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

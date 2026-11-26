@@ -1,0 +1,3096 @@
+{
+ "team_key": "braves",
+ "display_name": "Atlanta Braves",
+ "abbrev": "ATL",
+ "espn_team_id": "15",
+ "conference": "National League",
+ "division": "National League East",
+ "division_key": "national_league_east",
+ "location": "Atlanta",
+ "roster_size": 40,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401893768",
+   "week": null,
+   "date_utc": "2027-03-25T04:00Z",
+   "name": "Atlanta Braves at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893788",
+   "week": null,
+   "date_utc": "2027-03-27T04:00Z",
+   "name": "Atlanta Braves at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893802",
+   "week": null,
+   "date_utc": "2027-03-28T04:00Z",
+   "name": "Atlanta Braves at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893815",
+   "week": null,
+   "date_utc": "2027-03-29T04:00Z",
+   "name": "Atlanta Braves at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893830",
+   "week": null,
+   "date_utc": "2027-03-30T04:00Z",
+   "name": "Atlanta Braves at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893844",
+   "week": null,
+   "date_utc": "2027-03-31T04:00Z",
+   "name": "Atlanta Braves at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893867",
+   "week": null,
+   "date_utc": "2027-04-02T04:00Z",
+   "name": "Houston Astros at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893880",
+   "week": null,
+   "date_utc": "2027-04-03T04:00Z",
+   "name": "Houston Astros at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893895",
+   "week": null,
+   "date_utc": "2027-04-04T04:00Z",
+   "name": "Houston Astros at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893917",
+   "week": null,
+   "date_utc": "2027-04-05T04:00Z",
+   "name": "San Francisco Giants at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893931",
+   "week": null,
+   "date_utc": "2027-04-06T04:00Z",
+   "name": "San Francisco Giants at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893946",
+   "week": null,
+   "date_utc": "2027-04-07T04:00Z",
+   "name": "San Francisco Giants at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893951",
+   "week": null,
+   "date_utc": "2027-04-08T04:00Z",
+   "name": "San Francisco Giants at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893956",
+   "week": null,
+   "date_utc": "2027-04-09T04:00Z",
+   "name": "Atlanta Braves at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893971",
+   "week": null,
+   "date_utc": "2027-04-10T04:00Z",
+   "name": "Atlanta Braves at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893986",
+   "week": null,
+   "date_utc": "2027-04-11T04:00Z",
+   "name": "Atlanta Braves at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894006",
+   "week": null,
+   "date_utc": "2027-04-13T04:00Z",
+   "name": "Atlanta Braves at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894021",
+   "week": null,
+   "date_utc": "2027-04-14T04:00Z",
+   "name": "Atlanta Braves at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894036",
+   "week": null,
+   "date_utc": "2027-04-15T04:00Z",
+   "name": "Atlanta Braves at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894055",
+   "week": null,
+   "date_utc": "2027-04-16T04:00Z",
+   "name": "Miami Marlins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894070",
+   "week": null,
+   "date_utc": "2027-04-17T04:00Z",
+   "name": "Miami Marlins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894085",
+   "week": null,
+   "date_utc": "2027-04-18T04:00Z",
+   "name": "Miami Marlins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894116",
+   "week": null,
+   "date_utc": "2027-04-20T04:00Z",
+   "name": "Washington Nationals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894131",
+   "week": null,
+   "date_utc": "2027-04-21T04:00Z",
+   "name": "Washington Nationals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894140",
+   "week": null,
+   "date_utc": "2027-04-22T04:00Z",
+   "name": "Washington Nationals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894142",
+   "week": null,
+   "date_utc": "2027-04-23T04:00Z",
+   "name": "Atlanta Braves at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894157",
+   "week": null,
+   "date_utc": "2027-04-24T04:00Z",
+   "name": "Atlanta Braves at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894172",
+   "week": null,
+   "date_utc": "2027-04-25T04:00Z",
+   "name": "Atlanta Braves at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894188",
+   "week": null,
+   "date_utc": "2027-04-26T04:00Z",
+   "name": "Atlanta Braves at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894200",
+   "week": null,
+   "date_utc": "2027-04-27T04:00Z",
+   "name": "Atlanta Braves at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894215",
+   "week": null,
+   "date_utc": "2027-04-28T04:00Z",
+   "name": "Atlanta Braves at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894230",
+   "week": null,
+   "date_utc": "2027-04-29T04:00Z",
+   "name": "New York Mets at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894243",
+   "week": null,
+   "date_utc": "2027-04-30T04:00Z",
+   "name": "New York Mets at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894258",
+   "week": null,
+   "date_utc": "2027-05-01T04:00Z",
+   "name": "New York Mets at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894273",
+   "week": null,
+   "date_utc": "2027-05-02T04:00Z",
+   "name": "New York Mets at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894300",
+   "week": null,
+   "date_utc": "2027-05-04T04:00Z",
+   "name": "San Diego Padres at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894315",
+   "week": null,
+   "date_utc": "2027-05-05T04:00Z",
+   "name": "San Diego Padres at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894327",
+   "week": null,
+   "date_utc": "2027-05-06T04:00Z",
+   "name": "San Diego Padres at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894332",
+   "week": null,
+   "date_utc": "2027-05-07T04:00Z",
+   "name": "Atlanta Braves at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894347",
+   "week": null,
+   "date_utc": "2027-05-08T04:00Z",
+   "name": "Atlanta Braves at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894362",
+   "week": null,
+   "date_utc": "2027-05-09T04:00Z",
+   "name": "Atlanta Braves at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894383",
+   "week": null,
+   "date_utc": "2027-05-11T04:00Z",
+   "name": "Atlanta Braves at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894398",
+   "week": null,
+   "date_utc": "2027-05-12T04:00Z",
+   "name": "Atlanta Braves at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894413",
+   "week": null,
+   "date_utc": "2027-05-13T04:00Z",
+   "name": "Atlanta Braves at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894423",
+   "week": null,
+   "date_utc": "2027-05-14T04:00Z",
+   "name": "Arizona Diamondbacks at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894438",
+   "week": null,
+   "date_utc": "2027-05-15T04:00Z",
+   "name": "Arizona Diamondbacks at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894453",
+   "week": null,
+   "date_utc": "2027-05-16T04:00Z",
+   "name": "Arizona Diamondbacks at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894479",
+   "week": null,
+   "date_utc": "2027-05-18T04:00Z",
+   "name": "Boston Red Sox at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894494",
+   "week": null,
+   "date_utc": "2027-05-19T04:00Z",
+   "name": "Boston Red Sox at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894509",
+   "week": null,
+   "date_utc": "2027-05-20T04:00Z",
+   "name": "Boston Red Sox at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894518",
+   "week": null,
+   "date_utc": "2027-05-21T04:00Z",
+   "name": "Atlanta Braves at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894533",
+   "week": null,
+   "date_utc": "2027-05-22T04:00Z",
+   "name": "Atlanta Braves at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894548",
+   "week": null,
+   "date_utc": "2027-05-23T04:00Z",
+   "name": "Atlanta Braves at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894565",
+   "week": null,
+   "date_utc": "2027-05-24T04:00Z",
+   "name": "Atlanta Braves at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894574",
+   "week": null,
+   "date_utc": "2027-05-25T04:00Z",
+   "name": "Atlanta Braves at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894589",
+   "week": null,
+   "date_utc": "2027-05-26T04:00Z",
+   "name": "Atlanta Braves at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894622",
+   "week": null,
+   "date_utc": "2027-05-28T04:00Z",
+   "name": "Pittsburgh Pirates at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894637",
+   "week": null,
+   "date_utc": "2027-05-29T04:00Z",
+   "name": "Pittsburgh Pirates at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894652",
+   "week": null,
+   "date_utc": "2027-05-30T04:00Z",
+   "name": "Pittsburgh Pirates at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894658",
+   "week": null,
+   "date_utc": "2027-05-31T04:00Z",
+   "name": "Colorado Rockies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894673",
+   "week": null,
+   "date_utc": "2027-06-01T04:00Z",
+   "name": "Colorado Rockies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894688",
+   "week": null,
+   "date_utc": "2027-06-02T04:00Z",
+   "name": "Colorado Rockies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894711",
+   "week": null,
+   "date_utc": "2027-06-04T04:00Z",
+   "name": "Minnesota Twins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894726",
+   "week": null,
+   "date_utc": "2027-06-05T04:00Z",
+   "name": "Minnesota Twins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894740",
+   "week": null,
+   "date_utc": "2027-06-06T04:00Z",
+   "name": "Minnesota Twins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894748",
+   "week": null,
+   "date_utc": "2027-06-07T04:00Z",
+   "name": "Atlanta Braves at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894760",
+   "week": null,
+   "date_utc": "2027-06-08T04:00Z",
+   "name": "Atlanta Braves at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894775",
+   "week": null,
+   "date_utc": "2027-06-09T04:00Z",
+   "name": "Atlanta Braves at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894797",
+   "week": null,
+   "date_utc": "2027-06-11T04:00Z",
+   "name": "Atlanta Braves at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894812",
+   "week": null,
+   "date_utc": "2027-06-12T04:00Z",
+   "name": "Atlanta Braves at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894827",
+   "week": null,
+   "date_utc": "2027-06-13T04:00Z",
+   "name": "Atlanta Braves at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894840",
+   "week": null,
+   "date_utc": "2027-06-14T04:00Z",
+   "name": "Atlanta Braves at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894853",
+   "week": null,
+   "date_utc": "2027-06-15T04:00Z",
+   "name": "Atlanta Braves at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894868",
+   "week": null,
+   "date_utc": "2027-06-16T04:00Z",
+   "name": "Atlanta Braves at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894898",
+   "week": null,
+   "date_utc": "2027-06-18T04:00Z",
+   "name": "New York Yankees at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894913",
+   "week": null,
+   "date_utc": "2027-06-19T04:00Z",
+   "name": "New York Yankees at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894928",
+   "week": null,
+   "date_utc": "2027-06-20T04:00Z",
+   "name": "New York Yankees at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894942",
+   "week": null,
+   "date_utc": "2027-06-21T04:00Z",
+   "name": "Philadelphia Phillies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894957",
+   "week": null,
+   "date_utc": "2027-06-22T04:00Z",
+   "name": "Philadelphia Phillies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894971",
+   "week": null,
+   "date_utc": "2027-06-23T04:00Z",
+   "name": "Philadelphia Phillies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894980",
+   "week": null,
+   "date_utc": "2027-06-24T04:00Z",
+   "name": "Philadelphia Phillies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894983",
+   "week": null,
+   "date_utc": "2027-06-25T04:00Z",
+   "name": "Atlanta Braves at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894998",
+   "week": null,
+   "date_utc": "2027-06-26T04:00Z",
+   "name": "Atlanta Braves at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895013",
+   "week": null,
+   "date_utc": "2027-06-27T04:00Z",
+   "name": "Atlanta Braves at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895027",
+   "week": null,
+   "date_utc": "2027-06-28T04:00Z",
+   "name": "Atlanta Braves at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895038",
+   "week": null,
+   "date_utc": "2027-06-29T04:00Z",
+   "name": "Atlanta Braves at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895053",
+   "week": null,
+   "date_utc": "2027-06-30T04:00Z",
+   "name": "Atlanta Braves at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895078",
+   "week": null,
+   "date_utc": "2027-07-02T04:00Z",
+   "name": "Los Angeles Angels at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895093",
+   "week": null,
+   "date_utc": "2027-07-03T04:00Z",
+   "name": "Los Angeles Angels at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895108",
+   "week": null,
+   "date_utc": "2027-07-04T04:00Z",
+   "name": "Los Angeles Angels at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895131",
+   "week": null,
+   "date_utc": "2027-07-06T04:00Z",
+   "name": "Chicago Cubs at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895146",
+   "week": null,
+   "date_utc": "2027-07-07T04:00Z",
+   "name": "Chicago Cubs at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895161",
+   "week": null,
+   "date_utc": "2027-07-08T04:00Z",
+   "name": "Chicago Cubs at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895176",
+   "week": null,
+   "date_utc": "2027-07-09T04:00Z",
+   "name": "Cincinnati Reds at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895191",
+   "week": null,
+   "date_utc": "2027-07-10T04:00Z",
+   "name": "Cincinnati Reds at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895207",
+   "week": null,
+   "date_utc": "2027-07-11T04:00Z",
+   "name": "Cincinnati Reds at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895220",
+   "week": null,
+   "date_utc": "2027-07-16T04:00Z",
+   "name": "Atlanta Braves at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895235",
+   "week": null,
+   "date_utc": "2027-07-17T04:00Z",
+   "name": "Atlanta Braves at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895250",
+   "week": null,
+   "date_utc": "2027-07-18T04:00Z",
+   "name": "Atlanta Braves at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895272",
+   "week": null,
+   "date_utc": "2027-07-19T04:00Z",
+   "name": "Philadelphia Phillies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895287",
+   "week": null,
+   "date_utc": "2027-07-20T04:00Z",
+   "name": "Philadelphia Phillies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895302",
+   "week": null,
+   "date_utc": "2027-07-21T04:00Z",
+   "name": "Philadelphia Phillies at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895309",
+   "week": null,
+   "date_utc": "2027-07-22T04:00Z",
+   "name": "Atlanta Braves at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895317",
+   "week": null,
+   "date_utc": "2027-07-23T04:00Z",
+   "name": "Atlanta Braves at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895332",
+   "week": null,
+   "date_utc": "2027-07-24T04:00Z",
+   "name": "Atlanta Braves at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895347",
+   "week": null,
+   "date_utc": "2027-07-25T04:00Z",
+   "name": "Atlanta Braves at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895360",
+   "week": null,
+   "date_utc": "2027-07-26T04:00Z",
+   "name": "Atlanta Braves at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895372",
+   "week": null,
+   "date_utc": "2027-07-27T04:00Z",
+   "name": "Atlanta Braves at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895387",
+   "week": null,
+   "date_utc": "2027-07-28T04:00Z",
+   "name": "Atlanta Braves at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895402",
+   "week": null,
+   "date_utc": "2027-07-29T04:00Z",
+   "name": "Atlanta Braves at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895423",
+   "week": null,
+   "date_utc": "2027-07-30T04:00Z",
+   "name": "St. Louis Cardinals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895438",
+   "week": null,
+   "date_utc": "2027-07-31T04:00Z",
+   "name": "St. Louis Cardinals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895453",
+   "week": null,
+   "date_utc": "2027-08-01T04:00Z",
+   "name": "St. Louis Cardinals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895473",
+   "week": null,
+   "date_utc": "2027-08-03T04:00Z",
+   "name": "Seattle Mariners at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895488",
+   "week": null,
+   "date_utc": "2027-08-04T04:00Z",
+   "name": "Seattle Mariners at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895500",
+   "week": null,
+   "date_utc": "2027-08-05T04:00Z",
+   "name": "Seattle Mariners at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895504",
+   "week": null,
+   "date_utc": "2027-08-06T04:00Z",
+   "name": "Atlanta Braves at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895519",
+   "week": null,
+   "date_utc": "2027-08-07T04:00Z",
+   "name": "Atlanta Braves at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895534",
+   "week": null,
+   "date_utc": "2027-08-08T04:00Z",
+   "name": "Atlanta Braves at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895549",
+   "week": null,
+   "date_utc": "2027-08-09T04:00Z",
+   "name": "Atlanta Braves at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895561",
+   "week": null,
+   "date_utc": "2027-08-10T04:00Z",
+   "name": "Atlanta Braves at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895576",
+   "week": null,
+   "date_utc": "2027-08-11T04:00Z",
+   "name": "Atlanta Braves at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895596",
+   "week": null,
+   "date_utc": "2027-08-13T04:00Z",
+   "name": "Baltimore Orioles at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895611",
+   "week": null,
+   "date_utc": "2027-08-14T04:00Z",
+   "name": "Baltimore Orioles at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895626",
+   "week": null,
+   "date_utc": "2027-08-15T04:00Z",
+   "name": "Baltimore Orioles at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895643",
+   "week": null,
+   "date_utc": "2027-08-16T04:00Z",
+   "name": "Atlanta Braves at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895655",
+   "week": null,
+   "date_utc": "2027-08-17T04:00Z",
+   "name": "Atlanta Braves at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895670",
+   "week": null,
+   "date_utc": "2027-08-18T04:00Z",
+   "name": "Atlanta Braves at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895683",
+   "week": null,
+   "date_utc": "2027-08-19T04:00Z",
+   "name": "Atlanta Braves at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895698",
+   "week": null,
+   "date_utc": "2027-08-20T04:00Z",
+   "name": "New York Mets at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895713",
+   "week": null,
+   "date_utc": "2027-08-21T04:00Z",
+   "name": "New York Mets at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895728",
+   "week": null,
+   "date_utc": "2027-08-22T04:00Z",
+   "name": "New York Mets at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895739",
+   "week": null,
+   "date_utc": "2027-08-23T04:00Z",
+   "name": "Milwaukee Brewers at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895752",
+   "week": null,
+   "date_utc": "2027-08-24T04:00Z",
+   "name": "Milwaukee Brewers at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895767",
+   "week": null,
+   "date_utc": "2027-08-25T04:00Z",
+   "name": "Milwaukee Brewers at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895780",
+   "week": null,
+   "date_utc": "2027-08-27T04:00Z",
+   "name": "Atlanta Braves at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895795",
+   "week": null,
+   "date_utc": "2027-08-28T04:00Z",
+   "name": "Atlanta Braves at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895810",
+   "week": null,
+   "date_utc": "2027-08-29T04:00Z",
+   "name": "Atlanta Braves at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895836",
+   "week": null,
+   "date_utc": "2027-08-31T04:00Z",
+   "name": "Atlanta Braves at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895851",
+   "week": null,
+   "date_utc": "2027-09-01T04:00Z",
+   "name": "Atlanta Braves at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895865",
+   "week": null,
+   "date_utc": "2027-09-02T04:00Z",
+   "name": "Atlanta Braves at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895874",
+   "week": null,
+   "date_utc": "2027-09-03T04:00Z",
+   "name": "Atlanta Braves at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895889",
+   "week": null,
+   "date_utc": "2027-09-04T04:00Z",
+   "name": "Atlanta Braves at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895904",
+   "week": null,
+   "date_utc": "2027-09-05T04:00Z",
+   "name": "Atlanta Braves at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895923",
+   "week": null,
+   "date_utc": "2027-09-06T04:00Z",
+   "name": "Los Angeles Dodgers at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895938",
+   "week": null,
+   "date_utc": "2027-09-07T04:00Z",
+   "name": "Los Angeles Dodgers at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895953",
+   "week": null,
+   "date_utc": "2027-09-08T04:00Z",
+   "name": "Los Angeles Dodgers at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895965",
+   "week": null,
+   "date_utc": "2027-09-10T04:00Z",
+   "name": "Chicago White Sox at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895980",
+   "week": null,
+   "date_utc": "2027-09-11T04:00Z",
+   "name": "Chicago White Sox at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895995",
+   "week": null,
+   "date_utc": "2027-09-12T04:00Z",
+   "name": "Chicago White Sox at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896019",
+   "week": null,
+   "date_utc": "2027-09-14T04:00Z",
+   "name": "Atlanta Braves at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896034",
+   "week": null,
+   "date_utc": "2027-09-15T04:00Z",
+   "name": "Atlanta Braves at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896049",
+   "week": null,
+   "date_utc": "2027-09-16T04:00Z",
+   "name": "Atlanta Braves at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896063",
+   "week": null,
+   "date_utc": "2027-09-17T04:00Z",
+   "name": "Atlanta Braves at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896078",
+   "week": null,
+   "date_utc": "2027-09-18T04:00Z",
+   "name": "Atlanta Braves at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896093",
+   "week": null,
+   "date_utc": "2027-09-19T04:00Z",
+   "name": "Atlanta Braves at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896121",
+   "week": null,
+   "date_utc": "2027-09-21T04:00Z",
+   "name": "Washington Nationals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896136",
+   "week": null,
+   "date_utc": "2027-09-22T04:00Z",
+   "name": "Washington Nationals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896149",
+   "week": null,
+   "date_utc": "2027-09-23T04:00Z",
+   "name": "Washington Nationals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896156",
+   "week": null,
+   "date_utc": "2027-09-24T04:00Z",
+   "name": "Miami Marlins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896171",
+   "week": null,
+   "date_utc": "2027-09-25T04:00Z",
+   "name": "Miami Marlins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896186",
+   "week": null,
+   "date_utc": "2027-09-26T04:00Z",
+   "name": "Miami Marlins at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,546 @@
+{
+ "built": "2026-10-23T18:13:35.782983-04:00",
+ "source": "team.json squad (sui.1) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Nino Ziswiler",
+   "slug": "nino_ziswiler",
+   "espn_player_id": "275010",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 26,
+   "status": {
+    "id": "2",
+    "name": "Inactive",
+    "type": "inactive"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Niklas Steffen",
+   "slug": "niklas_steffen",
+   "espn_player_id": "275853",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "24",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 11.0,
+    "saves": 20.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Jan Eicher",
+   "slug": "jan_eicher",
+   "espn_player_id": "406190",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": 22,
+   "status": {
+    "id": "2",
+    "name": "Inactive",
+    "type": "inactive"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Marco Bürki",
+   "slug": "marco_burki",
+   "espn_player_id": "199382",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Jan Bamert",
+   "slug": "jan_bamert",
+   "espn_player_id": "233669",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Genís Montolio",
+   "slug": "genis_montolio",
+   "espn_player_id": "268754",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 1.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Ashvin Balaruban",
+   "slug": "ashvin_balaruban",
+   "espn_player_id": "302108",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Lucien Dähler",
+   "slug": "lucien_dahler",
+   "espn_player_id": "384570",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "37",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Mattias Käit",
+   "slug": "mattias_kait",
+   "espn_player_id": "232280",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Vasilije Janjicic",
+   "slug": "vasilije_janjicic",
+   "espn_player_id": "243290",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Justin Roth",
+   "slug": "justin_roth",
+   "espn_player_id": "271429",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Nils Reichmuth",
+   "slug": "nils_reichmuth",
+   "espn_player_id": "304225",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "70",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 17.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Fabio Fehr",
+   "slug": "fabio_fehr",
+   "espn_player_id": "320852",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "47",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 11.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Brighton Labeau",
+   "slug": "brighton_labeau",
+   "espn_player_id": "259023",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "96",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  },
+  {
+   "name": "Marc Gutbub",
+   "slug": "marc_gutbub",
+   "espn_player_id": "384571",
+   "current_team": "fc_thun",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sui.1",
+    "season_display": "2025-26 Swiss Super League"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Dominik Franke",
+   "id": "208246",
+   "pos": "D",
+   "why": "ESPN current team 523 is not a club we hold"
+  },
+  {
+   "name": "Michael Heule",
+   "id": "319400",
+   "pos": "D",
+   "why": "ESPN current team 6418 is not a club we hold"
+  },
+  {
+   "name": "Leonardo Bertone",
+   "id": "179218",
+   "pos": "M",
+   "why": "ESPN current team 7640 is not a club we hold"
+  },
+  {
+   "name": "Kastriot Imeri",
+   "id": "289527",
+   "pos": "M",
+   "why": "owned by bundesliga/fc_union_berlin (ESPN current team)"
+  },
+  {
+   "name": "Noah Rupp",
+   "id": "324546",
+   "pos": "M",
+   "why": "ESPN current team 2992 is not a club we hold"
+  },
+  {
+   "name": "Valmir Matoshi",
+   "id": "370757",
+   "pos": "M",
+   "why": "owned by europe/sk_sturm_graz (ESPN current team)"
+  },
+  {
+   "name": "Ethan Meichtry",
+   "id": "406191",
+   "pos": "M",
+   "why": "owned by serie_a/genoa (ESPN current team)"
+  },
+  {
+   "name": "Christopher Ibayi",
+   "id": "215723",
+   "pos": "F",
+   "why": "ESPN current team 132912 is not a club we hold"
+  },
+  {
+   "name": "Layton Stewart",
+   "id": "296468",
+   "pos": "F",
+   "why": "ESPN current team 253 is not a club we hold"
+  },
+  {
+   "name": "Elmin Rastoder",
+   "id": "320850",
+   "pos": "F",
+   "why": "owned by europe/panathinaikos (ESPN current team)"
+  }
+ ],
+ "added": [],
+ "owner_enforced": "2026-10-26T20:31:05.413688-04:00"
+}

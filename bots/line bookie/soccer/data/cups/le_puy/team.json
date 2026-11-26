@@ -1,0 +1,734 @@
+{
+ "team_key": "le_puy",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Le Puy",
+ "abbrev": "PUY",
+ "espn_team_id": "18906",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Matis Carvalho",
+   "slug": "matis_carvalho",
+   "espn_player_id": "283817",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Amaury Roperti",
+   "slug": "amaury_roperti",
+   "espn_player_id": "356472",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Ramousse",
+   "slug": "theo_ramousse",
+   "espn_player_id": "379481",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nathan Fornasier",
+   "slug": "nathan_fornasier",
+   "espn_player_id": "3135334",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Edson Seidou",
+   "slug": "edson_seidou",
+   "espn_player_id": "158905",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mahamadou Dembélé",
+   "slug": "mahamadou_dembele",
+   "espn_player_id": "258884",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ismail Cissé",
+   "slug": "ismail_cisse",
+   "espn_player_id": "333079",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Vinicius Gomes",
+   "slug": "vinicius_gomes",
+   "espn_player_id": "356674",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Ghalem",
+   "slug": "thomas_ghalem",
+   "espn_player_id": "397833",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Salif Lebouath",
+   "slug": "salif_lebouath",
+   "espn_player_id": "398055",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Wesley Zahibo",
+   "slug": "wesley_zahibo",
+   "espn_player_id": "405475",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Emmanuel Kouassi",
+   "slug": "emmanuel_kouassi",
+   "espn_player_id": "410723",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anis Fatahine",
+   "slug": "anis_fatahine",
+   "espn_player_id": "416434",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thibault Piot",
+   "slug": "thibault_piot",
+   "espn_player_id": "3124112",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Raouf Mroivili",
+   "slug": "raouf_mroivili",
+   "espn_player_id": "277363",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Antoine Gauthier",
+   "slug": "antoine_gauthier",
+   "espn_player_id": "349120",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lilian Baret",
+   "slug": "lilian_baret",
+   "espn_player_id": "375316",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Renald Xhemo",
+   "slug": "renald_xhemo",
+   "espn_player_id": "377970",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ilan Ducourtioux",
+   "slug": "ilan_ducourtioux",
+   "espn_player_id": "3121346",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marvin Emmanuel",
+   "slug": "marvin_emmanuel",
+   "espn_player_id": "356544",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Plamedi Nsingi",
+   "slug": "plamedi_nsingi",
+   "espn_player_id": "356743",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Florian Boulet",
+   "slug": "florian_boulet",
+   "espn_player_id": "409293",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Josselin Gromat",
+   "slug": "josselin_gromat",
+   "espn_player_id": "415318",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Julien Jacquat",
+   "slug": "julien_jacquat",
+   "espn_player_id": "415336",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathis Mazaudier",
+   "slug": "mathis_mazaudier",
+   "espn_player_id": "421282",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Michaël Faty",
+   "slug": "michael_faty",
+   "espn_player_id": "3121264",
+   "current_team": "le_puy",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Matis Carvalho",
+   "position": "G"
+  },
+  {
+   "name": "Amaury Roperti",
+   "position": "G"
+  },
+  {
+   "name": "Théo Ramousse",
+   "position": "G"
+  },
+  {
+   "name": "Nathan Fornasier",
+   "position": "G"
+  },
+  {
+   "name": "Edson Seidou",
+   "position": "D"
+  },
+  {
+   "name": "Mahamadou Dembélé",
+   "position": "F"
+  },
+  {
+   "name": "Ismail Cissé",
+   "position": "D"
+  },
+  {
+   "name": "Vinicius Gomes",
+   "position": "D"
+  },
+  {
+   "name": "Thomas Ghalem",
+   "position": "D"
+  },
+  {
+   "name": "Salif Lebouath",
+   "position": "D"
+  },
+  {
+   "name": "Wesley Zahibo",
+   "position": "D"
+  },
+  {
+   "name": "Emmanuel Kouassi",
+   "position": "D"
+  },
+  {
+   "name": "Anis Fatahine",
+   "position": "D"
+  },
+  {
+   "name": "Thibault Piot",
+   "position": "D"
+  },
+  {
+   "name": "Raouf Mroivili",
+   "position": "M"
+  },
+  {
+   "name": "Antoine Gauthier",
+   "position": "M"
+  },
+  {
+   "name": "Lilian Baret",
+   "position": "M"
+  },
+  {
+   "name": "Renald Xhemo",
+   "position": "M"
+  },
+  {
+   "name": "Ilan Ducourtioux",
+   "position": "M"
+  },
+  {
+   "name": "Marvin Emmanuel",
+   "position": "F"
+  },
+  {
+   "name": "Plamedi Nsingi",
+   "position": "F"
+  },
+  {
+   "name": "Florian Boulet",
+   "position": "F"
+  },
+  {
+   "name": "Josselin Gromat",
+   "position": "F"
+  },
+  {
+   "name": "Julien Jacquat",
+   "position": "F"
+  },
+  {
+   "name": "Mathis Mazaudier",
+   "position": "F"
+  },
+  {
+   "name": "Michaël Faty",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4177,
+  "def": 2.3941,
+  "source": "tier prior (tier 5) + 3 results",
+  "form": "LWD",
+  "name": "Le Puy",
+  "built": "2026-11-12T19:00:58.737564-05:00"
+ },
+ "key_players": [
+  "Edson Seidou",
+  "Mahamadou Dembélé",
+  "Ismail Cissé"
+ ],
+ "keeper": "Matis Carvalho",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:00:59.681574-05:00"
+}

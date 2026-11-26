@@ -1,0 +1,31 @@
+{
+  "team": "jazz",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +0.6 (off 108.1, def 107.5), pace 102.0"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -37.4 over 6 games, off 93.2, TOV% 0.169"
+  ],
+  "situational": [
+    "transition 20% of possessions (+1 vs lg)",
+    "shot diet: rim 19%, mid 12%, 3PA 42% (corner 11%)",
+    "pull-up 24 / catch-and-shoot 27 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

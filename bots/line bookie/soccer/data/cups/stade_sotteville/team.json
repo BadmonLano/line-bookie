@@ -1,0 +1,680 @@
+{
+ "team_key": "stade_sotteville",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Stade Sotteville",
+ "abbrev": "SOT",
+ "espn_team_id": "134099",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Michael Sylla",
+   "slug": "michael_sylla",
+   "espn_player_id": "5332493",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierre-Alexandre Essama",
+   "slug": "pierre_alexandre_essama",
+   "espn_player_id": "5332496",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adama Mendy",
+   "slug": "adama_mendy",
+   "espn_player_id": "5332497",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Issa Coulibaly",
+   "slug": "issa_coulibaly",
+   "espn_player_id": "170285",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jordan Gobron",
+   "slug": "jordan_gobron",
+   "espn_player_id": "5332426",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jonathan Betin",
+   "slug": "jonathan_betin",
+   "espn_player_id": "5332683",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jessy Rigault",
+   "slug": "jessy_rigault",
+   "espn_player_id": "5332423",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adel Chebbi",
+   "slug": "adel_chebbi",
+   "espn_player_id": "5332424",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexis Mainemare",
+   "slug": "alexis_mainemare",
+   "espn_player_id": "5332427",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Felouki",
+   "slug": "mohamed_felouki",
+   "espn_player_id": "5332428",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jahid Lahouel",
+   "slug": "jahid_lahouel",
+   "espn_player_id": "5332491",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sillémane Sene",
+   "slug": "sillemane_sene",
+   "espn_player_id": "5332494",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Taurin",
+   "slug": "enzo_taurin",
+   "espn_player_id": "5332495",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Simon Legloahec Leprince",
+   "slug": "simon_legloahec_leprince",
+   "espn_player_id": "5332680",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Florian Stockley",
+   "slug": "florian_stockley",
+   "espn_player_id": "5332681",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Naim Louil",
+   "slug": "naim_louil",
+   "espn_player_id": "5332682",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hadj Mamad Kébé",
+   "slug": "hadj_mamad_kebe",
+   "espn_player_id": "5332684",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Victor Ewande",
+   "slug": "victor_ewande",
+   "espn_player_id": "5332685",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kévin Massaka",
+   "slug": "kevin_massaka",
+   "espn_player_id": "5332421",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Semballa Cissokho",
+   "slug": "semballa_cissokho",
+   "espn_player_id": "5332422",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nicolas Barthélémy",
+   "slug": "nicolas_barthelemy",
+   "espn_player_id": "5332425",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexis Louiserre",
+   "slug": "alexis_louiserre",
+   "espn_player_id": "5332429",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samba Diop",
+   "slug": "samba_diop",
+   "espn_player_id": "5332492",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Karamba Guirassy",
+   "slug": "karamba_guirassy",
+   "espn_player_id": "5332498",
+   "current_team": "stade_sotteville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Michael Sylla",
+   "position": ""
+  },
+  {
+   "name": "Pierre-Alexandre Essama",
+   "position": ""
+  },
+  {
+   "name": "Adama Mendy",
+   "position": ""
+  },
+  {
+   "name": "Issa Coulibaly",
+   "position": "G"
+  },
+  {
+   "name": "Jordan Gobron",
+   "position": "D"
+  },
+  {
+   "name": "Jonathan Betin",
+   "position": "D"
+  },
+  {
+   "name": "Jessy Rigault",
+   "position": "M"
+  },
+  {
+   "name": "Adel Chebbi",
+   "position": "M"
+  },
+  {
+   "name": "Alexis Mainemare",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Felouki",
+   "position": "M"
+  },
+  {
+   "name": "Jahid Lahouel",
+   "position": "M"
+  },
+  {
+   "name": "Sillémane Sene",
+   "position": "M"
+  },
+  {
+   "name": "Enzo Taurin",
+   "position": "M"
+  },
+  {
+   "name": "Simon Legloahec Leprince",
+   "position": "M"
+  },
+  {
+   "name": "Florian Stockley",
+   "position": "M"
+  },
+  {
+   "name": "Naim Louil",
+   "position": "M"
+  },
+  {
+   "name": "Hadj Mamad Kébé",
+   "position": "M"
+  },
+  {
+   "name": "Victor Ewande",
+   "position": "M"
+  },
+  {
+   "name": "Kévin Massaka",
+   "position": "F"
+  },
+  {
+   "name": "Semballa Cissokho",
+   "position": "F"
+  },
+  {
+   "name": "Nicolas Barthélémy",
+   "position": "F"
+  },
+  {
+   "name": "Alexis Louiserre",
+   "position": "F"
+  },
+  {
+   "name": "Samba Diop",
+   "position": "F"
+  },
+  {
+   "name": "Karamba Guirassy",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Stade Sotteville",
+  "built": "2026-11-12T19:05:49.684959-05:00"
+ },
+ "key_players": [
+  "Michael Sylla",
+  "Pierre-Alexandre Essama",
+  "Adama Mendy"
+ ],
+ "keeper": "Issa Coulibaly",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:05:50.792190-05:00"
+}

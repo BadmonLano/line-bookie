@@ -1,0 +1,815 @@
+{
+ "team_key": "altrincham",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Altrincham",
+ "abbrev": "ALT",
+ "espn_team_id": "633",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Owen Evans",
+   "slug": "owen_evans",
+   "espn_player_id": "196580",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Harvey Isted",
+   "slug": "harvey_isted",
+   "espn_player_id": "243458",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "34",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Andrew Firth",
+   "slug": "andrew_firth",
+   "espn_player_id": "270307",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Michael Earl Jesse Acquah",
+   "slug": "michael_earl_jesse_acquah",
+   "espn_player_id": "3141565",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "32",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Lewis Banks",
+   "slug": "lewis_banks",
+   "espn_player_id": "243450",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Samuel Barnes",
+   "slug": "samuel_barnes",
+   "espn_player_id": "243611",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jake Southern-Cooper",
+   "slug": "jake_southern_cooper",
+   "espn_player_id": "284143",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Edward Jones",
+   "slug": "edward_jones",
+   "espn_player_id": "317266",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joel Bailey",
+   "slug": "joel_bailey",
+   "espn_player_id": "388640",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Olson",
+   "slug": "charlie_olson",
+   "espn_player_id": "394291",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Reuben Lopata-White",
+   "slug": "reuben_lopata_white",
+   "espn_player_id": "408486",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Anthony Forde",
+   "slug": "anthony_forde",
+   "espn_player_id": "164477",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Thomas Crawford",
+   "slug": "thomas_crawford",
+   "espn_player_id": "259169",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Aidan Barlow",
+   "slug": "aidan_barlow",
+   "espn_player_id": "291441",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jack Hinchy",
+   "slug": "jack_hinchy",
+   "espn_player_id": "312593",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kian Breckin",
+   "slug": "kian_breckin",
+   "espn_player_id": "325543",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Liam Humbles",
+   "slug": "liam_humbles",
+   "espn_player_id": "349110",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Owen German",
+   "slug": "owen_german",
+   "espn_player_id": "365325",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Remi Raymond",
+   "slug": "remi_raymond",
+   "espn_player_id": "408612",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kristian Dennis",
+   "slug": "kristian_dennis",
+   "espn_player_id": "113615",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kane Hemmings",
+   "slug": "kane_hemmings",
+   "espn_player_id": "152199",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Otis Khan",
+   "slug": "otis_khan",
+   "espn_player_id": "202425",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Kirk",
+   "slug": "charlie_kirk",
+   "espn_player_id": "233659",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Matthew Kosylo",
+   "slug": "matthew_kosylo",
+   "espn_player_id": "249327",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jimmy Knowles",
+   "slug": "jimmy_knowles",
+   "espn_player_id": "287235",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kahrel Reddin",
+   "slug": "kahrel_reddin",
+   "espn_player_id": "326241",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Samuel Taylor",
+   "slug": "samuel_taylor",
+   "espn_player_id": "346572",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Leo Farrell",
+   "slug": "leo_farrell",
+   "espn_player_id": "388494",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "39",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Lucas Weaver",
+   "slug": "lucas_weaver",
+   "espn_player_id": "388633",
+   "current_team": "altrincham",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Owen Evans",
+   "position": "G"
+  },
+  {
+   "name": "Harvey Isted",
+   "position": "G"
+  },
+  {
+   "name": "Andrew Firth",
+   "position": "G"
+  },
+  {
+   "name": "Michael Earl Jesse Acquah",
+   "position": "G"
+  },
+  {
+   "name": "Lewis Banks",
+   "position": "D"
+  },
+  {
+   "name": "Samuel Barnes",
+   "position": "D"
+  },
+  {
+   "name": "Jake Southern-Cooper",
+   "position": "D"
+  },
+  {
+   "name": "Edward Jones",
+   "position": "D"
+  },
+  {
+   "name": "Joel Bailey",
+   "position": "D"
+  },
+  {
+   "name": "Charlie Olson",
+   "position": "D"
+  },
+  {
+   "name": "Reuben Lopata-White",
+   "position": "D"
+  },
+  {
+   "name": "Anthony Forde",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Crawford",
+   "position": "M"
+  },
+  {
+   "name": "Aidan Barlow",
+   "position": "M"
+  },
+  {
+   "name": "Jack Hinchy",
+   "position": "M"
+  },
+  {
+   "name": "Kian Breckin",
+   "position": "M"
+  },
+  {
+   "name": "Liam Humbles",
+   "position": "M"
+  },
+  {
+   "name": "Owen German",
+   "position": "M"
+  },
+  {
+   "name": "Remi Raymond",
+   "position": "M"
+  },
+  {
+   "name": "Kristian Dennis",
+   "position": "F"
+  },
+  {
+   "name": "Kane Hemmings",
+   "position": "F"
+  },
+  {
+   "name": "Otis Khan",
+   "position": "F"
+  },
+  {
+   "name": "Charlie Kirk",
+   "position": "F"
+  },
+  {
+   "name": "Matthew Kosylo",
+   "position": "F"
+  },
+  {
+   "name": "Jimmy Knowles",
+   "position": "F"
+  },
+  {
+   "name": "Kahrel Reddin",
+   "position": "F"
+  },
+  {
+   "name": "Samuel Taylor",
+   "position": "F"
+  },
+  {
+   "name": "Leo Farrell",
+   "position": "F"
+  },
+  {
+   "name": "Lucas Weaver",
+   "position": "F"
+  }
+ ],
+ "roster_size": 29,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4788,
+  "def": 2.0886,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Altrincham",
+  "built": "2026-10-26T17:21:37.065994-04:00"
+ },
+ "key_players": [
+  "Lewis Banks",
+  "Samuel Barnes",
+  "Jake Southern-Cooper"
+ ],
+ "keeper": "Owen Evans",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:21:39.629611-04:00"
+}

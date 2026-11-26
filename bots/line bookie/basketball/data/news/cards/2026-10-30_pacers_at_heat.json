@@ -1,0 +1,545 @@
+{
+ "game": {
+  "event_id": "401909282",
+  "home": "heat",
+  "away": "pacers",
+  "tip_et": "2026-10-30T20:00-04:00",
+  "hours_to_tip": 0.03
+ },
+ "generated_at": "2026-10-30T19:58:31-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "2a159fc08713",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Obi Toppin"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Obi Toppin Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:51:00+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {
+    "Obi Toppin": "pacers"
+   },
+   "verify": {
+    "age_h": 1.1,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2fe802a9272a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "T.J. McConnell"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "T.J. McConnell Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:09:00+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {
+    "T.J. McConnell": "pacers"
+   },
+   "verify": {
+    "age_h": 4.8,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2bfccc8c2564",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Johnny Furphy"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Johnny Furphy Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:06:00+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {
+    "Johnny Furphy": "pacers"
+   },
+   "verify": {
+    "age_h": 4.9,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "bceb758b9134",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ivica Zubac"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Ivica Zubac Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T21:04:00+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {
+    "Ivica Zubac": "pacers"
+   },
+   "verify": {
+    "age_h": 26.9,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:55:06+00:00",
+   "games": [
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 13.1,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1f808c83657e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Giannis Antetokounmpo",
+    "Jalen Williams",
+    "Jimmy Butler III",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "grizzlies",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "spurs",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season NBA overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T20:10:00+00:00",
+   "games": [
+    "401909282",
+    "401909285",
+    "401909896",
+    "401909897",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {
+    "Jalen Williams": "thunder",
+    "Cason Wallace": "thunder",
+    "Walker Kessler": "lakers",
+    "Jimmy Butler III": "warriors",
+    "Giannis Antetokounmpo": "heat"
+   },
+   "verify": {
+    "age_h": 27.8,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "57be8283179b",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "heat"
+   ],
+   "claim": "Heat unveil updated Wade statue after original's face was panned",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T00:02:08+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": -0.1,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50328871/heat-unveil-updated-dwyane-wade-statue-original-face-was-panned",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d7e8976c6e3a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "heat"
+   ],
+   "claim": "Dwyane Wade's statue gets a facelift: Heat legend's bronze likeness updated with new face",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:48:49+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.2,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/dwyane-wade-statue-facelift-heat-legends-bronze-likeness-updated/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "f7ad8b4735da",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "heat"
+   ],
+   "claim": "Dwyane Wade statue outside Heat&#39;s arena finally looks like Dwyane Wade, two years after its unveiling",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:34:41+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.4,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/dwyane-wade-statue-outside-heats-213441394.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "b4434a633b7b",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "heat"
+   ],
+   "claim": "The Heat fixed their terrible Dwyane Wade statue, and it actually looks like him now",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:18:42+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.7,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/heat-fixed-terrible-dwyane-wade-161842818.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "c32850faf183",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "heat",
+    "pacers"
+   ],
+   "claim": "Dwyane Wade&#39;s Heat statue gets new, enhanced head after criticism",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:16:10+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.7,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/nba/article/dwyane-wades-heat-statue-gets-new-enhanced-head-after-criticism-161610043.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "2d8736365053",
+   "kind": "pregame",
+   "status": "unverified",
+   "why_not": [
+    "not on any live roster: Dwyane Wade"
+   ],
+   "players": [
+    "Dwyane Wade"
+   ],
+   "teams": [
+    "heat"
+   ],
+   "claim": "Heat unveil updated Dwyane Wade statue after original's face was panned",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:22:03+00:00",
+   "games": [
+    "401909282"
+   ],
+   "player_teams": {
+    "Dwyane Wade": null
+   },
+   "verify": {
+    "age_h": 5.6,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": false,
+    "unknown_players": [
+     "Dwyane Wade"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50328871/heat-unveil-updated-dwyane-wade-statue-original-face-was-panned",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 7,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

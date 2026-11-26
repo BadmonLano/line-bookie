@@ -1,0 +1,323 @@
+{
+ "team_key": "49ers",
+ "display_name": "San Francisco 49ers",
+ "abbrev": "SF",
+ "espn_team_id": "25",
+ "conference": "NFC",
+ "division": "NFC West",
+ "division_key": "nfc_west",
+ "location": "San Francisco",
+ "roster_size": 88,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872657",
+   "week": 1,
+   "date_utc": "2026-09-11T00:35Z",
+   "name": "San Francisco 49ers at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Melbourne Cricket Ground",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "27",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401872942",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Miami Dolphins at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "13",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872958",
+   "week": 3,
+   "date_utc": "2026-09-27T20:05Z",
+   "name": "Arizona Cardinals at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "36",
+   "away_score": "30",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872975",
+   "week": 4,
+   "date_utc": "2026-10-04T20:25Z",
+   "name": "Denver Broncos at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "14",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872992",
+   "week": 5,
+   "date_utc": "2026-10-11T20:25Z",
+   "name": "San Francisco 49ers at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "29",
+   "away_score": "32",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873008",
+   "week": 6,
+   "date_utc": "2026-10-20T00:15Z",
+   "name": "Washington Commanders at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "28",
+   "away": "WSH",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "17",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873017",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "San Francisco 49ers at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "29",
+   "away_score": "20",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873047",
+   "week": 9,
+   "date_utc": "2026-11-08T21:25Z",
+   "name": "Las Vegas Raiders at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873063",
+   "week": 10,
+   "date_utc": "2026-11-15T21:25Z",
+   "name": "San Francisco 49ers at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873077",
+   "week": 11,
+   "date_utc": "2026-11-23T01:20Z",
+   "name": "Minnesota Vikings at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Estadio Banorte",
+   "neutral": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873091",
+   "week": 12,
+   "date_utc": "2026-11-29T21:25Z",
+   "name": "Seattle Seahawks at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873095",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "San Francisco 49ers at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873120",
+   "week": 14,
+   "date_utc": "2026-12-13T21:25Z",
+   "name": "Los Angeles Rams at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873124",
+   "week": 15,
+   "date_utc": "2026-12-18T01:15Z",
+   "name": "San Francisco 49ers at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873153",
+   "week": 16,
+   "date_utc": "2026-12-27T21:25Z",
+   "name": "San Francisco 49ers at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873170",
+   "week": 17,
+   "date_utc": "2027-01-04T01:20Z",
+   "name": "Philadelphia Eagles at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873184",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "San Francisco 49ers at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

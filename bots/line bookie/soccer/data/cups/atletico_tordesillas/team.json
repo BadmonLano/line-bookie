@@ -1,0 +1,869 @@
+{
+ "team_key": "atletico_tordesillas",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Atlético Tordesillas",
+ "abbrev": "TORD",
+ "espn_team_id": "131465",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Rubén Marcos",
+   "slug": "ruben_marcos",
+   "espn_player_id": "79055",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Farolo",
+   "slug": "farolo",
+   "espn_player_id": "413137",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jon Arrasate Barbarin",
+   "slug": "jon_arrasate_barbarin",
+   "espn_player_id": "3134815",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Abraham Rodríguez",
+   "slug": "abraham_rodriguez",
+   "espn_player_id": "286785",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joan Castaño",
+   "slug": "joan_castano",
+   "espn_player_id": "366694",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Herrador",
+   "slug": "diego_herrador",
+   "espn_player_id": "374873",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Miguel",
+   "slug": "diego_miguel",
+   "espn_player_id": "375292",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fran Manja",
+   "slug": "fran_manja",
+   "espn_player_id": "413149",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Braian",
+   "slug": "braian",
+   "espn_player_id": "413517",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Manuel García Colás",
+   "slug": "jose_manuel_garcia_colas",
+   "espn_player_id": "3138983",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Tjiunatjo Kakuenje",
+   "slug": "tjiunatjo_kakuenje",
+   "espn_player_id": "3138984",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Abel Conejo",
+   "slug": "abel_conejo",
+   "espn_player_id": "304058",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javi Bueno",
+   "slug": "javi_bueno",
+   "espn_player_id": "331946",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro San Nicolas",
+   "slug": "alejandro_san_nicolas",
+   "espn_player_id": "413118",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fer Sánchez",
+   "slug": "fer_sanchez",
+   "espn_player_id": "413140",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Hernández",
+   "slug": "miguel_hernandez",
+   "espn_player_id": "413152",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Revuelta",
+   "slug": "sergio_revuelta",
+   "espn_player_id": "413168",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sekou Kante Diane",
+   "slug": "sekou_kante_diane",
+   "espn_player_id": "3121210",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Manuel Goncalves",
+   "slug": "miguel_manuel_goncalves",
+   "espn_player_id": "5326206",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Ramírez",
+   "slug": "sergio_ramirez",
+   "espn_player_id": "23916",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Torres",
+   "slug": "jesus_torres",
+   "espn_player_id": "180620",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Maroto",
+   "slug": "alex_maroto",
+   "espn_player_id": "375971",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David López",
+   "slug": "david_lopez",
+   "espn_player_id": "406394",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Chatún",
+   "slug": "chatun",
+   "espn_player_id": "413122",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Dani Díez",
+   "slug": "dani_diez",
+   "espn_player_id": "413125",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Emi",
+   "slug": "emi",
+   "espn_player_id": "413135",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Escudero",
+   "slug": "javier_escudero",
+   "espn_player_id": "413141",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Popi",
+   "slug": "popi",
+   "espn_player_id": "413160",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Rodríguez Cantera",
+   "slug": "daniel_rodriguez_cantera",
+   "espn_player_id": "3138985",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samuel Aparicio Cano",
+   "slug": "samuel_aparicio_cano",
+   "espn_player_id": "3138993",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ryan Arshia Ghorbani",
+   "slug": "ryan_arshia_ghorbani",
+   "espn_player_id": "3138994",
+   "current_team": "atletico_tordesillas",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Rubén Marcos",
+   "position": "G"
+  },
+  {
+   "name": "Farolo",
+   "position": "G"
+  },
+  {
+   "name": "Jon Arrasate Barbarin",
+   "position": "G"
+  },
+  {
+   "name": "Abraham Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "Joan Castaño",
+   "position": "D"
+  },
+  {
+   "name": "Diego Herrador",
+   "position": "D"
+  },
+  {
+   "name": "Diego Miguel",
+   "position": "D"
+  },
+  {
+   "name": "Fran Manja",
+   "position": "D"
+  },
+  {
+   "name": "Braian",
+   "position": "D"
+  },
+  {
+   "name": "José Manuel García Colás",
+   "position": "D"
+  },
+  {
+   "name": "Tjiunatjo Kakuenje",
+   "position": "D"
+  },
+  {
+   "name": "Abel Conejo",
+   "position": "M"
+  },
+  {
+   "name": "Javi Bueno",
+   "position": "M"
+  },
+  {
+   "name": "Alejandro San Nicolas",
+   "position": "M"
+  },
+  {
+   "name": "Fer Sánchez",
+   "position": "M"
+  },
+  {
+   "name": "Miguel Hernández",
+   "position": "M"
+  },
+  {
+   "name": "Sergio Revuelta",
+   "position": "M"
+  },
+  {
+   "name": "Sekou Kante Diane",
+   "position": "M"
+  },
+  {
+   "name": "Miguel Manuel Goncalves",
+   "position": "M"
+  },
+  {
+   "name": "Sergio Ramírez",
+   "position": "F"
+  },
+  {
+   "name": "Jesús Torres",
+   "position": "F"
+  },
+  {
+   "name": "Álex Maroto",
+   "position": "F"
+  },
+  {
+   "name": "David López",
+   "position": "F"
+  },
+  {
+   "name": "Chatún",
+   "position": "F"
+  },
+  {
+   "name": "Dani Díez",
+   "position": "F"
+  },
+  {
+   "name": "Emi",
+   "position": "F"
+  },
+  {
+   "name": "Javier Escudero",
+   "position": "F"
+  },
+  {
+   "name": "Popi",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Rodríguez Cantera",
+   "position": "F"
+  },
+  {
+   "name": "Samuel Aparicio Cano",
+   "position": "F"
+  },
+  {
+   "name": "Ryan Arshia Ghorbani",
+   "position": "F"
+  }
+ ],
+ "roster_size": 31,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4816,
+  "def": 2.0765,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Atlético Tordesillas",
+  "built": "2026-10-26T17:16:31.025663-04:00"
+ },
+ "key_players": [
+  "Abraham Rodríguez",
+  "Joan Castaño",
+  "Diego Herrador"
+ ],
+ "keeper": "Rubén Marcos",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:32.070262-04:00"
+}

@@ -1,0 +1,788 @@
+{
+ "team_key": "thionville",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Thionville",
+ "abbrev": "THI",
+ "espn_team_id": "10683",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Wilfried Bedfian",
+   "slug": "wilfried_bedfian",
+   "espn_player_id": "281524",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Antonin Parisot",
+   "slug": "antonin_parisot",
+   "espn_player_id": "333012",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lyes Hoël",
+   "slug": "lyes_hoel",
+   "espn_player_id": "378112",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Grasser",
+   "slug": "tom_grasser",
+   "espn_player_id": "3144193",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samir Bouzar Essaidi",
+   "slug": "samir_bouzar_essaidi",
+   "espn_player_id": "283697",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "David Luvualu",
+   "slug": "david_luvualu",
+   "espn_player_id": "302260",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Muamer Aljic",
+   "slug": "muamer_aljic",
+   "espn_player_id": "305668",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bourama Diarra",
+   "slug": "bourama_diarra",
+   "espn_player_id": "356577",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marly Rampont",
+   "slug": "marly_rampont",
+   "espn_player_id": "378011",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cachito Wanduka",
+   "slug": "cachito_wanduka",
+   "espn_player_id": "378336",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tahirys Dos Santos",
+   "slug": "tahirys_dos_santos",
+   "espn_player_id": "416420",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jules Stébé",
+   "slug": "jules_stebe",
+   "espn_player_id": "3119394",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Victor Clive Pierre Siat",
+   "slug": "victor_clive_pierre_siat",
+   "espn_player_id": "3121475",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ibrahima Badji",
+   "slug": "ibrahima_badji",
+   "espn_player_id": "3144194",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samed Kilic",
+   "slug": "samed_kilic",
+   "espn_player_id": "207793",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Fadel Gobitaka",
+   "slug": "fadel_gobitaka",
+   "espn_player_id": "231897",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gauthier Laurens",
+   "slug": "gauthier_laurens",
+   "espn_player_id": "377853",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Joseph Atangana Mvondo",
+   "slug": "joseph_atangana_mvondo",
+   "espn_player_id": "377869",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jérémy Lauratet",
+   "slug": "jeremy_lauratet",
+   "espn_player_id": "378107",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jalil Moustaid",
+   "slug": "jalil_moustaid",
+   "espn_player_id": "397960",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Montet",
+   "slug": "enzo_montet",
+   "espn_player_id": "400727",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Panunzi",
+   "slug": "thomas_panunzi",
+   "espn_player_id": "3144192",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Amine Groune",
+   "slug": "amine_groune",
+   "espn_player_id": "269965",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bryan Labissiere",
+   "slug": "bryan_labissiere",
+   "espn_player_id": "274132",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexis Gouletquer",
+   "slug": "alexis_gouletquer",
+   "espn_player_id": "302915",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Simon Kalambayi",
+   "slug": "simon_kalambayi",
+   "espn_player_id": "387509",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Karim Bouhmidi",
+   "slug": "mohamed_karim_bouhmidi",
+   "espn_player_id": "3119395",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kylian Tubio-Perez",
+   "slug": "kylian_tubio_perez",
+   "espn_player_id": "3121476",
+   "current_team": "thionville",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Wilfried Bedfian",
+   "position": "G"
+  },
+  {
+   "name": "Antonin Parisot",
+   "position": "G"
+  },
+  {
+   "name": "Lyes Hoël",
+   "position": "G"
+  },
+  {
+   "name": "Tom Grasser",
+   "position": "G"
+  },
+  {
+   "name": "Samir Bouzar Essaidi",
+   "position": "D"
+  },
+  {
+   "name": "David Luvualu",
+   "position": "D"
+  },
+  {
+   "name": "Muamer Aljic",
+   "position": "D"
+  },
+  {
+   "name": "Bourama Diarra",
+   "position": "D"
+  },
+  {
+   "name": "Marly Rampont",
+   "position": "D"
+  },
+  {
+   "name": "Cachito Wanduka",
+   "position": "D"
+  },
+  {
+   "name": "Tahirys Dos Santos",
+   "position": "D"
+  },
+  {
+   "name": "Jules Stébé",
+   "position": "D"
+  },
+  {
+   "name": "Victor Clive Pierre Siat",
+   "position": "D"
+  },
+  {
+   "name": "Ibrahima Badji",
+   "position": "D"
+  },
+  {
+   "name": "Samed Kilic",
+   "position": "M"
+  },
+  {
+   "name": "Fadel Gobitaka",
+   "position": "M"
+  },
+  {
+   "name": "Gauthier Laurens",
+   "position": "M"
+  },
+  {
+   "name": "Joseph Atangana Mvondo",
+   "position": "M"
+  },
+  {
+   "name": "Jérémy Lauratet",
+   "position": "M"
+  },
+  {
+   "name": "Jalil Moustaid",
+   "position": "M"
+  },
+  {
+   "name": "Enzo Montet",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Panunzi",
+   "position": "M"
+  },
+  {
+   "name": "Amine Groune",
+   "position": "F"
+  },
+  {
+   "name": "Bryan Labissiere",
+   "position": "F"
+  },
+  {
+   "name": "Alexis Gouletquer",
+   "position": "F"
+  },
+  {
+   "name": "Simon Kalambayi",
+   "position": "F"
+  },
+  {
+   "name": "Mohamed Karim Bouhmidi",
+   "position": "F"
+  },
+  {
+   "name": "Kylian Tubio-Perez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 28,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Thionville",
+  "built": "2026-11-12T19:03:55.600271-05:00"
+ },
+ "key_players": [
+  "Samir Bouzar Essaidi",
+  "David Luvualu",
+  "Muamer Aljic"
+ ],
+ "keeper": "Wilfried Bedfian",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:03:56.611774-05:00"
+}

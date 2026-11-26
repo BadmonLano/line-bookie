@@ -1,0 +1,253 @@
+{
+ "team": "rockets",
+ "abbrev": "HOU",
+ "source": "espn_site_api_depthcharts",
+ "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/10/depthcharts",
+ "fetched_at": "2026-11-12T18:45:15-05:00",
+ "espn_timestamp": "2026-11-12T23:41:53Z",
+ "slots": {
+  "PG": [
+   {
+    "rank": 1,
+    "name": "Fred VanVleet",
+    "espn_id": "2991230",
+    "slug": "fred_vanvleet",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Marcus Smart",
+    "espn_id": "2990992",
+    "slug": "marcus_smart",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Suspension"
+   },
+   {
+    "rank": 3,
+    "name": "Amen Thompson",
+    "espn_id": "4684740",
+    "slug": "amen_thompson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Bruce Thornton",
+    "espn_id": "5105837",
+    "slug": "bruce_thornton",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Reed Sheppard",
+    "espn_id": "4711272",
+    "slug": "reed_sheppard",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "SG": [
+   {
+    "rank": 1,
+    "name": "Amen Thompson",
+    "espn_id": "4684740",
+    "slug": "amen_thompson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Reed Sheppard",
+    "espn_id": "4711272",
+    "slug": "reed_sheppard",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Marcus Smart",
+    "espn_id": "2990992",
+    "slug": "marcus_smart",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Suspension"
+   },
+   {
+    "rank": 4,
+    "name": "Bogdan Bogdanovic",
+    "espn_id": "3037789",
+    "slug": "bogdan_bogdanovic",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Tari Eason",
+    "espn_id": "4433192",
+    "slug": "tari_eason",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "SF": [
+   {
+    "rank": 1,
+    "name": "Kevin Durant",
+    "espn_id": "3202",
+    "slug": "kevin_durant",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Bogdan Bogdanovic",
+    "espn_id": "3037789",
+    "slug": "bogdan_bogdanovic",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Tari Eason",
+    "espn_id": "4433192",
+    "slug": "tari_eason",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Jae'Sean Tate",
+    "espn_id": "3136777",
+    "slug": "jaesean_tate",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Jabari Smith Jr.",
+    "espn_id": "4432639",
+    "slug": "jabari_smith_jr",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "PF": [
+   {
+    "rank": 1,
+    "name": "Jabari Smith Jr.",
+    "espn_id": "4432639",
+    "slug": "jabari_smith_jr",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Tari Eason",
+    "espn_id": "4433192",
+    "slug": "tari_eason",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Jae'Sean Tate",
+    "espn_id": "3136777",
+    "slug": "jaesean_tate",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Alperen Sengun",
+    "espn_id": "4871144",
+    "slug": "alperen_sengun",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Isaiah Crawford",
+    "espn_id": "4592857",
+    "slug": "isaiah_crawford",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "C": [
+   {
+    "rank": 1,
+    "name": "Alperen Sengun",
+    "espn_id": "4871144",
+    "slug": "alperen_sengun",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Steven Adams",
+    "espn_id": "2991235",
+    "slug": "steven_adams",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   },
+   {
+    "rank": 3,
+    "name": "Clint Capela",
+    "espn_id": "3102529",
+    "slug": "clint_capela",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   },
+   {
+    "rank": 4,
+    "name": "Jabari Smith Jr.",
+    "espn_id": "4432639",
+    "slug": "jabari_smith_jr",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Oscar Tshiebwe",
+    "espn_id": "4432827",
+    "slug": "oscar_tshiebwe",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ]
+ },
+ "starters": {
+  "PG": "Fred VanVleet",
+  "SG": "Amen Thompson",
+  "SF": "Kevin Durant",
+  "PF": "Jabari Smith Jr.",
+  "C": "Alperen Sengun"
+ },
+ "unmatched": []
+}

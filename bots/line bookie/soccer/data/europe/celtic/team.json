@@ -1,0 +1,1235 @@
+{
+ "team_key": "celtic",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Celtic",
+ "abbrev": "CEL",
+ "espn_team_id": "256",
+ "espn_slug": "sco.celtic",
+ "domestic_league": "sco.1",
+ "domestic_league_name": "Scottish Premiership",
+ "comps": [
+  "UEL"
+ ],
+ "squad": [
+  {
+   "name": "Sam Johnstone",
+   "slug": "sam_johnstone",
+   "espn_player_id": "162338",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "26",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 10.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Ross Doohan",
+   "slug": "ross_doohan",
+   "espn_player_id": "227283",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "31",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Viljami Sinisalo",
+   "slug": "viljami_sinisalo",
+   "espn_player_id": "307098",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 27.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Kieran Tierney",
+   "slug": "kieran_tierney",
+   "espn_player_id": "214794",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "63",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 3.0,
+    "shots": 10.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Cameron Carter-Vickers",
+   "slug": "cameron_carter_vickers",
+   "espn_player_id": "219273",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Anthony Ralston",
+   "slug": "anthony_ralston",
+   "espn_player_id": "224305",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "56",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Auston Trusty",
+   "slug": "auston_trusty",
+   "espn_player_id": "228619",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Jordan Lotomba",
+   "slug": "jordan_lotomba",
+   "espn_player_id": "238878",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Liam Scales",
+   "slug": "liam_scales",
+   "espn_player_id": "288959",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 15.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Dane Murray",
+   "slug": "dane_murray",
+   "espn_player_id": "291504",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "47",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Alistair Johnston",
+   "slug": "alistair_johnston",
+   "espn_player_id": "293691",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Landon Emenalo",
+   "slug": "landon_emenalo",
+   "espn_player_id": "379702",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Colby Donovan",
+   "slug": "colby_donovan",
+   "espn_player_id": "387200",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "51",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 12.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Callum McGregor",
+   "slug": "callum_mcgregor",
+   "espn_player_id": "84049",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "42",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 17.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "James Forrest",
+   "slug": "james_forrest",
+   "espn_player_id": "141303",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "49",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 13.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Alex Oxlade-Chamberlain",
+   "slug": "alex_oxlade_chamberlain",
+   "espn_player_id": "145392",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Luke McCowan",
+   "slug": "luke_mccowan",
+   "espn_player_id": "259208",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Oliver Sørensen",
+   "slug": "oliver_srensen",
+   "espn_player_id": "297751",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Mika Baur",
+   "slug": "mika_baur",
+   "espn_player_id": "367926",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 16.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Joel Van Den Berg",
+   "slug": "joel_van_den_berg",
+   "espn_player_id": "384374",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "35",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Sean Mcardle",
+   "slug": "sean_mcardle",
+   "espn_player_id": "387202",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Joseph Haney",
+   "slug": "joseph_haney",
+   "espn_player_id": "408331",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "61",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Liam Kennedy",
+   "slug": "liam_kennedy",
+   "espn_player_id": "418762",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "62",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Jota",
+   "slug": "jota",
+   "espn_player_id": "258915",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 6.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Kasper Høgh",
+   "slug": "kasper_hgh",
+   "espn_player_id": "272624",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 3.0,
+    "shots": 26.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Benjamin Nygren",
+   "slug": "benjamin_nygren",
+   "espn_player_id": "274522",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 6.0,
+    "assists": 3.0,
+    "shots": 33.0,
+    "shots_on_target": 15.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Haissem Hassan",
+   "slug": "haissem_hassan",
+   "espn_player_id": "276440",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 20.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Sebastian Tounekti",
+   "slug": "sebastian_tounekti",
+   "espn_player_id": "303702",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Yang Hyun-Jun",
+   "slug": "yang_hyun_jun",
+   "espn_player_id": "350711",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 16.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Callum Osmand",
+   "slug": "callum_osmand",
+   "espn_player_id": "365343",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 9.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Camilo Durán",
+   "slug": "camilo_duran",
+   "espn_player_id": "367591",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 7.0,
+    "assists": 6.0,
+    "shots": 41.0,
+    "shots_on_target": 21.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Shim Mheuka",
+   "slug": "shim_mheuka",
+   "espn_player_id": "372013",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  },
+  {
+   "name": "Lucas Clearie",
+   "slug": "lucas_clearie",
+   "espn_player_id": "410415",
+   "current_team": "celtic",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "62",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_sco.1",
+    "season_display": "2026-27 Scottish Premiership"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Sam Johnstone",
+   "position": "G"
+  },
+  {
+   "name": "Ross Doohan",
+   "position": "G"
+  },
+  {
+   "name": "Viljami Sinisalo",
+   "position": "G"
+  },
+  {
+   "name": "Kieran Tierney",
+   "position": "D"
+  },
+  {
+   "name": "Cameron Carter-Vickers",
+   "position": "D"
+  },
+  {
+   "name": "Anthony Ralston",
+   "position": "D"
+  },
+  {
+   "name": "Auston Trusty",
+   "position": "D"
+  },
+  {
+   "name": "Jordan Lotomba",
+   "position": "D"
+  },
+  {
+   "name": "Liam Scales",
+   "position": "D"
+  },
+  {
+   "name": "Dane Murray",
+   "position": "D"
+  },
+  {
+   "name": "Alistair Johnston",
+   "position": "D"
+  },
+  {
+   "name": "Landon Emenalo",
+   "position": "D"
+  },
+  {
+   "name": "Colby Donovan",
+   "position": "D"
+  },
+  {
+   "name": "Callum McGregor",
+   "position": "M"
+  },
+  {
+   "name": "James Forrest",
+   "position": "M"
+  },
+  {
+   "name": "Alex Oxlade-Chamberlain",
+   "position": "M"
+  },
+  {
+   "name": "Luke McCowan",
+   "position": "M"
+  },
+  {
+   "name": "Oliver Sørensen",
+   "position": "M"
+  },
+  {
+   "name": "Mika Baur",
+   "position": "M"
+  },
+  {
+   "name": "Joel Van Den Berg",
+   "position": "M"
+  },
+  {
+   "name": "Sean Mcardle",
+   "position": "M"
+  },
+  {
+   "name": "Joseph Haney",
+   "position": "M"
+  },
+  {
+   "name": "Liam Kennedy",
+   "position": "M"
+  },
+  {
+   "name": "Jota",
+   "position": "F"
+  },
+  {
+   "name": "Kasper Høgh",
+   "position": "F"
+  },
+  {
+   "name": "Benjamin Nygren",
+   "position": "F"
+  },
+  {
+   "name": "Haissem Hassan",
+   "position": "F"
+  },
+  {
+   "name": "Sebastian Tounekti",
+   "position": "F"
+  },
+  {
+   "name": "Yang Hyun-Jun",
+   "position": "F"
+  },
+  {
+   "name": "Callum Osmand",
+   "position": "F"
+  },
+  {
+   "name": "Camilo Durán",
+   "position": "F"
+  },
+  {
+   "name": "Shim Mheuka",
+   "position": "F"
+  },
+  {
+   "name": "Lucas Clearie",
+   "position": "F"
+  }
+ ],
+ "roster_size": 33,
+ "roster_source": "sco.1",
+ "key_players": [
+  "Camilo Durán",
+  "Benjamin Nygren",
+  "Kasper Høgh"
+ ],
+ "keeper": "Viljami Sinisalo",
+ "venue": {
+  "stadium": "Celtic Park",
+  "city": "Glasgow",
+  "country": "Scotland",
+  "lat": 55.865,
+  "lon": -4.258,
+  "tz": "Europe/London",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:24.438681+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

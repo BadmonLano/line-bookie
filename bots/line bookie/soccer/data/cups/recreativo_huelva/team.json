@@ -1,0 +1,761 @@
+{
+ "team_key": "recreativo_huelva",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Recreativo Huelva",
+ "abbrev": "HUE",
+ "espn_team_id": "2571",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Jerónimo Lario",
+   "slug": "jeronimo_lario",
+   "espn_player_id": "214293",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Fernández Rodríguez",
+   "slug": "manuel_fernandez_rodriguez",
+   "espn_player_id": "3104275",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fernando Padilla Pasión",
+   "slug": "fernando_padilla_pasion",
+   "espn_player_id": "3134917",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Bonaque",
+   "slug": "manuel_bonaque",
+   "espn_player_id": "169049",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Carlos",
+   "slug": "jose_carlos",
+   "espn_player_id": "202603",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ignacio Ruiz",
+   "slug": "ignacio_ruiz",
+   "espn_player_id": "311340",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Roan Riera",
+   "slug": "roan_riera",
+   "espn_player_id": "331781",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Charbel Wehbe",
+   "slug": "charbel_wehbe",
+   "espn_player_id": "362231",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Néstor Senra",
+   "slug": "nestor_senra",
+   "espn_player_id": "370075",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Carrasco",
+   "slug": "alex_carrasco",
+   "espn_player_id": "394954",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mikel Montero Antúnez",
+   "slug": "mikel_montero_antunez",
+   "espn_player_id": "3134710",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Benito Mancera",
+   "slug": "ivan_benito_mancera",
+   "espn_player_id": "3134916",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Bernal",
+   "slug": "alex_bernal",
+   "espn_player_id": "176546",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pol Prats",
+   "slug": "pol_prats",
+   "espn_player_id": "271637",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Dasilva Rodríguez",
+   "slug": "luis_dasilva_rodriguez",
+   "espn_player_id": "359403",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Antonio Segura",
+   "slug": "juan_antonio_segura",
+   "espn_player_id": "375320",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Paolo Romero",
+   "slug": "paolo_romero",
+   "espn_player_id": "376160",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mateo Izaguirre",
+   "slug": "mateo_izaguirre",
+   "espn_player_id": "418570",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto Vela Serrano",
+   "slug": "alberto_vela_serrano",
+   "espn_player_id": "3104282",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo López Vargas",
+   "slug": "hugo_lopez_vargas",
+   "espn_player_id": "3111396",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aitor García",
+   "slug": "aitor_garcia",
+   "espn_player_id": "170562",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Leandro Martínez",
+   "slug": "leandro_martinez",
+   "espn_player_id": "240864",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Agustín Alonso",
+   "slug": "agustin_alonso",
+   "espn_player_id": "250012",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Matías Chavarría",
+   "slug": "matias_chavarria",
+   "espn_player_id": "331726",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Marín Díaz",
+   "slug": "alejandro_marin_diaz",
+   "espn_player_id": "332084",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samu Cortés",
+   "slug": "samu_cortes",
+   "espn_player_id": "398367",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Pecellin Garcia",
+   "slug": "david_pecellin_garcia",
+   "espn_player_id": "3104269",
+   "current_team": "recreativo_huelva",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Jerónimo Lario",
+   "position": "G"
+  },
+  {
+   "name": "Manuel Fernández Rodríguez",
+   "position": "G"
+  },
+  {
+   "name": "Fernando Padilla Pasión",
+   "position": "G"
+  },
+  {
+   "name": "Manuel Bonaque",
+   "position": "D"
+  },
+  {
+   "name": "José Carlos",
+   "position": "D"
+  },
+  {
+   "name": "Ignacio Ruiz",
+   "position": "D"
+  },
+  {
+   "name": "Roan Riera",
+   "position": "D"
+  },
+  {
+   "name": "Charbel Wehbe",
+   "position": "D"
+  },
+  {
+   "name": "Néstor Senra",
+   "position": "D"
+  },
+  {
+   "name": "Álex Carrasco",
+   "position": "D"
+  },
+  {
+   "name": "Mikel Montero Antúnez",
+   "position": "D"
+  },
+  {
+   "name": "Iván Benito Mancera",
+   "position": "D"
+  },
+  {
+   "name": "Álex Bernal",
+   "position": "M"
+  },
+  {
+   "name": "Pol Prats",
+   "position": "M"
+  },
+  {
+   "name": "Luis Dasilva Rodríguez",
+   "position": "M"
+  },
+  {
+   "name": "Juan Antonio Segura",
+   "position": "M"
+  },
+  {
+   "name": "Paolo Romero",
+   "position": "M"
+  },
+  {
+   "name": "Mateo Izaguirre",
+   "position": "M"
+  },
+  {
+   "name": "Alberto Vela Serrano",
+   "position": "M"
+  },
+  {
+   "name": "Hugo López Vargas",
+   "position": "M"
+  },
+  {
+   "name": "Aitor García",
+   "position": "F"
+  },
+  {
+   "name": "Leandro Martínez",
+   "position": "F"
+  },
+  {
+   "name": "Agustín Alonso",
+   "position": "F"
+  },
+  {
+   "name": "Matías Chavarría",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Marín Díaz",
+   "position": "F"
+  },
+  {
+   "name": "Samu Cortés",
+   "position": "F"
+  },
+  {
+   "name": "David Pecellin Garcia",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Recreativo Huelva",
+  "built": "2026-10-26T17:17:03.724497-04:00"
+ },
+ "key_players": [
+  "Manuel Bonaque",
+  "José Carlos",
+  "Ignacio Ruiz"
+ ],
+ "keeper": "Jerónimo Lario",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:04.742400-04:00"
+}

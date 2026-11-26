@@ -1,0 +1,680 @@
+{
+ "team_key": "bayonne",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Bayonne",
+ "abbrev": "BAY",
+ "espn_team_id": "7733",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Charly Jan",
+   "slug": "charly_jan",
+   "espn_player_id": "305553",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxime Debove",
+   "slug": "maxime_debove",
+   "espn_player_id": "3130472",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youssouf Koné",
+   "slug": "youssouf_kone",
+   "espn_player_id": "187905",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Byani Mpata Lama",
+   "slug": "byani_mpata_lama",
+   "espn_player_id": "362574",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jonathan Abonckelet",
+   "slug": "jonathan_abonckelet",
+   "espn_player_id": "378212",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Robin Verhaeghe",
+   "slug": "robin_verhaeghe",
+   "espn_player_id": "389337",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Glenn Younousse",
+   "slug": "glenn_younousse",
+   "espn_player_id": "397407",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sacha Inquel",
+   "slug": "sacha_inquel",
+   "espn_player_id": "415342",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Manech Billy",
+   "slug": "manech_billy",
+   "espn_player_id": "3130541",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathias Lavenette",
+   "slug": "mathias_lavenette",
+   "espn_player_id": "3130542",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Dos Santos",
+   "slug": "enzo_dos_santos",
+   "espn_player_id": "3134750",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nassim Habib Ranem",
+   "slug": "nassim_habib_ranem",
+   "espn_player_id": "3144690",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Charles-Elie Laprévotte",
+   "slug": "charles_elie_laprevotte",
+   "espn_player_id": "193234",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tim Rey",
+   "slug": "tim_rey",
+   "espn_player_id": "344522",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierre Jouan",
+   "slug": "pierre_jouan",
+   "espn_player_id": "364711",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mario Fortunato",
+   "slug": "mario_fortunato",
+   "espn_player_id": "371670",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Beimarse Tankiev",
+   "slug": "beimarse_tankiev",
+   "espn_player_id": "415329",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mehdi Nfati",
+   "slug": "mehdi_nfati",
+   "espn_player_id": "3120957",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nail Kheroua",
+   "slug": "nail_kheroua",
+   "espn_player_id": "3130544",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gabriel Andrieu",
+   "slug": "gabriel_andrieu",
+   "espn_player_id": "3138808",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Idrissa Camara",
+   "slug": "idrissa_camara",
+   "espn_player_id": "235183",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noa Savignac",
+   "slug": "noa_savignac",
+   "espn_player_id": "346581",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jibril Othman",
+   "slug": "jibril_othman",
+   "espn_player_id": "352549",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nohan Traore",
+   "slug": "nohan_traore",
+   "espn_player_id": "3130543",
+   "current_team": "bayonne",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Charly Jan",
+   "position": "G"
+  },
+  {
+   "name": "Maxime Debove",
+   "position": "G"
+  },
+  {
+   "name": "Youssouf Koné",
+   "position": "D"
+  },
+  {
+   "name": "Byani Mpata Lama",
+   "position": "D"
+  },
+  {
+   "name": "Jonathan Abonckelet",
+   "position": "D"
+  },
+  {
+   "name": "Robin Verhaeghe",
+   "position": "D"
+  },
+  {
+   "name": "Glenn Younousse",
+   "position": "D"
+  },
+  {
+   "name": "Sacha Inquel",
+   "position": "D"
+  },
+  {
+   "name": "Manech Billy",
+   "position": "D"
+  },
+  {
+   "name": "Mathias Lavenette",
+   "position": "D"
+  },
+  {
+   "name": "Enzo Dos Santos",
+   "position": "D"
+  },
+  {
+   "name": "Nassim Habib Ranem",
+   "position": "D"
+  },
+  {
+   "name": "Charles-Elie Laprévotte",
+   "position": "M"
+  },
+  {
+   "name": "Tim Rey",
+   "position": "M"
+  },
+  {
+   "name": "Pierre Jouan",
+   "position": "M"
+  },
+  {
+   "name": "Mario Fortunato",
+   "position": "M"
+  },
+  {
+   "name": "Beimarse Tankiev",
+   "position": "M"
+  },
+  {
+   "name": "Mehdi Nfati",
+   "position": "M"
+  },
+  {
+   "name": "Nail Kheroua",
+   "position": "M"
+  },
+  {
+   "name": "Gabriel Andrieu",
+   "position": "M"
+  },
+  {
+   "name": "Idrissa Camara",
+   "position": "F"
+  },
+  {
+   "name": "Noa Savignac",
+   "position": "F"
+  },
+  {
+   "name": "Jibril Othman",
+   "position": "F"
+  },
+  {
+   "name": "Nohan Traore",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Bayonne",
+  "built": "2026-11-12T19:02:38.289516-05:00"
+ },
+ "key_players": [
+  "Youssouf Koné",
+  "Byani Mpata Lama",
+  "Jonathan Abonckelet"
+ ],
+ "keeper": "Charly Jan",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:02:39.322782-05:00"
+}

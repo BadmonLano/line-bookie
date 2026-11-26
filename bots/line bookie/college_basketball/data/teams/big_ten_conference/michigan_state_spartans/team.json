@@ -1,0 +1,623 @@
+{
+ "team_key": "michigan_state_spartans",
+ "display_name": "Michigan State Spartans",
+ "abbrev": "MSU",
+ "espn_team_id": "127",
+ "conference": "Big Ten Conference",
+ "conference_key": "big_ten_conference",
+ "location": "Michigan State",
+ "roster_size": 15,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401924856",
+   "week": null,
+   "date_utc": "2026-11-03T00:00Z",
+   "name": "Quinnipiac Bobcats at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2514",
+   "away": "QUIN",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401925754",
+   "week": null,
+   "date_utc": "2026-11-06T01:00Z",
+   "name": "Toledo Rockets at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2649",
+   "away": "TOL",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909564",
+   "week": null,
+   "date_utc": "2026-11-11T00:00Z",
+   "name": "Michigan State Spartans at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "United Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401925755",
+   "week": null,
+   "date_utc": "2026-11-14T00:00Z",
+   "name": "Northern Iowa Panthers at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2460",
+   "away": "UNI",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401906851",
+   "week": null,
+   "date_utc": "2026-11-18T02:00Z",
+   "name": "Michigan State Spartans at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Food City Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401925756",
+   "week": null,
+   "date_utc": "2026-11-21T17:00Z",
+   "name": "Detroit Mercy Titans at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2174",
+   "away": "DETM",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401925757",
+   "week": null,
+   "date_utc": "2026-11-26T21:30Z",
+   "name": "Arkansas Razorbacks at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "8",
+   "away": "ARK",
+   "venue": "Little Caesars Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921877",
+   "week": null,
+   "date_utc": "2026-12-02T23:30Z",
+   "name": "Minnesota Golden Gophers at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "135",
+   "away": "MINN",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401925758",
+   "week": null,
+   "date_utc": "2026-12-05T19:30Z",
+   "name": "Drake Bulldogs at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2181",
+   "away": "DRKE",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921886",
+   "week": null,
+   "date_utc": "2026-12-10T01:30Z",
+   "name": "Michigan State Spartans at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401924813",
+   "week": null,
+   "date_utc": "2026-12-12T19:00Z",
+   "name": "Merrimack Warriors at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2771",
+   "away": "MRMK",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921675",
+   "week": null,
+   "date_utc": "2026-12-19T19:00Z",
+   "name": "Gonzaga Bulldogs at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2250",
+   "away": "GONZ",
+   "venue": "Acrisure Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401925759",
+   "week": null,
+   "date_utc": "2026-12-22T23:00Z",
+   "name": "Oakland Golden Grizzlies at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2473",
+   "away": "OAK",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921190",
+   "week": null,
+   "date_utc": "2026-12-30T01:00Z",
+   "name": "Pennsylvania Quakers at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "219",
+   "away": "PENN",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921896",
+   "week": null,
+   "date_utc": "2027-01-02T20:45Z",
+   "name": "Michigan State Spartans at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921902",
+   "week": null,
+   "date_utc": "2027-01-05T23:30Z",
+   "name": "Washington Huskies at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "264",
+   "away": "WASH",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921911",
+   "week": null,
+   "date_utc": "2027-01-10T01:00Z",
+   "name": "Michigan State Spartans at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Pauley Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921917",
+   "week": null,
+   "date_utc": "2027-01-13T03:00Z",
+   "name": "Michigan State Spartans at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Galen Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921921",
+   "week": null,
+   "date_utc": "2027-01-16T21:00Z",
+   "name": "Oregon Ducks at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2483",
+   "away": "ORE",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921934",
+   "week": null,
+   "date_utc": "2027-01-23T18:00Z",
+   "name": "Michigan State Spartans at Ohio State Buckeyes",
+   "home_id": "194",
+   "home": "OSU",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Schottenstein Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921939",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Penn State Nittany Lions at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "213",
+   "away": "PSU",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921948",
+   "week": null,
+   "date_utc": "2027-01-30T05:00Z",
+   "name": "Purdue Boilermakers at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "2509",
+   "away": "PUR",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921953",
+   "week": null,
+   "date_utc": "2027-02-03T00:00Z",
+   "name": "Maryland Terrapins at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921956",
+   "week": null,
+   "date_utc": "2027-02-06T01:00Z",
+   "name": "Illinois Fighting Illini at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "State Farm Center",
+   "neutral": true,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921966",
+   "week": null,
+   "date_utc": "2027-02-10T23:30Z",
+   "name": "Rutgers Scarlet Knights at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "164",
+   "away": "RUTG",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921970",
+   "week": null,
+   "date_utc": "2027-02-13T18:00Z",
+   "name": "Michigan State Spartans at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921976",
+   "week": null,
+   "date_utc": "2027-02-17T02:00Z",
+   "name": "Michigan State Spartans at Iowa Hawkeyes",
+   "home_id": "2294",
+   "home": "IOWA",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Carver-Hawkeye Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921983",
+   "week": null,
+   "date_utc": "2027-02-21T01:00Z",
+   "name": "Nebraska Cornhuskers at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921797",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "Michigan State Spartans at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921997",
+   "week": null,
+   "date_utc": "2027-02-27T01:00Z",
+   "name": "Michigan Wolverines at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401922005",
+   "week": null,
+   "date_utc": "2027-03-03T01:30Z",
+   "name": "Michigan State Spartans at Northwestern Wildcats",
+   "home_id": "77",
+   "home": "NU",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Welsh-Ryan Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921872",
+   "week": null,
+   "date_utc": "2027-03-06T20:45Z",
+   "name": "Wisconsin Badgers at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "275",
+   "away": "WIS",
+   "venue": "Breslin Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

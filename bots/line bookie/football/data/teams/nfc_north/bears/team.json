@@ -1,0 +1,323 @@
+{
+ "team_key": "bears",
+ "display_name": "Chicago Bears",
+ "abbrev": "CHI",
+ "espn_team_id": "3",
+ "conference": "NFC",
+ "division": "NFC North",
+ "division_key": "nfc_north",
+ "location": "Chicago",
+ "roster_size": 82,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872661",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Chicago Bears at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "37",
+   "away_score": "59",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872937",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Minnesota Vikings at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "9",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872963",
+   "week": 3,
+   "date_utc": "2026-09-29T00:15Z",
+   "name": "Philadelphia Eagles at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "21",
+   "away": "PHI",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "7",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401872972",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "New York Jets at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "12",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872990",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Chicago Bears at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "7",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872999",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Chicago Bears at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873010",
+   "week": 7,
+   "date_utc": "2026-10-23T00:15Z",
+   "name": "New England Patriots at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "24",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873036",
+   "week": 8,
+   "date_utc": "2026-11-03T01:15Z",
+   "name": "Chicago Bears at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873050",
+   "week": 9,
+   "date_utc": "2026-11-09T01:20Z",
+   "name": "Tampa Bay Buccaneers at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873071",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "New Orleans Saints at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873081",
+   "week": 12,
+   "date_utc": "2026-11-26T18:00Z",
+   "name": "Chicago Bears at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873100",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Jacksonville Jaguars at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "30",
+   "away": "JAX",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873111",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Chicago Bears at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873126",
+   "week": 15,
+   "date_utc": "2026-12-20T01:20Z",
+   "name": "Chicago Bears at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873141",
+   "week": 16,
+   "date_utc": "2026-12-25T18:00Z",
+   "name": "Green Bay Packers at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401873169",
+   "week": 17,
+   "date_utc": "2027-01-03T21:25Z",
+   "name": "Detroit Lions at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873173",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Chicago Bears at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

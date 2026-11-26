@@ -1,0 +1,896 @@
+{
+ "team_key": "forest_green_rovers",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Forest Green Rovers",
+ "abbrev": "FGR",
+ "espn_team_id": "282",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Ethan Ross",
+   "slug": "ethan_ross",
+   "espn_player_id": "229761",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke McNicholas",
+   "slug": "luke_mcnicholas",
+   "espn_player_id": "321395",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "12",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Fiachra Pagel",
+   "slug": "fiachra_pagel",
+   "espn_player_id": "364577",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Emeka Obi",
+   "slug": "emeka_obi",
+   "espn_player_id": "30011",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tom Mcintyre",
+   "slug": "tom_mcintyre",
+   "espn_player_id": "243402",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Filozofe Mabete",
+   "slug": "filozofe_mabete",
+   "espn_player_id": "326200",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kelvin Abrefa",
+   "slug": "kelvin_abrefa",
+   "espn_player_id": "330440",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Freddie Sass",
+   "slug": "freddie_sass",
+   "espn_player_id": "406300",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kyle Ajayi",
+   "slug": "kyle_ajayi",
+   "espn_player_id": "412479",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Stephen Walsh",
+   "slug": "stephen_walsh",
+   "espn_player_id": "152995",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Nick Haughton",
+   "slug": "nick_haughton",
+   "espn_player_id": "203043",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kyle McAllister",
+   "slug": "kyle_mcallister",
+   "espn_player_id": "233147",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tre Pemberton",
+   "slug": "tre_pemberton",
+   "espn_player_id": "246932",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Neil Kengni",
+   "slug": "neil_kengni",
+   "espn_player_id": "250150",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tate Campbell",
+   "slug": "tate_campbell",
+   "espn_player_id": "312325",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Oliver Ewing",
+   "slug": "oliver_ewing",
+   "espn_player_id": "330604",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Max Robson",
+   "slug": "max_robson",
+   "espn_player_id": "346809",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jayden Clarke",
+   "slug": "jayden_clarke",
+   "espn_player_id": "357754",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Gabriel Kircough",
+   "slug": "gabriel_kircough",
+   "espn_player_id": "365231",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kyle Kelly",
+   "slug": "kyle_kelly",
+   "espn_player_id": "375736",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Adeteye Gbadehan",
+   "slug": "adeteye_gbadehan",
+   "espn_player_id": "388838",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Will Grigg",
+   "slug": "will_grigg",
+   "espn_player_id": "130098",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "James Berry",
+   "slug": "james_berry",
+   "espn_player_id": "141845",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Omari Patrick",
+   "slug": "omari_patrick",
+   "espn_player_id": "231457",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kairo Mitchell",
+   "slug": "kairo_mitchell",
+   "espn_player_id": "243390",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "D'Mani Bughail-Mellor",
+   "slug": "d_mani_bughail_mellor",
+   "espn_player_id": "291439",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Brian Ifeanyi",
+   "slug": "brian_ifeanyi",
+   "espn_player_id": "306856",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Mees Rijks",
+   "slug": "mees_rijks",
+   "espn_player_id": "312358",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ricardo Rees",
+   "slug": "ricardo_rees",
+   "espn_player_id": "330480",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Sean Etaluku",
+   "slug": "sean_etaluku",
+   "espn_player_id": "366846",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jose Marquez",
+   "slug": "jose_marquez",
+   "espn_player_id": "393886",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Osude",
+   "slug": "josh_osude",
+   "espn_player_id": "402472",
+   "current_team": "forest_green_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ethan Ross",
+   "position": "G"
+  },
+  {
+   "name": "Luke McNicholas",
+   "position": "G"
+  },
+  {
+   "name": "Fiachra Pagel",
+   "position": "G"
+  },
+  {
+   "name": "Emeka Obi",
+   "position": "D"
+  },
+  {
+   "name": "Tom Mcintyre",
+   "position": "D"
+  },
+  {
+   "name": "Filozofe Mabete",
+   "position": "D"
+  },
+  {
+   "name": "Kelvin Abrefa",
+   "position": "D"
+  },
+  {
+   "name": "Freddie Sass",
+   "position": "D"
+  },
+  {
+   "name": "Kyle Ajayi",
+   "position": "D"
+  },
+  {
+   "name": "Stephen Walsh",
+   "position": "M"
+  },
+  {
+   "name": "Nick Haughton",
+   "position": "M"
+  },
+  {
+   "name": "Kyle McAllister",
+   "position": "M"
+  },
+  {
+   "name": "Tre Pemberton",
+   "position": "M"
+  },
+  {
+   "name": "Neil Kengni",
+   "position": "M"
+  },
+  {
+   "name": "Tate Campbell",
+   "position": "M"
+  },
+  {
+   "name": "Oliver Ewing",
+   "position": "M"
+  },
+  {
+   "name": "Max Robson",
+   "position": "M"
+  },
+  {
+   "name": "Jayden Clarke",
+   "position": "M"
+  },
+  {
+   "name": "Gabriel Kircough",
+   "position": "M"
+  },
+  {
+   "name": "Kyle Kelly",
+   "position": "M"
+  },
+  {
+   "name": "Adeteye Gbadehan",
+   "position": "M"
+  },
+  {
+   "name": "Will Grigg",
+   "position": "F"
+  },
+  {
+   "name": "James Berry",
+   "position": "F"
+  },
+  {
+   "name": "Omari Patrick",
+   "position": "F"
+  },
+  {
+   "name": "Kairo Mitchell",
+   "position": "F"
+  },
+  {
+   "name": "D'Mani Bughail-Mellor",
+   "position": "F"
+  },
+  {
+   "name": "Brian Ifeanyi",
+   "position": "F"
+  },
+  {
+   "name": "Mees Rijks",
+   "position": "F"
+  },
+  {
+   "name": "Ricardo Rees",
+   "position": "F"
+  },
+  {
+   "name": "Sean Etaluku",
+   "position": "F"
+  },
+  {
+   "name": "Jose Marquez",
+   "position": "F"
+  },
+  {
+   "name": "Josh Osude",
+   "position": "F"
+  }
+ ],
+ "roster_size": 32,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4862,
+  "def": 2.0566,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Forest Green Rovers",
+  "built": "2026-10-26T17:20:59.614997-04:00"
+ },
+ "key_players": [
+  "Emeka Obi",
+  "Tom Mcintyre",
+  "Filozofe Mabete"
+ ],
+ "keeper": "Ethan Ross",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:21:02.875385-04:00"
+}

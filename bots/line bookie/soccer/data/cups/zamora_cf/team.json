@@ -1,0 +1,761 @@
+{
+ "team_key": "zamora_cf",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Zamora CF",
+ "abbrev": "ZAM",
+ "espn_team_id": "17565",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Iker Piedra",
+   "slug": "iker_piedra",
+   "espn_player_id": "319433",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fran Arbol",
+   "slug": "fran_arbol",
+   "espn_player_id": "371563",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro",
+   "slug": "alvaro",
+   "espn_player_id": "375972",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "26",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iago Indias",
+   "slug": "iago_indias",
+   "espn_player_id": "285347",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eudald Vergés",
+   "slug": "eudald_verges",
+   "espn_player_id": "300269",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Unai Dufur",
+   "slug": "unai_dufur",
+   "espn_player_id": "304182",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aleix Gorjón",
+   "slug": "aleix_gorjon",
+   "espn_player_id": "333119",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Luengo",
+   "slug": "luis_luengo",
+   "espn_player_id": "333325",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guillem Rodríguez",
+   "slug": "guillem_rodriguez",
+   "espn_player_id": "338152",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Moreno",
+   "slug": "diego_moreno",
+   "espn_player_id": "356771",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eric Gómez",
+   "slug": "eric_gomez",
+   "espn_player_id": "373774",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Albert",
+   "slug": "jose_albert",
+   "espn_player_id": "389346",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mayoro Cherif Ndiaye",
+   "slug": "mayoro_cherif_ndiaye",
+   "espn_player_id": "3144263",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Hidalgo",
+   "slug": "alex_hidalgo",
+   "espn_player_id": "76142",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Ramos Blanco",
+   "slug": "carlos_ramos_blanco",
+   "espn_player_id": "197274",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Isaiah Navarro",
+   "slug": "isaiah_navarro",
+   "espn_player_id": "336584",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juanje",
+   "slug": "juanje",
+   "espn_player_id": "375803",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mauro Costa",
+   "slug": "mauro_costa",
+   "espn_player_id": "397864",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Alonso Hernando",
+   "slug": "alvaro_alonso_hernando",
+   "espn_player_id": "3133019",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Paolo Sula Cret",
+   "slug": "paolo_sula_cret",
+   "espn_player_id": "3134442",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Losada",
+   "slug": "mario_losada",
+   "espn_player_id": "288908",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaime Sancho",
+   "slug": "jaime_sancho",
+   "espn_player_id": "308135",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Carbonell",
+   "slug": "javier_carbonell",
+   "espn_player_id": "354464",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fabián Urzain",
+   "slug": "fabian_urzain",
+   "espn_player_id": "375441",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pau Mascaró",
+   "slug": "pau_mascaro",
+   "espn_player_id": "376162",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Izan Yurrieta",
+   "slug": "izan_yurrieta",
+   "espn_player_id": "396481",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Fernández Pérez",
+   "slug": "daniel_fernandez_perez",
+   "espn_player_id": "3132502",
+   "current_team": "zamora_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Iker Piedra",
+   "position": "G"
+  },
+  {
+   "name": "Fran Arbol",
+   "position": "G"
+  },
+  {
+   "name": "Álvaro",
+   "position": "G"
+  },
+  {
+   "name": "Iago Indias",
+   "position": "D"
+  },
+  {
+   "name": "Eudald Vergés",
+   "position": "D"
+  },
+  {
+   "name": "Unai Dufur",
+   "position": "D"
+  },
+  {
+   "name": "Aleix Gorjón",
+   "position": "D"
+  },
+  {
+   "name": "Luis Luengo",
+   "position": "D"
+  },
+  {
+   "name": "Guillem Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "Diego Moreno",
+   "position": "D"
+  },
+  {
+   "name": "Eric Gómez",
+   "position": "D"
+  },
+  {
+   "name": "José Albert",
+   "position": "D"
+  },
+  {
+   "name": "Mayoro Cherif Ndiaye",
+   "position": "D"
+  },
+  {
+   "name": "Álex Hidalgo",
+   "position": "M"
+  },
+  {
+   "name": "Carlos Ramos Blanco",
+   "position": "M"
+  },
+  {
+   "name": "Isaiah Navarro",
+   "position": "M"
+  },
+  {
+   "name": "Juanje",
+   "position": "M"
+  },
+  {
+   "name": "Mauro Costa",
+   "position": "M"
+  },
+  {
+   "name": "Álvaro Alonso Hernando",
+   "position": "M"
+  },
+  {
+   "name": "Paolo Sula Cret",
+   "position": "M"
+  },
+  {
+   "name": "Mario Losada",
+   "position": "F"
+  },
+  {
+   "name": "Jaime Sancho",
+   "position": "F"
+  },
+  {
+   "name": "Javier Carbonell",
+   "position": "F"
+  },
+  {
+   "name": "Fabián Urzain",
+   "position": "F"
+  },
+  {
+   "name": "Pau Mascaró",
+   "position": "F"
+  },
+  {
+   "name": "Izan Yurrieta",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Fernández Pérez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Zamora CF",
+  "built": "2026-10-26T17:17:18.586529-04:00"
+ },
+ "key_players": [
+  "Iago Indias",
+  "Eudald Vergés",
+  "Unai Dufur"
+ ],
+ "keeper": "Iker Piedra",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:19.650465-04:00"
+}

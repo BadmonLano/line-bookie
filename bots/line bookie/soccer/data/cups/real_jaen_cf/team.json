@@ -1,0 +1,761 @@
+{
+ "team_key": "real_jaen_cf",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Real Jaen CF",
+ "abbrev": "JAEN",
+ "espn_team_id": "5401",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Salvi",
+   "slug": "salvi",
+   "espn_player_id": "331882",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaime",
+   "slug": "jaime",
+   "espn_player_id": "413510",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rubén Moreno Martos",
+   "slug": "ruben_moreno_martos",
+   "espn_player_id": "3124902",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Perez",
+   "slug": "alejandro_perez",
+   "espn_player_id": "37448",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javi Moyano",
+   "slug": "javi_moyano",
+   "espn_player_id": "188191",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 40,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mauro Cabello Marín",
+   "slug": "mauro_cabello_marin",
+   "espn_player_id": "200041",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaume Pol",
+   "slug": "jaume_pol",
+   "espn_player_id": "323836",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Cristian Pehlivanov",
+   "slug": "cristian_pehlivanov",
+   "espn_player_id": "397544",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Seydou Fall",
+   "slug": "seydou_fall",
+   "espn_player_id": "409384",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Gómez",
+   "slug": "david_gomez",
+   "espn_player_id": "413634",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Márquez",
+   "slug": "david_marquez",
+   "espn_player_id": "413656",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo González Romero",
+   "slug": "pablo_gonzalez_romero",
+   "espn_player_id": "3124904",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Francisco Gallego",
+   "slug": "francisco_gallego",
+   "espn_player_id": "80637",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Fuentes",
+   "slug": "diego_fuentes",
+   "espn_player_id": "150191",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Martos",
+   "slug": "mario_martos",
+   "espn_player_id": "188186",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrian Paz Godino",
+   "slug": "adrian_paz_godino",
+   "espn_player_id": "193135",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Serrano",
+   "slug": "david_serrano",
+   "espn_player_id": "225851",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Antonio Caballero",
+   "slug": "antonio_caballero",
+   "espn_player_id": "250308",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Óscar Lozano",
+   "slug": "oscar_lozano",
+   "espn_player_id": "268981",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nacho Castillo",
+   "slug": "nacho_castillo",
+   "espn_player_id": "347331",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Busi",
+   "slug": "busi",
+   "espn_player_id": "353962",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mohamed Sanhaji Brahami",
+   "slug": "mohamed_sanhaji_brahami",
+   "espn_player_id": "242854",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Polo",
+   "slug": "carlos_polo",
+   "espn_player_id": "246713",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mouhamadou Keita",
+   "slug": "mouhamadou_keita",
+   "espn_player_id": "300461",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Álvarez",
+   "slug": "jose_alvarez",
+   "espn_player_id": "353810",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marco Siverio Toro",
+   "slug": "marco_siverio_toro",
+   "espn_player_id": "358527",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Yanis Senhadji",
+   "slug": "yanis_senhadji",
+   "espn_player_id": "386257",
+   "current_team": "real_jaen_cf",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Salvi",
+   "position": "G"
+  },
+  {
+   "name": "Jaime",
+   "position": "G"
+  },
+  {
+   "name": "Rubén Moreno Martos",
+   "position": "G"
+  },
+  {
+   "name": "Alejandro Perez",
+   "position": "D"
+  },
+  {
+   "name": "Javi Moyano",
+   "position": "D"
+  },
+  {
+   "name": "Mauro Cabello Marín",
+   "position": "D"
+  },
+  {
+   "name": "Jaume Pol",
+   "position": "D"
+  },
+  {
+   "name": "Cristian Pehlivanov",
+   "position": "D"
+  },
+  {
+   "name": "Seydou Fall",
+   "position": "D"
+  },
+  {
+   "name": "David Gómez",
+   "position": "D"
+  },
+  {
+   "name": "David Márquez",
+   "position": "D"
+  },
+  {
+   "name": "Pablo González Romero",
+   "position": "D"
+  },
+  {
+   "name": "Francisco Gallego",
+   "position": "M"
+  },
+  {
+   "name": "Diego Fuentes",
+   "position": "M"
+  },
+  {
+   "name": "Mario Martos",
+   "position": "M"
+  },
+  {
+   "name": "Adrian Paz Godino",
+   "position": "M"
+  },
+  {
+   "name": "David Serrano",
+   "position": "M"
+  },
+  {
+   "name": "Antonio Caballero",
+   "position": "M"
+  },
+  {
+   "name": "Óscar Lozano",
+   "position": "M"
+  },
+  {
+   "name": "Nacho Castillo",
+   "position": "M"
+  },
+  {
+   "name": "Busi",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Sanhaji Brahami",
+   "position": "F"
+  },
+  {
+   "name": "Carlos Polo",
+   "position": "F"
+  },
+  {
+   "name": "Mouhamadou Keita",
+   "position": "F"
+  },
+  {
+   "name": "José Álvarez",
+   "position": "F"
+  },
+  {
+   "name": "Marco Siverio Toro",
+   "position": "F"
+  },
+  {
+   "name": "Yanis Senhadji",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4797,
+  "def": 2.0845,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Real Jaen CF",
+  "built": "2026-10-26T17:17:49.967222-04:00"
+ },
+ "key_players": [
+  "Alejandro Perez",
+  "Javi Moyano",
+  "Mauro Cabello Marín"
+ ],
+ "keeper": "Salvi",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:50.992540-04:00"
+}

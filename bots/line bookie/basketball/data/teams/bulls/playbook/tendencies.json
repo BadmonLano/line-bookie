@@ -1,0 +1,31 @@
+{
+  "team": "bulls",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net -31.2 (off 100.4, def 131.6), pace 105.8"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -51.4 over 5 games, off 95.0, TOV% 0.05"
+  ],
+  "situational": [
+    "transition 23% of possessions (+5 vs lg)",
+    "shot diet: rim 35%, mid 8%, 3PA 46% (corner 13%)",
+    "pull-up 18 / catch-and-shoot 32 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

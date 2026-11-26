@@ -1,0 +1,31 @@
+{
+  "team": "nuggets",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +10.8 (off 121.3, def 110.5), pace 99.4"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net +12.1 over 4 games, off 100.0, TOV% 0.133"
+  ],
+  "situational": [
+    "transition 16% of possessions (-2 vs lg)",
+    "shot diet: rim 27%, mid 16%, 3PA 38% (corner 13%)",
+    "pull-up 19 / catch-and-shoot 24 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

@@ -1,0 +1,1075 @@
+{
+ "team_key": "inter_d_escaldes",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Inter D'Escaldes",
+ "abbrev": "IDE",
+ "espn_team_id": "20703",
+ "espn_slug": "inter_descaldes",
+ "domestic_league": null,
+ "domestic_league_name": "UEFA Conference League",
+ "comps": [
+  "UECL"
+ ],
+ "squad": [
+  {
+   "name": "Javier Díaz",
+   "slug": "javier_diaz",
+   "espn_player_id": "96595",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 14.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Pol",
+   "slug": "pol",
+   "espn_player_id": "166785",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Juan David Terrádez Becerra",
+   "slug": "juan_david_terradez_becerra",
+   "espn_player_id": "3102142",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Rodrigo Rosária Fernandes",
+   "slug": "rodrigo_rosaria_fernandes",
+   "espn_player_id": "3102253",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Marc Vargas",
+   "slug": "marc_vargas",
+   "espn_player_id": "78763",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Álex Sánchez",
+   "slug": "alex_sanchez",
+   "espn_player_id": "112048",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Jilmar Torres",
+   "slug": "jilmar_torres",
+   "espn_player_id": "196982",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Robin Lafarge",
+   "slug": "robin_lafarge",
+   "espn_player_id": "210415",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Jaouad Erraji",
+   "slug": "jaouad_erraji",
+   "espn_player_id": "300342",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Adri da Cunha",
+   "slug": "adri_da_cunha",
+   "espn_player_id": "326533",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Marc Rodríguez",
+   "slug": "marc_rodriguez",
+   "espn_player_id": "360927",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Anwar Hernández",
+   "slug": "anwar_hernandez",
+   "espn_player_id": "411685",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Mamadou Diaby",
+   "slug": "mamadou_diaby",
+   "espn_player_id": "413048",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Marc Jurado López",
+   "slug": "marc_jurado_lopez",
+   "espn_player_id": "3103781",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Victor Alonso",
+   "slug": "victor_alonso",
+   "espn_player_id": "75689",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Juan Cámara",
+   "slug": "juan_camara",
+   "espn_player_id": "174200",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Otegui",
+   "slug": "otegui",
+   "espn_player_id": "219166",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Maurizio Pochettino",
+   "slug": "maurizio_pochettino",
+   "espn_player_id": "296885",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Ángel Pérez",
+   "slug": "angel_perez",
+   "espn_player_id": "343289",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "David López",
+   "slug": "david_lopez",
+   "espn_player_id": "354456",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Pablo Molina",
+   "slug": "pablo_molina",
+   "espn_player_id": "385442",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Yerai Dávila",
+   "slug": "yerai_davila",
+   "espn_player_id": "413657",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Arnau Luque Martos",
+   "slug": "arnau_luque_martos",
+   "espn_player_id": "3099327",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "46",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Soule",
+   "slug": "soule",
+   "espn_player_id": "331929",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Faysal Choaib",
+   "slug": "faysal_choaib",
+   "espn_player_id": "344576",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Domi Berlanga",
+   "slug": "domi_berlanga",
+   "espn_player_id": "363935",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Rafinha",
+   "slug": "rafinha",
+   "espn_player_id": "387041",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "99",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Hugo de Miguel",
+   "slug": "hugo_de_miguel",
+   "espn_player_id": "405665",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "42",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Alex Prelado Leitao",
+   "slug": "alex_prelado_leitao",
+   "espn_player_id": "3099332",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Borja Arellano Monedero",
+   "slug": "borja_arellano_monedero",
+   "espn_player_id": "3099342",
+   "current_team": "inter_d_escaldes",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "70",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Javier Díaz",
+   "position": "G"
+  },
+  {
+   "name": "Pol",
+   "position": "G"
+  },
+  {
+   "name": "Juan David Terrádez Becerra",
+   "position": "G"
+  },
+  {
+   "name": "Rodrigo Rosária Fernandes",
+   "position": "G"
+  },
+  {
+   "name": "Marc Vargas",
+   "position": "D"
+  },
+  {
+   "name": "Álex Sánchez",
+   "position": "D"
+  },
+  {
+   "name": "Jilmar Torres",
+   "position": "D"
+  },
+  {
+   "name": "Robin Lafarge",
+   "position": "D"
+  },
+  {
+   "name": "Jaouad Erraji",
+   "position": "D"
+  },
+  {
+   "name": "Adri da Cunha",
+   "position": "D"
+  },
+  {
+   "name": "Marc Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "Anwar Hernández",
+   "position": "D"
+  },
+  {
+   "name": "Mamadou Diaby",
+   "position": "D"
+  },
+  {
+   "name": "Marc Jurado López",
+   "position": "D"
+  },
+  {
+   "name": "Victor Alonso",
+   "position": "M"
+  },
+  {
+   "name": "Juan Cámara",
+   "position": "M"
+  },
+  {
+   "name": "Otegui",
+   "position": "M"
+  },
+  {
+   "name": "Maurizio Pochettino",
+   "position": "M"
+  },
+  {
+   "name": "Ángel Pérez",
+   "position": "M"
+  },
+  {
+   "name": "David López",
+   "position": "M"
+  },
+  {
+   "name": "Pablo Molina",
+   "position": "M"
+  },
+  {
+   "name": "Yerai Dávila",
+   "position": "M"
+  },
+  {
+   "name": "Arnau Luque Martos",
+   "position": "M"
+  },
+  {
+   "name": "Soule",
+   "position": "F"
+  },
+  {
+   "name": "Faysal Choaib",
+   "position": "F"
+  },
+  {
+   "name": "Domi Berlanga",
+   "position": "F"
+  },
+  {
+   "name": "Rafinha",
+   "position": "F"
+  },
+  {
+   "name": "Hugo de Miguel",
+   "position": "F"
+  },
+  {
+   "name": "Alex Prelado Leitao",
+   "position": "F"
+  },
+  {
+   "name": "Borja Arellano Monedero",
+   "position": "F"
+  }
+ ],
+ "roster_size": 30,
+ "roster_source": "uefa.europa.conf",
+ "key_players": [
+  "Borja Arellano Monedero",
+  "Maurizio Pochettino",
+  "Pablo Molina"
+ ],
+ "keeper": "Javier Díaz",
+ "venue": {
+  "stadium": "Estadi Nacional d'Andorra",
+  "city": "Andorra la Vieja",
+  "country": "Andorra",
+  "lat": 42.508,
+  "lon": 1.521,
+  "tz": "Europe/Andorra",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule uefa.champions_qual"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:37.352706+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

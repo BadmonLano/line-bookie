@@ -1,0 +1,3096 @@
+{
+ "team_key": "guardians",
+ "display_name": "Cleveland Guardians",
+ "abbrev": "CLE",
+ "espn_team_id": "5",
+ "conference": "American League",
+ "division": "American League Central",
+ "division_key": "american_league_central",
+ "location": "Cleveland",
+ "roster_size": 26,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401893772",
+   "week": null,
+   "date_utc": "2027-03-25T04:00Z",
+   "name": "Cleveland Guardians at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893792",
+   "week": null,
+   "date_utc": "2027-03-27T04:00Z",
+   "name": "Cleveland Guardians at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893805",
+   "week": null,
+   "date_utc": "2027-03-28T04:00Z",
+   "name": "Cleveland Guardians at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893818",
+   "week": null,
+   "date_utc": "2027-03-29T04:00Z",
+   "name": "Cleveland Guardians at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893833",
+   "week": null,
+   "date_utc": "2027-03-30T04:00Z",
+   "name": "Cleveland Guardians at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893847",
+   "week": null,
+   "date_utc": "2027-03-31T04:00Z",
+   "name": "Cleveland Guardians at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893861",
+   "week": null,
+   "date_utc": "2027-04-01T04:00Z",
+   "name": "New York Yankees at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893870",
+   "week": null,
+   "date_utc": "2027-04-02T04:00Z",
+   "name": "New York Yankees at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893885",
+   "week": null,
+   "date_utc": "2027-04-03T04:00Z",
+   "name": "New York Yankees at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893900",
+   "week": null,
+   "date_utc": "2027-04-04T04:00Z",
+   "name": "New York Yankees at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893916",
+   "week": null,
+   "date_utc": "2027-04-05T04:00Z",
+   "name": "Seattle Mariners at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893930",
+   "week": null,
+   "date_utc": "2027-04-06T04:00Z",
+   "name": "Seattle Mariners at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893945",
+   "week": null,
+   "date_utc": "2027-04-07T04:00Z",
+   "name": "Seattle Mariners at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893959",
+   "week": null,
+   "date_utc": "2027-04-09T04:00Z",
+   "name": "Cleveland Guardians at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893974",
+   "week": null,
+   "date_utc": "2027-04-10T04:00Z",
+   "name": "Cleveland Guardians at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893989",
+   "week": null,
+   "date_utc": "2027-04-11T04:00Z",
+   "name": "Cleveland Guardians at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894011",
+   "week": null,
+   "date_utc": "2027-04-13T04:00Z",
+   "name": "Minnesota Twins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894026",
+   "week": null,
+   "date_utc": "2027-04-14T04:00Z",
+   "name": "Minnesota Twins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894041",
+   "week": null,
+   "date_utc": "2027-04-15T04:00Z",
+   "name": "Minnesota Twins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894052",
+   "week": null,
+   "date_utc": "2027-04-16T04:00Z",
+   "name": "Cleveland Guardians at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894067",
+   "week": null,
+   "date_utc": "2027-04-17T04:00Z",
+   "name": "Cleveland Guardians at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894082",
+   "week": null,
+   "date_utc": "2027-04-18T04:00Z",
+   "name": "Cleveland Guardians at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894095",
+   "week": null,
+   "date_utc": "2027-04-19T04:00Z",
+   "name": "Cleveland Guardians at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894104",
+   "week": null,
+   "date_utc": "2027-04-20T04:00Z",
+   "name": "Cleveland Guardians at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894119",
+   "week": null,
+   "date_utc": "2027-04-21T04:00Z",
+   "name": "Cleveland Guardians at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894132",
+   "week": null,
+   "date_utc": "2027-04-22T04:00Z",
+   "name": "Cleveland Guardians at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894146",
+   "week": null,
+   "date_utc": "2027-04-23T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894161",
+   "week": null,
+   "date_utc": "2027-04-24T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894176",
+   "week": null,
+   "date_utc": "2027-04-25T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894190",
+   "week": null,
+   "date_utc": "2027-04-26T04:00Z",
+   "name": "Colorado Rockies at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894203",
+   "week": null,
+   "date_utc": "2027-04-27T04:00Z",
+   "name": "Colorado Rockies at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894218",
+   "week": null,
+   "date_utc": "2027-04-28T04:00Z",
+   "name": "Colorado Rockies at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894238",
+   "week": null,
+   "date_utc": "2027-04-30T04:00Z",
+   "name": "Cleveland Guardians at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894253",
+   "week": null,
+   "date_utc": "2027-05-01T04:00Z",
+   "name": "Cleveland Guardians at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894268",
+   "week": null,
+   "date_utc": "2027-05-02T04:00Z",
+   "name": "Cleveland Guardians at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894281",
+   "week": null,
+   "date_utc": "2027-05-03T04:00Z",
+   "name": "Cleveland Guardians at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894294",
+   "week": null,
+   "date_utc": "2027-05-04T04:00Z",
+   "name": "Cleveland Guardians at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894309",
+   "week": null,
+   "date_utc": "2027-05-05T04:00Z",
+   "name": "Cleveland Guardians at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894333",
+   "week": null,
+   "date_utc": "2027-05-07T04:00Z",
+   "name": "Boston Red Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894348",
+   "week": null,
+   "date_utc": "2027-05-08T04:00Z",
+   "name": "Boston Red Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894363",
+   "week": null,
+   "date_utc": "2027-05-09T04:00Z",
+   "name": "Boston Red Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894389",
+   "week": null,
+   "date_utc": "2027-05-11T04:00Z",
+   "name": "Los Angeles Dodgers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894404",
+   "week": null,
+   "date_utc": "2027-05-12T04:00Z",
+   "name": "Los Angeles Dodgers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894417",
+   "week": null,
+   "date_utc": "2027-05-13T04:00Z",
+   "name": "Los Angeles Dodgers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894428",
+   "week": null,
+   "date_utc": "2027-05-14T04:00Z",
+   "name": "Cleveland Guardians at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894443",
+   "week": null,
+   "date_utc": "2027-05-15T04:00Z",
+   "name": "Cleveland Guardians at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894458",
+   "week": null,
+   "date_utc": "2027-05-16T04:00Z",
+   "name": "Cleveland Guardians at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894471",
+   "week": null,
+   "date_utc": "2027-05-17T04:00Z",
+   "name": "Cleveland Guardians at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894482",
+   "week": null,
+   "date_utc": "2027-05-18T04:00Z",
+   "name": "Cleveland Guardians at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894497",
+   "week": null,
+   "date_utc": "2027-05-19T04:00Z",
+   "name": "Cleveland Guardians at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894519",
+   "week": null,
+   "date_utc": "2027-05-21T04:00Z",
+   "name": "Baltimore Orioles at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894534",
+   "week": null,
+   "date_utc": "2027-05-22T04:00Z",
+   "name": "Baltimore Orioles at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894549",
+   "week": null,
+   "date_utc": "2027-05-23T04:00Z",
+   "name": "Baltimore Orioles at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894562",
+   "week": null,
+   "date_utc": "2027-05-24T04:00Z",
+   "name": "Los Angeles Angels at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894571",
+   "week": null,
+   "date_utc": "2027-05-25T04:00Z",
+   "name": "Los Angeles Angels at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894586",
+   "week": null,
+   "date_utc": "2027-05-26T04:00Z",
+   "name": "Los Angeles Angels at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894614",
+   "week": null,
+   "date_utc": "2027-05-28T04:00Z",
+   "name": "Cleveland Guardians at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894629",
+   "week": null,
+   "date_utc": "2027-05-29T04:00Z",
+   "name": "Cleveland Guardians at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894644",
+   "week": null,
+   "date_utc": "2027-05-30T04:00Z",
+   "name": "Cleveland Guardians at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894657",
+   "week": null,
+   "date_utc": "2027-05-31T04:00Z",
+   "name": "Cleveland Guardians at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894672",
+   "week": null,
+   "date_utc": "2027-06-01T04:00Z",
+   "name": "Cleveland Guardians at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894687",
+   "week": null,
+   "date_utc": "2027-06-02T04:00Z",
+   "name": "Cleveland Guardians at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894704",
+   "week": null,
+   "date_utc": "2027-06-04T04:00Z",
+   "name": "Chicago White Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894719",
+   "week": null,
+   "date_utc": "2027-06-05T04:00Z",
+   "name": "Chicago White Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894734",
+   "week": null,
+   "date_utc": "2027-06-06T04:00Z",
+   "name": "Chicago White Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894750",
+   "week": null,
+   "date_utc": "2027-06-07T04:00Z",
+   "name": "Detroit Tigers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894763",
+   "week": null,
+   "date_utc": "2027-06-08T04:00Z",
+   "name": "Detroit Tigers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894778",
+   "week": null,
+   "date_utc": "2027-06-09T04:00Z",
+   "name": "Detroit Tigers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894791",
+   "week": null,
+   "date_utc": "2027-06-10T04:00Z",
+   "name": "Detroit Tigers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894800",
+   "week": null,
+   "date_utc": "2027-06-11T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894815",
+   "week": null,
+   "date_utc": "2027-06-12T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894830",
+   "week": null,
+   "date_utc": "2027-06-13T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894856",
+   "week": null,
+   "date_utc": "2027-06-15T04:00Z",
+   "name": "Cleveland Guardians at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894871",
+   "week": null,
+   "date_utc": "2027-06-16T04:00Z",
+   "name": "Cleveland Guardians at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894884",
+   "week": null,
+   "date_utc": "2027-06-17T04:00Z",
+   "name": "Cleveland Guardians at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894889",
+   "week": null,
+   "date_utc": "2027-06-18T04:00Z",
+   "name": "Athletics Athletics at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894904",
+   "week": null,
+   "date_utc": "2027-06-19T04:00Z",
+   "name": "Athletics Athletics at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894919",
+   "week": null,
+   "date_utc": "2027-06-20T04:00Z",
+   "name": "Athletics Athletics at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894938",
+   "week": null,
+   "date_utc": "2027-06-21T04:00Z",
+   "name": "Houston Astros at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894952",
+   "week": null,
+   "date_utc": "2027-06-22T04:00Z",
+   "name": "Houston Astros at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894966",
+   "week": null,
+   "date_utc": "2027-06-23T04:00Z",
+   "name": "Houston Astros at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894976",
+   "week": null,
+   "date_utc": "2027-06-24T04:00Z",
+   "name": "Cleveland Guardians at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894985",
+   "week": null,
+   "date_utc": "2027-06-25T04:00Z",
+   "name": "Cleveland Guardians at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895000",
+   "week": null,
+   "date_utc": "2027-06-26T04:00Z",
+   "name": "Cleveland Guardians at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895015",
+   "week": null,
+   "date_utc": "2027-06-27T04:00Z",
+   "name": "Cleveland Guardians at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895040",
+   "week": null,
+   "date_utc": "2027-06-29T04:00Z",
+   "name": "Cleveland Guardians at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895055",
+   "week": null,
+   "date_utc": "2027-06-30T04:00Z",
+   "name": "Cleveland Guardians at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895069",
+   "week": null,
+   "date_utc": "2027-07-01T04:00Z",
+   "name": "Cleveland Guardians at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895085",
+   "week": null,
+   "date_utc": "2027-07-02T04:00Z",
+   "name": "Minnesota Twins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895100",
+   "week": null,
+   "date_utc": "2027-07-03T04:00Z",
+   "name": "Minnesota Twins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895115",
+   "week": null,
+   "date_utc": "2027-07-04T04:00Z",
+   "name": "Minnesota Twins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895125",
+   "week": null,
+   "date_utc": "2027-07-05T04:00Z",
+   "name": "Philadelphia Phillies at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895138",
+   "week": null,
+   "date_utc": "2027-07-06T04:00Z",
+   "name": "Philadelphia Phillies at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895153",
+   "week": null,
+   "date_utc": "2027-07-07T04:00Z",
+   "name": "Philadelphia Phillies at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895180",
+   "week": null,
+   "date_utc": "2027-07-09T04:00Z",
+   "name": "Milwaukee Brewers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895195",
+   "week": null,
+   "date_utc": "2027-07-10T04:00Z",
+   "name": "Milwaukee Brewers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895211",
+   "week": null,
+   "date_utc": "2027-07-11T04:00Z",
+   "name": "Milwaukee Brewers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895222",
+   "week": null,
+   "date_utc": "2027-07-16T04:00Z",
+   "name": "Cleveland Guardians at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895237",
+   "week": null,
+   "date_utc": "2027-07-17T04:00Z",
+   "name": "Cleveland Guardians at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895252",
+   "week": null,
+   "date_utc": "2027-07-18T04:00Z",
+   "name": "Cleveland Guardians at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895266",
+   "week": null,
+   "date_utc": "2027-07-19T04:00Z",
+   "name": "Cleveland Guardians at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895281",
+   "week": null,
+   "date_utc": "2027-07-20T04:00Z",
+   "name": "Cleveland Guardians at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895296",
+   "week": null,
+   "date_utc": "2027-07-21T04:00Z",
+   "name": "Cleveland Guardians at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895321",
+   "week": null,
+   "date_utc": "2027-07-23T04:00Z",
+   "name": "Cleveland Guardians at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895336",
+   "week": null,
+   "date_utc": "2027-07-24T04:00Z",
+   "name": "Cleveland Guardians at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895351",
+   "week": null,
+   "date_utc": "2027-07-25T04:00Z",
+   "name": "Cleveland Guardians at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895366",
+   "week": null,
+   "date_utc": "2027-07-26T04:00Z",
+   "name": "Miami Marlins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895380",
+   "week": null,
+   "date_utc": "2027-07-27T04:00Z",
+   "name": "Miami Marlins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895395",
+   "week": null,
+   "date_utc": "2027-07-28T04:00Z",
+   "name": "Miami Marlins at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895405",
+   "week": null,
+   "date_utc": "2027-07-29T04:00Z",
+   "name": "Chicago White Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895416",
+   "week": null,
+   "date_utc": "2027-07-30T04:00Z",
+   "name": "Chicago White Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895431",
+   "week": null,
+   "date_utc": "2027-07-31T04:00Z",
+   "name": "Chicago White Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895446",
+   "week": null,
+   "date_utc": "2027-08-01T04:00Z",
+   "name": "Chicago White Sox at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895477",
+   "week": null,
+   "date_utc": "2027-08-03T04:00Z",
+   "name": "Texas Rangers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895492",
+   "week": null,
+   "date_utc": "2027-08-04T04:00Z",
+   "name": "Texas Rangers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895501",
+   "week": null,
+   "date_utc": "2027-08-05T04:00Z",
+   "name": "Texas Rangers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895507",
+   "week": null,
+   "date_utc": "2027-08-06T04:00Z",
+   "name": "Cleveland Guardians at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895522",
+   "week": null,
+   "date_utc": "2027-08-07T04:00Z",
+   "name": "Cleveland Guardians at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895537",
+   "week": null,
+   "date_utc": "2027-08-08T04:00Z",
+   "name": "Cleveland Guardians at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895553",
+   "week": null,
+   "date_utc": "2027-08-09T04:00Z",
+   "name": "Cleveland Guardians at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895566",
+   "week": null,
+   "date_utc": "2027-08-10T04:00Z",
+   "name": "Cleveland Guardians at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895581",
+   "week": null,
+   "date_utc": "2027-08-11T04:00Z",
+   "name": "Cleveland Guardians at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895609",
+   "week": null,
+   "date_utc": "2027-08-13T04:00Z",
+   "name": "Toronto Blue Jays at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895624",
+   "week": null,
+   "date_utc": "2027-08-14T04:00Z",
+   "name": "Toronto Blue Jays at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895639",
+   "week": null,
+   "date_utc": "2027-08-15T04:00Z",
+   "name": "Toronto Blue Jays at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895649",
+   "week": null,
+   "date_utc": "2027-08-16T04:00Z",
+   "name": "St. Louis Cardinals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895663",
+   "week": null,
+   "date_utc": "2027-08-17T04:00Z",
+   "name": "St. Louis Cardinals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895678",
+   "week": null,
+   "date_utc": "2027-08-18T04:00Z",
+   "name": "St. Louis Cardinals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895701",
+   "week": null,
+   "date_utc": "2027-08-20T04:00Z",
+   "name": "Tampa Bay Rays at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895716",
+   "week": null,
+   "date_utc": "2027-08-21T04:00Z",
+   "name": "Tampa Bay Rays at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895731",
+   "week": null,
+   "date_utc": "2027-08-22T04:00Z",
+   "name": "Tampa Bay Rays at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895735",
+   "week": null,
+   "date_utc": "2027-08-23T04:00Z",
+   "name": "Cleveland Guardians at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895745",
+   "week": null,
+   "date_utc": "2027-08-24T04:00Z",
+   "name": "Cleveland Guardians at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895760",
+   "week": null,
+   "date_utc": "2027-08-25T04:00Z",
+   "name": "Cleveland Guardians at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895784",
+   "week": null,
+   "date_utc": "2027-08-27T04:00Z",
+   "name": "Cleveland Guardians at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895799",
+   "week": null,
+   "date_utc": "2027-08-28T04:00Z",
+   "name": "Cleveland Guardians at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895814",
+   "week": null,
+   "date_utc": "2027-08-29T04:00Z",
+   "name": "Cleveland Guardians at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895829",
+   "week": null,
+   "date_utc": "2027-08-30T04:00Z",
+   "name": "Cleveland Guardians at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895840",
+   "week": null,
+   "date_utc": "2027-08-31T04:00Z",
+   "name": "Cleveland Guardians at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895855",
+   "week": null,
+   "date_utc": "2027-09-01T04:00Z",
+   "name": "Cleveland Guardians at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895874",
+   "week": null,
+   "date_utc": "2027-09-03T04:00Z",
+   "name": "Atlanta Braves at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895889",
+   "week": null,
+   "date_utc": "2027-09-04T04:00Z",
+   "name": "Atlanta Braves at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895904",
+   "week": null,
+   "date_utc": "2027-09-05T04:00Z",
+   "name": "Atlanta Braves at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895920",
+   "week": null,
+   "date_utc": "2027-09-06T04:00Z",
+   "name": "Detroit Tigers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895935",
+   "week": null,
+   "date_utc": "2027-09-07T04:00Z",
+   "name": "Detroit Tigers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895950",
+   "week": null,
+   "date_utc": "2027-09-08T04:00Z",
+   "name": "Detroit Tigers at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895967",
+   "week": null,
+   "date_utc": "2027-09-10T04:00Z",
+   "name": "Cleveland Guardians at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895982",
+   "week": null,
+   "date_utc": "2027-09-11T04:00Z",
+   "name": "Cleveland Guardians at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895997",
+   "week": null,
+   "date_utc": "2027-09-12T04:00Z",
+   "name": "Cleveland Guardians at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896011",
+   "week": null,
+   "date_utc": "2027-09-13T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896023",
+   "week": null,
+   "date_utc": "2027-09-14T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896038",
+   "week": null,
+   "date_utc": "2027-09-15T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896053",
+   "week": null,
+   "date_utc": "2027-09-16T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896067",
+   "week": null,
+   "date_utc": "2027-09-17T04:00Z",
+   "name": "Cleveland Guardians at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896082",
+   "week": null,
+   "date_utc": "2027-09-18T04:00Z",
+   "name": "Cleveland Guardians at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896097",
+   "week": null,
+   "date_utc": "2027-09-19T04:00Z",
+   "name": "Cleveland Guardians at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896111",
+   "week": null,
+   "date_utc": "2027-09-21T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896126",
+   "week": null,
+   "date_utc": "2027-09-22T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896140",
+   "week": null,
+   "date_utc": "2027-09-23T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896151",
+   "week": null,
+   "date_utc": "2027-09-24T04:00Z",
+   "name": "Cincinnati Reds at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896166",
+   "week": null,
+   "date_utc": "2027-09-25T04:00Z",
+   "name": "Cincinnati Reds at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896181",
+   "week": null,
+   "date_utc": "2027-09-26T04:00Z",
+   "name": "Cincinnati Reds at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

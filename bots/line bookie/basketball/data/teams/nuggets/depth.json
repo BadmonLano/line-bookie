@@ -1,0 +1,237 @@
+{
+ "team": "nuggets",
+ "abbrev": "DEN",
+ "source": "espn_site_api_depthcharts",
+ "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/7/depthcharts",
+ "fetched_at": "2026-11-12T18:45:13-05:00",
+ "espn_timestamp": "2026-11-12T23:41:19Z",
+ "slots": {
+  "PG": [
+   {
+    "rank": 1,
+    "name": "Jamal Murray",
+    "espn_id": "3936299",
+    "slug": "jamal_murray",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Tyus Jones",
+    "espn_id": "3135046",
+    "slug": "tyus_jones",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "RJ Nembhard Jr.",
+    "espn_id": "4277916",
+    "slug": null,
+    "matched": false,
+    "on_current_roster": false,
+    "injury": null
+   }
+  ],
+  "SG": [
+   {
+    "rank": 1,
+    "name": "Christian Braun",
+    "espn_id": "4431767",
+    "slug": "christian_braun",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "DeMar DeRozan",
+    "espn_id": "3978",
+    "slug": "demar_derozan",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Cameron Johnson",
+    "espn_id": "3138196",
+    "slug": "cameron_johnson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Spencer Jones",
+    "espn_id": "4592427",
+    "slug": "spencer_jones",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Julian Strawther",
+    "espn_id": "4432181",
+    "slug": "julian_strawther",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   }
+  ],
+  "SF": [
+   {
+    "rank": 1,
+    "name": "Cameron Johnson",
+    "espn_id": "3138196",
+    "slug": "cameron_johnson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Spencer Jones",
+    "espn_id": "4592427",
+    "slug": "spencer_jones",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "DeMar DeRozan",
+    "espn_id": "3978",
+    "slug": "demar_derozan",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Christian Braun",
+    "espn_id": "4431767",
+    "slug": "christian_braun",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Alpha Diallo",
+    "espn_id": "4065813",
+    "slug": "alpha_diallo",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "PF": [
+   {
+    "rank": 1,
+    "name": "Aaron Gordon",
+    "espn_id": "3064290",
+    "slug": "aaron_gordon",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Trevon Brazile",
+    "espn_id": "4698719",
+    "slug": "trevon_brazile",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "DeMar DeRozan",
+    "espn_id": "3978",
+    "slug": "demar_derozan",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Cameron Johnson",
+    "espn_id": "3138196",
+    "slug": "cameron_johnson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Spencer Jones",
+    "espn_id": "4592427",
+    "slug": "spencer_jones",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "C": [
+   {
+    "rank": 1,
+    "name": "Nikola Jokic",
+    "espn_id": "3112335",
+    "slug": "nikola_jokic",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Marvin Bagley III",
+    "espn_id": "4277848",
+    "slug": "marvin_bagley_iii",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Trevon Brazile",
+    "espn_id": "4698719",
+    "slug": "trevon_brazile",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Aaron Gordon",
+    "espn_id": "3064290",
+    "slug": "aaron_gordon",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "DaRon Holmes II",
+    "espn_id": "4433607",
+    "slug": "daron_holmes_ii",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ]
+ },
+ "starters": {
+  "PG": "Jamal Murray",
+  "SG": "Christian Braun",
+  "SF": "Cameron Johnson",
+  "PF": "Aaron Gordon",
+  "C": "Nikola Jokic"
+ },
+ "unmatched": [
+  "RJ Nembhard Jr."
+ ]
+}

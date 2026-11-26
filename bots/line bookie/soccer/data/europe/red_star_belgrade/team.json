@@ -1,0 +1,1135 @@
+{
+ "team_key": "red_star_belgrade",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Red Star Belgrade",
+ "abbrev": "RSB",
+ "espn_team_id": "2290",
+ "espn_slug": "team.red_star_belgrade",
+ "domestic_league": null,
+ "domestic_league_name": "UEFA Conference League",
+ "comps": [
+  "UECL"
+ ],
+ "squad": [
+  {
+   "name": "Matheus",
+   "slug": "matheus",
+   "espn_player_id": "158174",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 5.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Ivan Guteša",
+   "slug": "ivan_gutesa",
+   "espn_player_id": "355246",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "77",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Savo Radanovic",
+   "slug": "savo_radanovic",
+   "espn_player_id": "401106",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "50",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Milos Veljkovic",
+   "slug": "milos_veljkovic",
+   "espn_player_id": "197342",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Derrick Luckassen",
+   "slug": "derrick_luckassen",
+   "espn_player_id": "205737",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Mihailo Ristic",
+   "slug": "mihailo_ristic",
+   "espn_player_id": "221334",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Yuta Nakayama",
+   "slug": "yuta_nakayama",
+   "espn_player_id": "237079",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Franklin Tebo",
+   "slug": "franklin_tebo",
+   "espn_player_id": "324802",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Stefan Gudelj",
+   "slug": "stefan_gudelj",
+   "espn_player_id": "402677",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "45",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Adem Avdic",
+   "slug": "adem_avdic",
+   "espn_player_id": "408896",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "71",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Matej Strika",
+   "slug": "matej_strika",
+   "espn_player_id": "3097520",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Andrej Sibinovic",
+   "slug": "andrej_sibinovic",
+   "espn_player_id": "3145434",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Aleksandar Katai",
+   "slug": "aleksandar_katai",
+   "espn_player_id": "174981",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Mirko Ivanic",
+   "slug": "mirko_ivanic",
+   "espn_player_id": "206405",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Rade Krunic",
+   "slug": "rade_krunic",
+   "espn_player_id": "222595",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 7.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Timi Elsnik",
+   "slug": "timi_elsnik",
+   "espn_player_id": "235813",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 8.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Mohammad Abu Fani",
+   "slug": "mohammad_abu_fani",
+   "espn_player_id": "289786",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Muhammed-Cham Saracevic",
+   "slug": "muhammed_cham_saracevic",
+   "espn_player_id": "293919",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "70",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Tomás Händel",
+   "slug": "tomas_handel",
+   "espn_player_id": "324008",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Vladimir Lucic",
+   "slug": "vladimir_lucic",
+   "espn_player_id": "345737",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "37",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 7.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Mahmudu Bajo",
+   "slug": "mahmudu_bajo",
+   "espn_player_id": "362298",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Vasilije Kostov",
+   "slug": "vasilije_kostov",
+   "espn_player_id": "400970",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Matej Gashtarov",
+   "slug": "matej_gashtarov",
+   "espn_player_id": "402676",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "60",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 6.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Kim Ye-Geon",
+   "slug": "kim_ye_geon",
+   "espn_player_id": "403919",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Dimitrije Saric",
+   "slug": "dimitrije_saric",
+   "espn_player_id": "416455",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "55",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Marko Arnautovic",
+   "slug": "marko_arnautovic",
+   "espn_player_id": "98193",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Osman Bukari",
+   "slug": "osman_bukari",
+   "espn_player_id": "276407",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Loizos Loizou",
+   "slug": "loizos_loizou",
+   "espn_player_id": "305501",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "75",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Bamba Dieng",
+   "slug": "bamba_dieng",
+   "espn_player_id": "313889",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 14.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  },
+  {
+   "name": "Kristiyan Balov",
+   "slug": "kristiyan_balov",
+   "espn_player_id": "410123",
+   "current_team": "red_star_belgrade",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa.conf",
+    "season_display": "2026-27 UEFA Conference League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Matheus",
+   "position": "G"
+  },
+  {
+   "name": "Ivan Guteša",
+   "position": "G"
+  },
+  {
+   "name": "Savo Radanovic",
+   "position": "G"
+  },
+  {
+   "name": "Milos Veljkovic",
+   "position": "D"
+  },
+  {
+   "name": "Derrick Luckassen",
+   "position": "D"
+  },
+  {
+   "name": "Mihailo Ristic",
+   "position": "D"
+  },
+  {
+   "name": "Yuta Nakayama",
+   "position": "D"
+  },
+  {
+   "name": "Franklin Tebo",
+   "position": "D"
+  },
+  {
+   "name": "Stefan Gudelj",
+   "position": "D"
+  },
+  {
+   "name": "Adem Avdic",
+   "position": "D"
+  },
+  {
+   "name": "Matej Strika",
+   "position": "D"
+  },
+  {
+   "name": "Andrej Sibinovic",
+   "position": "D"
+  },
+  {
+   "name": "Aleksandar Katai",
+   "position": "M"
+  },
+  {
+   "name": "Mirko Ivanic",
+   "position": "M"
+  },
+  {
+   "name": "Rade Krunic",
+   "position": "M"
+  },
+  {
+   "name": "Timi Elsnik",
+   "position": "M"
+  },
+  {
+   "name": "Mohammad Abu Fani",
+   "position": "M"
+  },
+  {
+   "name": "Muhammed-Cham Saracevic",
+   "position": "M"
+  },
+  {
+   "name": "Tomás Händel",
+   "position": "M"
+  },
+  {
+   "name": "Vladimir Lucic",
+   "position": "M"
+  },
+  {
+   "name": "Mahmudu Bajo",
+   "position": "M"
+  },
+  {
+   "name": "Vasilije Kostov",
+   "position": "M"
+  },
+  {
+   "name": "Matej Gashtarov",
+   "position": "M"
+  },
+  {
+   "name": "Kim Ye-Geon",
+   "position": "M"
+  },
+  {
+   "name": "Dimitrije Saric",
+   "position": "M"
+  },
+  {
+   "name": "Marko Arnautovic",
+   "position": "F"
+  },
+  {
+   "name": "Osman Bukari",
+   "position": "F"
+  },
+  {
+   "name": "Loizos Loizou",
+   "position": "F"
+  },
+  {
+   "name": "Bamba Dieng",
+   "position": "F"
+  },
+  {
+   "name": "Kristiyan Balov",
+   "position": "F"
+  }
+ ],
+ "roster_size": 30,
+ "roster_source": "uefa.europa.conf",
+ "key_players": [
+  "Timi Elsnik",
+  "Rade Krunic",
+  "Vladimir Lucic"
+ ],
+ "keeper": "Matheus",
+ "venue": {
+  "stadium": "Rajko Mitic Stadium",
+  "city": "Belgrade",
+  "country": "Serbia",
+  "lat": 44.804,
+  "lon": 20.465,
+  "tz": "Europe/Belgrade",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule uefa.champions_qual"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:40.849743+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

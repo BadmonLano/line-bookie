@@ -1,0 +1,83 @@
+{
+ "fixture": {
+  "event_id": "401879245",
+  "league": "epl",
+  "code": "eng.1",
+  "tip": "2026-10-31T15:00:00+00:00",
+  "hours_to_tip": 4.38,
+  "et_date": "2026-10-31",
+  "home": "Manchester City",
+  "away": "Brighton & Hove Albion",
+  "home_id": "382",
+  "away_id": "331"
+ },
+ "generated_at": "2026-10-31T06:40:59-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Are Man City fans right about a Premier League 'Red Cartel' that's out to get them?",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:01:38+00:00",
+   "verify": {
+    "age_h": 17.6,
+    "window_h": 34.4,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50321217/man-city-premier-league-red-cartel-allegation-liverpool-man-united-arsenal",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Enzo Maresca: Gianluigi Donnarumma not 'undroppable' but will be first name on team sheet",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:22:22+00:00",
+   "verify": {
+    "age_h": 18.2,
+    "window_h": 40.4,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50328774/enzo-maresca-gianluigi-donnarumma-man-city-not-undroppable-brighton-premier-league",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Global power ranking: The top 20 soccer teams in the world, ranked!",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:06:05+00:00",
+   "verify": {
+    "age_h": 22.5,
+    "window_h": 40.4,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 10
+}

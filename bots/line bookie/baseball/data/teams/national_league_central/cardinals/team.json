@@ -1,0 +1,3096 @@
+{
+ "team_key": "cardinals",
+ "display_name": "St. Louis Cardinals",
+ "abbrev": "STL",
+ "espn_team_id": "24",
+ "conference": "National League",
+ "division": "National League Central",
+ "division_key": "national_league_central",
+ "location": "St. Louis",
+ "roster_size": 39,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401893777",
+   "week": null,
+   "date_utc": "2027-03-25T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893797",
+   "week": null,
+   "date_utc": "2027-03-27T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893810",
+   "week": null,
+   "date_utc": "2027-03-28T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893824",
+   "week": null,
+   "date_utc": "2027-03-29T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893839",
+   "week": null,
+   "date_utc": "2027-03-30T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893853",
+   "week": null,
+   "date_utc": "2027-03-31T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893858",
+   "week": null,
+   "date_utc": "2027-04-01T04:00Z",
+   "name": "Kansas City Royals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893881",
+   "week": null,
+   "date_utc": "2027-04-03T04:00Z",
+   "name": "Kansas City Royals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893896",
+   "week": null,
+   "date_utc": "2027-04-04T04:00Z",
+   "name": "Kansas City Royals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893915",
+   "week": null,
+   "date_utc": "2027-04-05T04:00Z",
+   "name": "San Diego Padres at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893929",
+   "week": null,
+   "date_utc": "2027-04-06T04:00Z",
+   "name": "San Diego Padres at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893944",
+   "week": null,
+   "date_utc": "2027-04-07T04:00Z",
+   "name": "San Diego Padres at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893966",
+   "week": null,
+   "date_utc": "2027-04-09T04:00Z",
+   "name": "St. Louis Cardinals at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893981",
+   "week": null,
+   "date_utc": "2027-04-10T04:00Z",
+   "name": "St. Louis Cardinals at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893996",
+   "week": null,
+   "date_utc": "2027-04-11T04:00Z",
+   "name": "St. Louis Cardinals at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894002",
+   "week": null,
+   "date_utc": "2027-04-12T04:00Z",
+   "name": "St. Louis Cardinals at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894015",
+   "week": null,
+   "date_utc": "2027-04-13T04:00Z",
+   "name": "St. Louis Cardinals at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894030",
+   "week": null,
+   "date_utc": "2027-04-14T04:00Z",
+   "name": "St. Louis Cardinals at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894045",
+   "week": null,
+   "date_utc": "2027-04-15T04:00Z",
+   "name": "St. Louis Cardinals at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894060",
+   "week": null,
+   "date_utc": "2027-04-16T04:00Z",
+   "name": "St. Louis Cardinals at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894075",
+   "week": null,
+   "date_utc": "2027-04-17T04:00Z",
+   "name": "St. Louis Cardinals at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894090",
+   "week": null,
+   "date_utc": "2027-04-18T04:00Z",
+   "name": "St. Louis Cardinals at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894099",
+   "week": null,
+   "date_utc": "2027-04-19T04:00Z",
+   "name": "Minnesota Twins at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894110",
+   "week": null,
+   "date_utc": "2027-04-20T04:00Z",
+   "name": "Minnesota Twins at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894125",
+   "week": null,
+   "date_utc": "2027-04-21T04:00Z",
+   "name": "Minnesota Twins at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894155",
+   "week": null,
+   "date_utc": "2027-04-23T04:00Z",
+   "name": "Toronto Blue Jays at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894170",
+   "week": null,
+   "date_utc": "2027-04-24T04:00Z",
+   "name": "Toronto Blue Jays at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894185",
+   "week": null,
+   "date_utc": "2027-04-25T04:00Z",
+   "name": "Toronto Blue Jays at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894188",
+   "week": null,
+   "date_utc": "2027-04-26T04:00Z",
+   "name": "Atlanta Braves at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894200",
+   "week": null,
+   "date_utc": "2027-04-27T04:00Z",
+   "name": "Atlanta Braves at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894215",
+   "week": null,
+   "date_utc": "2027-04-28T04:00Z",
+   "name": "Atlanta Braves at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894245",
+   "week": null,
+   "date_utc": "2027-04-30T04:00Z",
+   "name": "St. Louis Cardinals at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894260",
+   "week": null,
+   "date_utc": "2027-05-01T04:00Z",
+   "name": "St. Louis Cardinals at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894275",
+   "week": null,
+   "date_utc": "2027-05-02T04:00Z",
+   "name": "St. Louis Cardinals at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894287",
+   "week": null,
+   "date_utc": "2027-05-03T04:00Z",
+   "name": "St. Louis Cardinals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894302",
+   "week": null,
+   "date_utc": "2027-05-04T04:00Z",
+   "name": "St. Louis Cardinals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894317",
+   "week": null,
+   "date_utc": "2027-05-05T04:00Z",
+   "name": "St. Louis Cardinals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894324",
+   "week": null,
+   "date_utc": "2027-05-06T04:00Z",
+   "name": "Milwaukee Brewers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894336",
+   "week": null,
+   "date_utc": "2027-05-07T04:00Z",
+   "name": "Milwaukee Brewers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894351",
+   "week": null,
+   "date_utc": "2027-05-08T04:00Z",
+   "name": "Milwaukee Brewers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894366",
+   "week": null,
+   "date_utc": "2027-05-09T04:00Z",
+   "name": "Milwaukee Brewers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894382",
+   "week": null,
+   "date_utc": "2027-05-11T04:00Z",
+   "name": "Athletics Athletics at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894397",
+   "week": null,
+   "date_utc": "2027-05-12T04:00Z",
+   "name": "Athletics Athletics at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894412",
+   "week": null,
+   "date_utc": "2027-05-13T04:00Z",
+   "name": "Athletics Athletics at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894437",
+   "week": null,
+   "date_utc": "2027-05-14T04:00Z",
+   "name": "St. Louis Cardinals at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894452",
+   "week": null,
+   "date_utc": "2027-05-15T04:00Z",
+   "name": "St. Louis Cardinals at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894467",
+   "week": null,
+   "date_utc": "2027-05-16T04:00Z",
+   "name": "St. Louis Cardinals at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894489",
+   "week": null,
+   "date_utc": "2027-05-18T04:00Z",
+   "name": "St. Louis Cardinals at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894504",
+   "week": null,
+   "date_utc": "2027-05-19T04:00Z",
+   "name": "St. Louis Cardinals at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894514",
+   "week": null,
+   "date_utc": "2027-05-20T04:00Z",
+   "name": "St. Louis Cardinals at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894522",
+   "week": null,
+   "date_utc": "2027-05-21T04:00Z",
+   "name": "Detroit Tigers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894537",
+   "week": null,
+   "date_utc": "2027-05-22T04:00Z",
+   "name": "Detroit Tigers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894552",
+   "week": null,
+   "date_utc": "2027-05-23T04:00Z",
+   "name": "Detroit Tigers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894569",
+   "week": null,
+   "date_utc": "2027-05-24T04:00Z",
+   "name": "St. Louis Cardinals at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894584",
+   "week": null,
+   "date_utc": "2027-05-25T04:00Z",
+   "name": "St. Louis Cardinals at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894599",
+   "week": null,
+   "date_utc": "2027-05-26T04:00Z",
+   "name": "St. Louis Cardinals at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894608",
+   "week": null,
+   "date_utc": "2027-05-27T04:00Z",
+   "name": "St. Louis Cardinals at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894612",
+   "week": null,
+   "date_utc": "2027-05-28T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894627",
+   "week": null,
+   "date_utc": "2027-05-29T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894642",
+   "week": null,
+   "date_utc": "2027-05-30T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894663",
+   "week": null,
+   "date_utc": "2027-05-31T04:00Z",
+   "name": "Pittsburgh Pirates at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894678",
+   "week": null,
+   "date_utc": "2027-06-01T04:00Z",
+   "name": "Pittsburgh Pirates at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894693",
+   "week": null,
+   "date_utc": "2027-06-02T04:00Z",
+   "name": "Pittsburgh Pirates at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894714",
+   "week": null,
+   "date_utc": "2027-06-04T04:00Z",
+   "name": "St. Louis Cardinals at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894729",
+   "week": null,
+   "date_utc": "2027-06-05T04:00Z",
+   "name": "St. Louis Cardinals at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894743",
+   "week": null,
+   "date_utc": "2027-06-06T04:00Z",
+   "name": "St. Louis Cardinals at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894756",
+   "week": null,
+   "date_utc": "2027-06-07T04:00Z",
+   "name": "St. Louis Cardinals at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894770",
+   "week": null,
+   "date_utc": "2027-06-08T04:00Z",
+   "name": "St. Louis Cardinals at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894785",
+   "week": null,
+   "date_utc": "2027-06-09T04:00Z",
+   "name": "St. Louis Cardinals at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894808",
+   "week": null,
+   "date_utc": "2027-06-11T04:00Z",
+   "name": "St. Louis Cardinals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894823",
+   "week": null,
+   "date_utc": "2027-06-12T04:00Z",
+   "name": "St. Louis Cardinals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894838",
+   "week": null,
+   "date_utc": "2027-06-13T04:00Z",
+   "name": "St. Louis Cardinals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894851",
+   "week": null,
+   "date_utc": "2027-06-14T04:00Z",
+   "name": "Washington Nationals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894866",
+   "week": null,
+   "date_utc": "2027-06-15T04:00Z",
+   "name": "Washington Nationals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894881",
+   "week": null,
+   "date_utc": "2027-06-16T04:00Z",
+   "name": "Washington Nationals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894887",
+   "week": null,
+   "date_utc": "2027-06-17T04:00Z",
+   "name": "Washington Nationals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894893",
+   "week": null,
+   "date_utc": "2027-06-18T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894908",
+   "week": null,
+   "date_utc": "2027-06-19T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894923",
+   "week": null,
+   "date_utc": "2027-06-20T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894959",
+   "week": null,
+   "date_utc": "2027-06-22T04:00Z",
+   "name": "St. Louis Cardinals at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894973",
+   "week": null,
+   "date_utc": "2027-06-23T04:00Z",
+   "name": "St. Louis Cardinals at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894981",
+   "week": null,
+   "date_utc": "2027-06-24T04:00Z",
+   "name": "St. Louis Cardinals at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894990",
+   "week": null,
+   "date_utc": "2027-06-25T04:00Z",
+   "name": "New York Mets at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895005",
+   "week": null,
+   "date_utc": "2027-06-26T04:00Z",
+   "name": "New York Mets at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895020",
+   "week": null,
+   "date_utc": "2027-06-27T04:00Z",
+   "name": "New York Mets at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895033",
+   "week": null,
+   "date_utc": "2027-06-28T04:00Z",
+   "name": "St. Louis Cardinals at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895048",
+   "week": null,
+   "date_utc": "2027-06-29T04:00Z",
+   "name": "St. Louis Cardinals at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895063",
+   "week": null,
+   "date_utc": "2027-06-30T04:00Z",
+   "name": "St. Louis Cardinals at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895077",
+   "week": null,
+   "date_utc": "2027-07-01T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895090",
+   "week": null,
+   "date_utc": "2027-07-02T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895105",
+   "week": null,
+   "date_utc": "2027-07-03T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895120",
+   "week": null,
+   "date_utc": "2027-07-04T04:00Z",
+   "name": "St. Louis Cardinals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895128",
+   "week": null,
+   "date_utc": "2027-07-06T04:00Z",
+   "name": "Arizona Diamondbacks at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895143",
+   "week": null,
+   "date_utc": "2027-07-07T04:00Z",
+   "name": "Arizona Diamondbacks at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895158",
+   "week": null,
+   "date_utc": "2027-07-08T04:00Z",
+   "name": "Arizona Diamondbacks at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895181",
+   "week": null,
+   "date_utc": "2027-07-09T04:00Z",
+   "name": "New York Yankees at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895196",
+   "week": null,
+   "date_utc": "2027-07-10T04:00Z",
+   "name": "New York Yankees at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895212",
+   "week": null,
+   "date_utc": "2027-07-11T04:00Z",
+   "name": "New York Yankees at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895230",
+   "week": null,
+   "date_utc": "2027-07-16T04:00Z",
+   "name": "St. Louis Cardinals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895245",
+   "week": null,
+   "date_utc": "2027-07-17T04:00Z",
+   "name": "St. Louis Cardinals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895260",
+   "week": null,
+   "date_utc": "2027-07-18T04:00Z",
+   "name": "St. Louis Cardinals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895275",
+   "week": null,
+   "date_utc": "2027-07-19T04:00Z",
+   "name": "St. Louis Cardinals at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895290",
+   "week": null,
+   "date_utc": "2027-07-20T04:00Z",
+   "name": "St. Louis Cardinals at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895305",
+   "week": null,
+   "date_utc": "2027-07-21T04:00Z",
+   "name": "St. Louis Cardinals at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895324",
+   "week": null,
+   "date_utc": "2027-07-23T04:00Z",
+   "name": "Los Angeles Dodgers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895339",
+   "week": null,
+   "date_utc": "2027-07-24T04:00Z",
+   "name": "Los Angeles Dodgers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895354",
+   "week": null,
+   "date_utc": "2027-07-25T04:00Z",
+   "name": "Los Angeles Dodgers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895362",
+   "week": null,
+   "date_utc": "2027-07-26T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895376",
+   "week": null,
+   "date_utc": "2027-07-27T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895391",
+   "week": null,
+   "date_utc": "2027-07-28T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895406",
+   "week": null,
+   "date_utc": "2027-07-29T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895423",
+   "week": null,
+   "date_utc": "2027-07-30T04:00Z",
+   "name": "St. Louis Cardinals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895438",
+   "week": null,
+   "date_utc": "2027-07-31T04:00Z",
+   "name": "St. Louis Cardinals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895453",
+   "week": null,
+   "date_utc": "2027-08-01T04:00Z",
+   "name": "St. Louis Cardinals at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895461",
+   "week": null,
+   "date_utc": "2027-08-02T04:00Z",
+   "name": "St. Louis Cardinals at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895475",
+   "week": null,
+   "date_utc": "2027-08-03T04:00Z",
+   "name": "St. Louis Cardinals at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895490",
+   "week": null,
+   "date_utc": "2027-08-04T04:00Z",
+   "name": "St. Louis Cardinals at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895508",
+   "week": null,
+   "date_utc": "2027-08-06T04:00Z",
+   "name": "Colorado Rockies at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895523",
+   "week": null,
+   "date_utc": "2027-08-07T04:00Z",
+   "name": "Colorado Rockies at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895538",
+   "week": null,
+   "date_utc": "2027-08-08T04:00Z",
+   "name": "Colorado Rockies at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895551",
+   "week": null,
+   "date_utc": "2027-08-09T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895564",
+   "week": null,
+   "date_utc": "2027-08-10T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895579",
+   "week": null,
+   "date_utc": "2027-08-11T04:00Z",
+   "name": "Chicago Cubs at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895606",
+   "week": null,
+   "date_utc": "2027-08-13T04:00Z",
+   "name": "St. Louis Cardinals at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895621",
+   "week": null,
+   "date_utc": "2027-08-14T04:00Z",
+   "name": "St. Louis Cardinals at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895636",
+   "week": null,
+   "date_utc": "2027-08-15T04:00Z",
+   "name": "St. Louis Cardinals at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895649",
+   "week": null,
+   "date_utc": "2027-08-16T04:00Z",
+   "name": "St. Louis Cardinals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895663",
+   "week": null,
+   "date_utc": "2027-08-17T04:00Z",
+   "name": "St. Louis Cardinals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895678",
+   "week": null,
+   "date_utc": "2027-08-18T04:00Z",
+   "name": "St. Louis Cardinals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895689",
+   "week": null,
+   "date_utc": "2027-08-20T04:00Z",
+   "name": "Los Angeles Angels at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895704",
+   "week": null,
+   "date_utc": "2027-08-21T04:00Z",
+   "name": "Los Angeles Angels at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895719",
+   "week": null,
+   "date_utc": "2027-08-22T04:00Z",
+   "name": "Los Angeles Angels at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895738",
+   "week": null,
+   "date_utc": "2027-08-23T04:00Z",
+   "name": "Miami Marlins at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895751",
+   "week": null,
+   "date_utc": "2027-08-24T04:00Z",
+   "name": "Miami Marlins at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895766",
+   "week": null,
+   "date_utc": "2027-08-25T04:00Z",
+   "name": "Miami Marlins at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895794",
+   "week": null,
+   "date_utc": "2027-08-27T04:00Z",
+   "name": "St. Louis Cardinals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895809",
+   "week": null,
+   "date_utc": "2027-08-28T04:00Z",
+   "name": "St. Louis Cardinals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895824",
+   "week": null,
+   "date_utc": "2027-08-29T04:00Z",
+   "name": "St. Louis Cardinals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895831",
+   "week": null,
+   "date_utc": "2027-08-30T04:00Z",
+   "name": "St. Louis Cardinals at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895845",
+   "week": null,
+   "date_utc": "2027-08-31T04:00Z",
+   "name": "St. Louis Cardinals at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895860",
+   "week": null,
+   "date_utc": "2027-09-01T04:00Z",
+   "name": "St. Louis Cardinals at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895883",
+   "week": null,
+   "date_utc": "2027-09-03T04:00Z",
+   "name": "San Francisco Giants at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895898",
+   "week": null,
+   "date_utc": "2027-09-04T04:00Z",
+   "name": "San Francisco Giants at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895913",
+   "week": null,
+   "date_utc": "2027-09-05T04:00Z",
+   "name": "San Francisco Giants at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895921",
+   "week": null,
+   "date_utc": "2027-09-06T04:00Z",
+   "name": "Houston Astros at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895936",
+   "week": null,
+   "date_utc": "2027-09-07T04:00Z",
+   "name": "Houston Astros at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895951",
+   "week": null,
+   "date_utc": "2027-09-08T04:00Z",
+   "name": "Houston Astros at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895974",
+   "week": null,
+   "date_utc": "2027-09-10T04:00Z",
+   "name": "Philadelphia Phillies at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895989",
+   "week": null,
+   "date_utc": "2027-09-11T04:00Z",
+   "name": "Philadelphia Phillies at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896004",
+   "week": null,
+   "date_utc": "2027-09-12T04:00Z",
+   "name": "Philadelphia Phillies at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896028",
+   "week": null,
+   "date_utc": "2027-09-14T04:00Z",
+   "name": "St. Louis Cardinals at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896043",
+   "week": null,
+   "date_utc": "2027-09-15T04:00Z",
+   "name": "St. Louis Cardinals at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896058",
+   "week": null,
+   "date_utc": "2027-09-16T04:00Z",
+   "name": "St. Louis Cardinals at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896072",
+   "week": null,
+   "date_utc": "2027-09-17T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896087",
+   "week": null,
+   "date_utc": "2027-09-18T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896102",
+   "week": null,
+   "date_utc": "2027-09-19T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896106",
+   "week": null,
+   "date_utc": "2027-09-20T04:00Z",
+   "name": "Milwaukee Brewers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896114",
+   "week": null,
+   "date_utc": "2027-09-21T04:00Z",
+   "name": "Milwaukee Brewers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896129",
+   "week": null,
+   "date_utc": "2027-09-22T04:00Z",
+   "name": "Milwaukee Brewers at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896159",
+   "week": null,
+   "date_utc": "2027-09-24T04:00Z",
+   "name": "Pittsburgh Pirates at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896174",
+   "week": null,
+   "date_utc": "2027-09-25T04:00Z",
+   "name": "Pittsburgh Pirates at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896189",
+   "week": null,
+   "date_utc": "2027-09-26T04:00Z",
+   "name": "Pittsburgh Pirates at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

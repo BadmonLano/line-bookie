@@ -1,0 +1,321 @@
+{
+ "team_key": "patriots",
+ "display_name": "New England Patriots",
+ "abbrev": "NE",
+ "espn_team_id": "17",
+ "conference": "AFC",
+ "division": "AFC East",
+ "division_key": "afc_east",
+ "location": "New England",
+ "roster_size": 81,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872656",
+   "week": 1,
+   "date_utc": "2026-09-10T00:20Z",
+   "name": "New England Patriots at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "10",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872946",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Pittsburgh Steelers at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "3",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872957",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "New England Patriots at Jacksonville Jaguars",
+   "home_id": "30",
+   "home": "JAX",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "EverBank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "6",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872971",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "New England Patriots at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "29",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872986",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Las Vegas Raiders at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "45",
+   "away_score": "17",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873001",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "New York Jets at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "19",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873010",
+   "week": 7,
+   "date_utc": "2026-10-23T00:15Z",
+   "name": "New England Patriots at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "24",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873034",
+   "week": 8,
+   "date_utc": "2026-11-01T21:25Z",
+   "name": "New England Patriots at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873049",
+   "week": 9,
+   "date_utc": "2026-11-08T21:25Z",
+   "name": "Green Bay Packers at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873053",
+   "week": 10,
+   "date_utc": "2026-11-15T14:30Z",
+   "name": "New England Patriots at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "FC Bayern Munich Stadium",
+   "neutral": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873093",
+   "week": 12,
+   "date_utc": "2026-11-30T01:20Z",
+   "name": "New England Patriots at Los Angeles Chargers",
+   "home_id": "24",
+   "home": "LAC",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873105",
+   "week": 13,
+   "date_utc": "2026-12-06T21:25Z",
+   "name": "Buffalo Bills at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873109",
+   "week": 14,
+   "date_utc": "2026-12-11T01:15Z",
+   "name": "Minnesota Vikings at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873139",
+   "week": 15,
+   "date_utc": "2026-12-22T01:15Z",
+   "name": "New England Patriots at Kansas City Chiefs",
+   "home_id": "12",
+   "home": "KC",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Arrowhead Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873151",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "New England Patriots at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873157",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Denver Broncos at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "7",
+   "away": "DEN",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873180",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Miami Dolphins at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,626 @@
+{
+ "team_key": "boreham_wood",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Boreham Wood",
+ "abbrev": "BOR",
+ "espn_team_id": "2595",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Hayden Noah Stapelberg",
+   "slug": "hayden_noah_stapelberg",
+   "espn_player_id": "3124489",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ted Curd",
+   "slug": "ted_curd",
+   "espn_player_id": "349214",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "22",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luca Gunter",
+   "slug": "luca_gunter",
+   "espn_player_id": "359158",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Callum Reynolds",
+   "slug": "callum_reynolds",
+   "espn_player_id": "85677",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "James Clarke",
+   "slug": "james_clarke",
+   "espn_player_id": "113029",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Chris Bush",
+   "slug": "chris_bush",
+   "espn_player_id": "144746",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tylor Golden",
+   "slug": "tylor_golden",
+   "espn_player_id": "266783",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "William Wright",
+   "slug": "william_wright",
+   "espn_player_id": "277042",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ollie Kensdale",
+   "slug": "ollie_kensdale",
+   "espn_player_id": "280210",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie O'Connell",
+   "slug": "charlie_o_connell",
+   "espn_player_id": "310315",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Oliver Bainbridge",
+   "slug": "oliver_bainbridge",
+   "espn_player_id": "381630",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ben Whitfield",
+   "slug": "ben_whitfield",
+   "espn_player_id": "200034",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Regan Booty",
+   "slug": "regan_booty",
+   "espn_player_id": "234862",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tom White",
+   "slug": "tom_white",
+   "espn_player_id": "254370",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Zak Brunt",
+   "slug": "zak_brunt",
+   "espn_player_id": "306715",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Marley Marshall",
+   "slug": "marley_marshall",
+   "espn_player_id": "306867",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Conor Wilkinson",
+   "slug": "conor_wilkinson",
+   "espn_player_id": "181515",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Danny Cashman",
+   "slug": "danny_cashman",
+   "espn_player_id": "263135",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jay Bird",
+   "slug": "jay_bird",
+   "espn_player_id": "266415",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tarryn Allarakhia",
+   "slug": "tarryn_allarakhia",
+   "espn_player_id": "267328",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Matt Rush",
+   "slug": "matt_rush",
+   "espn_player_id": "297424",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Farhaan Ali Wahid",
+   "slug": "farhaan_ali_wahid",
+   "espn_player_id": "365358",
+   "current_team": "boreham_wood",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Hayden Noah Stapelberg",
+   "position": ""
+  },
+  {
+   "name": "Ted Curd",
+   "position": "G"
+  },
+  {
+   "name": "Luca Gunter",
+   "position": "G"
+  },
+  {
+   "name": "Callum Reynolds",
+   "position": "D"
+  },
+  {
+   "name": "James Clarke",
+   "position": "D"
+  },
+  {
+   "name": "Chris Bush",
+   "position": "D"
+  },
+  {
+   "name": "Tylor Golden",
+   "position": "D"
+  },
+  {
+   "name": "William Wright",
+   "position": "D"
+  },
+  {
+   "name": "Ollie Kensdale",
+   "position": "D"
+  },
+  {
+   "name": "Charlie O'Connell",
+   "position": "D"
+  },
+  {
+   "name": "Oliver Bainbridge",
+   "position": "D"
+  },
+  {
+   "name": "Ben Whitfield",
+   "position": "M"
+  },
+  {
+   "name": "Regan Booty",
+   "position": "M"
+  },
+  {
+   "name": "Tom White",
+   "position": "M"
+  },
+  {
+   "name": "Zak Brunt",
+   "position": "M"
+  },
+  {
+   "name": "Marley Marshall",
+   "position": "M"
+  },
+  {
+   "name": "Conor Wilkinson",
+   "position": "F"
+  },
+  {
+   "name": "Danny Cashman",
+   "position": "F"
+  },
+  {
+   "name": "Jay Bird",
+   "position": "F"
+  },
+  {
+   "name": "Tarryn Allarakhia",
+   "position": "F"
+  },
+  {
+   "name": "Matt Rush",
+   "position": "F"
+  },
+  {
+   "name": "Farhaan Ali Wahid",
+   "position": "F"
+  }
+ ],
+ "roster_size": 22,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4308,
+  "def": 2.3214,
+  "source": "tier prior (tier 5) + 3 results",
+  "form": "WWL",
+  "name": "Boreham Wood",
+  "built": "2026-10-26T17:19:40.836141-04:00"
+ },
+ "key_players": [
+  "Hayden Noah Stapelberg",
+  "Callum Reynolds",
+  "James Clarke"
+ ],
+ "keeper": "Ted Curd",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:19:43.077551-04:00"
+}

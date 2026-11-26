@@ -1,0 +1,123 @@
+{
+  "name": "Kelly Olynyk",
+  "slug": "kelly_olynyk",
+  "espn_player_id": null,
+  "nba_player_id": 203482,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.630664+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.16,
+      "ts_pct": 0.59,
+      "efg_pct": 0.552,
+      "ast_pct": 0.203,
+      "reb_pct": 0.101,
+      "oreb_pct": 0.063,
+      "dreb_pct": 0.138,
+      "pie": 0.096,
+      "off_rating": 104.2,
+      "def_rating": 111.1,
+      "net_rating": -6.9,
+      "pace": 100.81,
+      "tov_pct": 12.8
+    },
+    "averages": {
+      "gp": 42,
+      "min": 8.6,
+      "pts": 3.2,
+      "reb": 1.8,
+      "ast": 1.2,
+      "fga": 2.3,
+      "fgm": 1.1,
+      "tpa": 1.1,
+      "tpm": 0.3,
+      "fta": 0.9,
+      "ftm": 0.6,
+      "tov": 0.6,
+      "stl": 0.4,
+      "blk": 0.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 8.6,
+          "std": null,
+          "n": 42,
+          "source": "2025-26 stint with spurs"
+        },
+        "fga": {
+          "mean": 2.3,
+          "std": null,
+          "n": 42,
+          "source": "2025-26 stint with spurs"
+        },
+        "tpa": {
+          "mean": 1.1,
+          "std": null,
+          "n": 42,
+          "source": "2025-26 stint with spurs"
+        },
+        "pts": {
+          "mean": 3.2,
+          "std": null,
+          "n": 42,
+          "source": "2025-26 stint with spurs"
+        },
+        "reb": {
+          "mean": 1.8,
+          "std": null,
+          "n": 42,
+          "source": "2025-26 stint with spurs"
+        },
+        "ast": {
+          "mean": 1.2,
+          "std": null,
+          "n": 42,
+          "source": "2025-26 stint with spurs"
+        },
+        "tpm": {
+          "mean": 0.3,
+          "std": null,
+          "n": 42,
+          "source": "2025-26 stint with spurs"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612759 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.630664+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.630664+00:00",
+  "season_team_abbr": "SAS",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "spurs",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:48.826714+00:00"
+  }
+}

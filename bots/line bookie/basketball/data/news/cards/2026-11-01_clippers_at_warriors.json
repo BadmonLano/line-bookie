@@ -1,0 +1,869 @@
+{
+ "game": {
+  "event_id": "401909905",
+  "home": "warriors",
+  "away": "clippers",
+  "tip_et": "2026-11-01T20:30-05:00",
+  "hours_to_tip": 18.05
+ },
+ "generated_at": "2026-11-01T02:26:59-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "94c8d071f764",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Draymond Green"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Steph Curry, Draymond Green ruled out for front end of Warriors&#39; back-to-back",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T14:43:08+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Draymond Green": "warriors"
+   },
+   "verify": {
+    "age_h": 16.7,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/steph-curry-draymond-green-ruled-144308312.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "030844c09e3f",
+   "kind": "coach_comment",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Luka Doncic catches unexpected stray in Ayesha Curry’s Warriors flex",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T20:00:51+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 11.4,
+    "window_h": 66.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/luka-doncic-catches-unexpected-stray-200051376.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "a8c50cb37ff6",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaden McDaniels",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "Timberwolves blow out Clippers 127-101 behind Ball's 24 points for 1st win without Edwards",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T03:19:46+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Jaden McDaniels": "timberwolves"
+   },
+   "verify": {
+    "age_h": 28.1,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909284",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a80683577e6b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Gui Santos"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Gui Santos Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T19:54:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Gui Santos": "warriors"
+   },
+   "verify": {
+    "age_h": 11.5,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "71192dbb85c2",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Draymond Green"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Draymond Green Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T19:51:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Draymond Green": "warriors"
+   },
+   "verify": {
+    "age_h": 11.6,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6bd5a4b41c4f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephen Curry"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Stephen Curry Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T19:48:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 11.6,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c67294c086ea",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Luka Dončić teaches Yaxel Lendeborg a lesson, but Warriors bail their rookie out in comeback win over Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:29:18+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors"
+   },
+   "verify": {
+    "age_h": 15.0,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/luka-doncic-yaxel-lendeborg-warriors-comeback-win-lakers/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "b4489e5ceb9e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "clippers",
+    "warriors"
+   ],
+   "claim": "Los Angeles faces Golden State, looks to break 4-game skid",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T07:02:49+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 24.4,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909905",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "f24162748740",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Stephen Curry",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Curry's ankle-breaker on Luka highlights Warriors' stunning 25-point comeback",
+   "also": [
+    "Warriors erase big early deficit and beat the Lakers at home"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:24:50+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers",
+    "Yaxel Lendeborg": "warriors",
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 18.0,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50333810/stephen-curry-leads-warriors-25-point-comeback-lakers",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "464d57d21439",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Stephen Curry"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Stephen Curry scores 31 points and outduels Luka Doncic as Warriors come back to beat Lakers 112-95",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T05:13:47+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Stephen Curry": "warriors",
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 26.2,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909285",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "7cf1bf33bbbe",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephen Curry"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Curry's ankle-breaker on Luka highlights Warriors' stunning 25-point comeback",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:09+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50333810/stephen-curry-leads-warriors-25-point-comeback-lakers",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a1d58d8506f4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:49:02+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 35.6,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "076bf3e3275c",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Lakers vs. Warriors picks, odds: Golden State could pull off upset to begin NBA Cup play",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:00:59+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 30.4,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/lakers-vs-warriors-picks-odds-golden-state-could-pull-off-upset-to-begin-nba-cup-play/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "60df5a36ebd3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "lakers",
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Knicks at 76ers, Lakers at Warriors, UCF vs. Baylor and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:42:50+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 32.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-knicks-at-76ers-lakers-at-warriors-ucf-vs-baylor-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "d92bf503b1bd",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephen Curry",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Why Yaxel Lendeborg could be the key to saving what's left of the Warriors' Stephen Curry era",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:21:07+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors",
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 37.1,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/yaxel-lendeborg-saving-warriors-stephen-curry-era/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "4dcd22cf63c2",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "clippers",
+    "warriors"
+   ],
+   "claim": "Preview: Warriors meet new look Clippers in Chase Center",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T03:30:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.9,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/preview-warriors-meet-look-clippers-033000682.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "926cf1dc20e7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "The one non-Steph Curry play in win over Lakers that truly exemplified Warriors",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:32:01+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 13.9,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/one-non-steph-curry-play-173201800.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "39387c7d65af",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Yaxel Lendeborg admits he ‘wet the bed’ against Luka Doncic",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:15:53+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors",
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 14.2,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/yaxel-lendeborg-admits-wet-bed-171553207.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "ee3a2b2c187e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Warriors’ comeback vs Lakers unprecedented: ‘25, it’s the new 12′",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:45:20+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-comeback-vs-lakers-unprecedented-154520810.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fc4de08d5d53",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Austin Reaves"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Lakers’ Austin Reaves has blunt 4-word response to turnover woes",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:07:38+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Austin Reaves": "lakers"
+   },
+   "verify": {
+    "age_h": 16.3,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lakers-austin-reaves-blunt-4-150738962.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fe36bae7ba51",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Warriors make absurd NBA shot-clock era history in huge comeback win over Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:42:29+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 17.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-absurd-nba-shot-clock-134229736.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 8,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

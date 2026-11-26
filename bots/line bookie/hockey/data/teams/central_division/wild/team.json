@@ -1,0 +1,1635 @@
+{
+ "team_key": "wild",
+ "display_name": "Minnesota Wild",
+ "abbrev": "MIN",
+ "espn_team_id": "30",
+ "conference": "Western Conference",
+ "division": "Central Division",
+ "division_key": "central_division",
+ "location": "Minnesota",
+ "roster_size": 28,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891816",
+   "week": null,
+   "date_utc": "2026-10-02T00:00Z",
+   "name": "Minnesota Wild at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891814",
+   "week": null,
+   "date_utc": "2026-10-04T00:00Z",
+   "name": "Boston Bruins at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892453",
+   "week": null,
+   "date_utc": "2026-10-06T23:00Z",
+   "name": "Minnesota Wild at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892460",
+   "week": null,
+   "date_utc": "2026-10-08T23:00Z",
+   "name": "Minnesota Wild at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891805",
+   "week": null,
+   "date_utc": "2026-10-10T22:00Z",
+   "name": "Minnesota Wild at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892487",
+   "week": null,
+   "date_utc": "2026-10-13T00:00Z",
+   "name": "Vegas Golden Knights at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892497",
+   "week": null,
+   "date_utc": "2026-10-14T00:15Z",
+   "name": "Minnesota Wild at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892514",
+   "week": null,
+   "date_utc": "2026-10-16T00:00Z",
+   "name": "St. Louis Blues at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892533",
+   "week": null,
+   "date_utc": "2026-10-18T22:00Z",
+   "name": "Columbus Blue Jackets at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892546",
+   "week": null,
+   "date_utc": "2026-10-21T01:00Z",
+   "name": "Minnesota Wild at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892560",
+   "week": null,
+   "date_utc": "2026-10-23T01:00Z",
+   "name": "Minnesota Wild at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892577",
+   "week": null,
+   "date_utc": "2026-10-25T02:00Z",
+   "name": "Minnesota Wild at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892581",
+   "week": null,
+   "date_utc": "2026-10-26T02:00Z",
+   "name": "Minnesota Wild at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892592",
+   "week": null,
+   "date_utc": "2026-10-28T01:00Z",
+   "name": "Minnesota Wild at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892607",
+   "week": null,
+   "date_utc": "2026-10-30T00:00Z",
+   "name": "New York Islanders at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892625",
+   "week": null,
+   "date_utc": "2026-11-01T20:30Z",
+   "name": "Minnesota Wild at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892638",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Minnesota Wild at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892660",
+   "week": null,
+   "date_utc": "2026-11-07T01:00Z",
+   "name": "San Jose Sharks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892670",
+   "week": null,
+   "date_utc": "2026-11-08T01:00Z",
+   "name": "Tampa Bay Lightning at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892684",
+   "week": null,
+   "date_utc": "2026-11-11T00:00Z",
+   "name": "Minnesota Wild at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892697",
+   "week": null,
+   "date_utc": "2026-11-13T00:00Z",
+   "name": "Minnesota Wild at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892709",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Minnesota Wild at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892735",
+   "week": null,
+   "date_utc": "2026-11-18T01:00Z",
+   "name": "Nashville Predators at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892750",
+   "week": null,
+   "date_utc": "2026-11-20T01:00Z",
+   "name": "Minnesota Wild at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892766",
+   "week": null,
+   "date_utc": "2026-11-22T03:00Z",
+   "name": "Minnesota Wild at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892779",
+   "week": null,
+   "date_utc": "2026-11-24T03:00Z",
+   "name": "Minnesota Wild at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892791",
+   "week": null,
+   "date_utc": "2026-11-26T01:00Z",
+   "name": "Utah Mammoth at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892803",
+   "week": null,
+   "date_utc": "2026-11-27T21:00Z",
+   "name": "Colorado Avalanche at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892823",
+   "week": null,
+   "date_utc": "2026-11-29T19:00Z",
+   "name": "Minnesota Wild at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892838",
+   "week": null,
+   "date_utc": "2026-12-02T03:00Z",
+   "name": "Minnesota Wild at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892854",
+   "week": null,
+   "date_utc": "2026-12-04T03:00Z",
+   "name": "Minnesota Wild at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892868",
+   "week": null,
+   "date_utc": "2026-12-06T01:00Z",
+   "name": "Philadelphia Flyers at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401892889",
+   "week": null,
+   "date_utc": "2026-12-09T01:00Z",
+   "name": "Edmonton Oilers at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTC"
+   ]
+  },
+  {
+   "event_id": "401892900",
+   "week": null,
+   "date_utc": "2026-12-11T00:00Z",
+   "name": "Minnesota Wild at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892912",
+   "week": null,
+   "date_utc": "2026-12-12T20:30Z",
+   "name": "Winnipeg Jets at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892939",
+   "week": null,
+   "date_utc": "2026-12-16T01:00Z",
+   "name": "Toronto Maple Leafs at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892958",
+   "week": null,
+   "date_utc": "2026-12-19T01:00Z",
+   "name": "Anaheim Ducks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892967",
+   "week": null,
+   "date_utc": "2026-12-20T00:00Z",
+   "name": "Montreal Canadiens at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892991",
+   "week": null,
+   "date_utc": "2026-12-23T01:00Z",
+   "name": "Los Angeles Kings at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893001",
+   "week": null,
+   "date_utc": "2026-12-27T00:00Z",
+   "name": "Winnipeg Jets at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893012",
+   "week": null,
+   "date_utc": "2026-12-28T19:00Z",
+   "name": "Vegas Golden Knights at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893046",
+   "week": null,
+   "date_utc": "2027-01-01T23:00Z",
+   "name": "Minnesota Wild at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893053",
+   "week": null,
+   "date_utc": "2027-01-03T00:00Z",
+   "name": "St. Louis Blues at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893081",
+   "week": null,
+   "date_utc": "2027-01-06T03:00Z",
+   "name": "Minnesota Wild at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893095",
+   "week": null,
+   "date_utc": "2027-01-08T02:30Z",
+   "name": "Minnesota Wild at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893109",
+   "week": null,
+   "date_utc": "2027-01-10T01:00Z",
+   "name": "Nashville Predators at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893143",
+   "week": null,
+   "date_utc": "2027-01-15T02:30Z",
+   "name": "Florida Panthers at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893159",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Minnesota Wild at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTC"
+   ]
+  },
+  {
+   "event_id": "401893164",
+   "week": null,
+   "date_utc": "2027-01-17T22:00Z",
+   "name": "Minnesota Wild at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893182",
+   "week": null,
+   "date_utc": "2027-01-20T01:00Z",
+   "name": "Minnesota Wild at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893198",
+   "week": null,
+   "date_utc": "2027-01-22T02:00Z",
+   "name": "Detroit Red Wings at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893213",
+   "week": null,
+   "date_utc": "2027-01-24T01:00Z",
+   "name": "New York Rangers at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893225",
+   "week": null,
+   "date_utc": "2027-01-26T02:00Z",
+   "name": "Minnesota Wild at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893236",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "Vancouver Canucks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893249",
+   "week": null,
+   "date_utc": "2027-01-29T02:00Z",
+   "name": "Seattle Kraken at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893267",
+   "week": null,
+   "date_utc": "2027-01-31T02:00Z",
+   "name": "Dallas Stars at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTP"
+   ]
+  },
+  {
+   "event_id": "401893296",
+   "week": null,
+   "date_utc": "2027-02-12T00:30Z",
+   "name": "Minnesota Wild at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893312",
+   "week": null,
+   "date_utc": "2027-02-14T00:00Z",
+   "name": "Minnesota Wild at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893326",
+   "week": null,
+   "date_utc": "2027-02-16T00:30Z",
+   "name": "Ottawa Senators at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893335",
+   "week": null,
+   "date_utc": "2027-02-17T01:00Z",
+   "name": "Minnesota Wild at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTC"
+   ]
+  },
+  {
+   "event_id": "401893350",
+   "week": null,
+   "date_utc": "2027-02-19T01:00Z",
+   "name": "Los Angeles Kings at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893361",
+   "week": null,
+   "date_utc": "2027-02-20T20:00Z",
+   "name": "Minnesota Wild at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893389",
+   "week": null,
+   "date_utc": "2027-02-24T01:00Z",
+   "name": "Pittsburgh Penguins at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893412",
+   "week": null,
+   "date_utc": "2027-02-27T21:00Z",
+   "name": "Minnesota Wild at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893423",
+   "week": null,
+   "date_utc": "2027-02-28T20:30Z",
+   "name": "New Jersey Devils at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401893442",
+   "week": null,
+   "date_utc": "2027-03-04T01:00Z",
+   "name": "Minnesota Wild at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTC"
+   ]
+  },
+  {
+   "event_id": "401893468",
+   "week": null,
+   "date_utc": "2027-03-07T01:00Z",
+   "name": "Minnesota Wild at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893479",
+   "week": null,
+   "date_utc": "2027-03-08T02:30Z",
+   "name": "Washington Capitals at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893489",
+   "week": null,
+   "date_utc": "2027-03-10T01:00Z",
+   "name": "Carolina Hurricanes at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893498",
+   "week": null,
+   "date_utc": "2027-03-12T00:00Z",
+   "name": "Minnesota Wild at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893528",
+   "week": null,
+   "date_utc": "2027-03-14T23:00Z",
+   "name": "Buffalo Sabres at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893547",
+   "week": null,
+   "date_utc": "2027-03-18T00:30Z",
+   "name": "Minnesota Wild at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893562",
+   "week": null,
+   "date_utc": "2027-03-20T00:00Z",
+   "name": "Calgary Flames at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTP"
+   ]
+  },
+  {
+   "event_id": "401893577",
+   "week": null,
+   "date_utc": "2027-03-21T18:00Z",
+   "name": "Utah Mammoth at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16",
+    "Mammoth+"
+   ]
+  },
+  {
+   "event_id": "401893593",
+   "week": null,
+   "date_utc": "2027-03-24T00:00Z",
+   "name": "Chicago Blackhawks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893611",
+   "week": null,
+   "date_utc": "2027-03-26T01:00Z",
+   "name": "Edmonton Oilers at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893619",
+   "week": null,
+   "date_utc": "2027-03-27T18:00Z",
+   "name": "Seattle Kraken at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893636",
+   "week": null,
+   "date_utc": "2027-03-29T23:00Z",
+   "name": "Minnesota Wild at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893650",
+   "week": null,
+   "date_utc": "2027-03-31T23:30Z",
+   "name": "Minnesota Wild at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893665",
+   "week": null,
+   "date_utc": "2027-04-03T00:00Z",
+   "name": "Dallas Stars at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893681",
+   "week": null,
+   "date_utc": "2027-04-04T18:00Z",
+   "name": "Colorado Avalanche at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893699",
+   "week": null,
+   "date_utc": "2027-04-07T00:00Z",
+   "name": "Chicago Blackhawks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893714",
+   "week": null,
+   "date_utc": "2027-04-09T02:00Z",
+   "name": "Minnesota Wild at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893721",
+   "week": null,
+   "date_utc": "2027-04-10T19:00Z",
+   "name": "Minnesota Wild at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

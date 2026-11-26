@@ -1,0 +1,240 @@
+{
+ "team_key": "houston_cougars",
+ "display_name": "Houston Cougars",
+ "abbrev": "HOU",
+ "espn_team_id": "248",
+ "conference": "Big 12 Conference",
+ "conference_key": "big_12_conference",
+ "location": "Houston",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401856778",
+   "week": 1,
+   "date_utc": "2026-09-05T16:00Z",
+   "name": "Oregon State Beavers at Houston Cougars",
+   "home_id": "248",
+   "home": "HOU",
+   "away_id": "204",
+   "away": "ORST",
+   "venue": "TDECU Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "20",
+   "broadcast": [
+    "ESPNEWS",
+    "Disney+"
+   ]
+  },
+  {
+   "event_id": "401856787",
+   "week": 2,
+   "date_utc": "2026-09-12T23:00Z",
+   "name": "Southern Jaguars at Houston Cougars",
+   "home_id": "248",
+   "home": "HOU",
+   "away_id": "2582",
+   "away": "SOU",
+   "venue": "TDECU Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "77",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401856811",
+   "week": 3,
+   "date_utc": "2026-09-19T00:00Z",
+   "name": "Houston Cougars at Texas Tech Red Raiders",
+   "home_id": "2641",
+   "home": "TTU",
+   "away_id": "248",
+   "away": "HOU",
+   "venue": "Galaxy Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "26",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401856806",
+   "week": 4,
+   "date_utc": "2026-09-26T20:00Z",
+   "name": "Houston Cougars at Georgia Southern Eagles",
+   "home_id": "290",
+   "home": "GASO",
+   "away_id": "248",
+   "away": "HOU",
+   "venue": "Allen E. Paulson Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "42",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401856819",
+   "week": 5,
+   "date_utc": "2026-10-03T16:00Z",
+   "name": "UCF Knights at Houston Cougars",
+   "home_id": "248",
+   "home": "HOU",
+   "away_id": "2116",
+   "away": "UCF",
+   "venue": "TDECU Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "17",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401856825",
+   "week": 6,
+   "date_utc": "2026-10-10T19:30Z",
+   "name": "Houston Cougars at Kansas State Wildcats",
+   "home_id": "2306",
+   "home": "KSU",
+   "away_id": "248",
+   "away": "HOU",
+   "venue": "Bill Snyder Family Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "35",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401856831",
+   "week": 7,
+   "date_utc": "2026-10-17T23:30Z",
+   "name": "Oklahoma State Cowboys at Houston Cougars",
+   "home_id": "248",
+   "home": "HOU",
+   "away_id": "197",
+   "away": "OKST",
+   "venue": "TDECU Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "32",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401856837",
+   "week": 8,
+   "date_utc": "2026-10-25T02:15Z",
+   "name": "Houston Cougars at Utah Utes",
+   "home_id": "254",
+   "home": "UTAH",
+   "away_id": "248",
+   "away": "HOU",
+   "venue": "Rice-Eccles Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "13",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401856851",
+   "week": 10,
+   "date_utc": "2026-11-07T05:00Z",
+   "name": "Cincinnati Bearcats at Houston Cougars",
+   "home_id": "248",
+   "home": "HOU",
+   "away_id": "2132",
+   "away": "CIN",
+   "venue": "TDECU Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401856860",
+   "week": 11,
+   "date_utc": "2026-11-14T03:15Z",
+   "name": "Houston Cougars at Colorado Buffaloes",
+   "home_id": "38",
+   "home": "COLO",
+   "away_id": "248",
+   "away": "HOU",
+   "venue": "Folsom Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401856868",
+   "week": 12,
+   "date_utc": "2026-11-21T05:00Z",
+   "name": "Houston Cougars at West Virginia Mountaineers",
+   "home_id": "277",
+   "home": "WVU",
+   "away_id": "248",
+   "away": "HOU",
+   "venue": "Milan Puskar Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401856874",
+   "week": 13,
+   "date_utc": "2026-11-28T05:00Z",
+   "name": "Baylor Bears at Houston Cougars",
+   "home_id": "248",
+   "home": "HOU",
+   "away_id": "239",
+   "away": "BAY",
+   "venue": "TDECU Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

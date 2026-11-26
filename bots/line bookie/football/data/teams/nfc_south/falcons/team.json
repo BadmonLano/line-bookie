@@ -1,0 +1,320 @@
+{
+ "team_key": "falcons",
+ "display_name": "Atlanta Falcons",
+ "abbrev": "ATL",
+ "espn_team_id": "1",
+ "conference": "NFC",
+ "division": "NFC South",
+ "division_key": "nfc_south",
+ "location": "Atlanta",
+ "roster_size": 80,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872658",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Atlanta Falcons at Pittsburgh Steelers",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Acrisure Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "13",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872933",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Carolina Panthers at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "34",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872948",
+   "week": 3,
+   "date_utc": "2026-09-25T00:15Z",
+   "name": "Atlanta Falcons at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "35",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401872979",
+   "week": 4,
+   "date_utc": "2026-10-06T00:15Z",
+   "name": "Atlanta Falcons at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "45",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401872993",
+   "week": 5,
+   "date_utc": "2026-10-12T00:20Z",
+   "name": "Baltimore Ravens at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "33",
+   "away": "BAL",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "30",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872999",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Chicago Bears at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873017",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "San Francisco 49ers at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "29",
+   "away_score": "20",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873025",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Atlanta Falcons at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873038",
+   "week": 9,
+   "date_utc": "2026-11-08T14:30Z",
+   "name": "Cincinnati Bengals at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Santiago Bernab\u00e9u",
+   "neutral": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401873058",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Kansas City Chiefs at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873084",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "Atlanta Falcons at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873098",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Detroit Lions at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873110",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Atlanta Falcons at Cleveland Browns",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Huntington Bank Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873127",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Atlanta Falcons at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873146",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Tampa Bay Buccaneers at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873164",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "New Orleans Saints at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873172",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Atlanta Falcons at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

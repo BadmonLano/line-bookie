@@ -14,7 +14,8 @@
    5 Settings. Set the stake zone (`stake_min_usd`, `stake_max_usd`) and any caps. Hard risk limits live in
    `bots/line bookie/config/risk_limits.json` (see `RISK_LIMITS.md`). Favorite teams (Menu -> 2) are empty by
    default, which covers every team.
-5. **First data sync** (data folders start empty; `basketball/data/teams/_TEAMS_CONFIG.json` seeds the 30 NBA teams).
+5. **Data (already bundled).** The fetched NBA, soccer and weather data ships in `bots/line bookie/<sport>/data/`
+   (see README -> Bundled data), so sims work at boot. Re-run the fetch below whenever you want fresher data:
    - Soccer, per league: `cd "bots/line bookie/soccer/micro"` then `python soccer_sim.py fetch --league epl`
      (repeat `--league` for more). Then `python soccer.py play epl arsenal chelsea` from `soccer/`.
    - NBA: `cd "bots/line bookie/basketball"` then `python micro/team_tracker.py --all` (rosters, schedule, injuries

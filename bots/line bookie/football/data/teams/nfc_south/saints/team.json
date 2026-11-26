@@ -1,0 +1,322 @@
+{
+ "team_key": "saints",
+ "display_name": "New Orleans Saints",
+ "abbrev": "NO",
+ "espn_team_id": "18",
+ "conference": "NFC",
+ "division": "NFC South",
+ "division_key": "nfc_south",
+ "location": "New Orleans",
+ "roster_size": 82,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872923",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "New Orleans Saints at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "30",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872938",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "New Orleans Saints at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "24",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872961",
+   "week": 3,
+   "date_utc": "2026-09-27T20:25Z",
+   "name": "Las Vegas Raiders at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "13",
+   "away": "LV",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "35",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872979",
+   "week": 4,
+   "date_utc": "2026-10-06T00:15Z",
+   "name": "Atlanta Falcons at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "45",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401872987",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Minnesota Vikings at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "23",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873000",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "New Orleans Saints at New York Giants",
+   "home_id": "19",
+   "home": "NYG",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "34",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873011",
+   "week": 7,
+   "date_utc": "2026-10-25T13:30Z",
+   "name": "Pittsburgh Steelers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Stade de France",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "16",
+   "broadcast": [
+    "NFL Net"
+   ]
+  },
+  {
+   "event_id": "401873039",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Cleveland Browns at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873055",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Carolina Panthers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873071",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "New Orleans Saints at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873087",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "New Orleans Saints at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873099",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Green Bay Packers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873115",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "New Orleans Saints at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873134",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "New Orleans Saints at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873148",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "Arizona Cardinals at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873164",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "New Orleans Saints at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873186",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Tampa Bay Buccaneers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

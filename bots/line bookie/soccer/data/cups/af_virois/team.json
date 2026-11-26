@@ -1,0 +1,626 @@
+{
+ "team_key": "af_virois",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "AF Virois",
+ "abbrev": "VIR",
+ "espn_team_id": "21817",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Louis Deschateaux",
+   "slug": "louis_deschateaux",
+   "espn_player_id": "223755",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maël Obe",
+   "slug": "mael_obe",
+   "espn_player_id": "5327353",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierre Bourdin",
+   "slug": "pierre_bourdin",
+   "espn_player_id": "159313",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Benjamin Beaufils",
+   "slug": "benjamin_beaufils",
+   "espn_player_id": "5327340",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anaël Saha",
+   "slug": "anael_saha",
+   "espn_player_id": "5327341",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alban Gibert",
+   "slug": "alban_gibert",
+   "espn_player_id": "5327343",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hazel Eyaye",
+   "slug": "hazel_eyaye",
+   "espn_player_id": "5327345",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathias Imbert",
+   "slug": "mathias_imbert",
+   "espn_player_id": "5327350",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathéo Gaillard",
+   "slug": "matheo_gaillard",
+   "espn_player_id": "5327356",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jordan Perrier",
+   "slug": "jordan_perrier",
+   "espn_player_id": "261068",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Luca Boudonnet",
+   "slug": "luca_boudonnet",
+   "espn_player_id": "356497",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Dorian Charlier",
+   "slug": "dorian_charlier",
+   "espn_player_id": "356506",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Kowalczyk",
+   "slug": "enzo_kowalczyk",
+   "espn_player_id": "5327329",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Simon Delaunay",
+   "slug": "simon_delaunay",
+   "espn_player_id": "5327335",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Aumond",
+   "slug": "valentin_aumond",
+   "espn_player_id": "5327336",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Matthias Mathevet",
+   "slug": "matthias_mathevet",
+   "espn_player_id": "5327338",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Steevy Nogbou",
+   "slug": "steevy_nogbou",
+   "espn_player_id": "5327331",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lohann Ledos",
+   "slug": "lohann_ledos",
+   "espn_player_id": "5327334",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Oscar Verneau",
+   "slug": "oscar_verneau",
+   "espn_player_id": "5327342",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jul Laplanche",
+   "slug": "jul_laplanche",
+   "espn_player_id": "5327344",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Salibur",
+   "slug": "theo_salibur",
+   "espn_player_id": "5327348",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Dembo Savane",
+   "slug": "dembo_savane",
+   "espn_player_id": "5327351",
+   "current_team": "af_virois",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Louis Deschateaux",
+   "position": "G"
+  },
+  {
+   "name": "Maël Obe",
+   "position": "G"
+  },
+  {
+   "name": "Pierre Bourdin",
+   "position": "D"
+  },
+  {
+   "name": "Benjamin Beaufils",
+   "position": "D"
+  },
+  {
+   "name": "Anaël Saha",
+   "position": "D"
+  },
+  {
+   "name": "Alban Gibert",
+   "position": "D"
+  },
+  {
+   "name": "Hazel Eyaye",
+   "position": "D"
+  },
+  {
+   "name": "Mathias Imbert",
+   "position": "D"
+  },
+  {
+   "name": "Mathéo Gaillard",
+   "position": "D"
+  },
+  {
+   "name": "Jordan Perrier",
+   "position": "M"
+  },
+  {
+   "name": "Luca Boudonnet",
+   "position": "M"
+  },
+  {
+   "name": "Dorian Charlier",
+   "position": "M"
+  },
+  {
+   "name": "Enzo Kowalczyk",
+   "position": "M"
+  },
+  {
+   "name": "Simon Delaunay",
+   "position": "M"
+  },
+  {
+   "name": "Valentin Aumond",
+   "position": "M"
+  },
+  {
+   "name": "Matthias Mathevet",
+   "position": "M"
+  },
+  {
+   "name": "Steevy Nogbou",
+   "position": "F"
+  },
+  {
+   "name": "Lohann Ledos",
+   "position": "F"
+  },
+  {
+   "name": "Oscar Verneau",
+   "position": "F"
+  },
+  {
+   "name": "Jul Laplanche",
+   "position": "F"
+  },
+  {
+   "name": "Théo Salibur",
+   "position": "F"
+  },
+  {
+   "name": "Dembo Savane",
+   "position": "F"
+  }
+ ],
+ "roster_size": 22,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "AF Virois",
+  "built": "2026-11-12T19:02:31.362580-05:00"
+ },
+ "key_players": [
+  "Pierre Bourdin",
+  "Benjamin Beaufils",
+  "Anaël Saha"
+ ],
+ "keeper": "Louis Deschateaux",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:02:32.312938-05:00"
+}

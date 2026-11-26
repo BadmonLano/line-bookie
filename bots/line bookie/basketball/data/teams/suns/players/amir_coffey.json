@@ -1,0 +1,123 @@
+{
+  "name": "Amir Coffey",
+  "slug": "amir_coffey",
+  "espn_player_id": null,
+  "nba_player_id": 1629599,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.642663+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.132,
+      "ts_pct": 0.604,
+      "efg_pct": 0.586,
+      "ast_pct": 0.095,
+      "reb_pct": 0.069,
+      "oreb_pct": 0.06,
+      "dreb_pct": 0.078,
+      "pie": 0.078,
+      "off_rating": 116.2,
+      "def_rating": 110.6,
+      "net_rating": 5.6,
+      "pace": 94.65,
+      "tov_pct": 5.9
+    },
+    "averages": {
+      "gp": 16,
+      "min": 14.1,
+      "pts": 4.8,
+      "reb": 1.9,
+      "ast": 1.0,
+      "fga": 3.6,
+      "fgm": 1.8,
+      "tpa": 1.5,
+      "tpm": 0.6,
+      "fta": 0.8,
+      "ftm": 0.6,
+      "tov": 0.3,
+      "stl": 0.4,
+      "blk": 0.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 14.1,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with suns"
+        },
+        "fga": {
+          "mean": 3.6,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with suns"
+        },
+        "tpa": {
+          "mean": 1.5,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with suns"
+        },
+        "pts": {
+          "mean": 4.8,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with suns"
+        },
+        "reb": {
+          "mean": 1.9,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with suns"
+        },
+        "ast": {
+          "mean": 1.0,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with suns"
+        },
+        "tpm": {
+          "mean": 0.6,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with suns"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612756 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.642663+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.642663+00:00",
+  "season_team_abbr": "PHX",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "suns",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:47.443663+00:00"
+  }
+}

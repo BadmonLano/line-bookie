@@ -1,0 +1,319 @@
+{
+  "name": "Dailyn Swain",
+  "slug": "dailyn_swain",
+  "espn_player_id": "4848625",
+  "current_team": "bulls",
+  "position": "G",
+  "jersey": "5",
+  "height": "6' 7\"",
+  "weight": "211 lbs",
+  "age": 21,
+  "reach": null,
+  "first_tracked": "2026-07-26T02:36:45.148843+00:00",
+  "last_roster_confirm": "2026-11-12T23:30:14.235758+00:00",
+  "injury_status": "Day-To-Day",
+  "role": "deep_bench",
+  "season_stats": {
+    "source": "computed_from_gamelog",
+    "season_year": 2027,
+    "season_display": "2026-27",
+    "gp": 2,
+    "teams_last_season": [
+      "CHI"
+    ],
+    "multi_team": false,
+    "averages": {
+      "gp": 2,
+      "min": 9.5,
+      "pts": 2.5,
+      "reb": 1.5,
+      "ast": 1.5,
+      "stl": 1.0,
+      "blk": 0.0,
+      "tov": 2.0,
+      "pf": 0.5,
+      "fgm": 1.0,
+      "fga": 2.5,
+      "fg_pct": 40.0,
+      "tpm": 0.0,
+      "tpa": 1.0,
+      "tp_pct": 0.0,
+      "ftm": 0.5,
+      "fta": 0.5,
+      "ft_pct": 100.0
+    },
+    "derived": {
+      "distributions": {
+        "pts": {
+          "mean": 2.5,
+          "n": 2,
+          "min": 2,
+          "max": 3,
+          "std": 0.5
+        },
+        "reb": {
+          "mean": 1.5,
+          "n": 2,
+          "min": 1,
+          "max": 2,
+          "std": 0.5
+        },
+        "ast": {
+          "mean": 1.5,
+          "n": 2,
+          "min": 1,
+          "max": 2,
+          "std": 0.5
+        },
+        "tpm": {
+          "mean": 0,
+          "n": 2,
+          "min": 0,
+          "max": 0,
+          "std": 0.0
+        },
+        "stl": {
+          "mean": 1,
+          "n": 2,
+          "min": 0,
+          "max": 2,
+          "std": 1.0
+        },
+        "blk": {
+          "mean": 0,
+          "n": 2,
+          "min": 0,
+          "max": 0,
+          "std": 0.0
+        },
+        "min": {
+          "mean": 9.5,
+          "n": 2,
+          "min": 7,
+          "max": 12,
+          "std": 2.5
+        },
+        "fga": {
+          "mean": 2.5,
+          "n": 2,
+          "min": 2,
+          "max": 3,
+          "std": 0.5
+        },
+        "tpa": {
+          "mean": 1,
+          "n": 2,
+          "min": 1,
+          "max": 1,
+          "std": 0.0
+        }
+      },
+      "ft_rate": 0.2,
+      "ast_to_ratio": 0.75,
+      "home_split": null,
+      "road_split": {
+        "pts": 2.5,
+        "reb": 1.5,
+        "ast": 1.5,
+        "tpm": 0.0,
+        "min": 9.5,
+        "gp": 2
+      }
+    },
+    "espn_reported": {
+      "gp": 2,
+      "gs": 0,
+      "min": 9.5,
+      "fgm": 1,
+      "fga": 2.5,
+      "fg_pct": 40,
+      "tpm": 0,
+      "tpa": 1,
+      "tp_pct": 0,
+      "ftm": 0.5,
+      "fta": 0.5,
+      "ft_pct": 100,
+      "oreb": 0.5,
+      "dreb": 1,
+      "reb": 1.5,
+      "ast": 1.5,
+      "blk": 0,
+      "stl": 1,
+      "pf": 0.5,
+      "tov": 2,
+      "pts": 2.5
+    },
+    "history": [
+      {
+        "season_year": 2027,
+        "season_display": "2026-27",
+        "gp": 2,
+        "min": 9.5,
+        "pts": 2.5,
+        "reb": 1.5,
+        "ast": 1.5
+      }
+    ],
+    "advanced": {
+      "usg_pct": 0.191,
+      "ts_pct": 0.46,
+      "efg_pct": 0.4,
+      "ast_pct": 0.25,
+      "reb_pct": 0.068,
+      "oreb_pct": 0.045,
+      "dreb_pct": 0.091,
+      "tov_pct": 33.3,
+      "pie": 0.095,
+      "off_rating": 95.1,
+      "def_rating": 95.1,
+      "net_rating": 0.0,
+      "pace": 104.59
+    },
+    "shooting": {
+      "zones": {
+        "Restricted Area": {
+          "fgm": 0.5,
+          "fga": 1.0,
+          "fg_pct": 0.5
+        },
+        "In The Paint (Non-RA)": {
+          "fgm": 0.5,
+          "fga": 0.5,
+          "fg_pct": 1.0
+        },
+        "Mid-Range": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Left Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Right Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.5,
+          "fg_pct": 0.0
+        },
+        "Above the Break 3": {
+          "fgm": 0.0,
+          "fga": 0.5,
+          "fg_pct": 0.0
+        },
+        "Backcourt": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.5,
+          "fg_pct": 0.0
+        }
+      },
+      "catch_shoot": {
+        "fgm": 0.0,
+        "fga": 1.0,
+        "fg_pct": 0.0,
+        "fg3m": 0.0,
+        "fg3a": 1.0,
+        "efg_pct": 0.0,
+        "pts": 0.0
+      },
+      "pull_up": {
+        "fgm": 0.5,
+        "fga": 0.5,
+        "fg_pct": 1.0,
+        "fg3m": 0.0,
+        "fg3a": 0.0,
+        "efg_pct": 1.0,
+        "pts": 1.0
+      },
+      "season": "2026-27"
+    },
+    "advanced_season": "2026-27"
+  },
+  "game_logs": [
+    {
+      "event_id": "401909870",
+      "date": "2026-10-26",
+      "team": "CHI",
+      "opponent": "BOS",
+      "opponent_name": "Boston Celtics",
+      "home_away": "away",
+      "result": "L",
+      "score": "134-99",
+      "min": 12,
+      "fgm": 1,
+      "fga": 3,
+      "fg_pct": 33.3,
+      "tpm": 0,
+      "tpa": 1,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 2,
+      "pf": 1,
+      "tov": 4,
+      "pts": 2
+    },
+    {
+      "event_id": "401909926",
+      "date": "2026-11-05",
+      "team": "CHI",
+      "opponent": "NY",
+      "opponent_name": "New York Knicks",
+      "home_away": "away",
+      "result": "L",
+      "score": "135-105",
+      "min": 7,
+      "fgm": 1,
+      "fga": 2,
+      "fg_pct": 50,
+      "tpm": 0,
+      "tpa": 1,
+      "tp_pct": 0,
+      "ftm": 1,
+      "fta": 1,
+      "ft_pct": 100,
+      "reb": 1,
+      "ast": 1,
+      "blk": 0,
+      "stl": 0,
+      "pf": 0,
+      "tov": 0,
+      "pts": 3
+    }
+  ],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "roster_status": "arrived",
+  "on_roster_season": null,
+  "off_roster_reason": "no 2025-26 minutes for bulls (leaguedashplayerstats TeamID=1610612741). Likely an offseason arrival whose stats belong to another team.",
+  "on_current_roster": true,
+  "roster_move": null,
+  "roster_absence": null,
+  "injury_detail": {
+    "status": "Day-To-Day",
+    "type": "day-to-day",
+    "detail": "Back",
+    "location": "Torso",
+    "return_date": "2026-11-13",
+    "comment": "Swain (back) is listed as questionable for Friday's game against Atlanta.",
+    "as_of": "2026-11-12T21:38Z"
+  },
+  "roster_status_fixed_at": "2026-10-17T21:17:33.440926+00:00",
+  "stats_last_backfilled": "2026-11-12T23:30:43.685186+00:00",
+  "nba_player_id": 1643517,
+  "advanced_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "shooting_last_updated": "2026-11-12T23:47:36.123643+00:00"
+}

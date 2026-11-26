@@ -1,0 +1,1630 @@
+{
+ "team_key": "devils",
+ "display_name": "New Jersey Devils",
+ "abbrev": "NJ",
+ "espn_team_id": "11",
+ "conference": "Eastern Conference",
+ "division": "Metropolitan Division",
+ "division_key": "metropolitan_division",
+ "location": "New Jersey",
+ "roster_size": 23,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891817",
+   "week": null,
+   "date_utc": "2026-10-01T23:00Z",
+   "name": "Philadelphia Flyers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401891818",
+   "week": null,
+   "date_utc": "2026-10-03T23:30Z",
+   "name": "New Jersey Devils at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892451",
+   "week": null,
+   "date_utc": "2026-10-06T23:00Z",
+   "name": "Utah Mammoth at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892470",
+   "week": null,
+   "date_utc": "2026-10-10T19:30Z",
+   "name": "Vancouver Canucks at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892486",
+   "week": null,
+   "date_utc": "2026-10-12T23:00Z",
+   "name": "Ottawa Senators at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892488",
+   "week": null,
+   "date_utc": "2026-10-13T22:00Z",
+   "name": "New Jersey Devils at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892511",
+   "week": null,
+   "date_utc": "2026-10-15T23:00Z",
+   "name": "New York Rangers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892519",
+   "week": null,
+   "date_utc": "2026-10-17T17:00Z",
+   "name": "New Jersey Devils at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "2",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892540",
+   "week": null,
+   "date_utc": "2026-10-20T23:00Z",
+   "name": "Colorado Avalanche at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892555",
+   "week": null,
+   "date_utc": "2026-10-22T23:00Z",
+   "name": "Anaheim Ducks at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892567",
+   "week": null,
+   "date_utc": "2026-10-24T19:30Z",
+   "name": "Los Angeles Kings at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892590",
+   "week": null,
+   "date_utc": "2026-10-28T00:00Z",
+   "name": "New Jersey Devils at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892598",
+   "week": null,
+   "date_utc": "2026-10-29T01:00Z",
+   "name": "New Jersey Devils at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892611",
+   "week": null,
+   "date_utc": "2026-10-30T22:00Z",
+   "name": "New Jersey Devils at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892636",
+   "week": null,
+   "date_utc": "2026-11-04T00:30Z",
+   "name": "Edmonton Oilers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892651",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "St. Louis Blues at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892667",
+   "week": null,
+   "date_utc": "2026-11-08T00:00Z",
+   "name": "New Jersey Devils at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892676",
+   "week": null,
+   "date_utc": "2026-11-09T00:00Z",
+   "name": "New Jersey Devils at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892688",
+   "week": null,
+   "date_utc": "2026-11-11T01:00Z",
+   "name": "New Jersey Devils at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892700",
+   "week": null,
+   "date_utc": "2026-11-13T00:00Z",
+   "name": "Washington Capitals at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892714",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "New Jersey Devils at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892740",
+   "week": null,
+   "date_utc": "2026-11-19T00:30Z",
+   "name": "Montreal Canadiens at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892763",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "New Jersey Devils at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892773",
+   "week": null,
+   "date_utc": "2026-11-24T00:00Z",
+   "name": "Columbus Blue Jackets at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892788",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "New Jersey Devils at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892796",
+   "week": null,
+   "date_utc": "2026-11-27T18:00Z",
+   "name": "Calgary Flames at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892813",
+   "week": null,
+   "date_utc": "2026-11-29T00:00Z",
+   "name": "Winnipeg Jets at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892832",
+   "week": null,
+   "date_utc": "2026-12-02T00:30Z",
+   "name": "San Jose Sharks at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892844",
+   "week": null,
+   "date_utc": "2026-12-04T00:00Z",
+   "name": "New Jersey Devils at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892862",
+   "week": null,
+   "date_utc": "2026-12-05T20:00Z",
+   "name": "New Jersey Devils at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892879",
+   "week": null,
+   "date_utc": "2026-12-08T00:00Z",
+   "name": "New Jersey Devils at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892891",
+   "week": null,
+   "date_utc": "2026-12-10T00:00Z",
+   "name": "Detroit Red Wings at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892909",
+   "week": null,
+   "date_utc": "2026-12-12T18:00Z",
+   "name": "New Jersey Devils at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892934",
+   "week": null,
+   "date_utc": "2026-12-16T00:00Z",
+   "name": "New York Rangers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401892948",
+   "week": null,
+   "date_utc": "2026-12-18T00:30Z",
+   "name": "Toronto Maple Leafs at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892961",
+   "week": null,
+   "date_utc": "2026-12-19T17:00Z",
+   "name": "Boston Bruins at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401892974",
+   "week": null,
+   "date_utc": "2026-12-21T00:00Z",
+   "name": "Nashville Predators at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892985",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "New Jersey Devils at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401892996",
+   "week": null,
+   "date_utc": "2026-12-27T00:00Z",
+   "name": "New Jersey Devils at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893009",
+   "week": null,
+   "date_utc": "2026-12-28T00:00Z",
+   "name": "Boston Bruins at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893027",
+   "week": null,
+   "date_utc": "2026-12-30T02:00Z",
+   "name": "New Jersey Devils at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893044",
+   "week": null,
+   "date_utc": "2027-01-01T21:00Z",
+   "name": "New Jersey Devils at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893057",
+   "week": null,
+   "date_utc": "2027-01-03T02:00Z",
+   "name": "New Jersey Devils at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893072",
+   "week": null,
+   "date_utc": "2027-01-05T03:00Z",
+   "name": "New Jersey Devils at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893087",
+   "week": null,
+   "date_utc": "2027-01-08T00:00Z",
+   "name": "Columbus Blue Jackets at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893101",
+   "week": null,
+   "date_utc": "2027-01-09T17:00Z",
+   "name": "Chicago Blackhawks at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893121",
+   "week": null,
+   "date_utc": "2027-01-13T00:00Z",
+   "name": "New Jersey Devils at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893130",
+   "week": null,
+   "date_utc": "2027-01-14T00:00Z",
+   "name": "New Jersey Devils at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893155",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "New York Islanders at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893179",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Dallas Stars at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893193",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Tampa Bay Lightning at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893212",
+   "week": null,
+   "date_utc": "2027-01-24T00:30Z",
+   "name": "New Jersey Devils at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893220",
+   "week": null,
+   "date_utc": "2027-01-25T00:00Z",
+   "name": "Washington Capitals at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893230",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Seattle Kraken at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893248",
+   "week": null,
+   "date_utc": "2027-01-29T01:00Z",
+   "name": "New Jersey Devils at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893258",
+   "week": null,
+   "date_utc": "2027-01-30T20:30Z",
+   "name": "New Jersey Devils at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893271",
+   "week": null,
+   "date_utc": "2027-01-31T21:00Z",
+   "name": "New Jersey Devils at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893285",
+   "week": null,
+   "date_utc": "2027-02-04T02:00Z",
+   "name": "New Jersey Devils at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893315",
+   "week": null,
+   "date_utc": "2027-02-14T00:30Z",
+   "name": "New Jersey Devils at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893334",
+   "week": null,
+   "date_utc": "2027-02-17T01:00Z",
+   "name": "New Jersey Devils at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893346",
+   "week": null,
+   "date_utc": "2027-02-19T00:00Z",
+   "name": "New Jersey Devils at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893360",
+   "week": null,
+   "date_utc": "2027-02-20T18:30Z",
+   "name": "Buffalo Sabres at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893370",
+   "week": null,
+   "date_utc": "2027-02-21T23:00Z",
+   "name": "New Jersey Devils at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893384",
+   "week": null,
+   "date_utc": "2027-02-24T00:30Z",
+   "name": "Carolina Hurricanes at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893405",
+   "week": null,
+   "date_utc": "2027-02-27T00:00Z",
+   "name": "New Jersey Devils at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893423",
+   "week": null,
+   "date_utc": "2027-02-28T20:30Z",
+   "name": "New Jersey Devils at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401893436",
+   "week": null,
+   "date_utc": "2027-03-03T00:00Z",
+   "name": "Ottawa Senators at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893450",
+   "week": null,
+   "date_utc": "2027-03-04T23:00Z",
+   "name": "New Jersey Devils at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893454",
+   "week": null,
+   "date_utc": "2027-03-06T00:00Z",
+   "name": "Vegas Golden Knights at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893484",
+   "week": null,
+   "date_utc": "2027-03-10T00:00Z",
+   "name": "New Jersey Devils at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893499",
+   "week": null,
+   "date_utc": "2027-03-12T00:00Z",
+   "name": "New Jersey Devils at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893520",
+   "week": null,
+   "date_utc": "2027-03-14T00:00Z",
+   "name": "New Jersey Devils at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG",
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893555",
+   "week": null,
+   "date_utc": "2027-03-18T23:00Z",
+   "name": "Pittsburgh Penguins at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893571",
+   "week": null,
+   "date_utc": "2027-03-20T23:00Z",
+   "name": "Toronto Maple Leafs at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893589",
+   "week": null,
+   "date_utc": "2027-03-23T23:00Z",
+   "name": "Philadelphia Flyers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893606",
+   "week": null,
+   "date_utc": "2027-03-25T23:00Z",
+   "name": "New Jersey Devils at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893623",
+   "week": null,
+   "date_utc": "2027-03-27T23:00Z",
+   "name": "New Jersey Devils at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893635",
+   "week": null,
+   "date_utc": "2027-03-29T23:00Z",
+   "name": "Carolina Hurricanes at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893650",
+   "week": null,
+   "date_utc": "2027-03-31T23:30Z",
+   "name": "Minnesota Wild at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893672",
+   "week": null,
+   "date_utc": "2027-04-03T21:00Z",
+   "name": "New Jersey Devils at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893682",
+   "week": null,
+   "date_utc": "2027-04-04T20:30Z",
+   "name": "Florida Panthers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893694",
+   "week": null,
+   "date_utc": "2027-04-06T23:30Z",
+   "name": "Tampa Bay Lightning at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893709",
+   "week": null,
+   "date_utc": "2027-04-08T23:00Z",
+   "name": "New York Islanders at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893726",
+   "week": null,
+   "date_utc": "2027-04-10T22:00Z",
+   "name": "Pittsburgh Penguins at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

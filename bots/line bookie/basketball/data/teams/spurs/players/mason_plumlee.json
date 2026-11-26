@@ -1,0 +1,123 @@
+{
+  "name": "Mason Plumlee",
+  "slug": "mason_plumlee",
+  "espn_player_id": null,
+  "nba_player_id": 203486,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.638663+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.049,
+      "ts_pct": 0.868,
+      "efg_pct": 1.0,
+      "ast_pct": 0.108,
+      "reb_pct": 0.138,
+      "oreb_pct": 0.137,
+      "dreb_pct": 0.14,
+      "pie": 0.051,
+      "off_rating": 101.9,
+      "def_rating": 118.1,
+      "net_rating": -16.2,
+      "pace": 107.81,
+      "tov_pct": 30.0
+    },
+    "averages": {
+      "gp": 6,
+      "min": 7.8,
+      "pts": 0.8,
+      "reb": 2.2,
+      "ast": 0.7,
+      "fga": 0.3,
+      "fgm": 0.3,
+      "tpa": 0.0,
+      "tpm": 0.0,
+      "fta": 0.3,
+      "ftm": 0.2,
+      "tov": 0.5,
+      "stl": 0.7,
+      "blk": 0.0
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 7.8,
+          "std": null,
+          "n": 6,
+          "source": "2025-26 stint with spurs"
+        },
+        "fga": {
+          "mean": 0.3,
+          "std": null,
+          "n": 6,
+          "source": "2025-26 stint with spurs"
+        },
+        "tpa": {
+          "mean": 0.0,
+          "std": null,
+          "n": 6,
+          "source": "2025-26 stint with spurs"
+        },
+        "pts": {
+          "mean": 0.8,
+          "std": null,
+          "n": 6,
+          "source": "2025-26 stint with spurs"
+        },
+        "reb": {
+          "mean": 2.2,
+          "std": null,
+          "n": 6,
+          "source": "2025-26 stint with spurs"
+        },
+        "ast": {
+          "mean": 0.7,
+          "std": null,
+          "n": 6,
+          "source": "2025-26 stint with spurs"
+        },
+        "tpm": {
+          "mean": 0.0,
+          "std": null,
+          "n": 6,
+          "source": "2025-26 stint with spurs"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612759 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.638663+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.638663+00:00",
+  "season_team_abbr": "SAS",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "spurs",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:48.855686+00:00"
+  }
+}

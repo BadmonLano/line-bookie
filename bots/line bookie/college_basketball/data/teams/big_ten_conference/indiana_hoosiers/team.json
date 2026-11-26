@@ -1,0 +1,625 @@
+{
+ "team_key": "indiana_hoosiers",
+ "display_name": "Indiana Hoosiers",
+ "abbrev": "IU",
+ "espn_team_id": "84",
+ "conference": "Big Ten Conference",
+ "conference_key": "big_ten_conference",
+ "location": "Indiana",
+ "roster_size": 17,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401916286",
+   "week": null,
+   "date_utc": "2026-11-03T00:00Z",
+   "name": "Eastern Illinois Panthers at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "2197",
+   "away": "EIU",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401916287",
+   "week": null,
+   "date_utc": "2026-11-05T23:00Z",
+   "name": "Bellarmine Knights at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "91",
+   "away": "BELL",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909718",
+   "week": null,
+   "date_utc": "2026-11-09T23:30Z",
+   "name": "Syracuse Orange at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "183",
+   "away": "SYR",
+   "venue": "Gainbridge Fieldhouse",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401916288",
+   "week": null,
+   "date_utc": "2026-11-12T23:30Z",
+   "name": "Tennessee Tech Golden Eagles at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "2635",
+   "away": "TNTC",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401916289",
+   "week": null,
+   "date_utc": "2026-11-18T00:30Z",
+   "name": "Arkansas Razorbacks at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "8",
+   "away": "ARK",
+   "venue": "Madison Square Garden",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401916290",
+   "week": null,
+   "date_utc": "2026-11-21T01:00Z",
+   "name": "Kentucky Wildcats at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "96",
+   "away": "UK",
+   "venue": "Lucas Oil Stadium",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401916291",
+   "week": null,
+   "date_utc": "2026-11-25T00:00Z",
+   "name": "Jacksonville Dolphins at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "294",
+   "away": "JAX",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401911030",
+   "week": null,
+   "date_utc": "2026-11-27T23:00Z",
+   "name": "Bowling Green Falcons at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "189",
+   "away": "BGSU",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921873",
+   "week": null,
+   "date_utc": "2026-12-02T01:00Z",
+   "name": "Rutgers Scarlet Knights at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "164",
+   "away": "RUTG",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401916292",
+   "week": null,
+   "date_utc": "2026-12-03T23:00Z",
+   "name": "Western Illinois Leathernecks at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "2710",
+   "away": "WIU",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921882",
+   "week": null,
+   "date_utc": "2026-12-08T00:00Z",
+   "name": "Indiana Hoosiers at Iowa Hawkeyes",
+   "home_id": "2294",
+   "home": "IOWA",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Carver-Hawkeye Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401916293",
+   "week": null,
+   "date_utc": "2026-12-12T17:00Z",
+   "name": "UCF Knights at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "2116",
+   "away": "UCF",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401916294",
+   "week": null,
+   "date_utc": "2026-12-18T23:00Z",
+   "name": "Missouri Tigers at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "142",
+   "away": "MIZ",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401916295",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "Fairleigh Dickinson Knights at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "161",
+   "away": "FDU",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401921782",
+   "week": null,
+   "date_utc": "2027-01-02T19:00Z",
+   "name": "USC Trojans at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921783",
+   "week": null,
+   "date_utc": "2027-01-07T03:30Z",
+   "name": "Indiana Hoosiers at Oregon Ducks",
+   "home_id": "2483",
+   "home": "ORE",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Matthew Knight Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921784",
+   "week": null,
+   "date_utc": "2027-01-09T20:00Z",
+   "name": "Indiana Hoosiers at Washington Huskies",
+   "home_id": "264",
+   "home": "WASH",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Alaska Airlines Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921785",
+   "week": null,
+   "date_utc": "2027-01-12T23:00Z",
+   "name": "Maryland Terrapins at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921786",
+   "week": null,
+   "date_utc": "2027-01-16T18:00Z",
+   "name": "Michigan Wolverines at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "130",
+   "away": "MICH",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921787",
+   "week": null,
+   "date_utc": "2027-01-21T01:30Z",
+   "name": "Indiana Hoosiers at Minnesota Golden Gophers",
+   "home_id": "135",
+   "home": "MINN",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921788",
+   "week": null,
+   "date_utc": "2027-01-24T17:00Z",
+   "name": "Illinois Fighting Illini at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921789",
+   "week": null,
+   "date_utc": "2027-01-28T00:00Z",
+   "name": "Indiana Hoosiers at Northwestern Wildcats",
+   "home_id": "77",
+   "home": "NU",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Welsh-Ryan Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921790",
+   "week": null,
+   "date_utc": "2027-01-30T17:00Z",
+   "name": "UCLA Bruins at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921791",
+   "week": null,
+   "date_utc": "2027-02-02T23:00Z",
+   "name": "Indiana Hoosiers at Penn State Nittany Lions",
+   "home_id": "213",
+   "home": "PSU",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Bryce Jordan Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921792",
+   "week": null,
+   "date_utc": "2027-02-06T05:00Z",
+   "name": "Indiana Hoosiers at Nebraska Cornhuskers",
+   "home_id": "158",
+   "home": "NEB",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Pinnacle Bank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921793",
+   "week": null,
+   "date_utc": "2027-02-10T00:30Z",
+   "name": "Northwestern Wildcats at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "77",
+   "away": "NU",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921794",
+   "week": null,
+   "date_utc": "2027-02-13T17:00Z",
+   "name": "Indiana Hoosiers at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921795",
+   "week": null,
+   "date_utc": "2027-02-17T00:00Z",
+   "name": "Purdue Boilermakers at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "2509",
+   "away": "PUR",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921796",
+   "week": null,
+   "date_utc": "2027-02-20T01:00Z",
+   "name": "Indiana Hoosiers at Wisconsin Badgers",
+   "home_id": "275",
+   "home": "WIS",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Kohl Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921797",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "Michigan State Spartans at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "127",
+   "away": "MSU",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921798",
+   "week": null,
+   "date_utc": "2027-02-28T20:45Z",
+   "name": "Ohio State Buckeyes at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "194",
+   "away": "OSU",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921799",
+   "week": null,
+   "date_utc": "2027-03-06T01:00Z",
+   "name": "Indiana Hoosiers at Purdue Boilermakers",
+   "home_id": "2509",
+   "home": "PUR",
+   "away_id": "84",
+   "away": "IU",
+   "venue": "Mackey Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

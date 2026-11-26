@@ -1,0 +1,942 @@
+{
+ "team_key": "shrewsbury_town",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Shrewsbury Town",
+ "abbrev": "SHR",
+ "espn_team_id": "302",
+ "domestic_league": "eng.4",
+ "squad": [
+  {
+   "name": "Cameron Gregory",
+   "slug": "cameron_gregory",
+   "espn_player_id": "263131",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "32",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Will Brook",
+   "slug": "will_brook",
+   "espn_player_id": "346706",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 20.0,
+    "saves": 23.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Sam Proctor",
+   "slug": "sam_proctor",
+   "espn_player_id": "368316",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "12",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "William Boyle",
+   "slug": "william_boyle",
+   "espn_player_id": "207609",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 2.0,
+    "shots": 25.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 20.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Joshua Ruffels",
+   "slug": "joshua_ruffels",
+   "espn_player_id": "223851",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Sam Stubbs",
+   "slug": "sam_stubbs",
+   "espn_player_id": "251072",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 13.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Kevin Berkoe",
+   "slug": "kevin_berkoe",
+   "espn_player_id": "289339",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 19.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Luca Hoole",
+   "slug": "luca_hoole",
+   "espn_player_id": "291244",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Lino Sousa",
+   "slug": "lino_sousa",
+   "espn_player_id": "345119",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Arkell Jude-Boyd",
+   "slug": "arkell_jude_boyd",
+   "espn_player_id": "355401",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 7.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Lee Isaac",
+   "slug": "lee_isaac",
+   "espn_player_id": "372398",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Oliver Hall",
+   "slug": "oliver_hall",
+   "espn_player_id": "420757",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jack Price",
+   "slug": "jack_price",
+   "espn_player_id": "163161",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "19",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Thomas Sang",
+   "slug": "thomas_sang",
+   "espn_player_id": "301246",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 7.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 17.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Isaac Fletcher",
+   "slug": "isaac_fletcher",
+   "espn_player_id": "312554",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 1.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jay Turner-Cook",
+   "slug": "jay_turner_cook",
+   "espn_player_id": "326219",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 3.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Michael Golding",
+   "slug": "michael_golding",
+   "espn_player_id": "351338",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jeval Thompson-Mckenzie",
+   "slug": "jeval_thompson_mckenzie",
+   "espn_player_id": "387930",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Will Gray",
+   "slug": "will_gray",
+   "espn_player_id": "409045",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Harry Lythgoe Fallon",
+   "slug": "harry_lythgoe_fallon",
+   "espn_player_id": "3144545",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "35",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "George Lloyd",
+   "slug": "george_lloyd",
+   "espn_player_id": "261433",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 1.0,
+    "shots": 20.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Josh Davison",
+   "slug": "josh_davison",
+   "espn_player_id": "298243",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 1.0,
+    "shots": 27.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 16.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Joseph Gbode",
+   "slug": "joseph_gbode",
+   "espn_player_id": "330976",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 9.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Kian McMahon-Brown",
+   "slug": "kian_mcmahon_brown",
+   "espn_player_id": "403872",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 2.0,
+    "red_cards": 1.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 23.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Hugo Aiston",
+   "slug": "hugo_aiston",
+   "espn_player_id": "422101",
+   "current_team": "shrewsbury_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "46",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Cameron Gregory",
+   "position": "G"
+  },
+  {
+   "name": "Will Brook",
+   "position": "G"
+  },
+  {
+   "name": "Sam Proctor",
+   "position": "G"
+  },
+  {
+   "name": "William Boyle",
+   "position": "D"
+  },
+  {
+   "name": "Joshua Ruffels",
+   "position": "D"
+  },
+  {
+   "name": "Sam Stubbs",
+   "position": "D"
+  },
+  {
+   "name": "Kevin Berkoe",
+   "position": "D"
+  },
+  {
+   "name": "Luca Hoole",
+   "position": "D"
+  },
+  {
+   "name": "Lino Sousa",
+   "position": "D"
+  },
+  {
+   "name": "Arkell Jude-Boyd",
+   "position": "D"
+  },
+  {
+   "name": "Lee Isaac",
+   "position": "D"
+  },
+  {
+   "name": "Oliver Hall",
+   "position": "D"
+  },
+  {
+   "name": "Jack Price",
+   "position": "G"
+  },
+  {
+   "name": "Thomas Sang",
+   "position": "M"
+  },
+  {
+   "name": "Isaac Fletcher",
+   "position": "M"
+  },
+  {
+   "name": "Jay Turner-Cook",
+   "position": "M"
+  },
+  {
+   "name": "Michael Golding",
+   "position": "M"
+  },
+  {
+   "name": "Jeval Thompson-Mckenzie",
+   "position": "M"
+  },
+  {
+   "name": "Will Gray",
+   "position": "M"
+  },
+  {
+   "name": "Harry Lythgoe Fallon",
+   "position": "M"
+  },
+  {
+   "name": "George Lloyd",
+   "position": "F"
+  },
+  {
+   "name": "Josh Davison",
+   "position": "F"
+  },
+  {
+   "name": "Joseph Gbode",
+   "position": "F"
+  },
+  {
+   "name": "Kian McMahon-Brown",
+   "position": "F"
+  },
+  {
+   "name": "Hugo Aiston",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.2967,
+  "def": 2.9716,
+  "source": "strength model (89 ESPN results, eng.4)",
+  "form": "WLWWD",
+  "name": "Shrewsbury Town",
+  "built": "2026-10-26T17:20:28.204750-04:00"
+ },
+ "key_players": [
+  "Josh Davison",
+  "George Lloyd",
+  "William Boyle"
+ ],
+ "keeper": "Will Brook",
+ "venue": {
+  "stadium": "The Croud Meadow",
+  "city": "Shrewsbury",
+  "country": "England",
+  "lat": 52.71,
+  "lon": -2.752,
+  "tz": "Europe/London",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule eng.4"
+ },
+ "schedule": [],
+ "built": "2026-10-26T17:20:29.292635-04:00"
+}

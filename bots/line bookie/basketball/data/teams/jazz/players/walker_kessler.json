@@ -1,0 +1,123 @@
+{
+  "name": "Walker Kessler",
+  "slug": "walker_kessler",
+  "espn_player_id": null,
+  "nba_player_id": 1631117,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.475144+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.167,
+      "ts_pct": 0.786,
+      "efg_pct": 0.784,
+      "ast_pct": 0.155,
+      "reb_pct": 0.167,
+      "oreb_pct": 0.149,
+      "dreb_pct": 0.183,
+      "pie": 0.138,
+      "off_rating": 118.8,
+      "def_rating": 114.0,
+      "net_rating": 4.8,
+      "pace": 98.04,
+      "tov_pct": 20.8
+    },
+    "averages": {
+      "gp": 5,
+      "min": 30.8,
+      "pts": 14.4,
+      "reb": 10.8,
+      "ast": 3.0,
+      "fga": 7.4,
+      "fgm": 5.2,
+      "tpa": 1.6,
+      "tpm": 1.2,
+      "fta": 4.0,
+      "ftm": 2.8,
+      "tov": 3.2,
+      "stl": 1.4,
+      "blk": 1.8
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 30.8,
+          "std": null,
+          "n": 5,
+          "source": "2025-26 stint with jazz"
+        },
+        "fga": {
+          "mean": 7.4,
+          "std": null,
+          "n": 5,
+          "source": "2025-26 stint with jazz"
+        },
+        "tpa": {
+          "mean": 1.6,
+          "std": null,
+          "n": 5,
+          "source": "2025-26 stint with jazz"
+        },
+        "pts": {
+          "mean": 14.4,
+          "std": null,
+          "n": 5,
+          "source": "2025-26 stint with jazz"
+        },
+        "reb": {
+          "mean": 10.8,
+          "std": null,
+          "n": 5,
+          "source": "2025-26 stint with jazz"
+        },
+        "ast": {
+          "mean": 3.0,
+          "std": null,
+          "n": 5,
+          "source": "2025-26 stint with jazz"
+        },
+        "tpm": {
+          "mean": 1.2,
+          "std": null,
+          "n": 5,
+          "source": "2025-26 stint with jazz"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612762 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.475144+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.475144+00:00",
+  "season_team_abbr": "UTA",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "jazz",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:49.759698+00:00"
+  }
+}

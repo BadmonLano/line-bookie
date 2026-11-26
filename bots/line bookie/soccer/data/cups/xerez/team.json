@@ -1,0 +1,707 @@
+{
+ "team_key": "xerez",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Xerez",
+ "abbrev": "XER",
+ "espn_team_id": "3835",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Carlos Pantoja",
+   "slug": "carlos_pantoja",
+   "espn_player_id": "331688",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marcos Alconchel García",
+   "slug": "marcos_alconchel_garcia",
+   "espn_player_id": "3118253",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jose Salas",
+   "slug": "jose_salas",
+   "espn_player_id": "70275",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Felipe Rodríguez",
+   "slug": "felipe_rodriguez",
+   "espn_player_id": "84144",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Josete",
+   "slug": "josete",
+   "espn_player_id": "148613",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Galan",
+   "slug": "manuel_galan",
+   "espn_player_id": "174750",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fali",
+   "slug": "fali",
+   "espn_player_id": "222527",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Moisés Rodríguez",
+   "slug": "moises_rodriguez",
+   "espn_player_id": "303836",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guille Campos",
+   "slug": "guille_campos",
+   "espn_player_id": "376030",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Ramos Jimenez",
+   "slug": "ivan_ramos_jimenez",
+   "espn_player_id": "3118251",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Victor López Hernández",
+   "slug": "victor_lopez_hernandez",
+   "espn_player_id": "3134737",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ismael Gutiérrez",
+   "slug": "ismael_gutierrez",
+   "espn_player_id": "296164",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Víctor Isuskiza",
+   "slug": "victor_isuskiza",
+   "espn_player_id": "300814",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaime Lopéz",
+   "slug": "jaime_lopez",
+   "espn_player_id": "375793",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mario Peregrina Vargas",
+   "slug": "mario_peregrina_vargas",
+   "espn_player_id": "3116691",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Raúl López Pozuelo",
+   "slug": "raul_lopez_pozuelo",
+   "espn_player_id": "3126312",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Abel Moreno Romero",
+   "slug": "abel_moreno_romero",
+   "espn_player_id": "3139379",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rubén Mesa Visiga",
+   "slug": "ruben_mesa_visiga",
+   "espn_player_id": "200739",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Luis García Pérez",
+   "slug": "jose_luis_garcia_perez",
+   "espn_player_id": "279870",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rafael Rodriguez Gonzalez",
+   "slug": "rafael_rodriguez_gonzalez",
+   "espn_player_id": "285440",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Julio Martínez",
+   "slug": "julio_martinez",
+   "espn_player_id": "300594",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Oscar Lorenzo",
+   "slug": "oscar_lorenzo",
+   "espn_player_id": "311838",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ezequiel Díaz Romero",
+   "slug": "ezequiel_diaz_romero",
+   "espn_player_id": "3118252",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Saúl Romero Santos",
+   "slug": "saul_romero_santos",
+   "espn_player_id": "3135154",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaime Fernández Higuero",
+   "slug": "jaime_fernandez_higuero",
+   "espn_player_id": "3135189",
+   "current_team": "xerez",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Carlos Pantoja",
+   "position": "G"
+  },
+  {
+   "name": "Marcos Alconchel García",
+   "position": "G"
+  },
+  {
+   "name": "Jose Salas",
+   "position": "D"
+  },
+  {
+   "name": "Felipe Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "Josete",
+   "position": "D"
+  },
+  {
+   "name": "Manuel Galan",
+   "position": "D"
+  },
+  {
+   "name": "Fali",
+   "position": "D"
+  },
+  {
+   "name": "Moisés Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "Guille Campos",
+   "position": "D"
+  },
+  {
+   "name": "Iván Ramos Jimenez",
+   "position": "D"
+  },
+  {
+   "name": "Victor López Hernández",
+   "position": "D"
+  },
+  {
+   "name": "Ismael Gutiérrez",
+   "position": "M"
+  },
+  {
+   "name": "Víctor Isuskiza",
+   "position": "M"
+  },
+  {
+   "name": "Jaime Lopéz",
+   "position": "M"
+  },
+  {
+   "name": "Mario Peregrina Vargas",
+   "position": "M"
+  },
+  {
+   "name": "Raúl López Pozuelo",
+   "position": "M"
+  },
+  {
+   "name": "Abel Moreno Romero",
+   "position": "M"
+  },
+  {
+   "name": "Rubén Mesa Visiga",
+   "position": "F"
+  },
+  {
+   "name": "José Luis García Pérez",
+   "position": "F"
+  },
+  {
+   "name": "Rafael Rodriguez Gonzalez",
+   "position": "F"
+  },
+  {
+   "name": "Julio Martínez",
+   "position": "F"
+  },
+  {
+   "name": "Oscar Lorenzo",
+   "position": "F"
+  },
+  {
+   "name": "Ezequiel Díaz Romero",
+   "position": "F"
+  },
+  {
+   "name": "Saúl Romero Santos",
+   "position": "F"
+  },
+  {
+   "name": "Jaime Fernández Higuero",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Xerez",
+  "built": "2026-10-26T17:18:30.260483-04:00"
+ },
+ "key_players": [
+  "Jose Salas",
+  "Felipe Rodríguez",
+  "Josete"
+ ],
+ "keeper": "Carlos Pantoja",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:18:31.320085-04:00"
+}

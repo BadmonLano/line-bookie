@@ -1,0 +1,322 @@
+{
+ "team_key": "rams",
+ "display_name": "Los Angeles Rams",
+ "abbrev": "LAR",
+ "espn_team_id": "14",
+ "conference": "NFC",
+ "division": "NFC West",
+ "division_key": "nfc_west",
+ "location": "Los Angeles",
+ "roster_size": 82,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872657",
+   "week": 1,
+   "date_utc": "2026-09-11T00:35Z",
+   "name": "San Francisco 49ers at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "25",
+   "away": "SF",
+   "venue": "Melbourne Cricket Ground",
+   "neutral": true,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "27",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401872947",
+   "week": 2,
+   "date_utc": "2026-09-22T00:15Z",
+   "name": "New York Giants at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "19",
+   "away": "NYG",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401872962",
+   "week": 3,
+   "date_utc": "2026-09-28T00:20Z",
+   "name": "Los Angeles Rams at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "30",
+   "away_score": "26",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401872970",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Los Angeles Rams at Philadelphia Eagles",
+   "home_id": "21",
+   "home": "PHI",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Lincoln Financial Field",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "24",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872994",
+   "week": 5,
+   "date_utc": "2026-10-13T00:15Z",
+   "name": "Buffalo Bills at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "34",
+   "away_score": "37",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401873004",
+   "week": 6,
+   "date_utc": "2026-10-18T20:05Z",
+   "name": "Arizona Cardinals at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "22",
+   "away": "ARI",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "18",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873021",
+   "week": 7,
+   "date_utc": "2026-10-25T20:25Z",
+   "name": "Los Angeles Rams at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "21",
+   "away_score": "35",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873032",
+   "week": 8,
+   "date_utc": "2026-11-01T21:05Z",
+   "name": "Los Angeles Chargers at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873043",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Los Angeles Rams at Washington Commanders",
+   "home_id": "28",
+   "home": "WSH",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Northwest Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873061",
+   "week": 10,
+   "date_utc": "2026-11-15T21:05Z",
+   "name": "Los Angeles Rams at Arizona Cardinals",
+   "home_id": "22",
+   "home": "ARI",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "State Farm Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873079",
+   "week": 12,
+   "date_utc": "2026-11-26T01:00Z",
+   "name": "Green Bay Packers at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Netflix"
+   ]
+  },
+  {
+   "event_id": "401873096",
+   "week": 13,
+   "date_utc": "2026-12-04T01:15Z",
+   "name": "Kansas City Chiefs at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873120",
+   "week": 14,
+   "date_utc": "2026-12-13T21:25Z",
+   "name": "Los Angeles Rams at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873136",
+   "week": 15,
+   "date_utc": "2026-12-20T21:25Z",
+   "name": "Dallas Cowboys at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "6",
+   "away": "DAL",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873143",
+   "week": 16,
+   "date_utc": "2026-12-26T01:15Z",
+   "name": "Los Angeles Rams at Seattle Seahawks",
+   "home_id": "26",
+   "home": "SEA",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Lumen Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873159",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Los Angeles Rams at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873185",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Seattle Seahawks at Los Angeles Rams",
+   "home_id": "14",
+   "home": "LAR",
+   "away_id": "26",
+   "away": "SEA",
+   "venue": "SoFi Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

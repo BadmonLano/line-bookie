@@ -1,0 +1,498 @@
+{
+ "game": {
+  "event_id": "401909283",
+  "home": "mavericks",
+  "away": "rockets",
+  "tip_et": "2026-10-30T20:00-04:00",
+  "hours_to_tip": 0.03
+ },
+ "generated_at": "2026-10-30T19:58:31-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "d38c9902cc74",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Sergio de Larrea"
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Sergio de Larrea Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:34:00+00:00",
+   "games": [
+    "401909283"
+   ],
+   "player_teams": {
+    "Sergio de Larrea": "mavericks"
+   },
+   "verify": {
+    "age_h": 1.4,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a820bab8f313",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Santi Aldama"
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Santi Aldama Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:16:00+00:00",
+   "games": [
+    "401909283"
+   ],
+   "player_teams": {
+    "Santi Aldama": "mavericks"
+   },
+   "verify": {
+    "age_h": 1.7,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d8777211853f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tarik Biberovic"
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Tarik Biberovic Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:13:00+00:00",
+   "games": [
+    "401909283"
+   ],
+   "player_teams": {
+    "Tarik Biberovic": "mavericks"
+   },
+   "verify": {
+    "age_h": 1.8,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6f2df6cff735",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alperen Sengun"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Alperen Sengun Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:39:00+00:00",
+   "games": [
+    "401909283",
+    "401909902"
+   ],
+   "player_teams": {
+    "Alperen Sengun": "rockets"
+   },
+   "verify": {
+    "age_h": 1.3,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "81058aacf984",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Reed Sheppard"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Reed Sheppard Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:19:00+00:00",
+   "games": [
+    "401909283",
+    "401909902"
+   ],
+   "player_teams": {
+    "Reed Sheppard": "rockets"
+   },
+   "verify": {
+    "age_h": 4.7,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d0558759f3dc",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alperen Sengun"
+   ],
+   "teams": [
+    "mavericks",
+    "rockets"
+   ],
+   "claim": "Alperen Sengun: Ruled out Friday",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T07:39:00+00:00",
+   "games": [
+    "401909283",
+    "401909902"
+   ],
+   "player_teams": {
+    "Alperen Sengun": "rockets"
+   },
+   "verify": {
+    "age_h": 16.3,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "5291e80ffaa6",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kevin Durant"
+   ],
+   "teams": [
+    "rockets",
+    "thunder"
+   ],
+   "claim": "Kevin Durant reflects on his eight seasons with the Oklahoma City Thunder",
+   "also": [
+    "An exclusive with Kevin Durant: On his time in OKC, his legacy and the Thunder's 2025 title"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:00:14+00:00",
+   "games": [
+    "401909283",
+    "401909902"
+   ],
+   "player_teams": {
+    "Kevin Durant": "rockets"
+   },
+   "verify": {
+    "age_h": 9.0,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50308763/kevin-durant-oklahoma-city-thunder-reflection",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:55:06+00:00",
+   "games": [
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 13.1,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4ed3a6ff3eda",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cooper Flagg"
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "How good can Cooper Flagg be in Year 2? Our experts weigh in",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T14:54:59+00:00",
+   "games": [
+    "401909283"
+   ],
+   "player_teams": {
+    "Cooper Flagg": "mavericks"
+   },
+   "verify": {
+    "age_h": 33.1,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50301485/fantasy-basketball-cooper-flagg-improve-2026-2027",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4d91247267db",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kevin Durant"
+   ],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Kevin Durant doesn’t need to be “The Guy” every night for Rockets to succeed",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:40:55+00:00",
+   "games": [
+    "401909283",
+    "401909902"
+   ],
+   "player_teams": {
+    "Kevin Durant": "rockets"
+   },
+   "verify": {
+    "age_h": 7.3,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/kevin-durant-doesn-t-guy-164055028.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "5242ed622876",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "rockets"
+   ],
+   "claim": "Five ways the NBA's injury outbreak could impact trade season: OKC has work to do, Rockets are in control",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T13:51:12+00:00",
+   "games": [
+    "401909283",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 34.1,
+    "window_h": 504.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/five-ways-nba-injury-outbreak-impact-trade-season-thunder-rockets/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 9,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

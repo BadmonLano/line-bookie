@@ -1,0 +1,168 @@
+{
+  "team": "rockets",
+  "source": "stats.nba.com",
+  "pace": 96.98,
+  "play_type_frequency": {
+    "Transition": {
+      "poss_pct": 0.162,
+      "ppp": 1.179,
+      "percentile": 0.862,
+      "efg_pct": 0.657,
+      "poss": 18.6,
+      "pts": 21.9
+    },
+    "Isolation": {
+      "poss_pct": 0.095,
+      "ppp": 0.917,
+      "percentile": 0.483,
+      "efg_pct": 0.463,
+      "poss": 10.8,
+      "pts": 9.9
+    },
+    "PRBallHandler": {
+      "poss_pct": 0.13,
+      "ppp": 0.88,
+      "percentile": 0.586,
+      "efg_pct": 0.49,
+      "poss": 14.9,
+      "pts": 13.1
+    },
+    "PRRollman": {
+      "poss_pct": 0.053,
+      "ppp": 1.013,
+      "percentile": 0.103,
+      "efg_pct": 0.54,
+      "poss": 6.1,
+      "pts": 6.1
+    },
+    "Postup": {
+      "poss_pct": 0.059,
+      "ppp": 0.96,
+      "percentile": 0.379,
+      "efg_pct": 0.527,
+      "poss": 6.7,
+      "pts": 6.5
+    },
+    "Spotup": {
+      "poss_pct": 0.224,
+      "ppp": 1.034,
+      "percentile": 0.414,
+      "efg_pct": 0.525,
+      "poss": 25.7,
+      "pts": 26.5
+    },
+    "Handoff": {
+      "poss_pct": 0.039,
+      "ppp": 0.964,
+      "percentile": 0.621,
+      "efg_pct": 0.51,
+      "poss": 4.5,
+      "pts": 4.4
+    },
+    "Cut": {
+      "poss_pct": 0.084,
+      "ppp": 1.274,
+      "percentile": 0.207,
+      "efg_pct": 0.645,
+      "poss": 9.6,
+      "pts": 12.3
+    },
+    "OffScreen": {
+      "poss_pct": 0.026,
+      "ppp": 0.841,
+      "percentile": 0.034,
+      "efg_pct": 0.422,
+      "poss": 3.0,
+      "pts": 2.5
+    },
+    "OffRebound": {
+      "poss_pct": 0.067,
+      "ppp": 1.007,
+      "percentile": 0.034,
+      "efg_pct": 0.52,
+      "poss": 7.7,
+      "pts": 7.8
+    },
+    "Misc": {
+      "poss_pct": 0.061,
+      "ppp": 0.533,
+      "percentile": 0.828,
+      "efg_pct": 0.398,
+      "poss": 7.0,
+      "pts": 3.7
+    }
+  },
+  "favored_sets": [
+    "spot-up 22% (-2 vs lg, 1.03 ppp)",
+    "transition 16% (-2 vs lg, 1.18 ppp)",
+    "isolation 10% (+2 vs lg, 0.92 ppp)",
+    "elbow / horns actions (12.5 elbow touches/g)",
+    "post feeds (8.7 post touches/g)"
+  ],
+  "shot_profile": {
+    "fga_pg": 86.7,
+    "rim_share": 0.272,
+    "paint_share": 0.197,
+    "mid_share": 0.134,
+    "corner3_share": 0.113,
+    "atb3_share": 0.284,
+    "three_share": 0.397,
+    "rim_fg": 0.7,
+    "paint_fg": 0.39,
+    "mid_fg": 0.468,
+    "c3_fg": 0.316,
+    "atb3_fg": 0.397,
+    "vs_league": {
+      "rim_share": -0.002,
+      "mid_share": 0.032,
+      "three_share": -0.035,
+      "corner3_share": -0.003
+    },
+    "season": "2026-27",
+    "source": "stats.nba.com leaguedashteamshotlocations"
+  },
+  "notes": [],
+  "off_rating": 117.5,
+  "net_rating": 5.4,
+  "four_factors": {
+    "efg_pct": 0.542,
+    "tov_pct": 0.157,
+    "oreb_pct": 0.388,
+    "ts_pct": 0.576,
+    "ast_pct": 0.591
+  },
+  "last_updated": "2026-07-26T02:51:22.719498+00:00",
+  "tracking": {
+    "drives": 62.0,
+    "drive_fga": 24.8,
+    "drive_pts": 30.4,
+    "drive_pass_pct": 0.453,
+    "drive_fg_pct": 0.48,
+    "cs_fga": 28.0,
+    "cs_fg3a": 25.4,
+    "cs_efg": 0.551,
+    "pu_fga": 21.5,
+    "pu_fg3a": 8.3,
+    "pu_efg": 0.502,
+    "post_touches": 8.7,
+    "post_pts": 4.4,
+    "elbow_touches": 12.5,
+    "elbow_pts": 5.4,
+    "passes": 296.8,
+    "ast": 26.9,
+    "potential_ast": 48.6,
+    "season": "2026-27",
+    "source": "stats.nba.com leaguedashptstats (team)"
+  },
+  "_derived": {
+    "fields": [
+      "favored_sets",
+      "shot_profile",
+      "tracking"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

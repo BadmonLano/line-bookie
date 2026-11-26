@@ -1,0 +1,680 @@
+{
+ "team_key": "cd_tudelano",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "CD Tudelano",
+ "abbrev": "TUD",
+ "espn_team_id": "12585",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Ivan Fernandez",
+   "slug": "ivan_fernandez",
+   "espn_player_id": "397265",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aimar Mutilva Redin",
+   "slug": "aimar_mutilva_redin",
+   "espn_player_id": "3142542",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Oier Sarriegi",
+   "slug": "oier_sarriegi",
+   "espn_player_id": "331213",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Corentin Louakima",
+   "slug": "corentin_louakima",
+   "espn_player_id": "362446",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Peñalver",
+   "slug": "miguel_penalver",
+   "espn_player_id": "376071",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marco Martínez Moya",
+   "slug": "marco_martinez_moya",
+   "espn_player_id": "3122335",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jon Juanena Fuentes",
+   "slug": "jon_juanena_fuentes",
+   "espn_player_id": "3124511",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marlone Henry Joanny Foubert Jacquemin",
+   "slug": "marlone_henry_joanny_foubert_jacquemin",
+   "espn_player_id": "3142539",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Raul Floria Pisa",
+   "slug": "raul_floria_pisa",
+   "espn_player_id": "3142540",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Íñigo Alayeto",
+   "slug": "inigo_alayeto",
+   "espn_player_id": "279916",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Félix Alonso Expósito",
+   "slug": "felix_alonso_exposito",
+   "espn_player_id": "310863",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ekhiotz Orobio",
+   "slug": "ekhiotz_orobio",
+   "espn_player_id": "367993",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Unai Vélez",
+   "slug": "unai_velez",
+   "espn_player_id": "374632",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Alegre",
+   "slug": "juan_alegre",
+   "espn_player_id": "412242",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Zakarya Alhadar Maiga",
+   "slug": "zakarya_alhadar_maiga",
+   "espn_player_id": "3132512",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ian Clemos Gonzalez",
+   "slug": "ian_clemos_gonzalez",
+   "espn_player_id": "3142620",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gerard Garcia",
+   "slug": "gerard_garcia",
+   "espn_player_id": "12117",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Soto",
+   "slug": "david_soto",
+   "espn_player_id": "280549",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eder Iribarren",
+   "slug": "eder_iribarren",
+   "espn_player_id": "311911",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Kevin Soeiro",
+   "slug": "kevin_soeiro",
+   "espn_player_id": "353526",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Pedrosa",
+   "slug": "jose_pedrosa",
+   "espn_player_id": "412014",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Hornero",
+   "slug": "adrian_hornero",
+   "espn_player_id": "413076",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ion Ander Mora Rivera",
+   "slug": "ion_ander_mora_rivera",
+   "espn_player_id": "3134588",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Martín Olartzabal Oteo",
+   "slug": "martin_olartzabal_oteo",
+   "espn_player_id": "3142541",
+   "current_team": "cd_tudelano",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ivan Fernandez",
+   "position": "G"
+  },
+  {
+   "name": "Aimar Mutilva Redin",
+   "position": "G"
+  },
+  {
+   "name": "Oier Sarriegi",
+   "position": "D"
+  },
+  {
+   "name": "Corentin Louakima",
+   "position": "D"
+  },
+  {
+   "name": "Miguel Peñalver",
+   "position": "D"
+  },
+  {
+   "name": "Marco Martínez Moya",
+   "position": "D"
+  },
+  {
+   "name": "Jon Juanena Fuentes",
+   "position": "D"
+  },
+  {
+   "name": "Marlone Henry Joanny Foubert Jacquemin",
+   "position": "D"
+  },
+  {
+   "name": "Raul Floria Pisa",
+   "position": "D"
+  },
+  {
+   "name": "Íñigo Alayeto",
+   "position": "M"
+  },
+  {
+   "name": "Félix Alonso Expósito",
+   "position": "M"
+  },
+  {
+   "name": "Ekhiotz Orobio",
+   "position": "M"
+  },
+  {
+   "name": "Unai Vélez",
+   "position": "M"
+  },
+  {
+   "name": "Juan Alegre",
+   "position": "M"
+  },
+  {
+   "name": "Zakarya Alhadar Maiga",
+   "position": "M"
+  },
+  {
+   "name": "Ian Clemos Gonzalez",
+   "position": "M"
+  },
+  {
+   "name": "Gerard Garcia",
+   "position": "F"
+  },
+  {
+   "name": "David Soto",
+   "position": "F"
+  },
+  {
+   "name": "Eder Iribarren",
+   "position": "F"
+  },
+  {
+   "name": "Kevin Soeiro",
+   "position": "F"
+  },
+  {
+   "name": "José Pedrosa",
+   "position": "F"
+  },
+  {
+   "name": "Adrián Hornero",
+   "position": "F"
+  },
+  {
+   "name": "Ion Ander Mora Rivera",
+   "position": "F"
+  },
+  {
+   "name": "Martín Olartzabal Oteo",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "CD Tudelano",
+  "built": "2026-10-26T17:16:59.042667-04:00"
+ },
+ "key_players": [
+  "Oier Sarriegi",
+  "Corentin Louakima",
+  "Miguel Peñalver"
+ ],
+ "keeper": "Ivan Fernandez",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:00.106985-04:00"
+}

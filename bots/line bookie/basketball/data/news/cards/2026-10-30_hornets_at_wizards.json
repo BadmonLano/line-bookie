@@ -1,0 +1,854 @@
+{
+ "game": {
+  "event_id": "401909277",
+  "home": "wizards",
+  "away": "hornets",
+  "tip_et": "2026-10-30T19:00-04:00",
+  "hours_to_tip": 0.36
+ },
+ "generated_at": "2026-10-30T18:38:13-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "ff5c780df5f9",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "The Hornets are playing the first game of a back-to-back, facing the 76ers at home on Saturday.",
+   "also": [],
+   "status_word": null,
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T00:00:00+00:00",
+   "games": [
+    "401909277",
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 22.6,
+    "window_h": 30.4,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.nba.com/hornets/schedule",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    },
+    {
+     "url": "https://www.cbssports.com/nba/teams/CHA/charlotte-hornets/schedule/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "8a08e8dde4bc",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kon Knueppel"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Kon Knueppel Out",
+   "also": [
+    "Kon Knueppel Nearly Back For The Hornets"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:12:00+00:00",
+   "games": [
+    "401909277",
+    "401909897"
+   ],
+   "player_teams": {
+    "Kon Knueppel": "hornets"
+   },
+   "verify": {
+    "age_h": 7.4,
+    "window_h": 30.4,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/articles/kon-knueppel-nearly-back-hornets-115800277.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "15754018ad1c",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Coby White"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Coby White Out",
+   "also": [
+    "Coby White is out against the Wizards with a left calf strain and remains without a return timetable."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-29T21:32:10+00:00",
+   "games": [
+    "401909277",
+    "401909897"
+   ],
+   "player_teams": {
+    "Coby White": "hornets"
+   },
+   "verify": {
+    "age_h": 25.1,
+    "window_h": 30.4,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/HornetsPR/status/2115919646235005335",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_15PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "8d826d78a495",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Grant Williams"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Grant Williams Out",
+   "also": [
+    "Grant Williams is out against the Wizards with a right hamstring strain."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-29T21:32:10+00:00",
+   "games": [
+    "401909277",
+    "401909897"
+   ],
+   "player_teams": {
+    "Grant Williams": "hornets"
+   },
+   "verify": {
+    "age_h": 25.1,
+    "window_h": 30.4,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/HornetsPR/status/2115919646235005335",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_15PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "1b21c8310c44",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Justin Champagnie"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Justin Champagnie Out",
+   "also": [
+    "Justin Champagnie is out against the Hornets while recovering from right foot surgery."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-29T21:45:36+00:00",
+   "games": [
+    "401909277"
+   ],
+   "player_teams": {
+    "Justin Champagnie": "wizards"
+   },
+   "verify": {
+    "age_h": 24.9,
+    "window_h": 30.4,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/WashWizards/status/2115923028227813478",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/WashWizards"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_15PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "532096fb56eb",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tristan Vukcevic"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Tristan Vukcevic Out",
+   "also": [
+    "Tristan Vukcevic is out against the Hornets with a left hip impingement."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-29T21:45:36+00:00",
+   "games": [
+    "401909277"
+   ],
+   "player_teams": {
+    "Tristan Vukcevic": "wizards"
+   },
+   "verify": {
+    "age_h": 24.9,
+    "window_h": 30.4,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/WashWizards/status/2115923028227813478",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/WashWizards"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_15PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "e666d456ab98",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jamir Watkins"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Jamir Watkins Out",
+   "also": [
+    "Jamir Watkins is out against the Hornets while recovering from left ACL surgery."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-29T21:45:36+00:00",
+   "games": [
+    "401909277"
+   ],
+   "player_teams": {
+    "Jamir Watkins": "wizards"
+   },
+   "verify": {
+    "age_h": 24.9,
+    "window_h": 30.4,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/WashWizards/status/2115923028227813478",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/WashWizards"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_15PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "ed5ae9bb12eb",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kon Knueppel"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Kon Knueppel is out against the Wizards with a left hamstring strain and will miss his sixth straight game.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-29T21:32:10+00:00",
+   "games": [
+    "401909277",
+    "401909897"
+   ],
+   "player_teams": {
+    "Kon Knueppel": "hornets"
+   },
+   "verify": {
+    "age_h": 25.1,
+    "window_h": 30.4,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/HornetsPR/status/2115919646235005335",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_15PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:55:06+00:00",
+   "games": [
+    "401909277",
+    "401909278",
+    "401909279",
+    "401909280",
+    "401909281",
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 11.7,
+    "window_h": 36.4,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1f808c83657e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Giannis Antetokounmpo",
+    "Jalen Williams",
+    "Jimmy Butler III",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "grizzlies",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "spurs",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season NBA overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T20:10:00+00:00",
+   "games": [
+    "401909277",
+    "401909278",
+    "401909280",
+    "401909282",
+    "401909285",
+    "401909896",
+    "401909897",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {
+    "Giannis Antetokounmpo": "heat",
+    "Cason Wallace": "thunder",
+    "Jalen Williams": "thunder",
+    "Walker Kessler": "lakers",
+    "Jimmy Butler III": "warriors"
+   },
+   "verify": {
+    "age_h": 26.5,
+    "window_h": 36.4,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d634e6198b9a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Alex Sarr",
+    "Bam Adebayo",
+    "Jabari Smith Jr",
+    "Jaylen Brown",
+    "Joel Embiid",
+    "LeBron James",
+    "Nikola Vucevic",
+    "Tyrese Maxey"
+   ],
+   "teams": [
+    "heat",
+    "magic",
+    "rockets",
+    "sixers",
+    "wizards"
+   ],
+   "claim": "Fantasy basketball: Seven preseason assumptions already being challenged",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T10:43:57+00:00",
+   "games": [
+    "401909277",
+    "401909280",
+    "401909281",
+    "401909282",
+    "401909283",
+    "401909897",
+    "401909902"
+   ],
+   "player_teams": {
+    "Jabari Smith Jr": "rockets",
+    "LeBron James": "sixers",
+    "Tyrese Maxey": "sixers",
+    "Joel Embiid": "sixers",
+    "Jaylen Brown": "sixers",
+    "Bam Adebayo": "heat",
+    "Nikola Vucevic": "magic",
+    "Alex Sarr": "wizards"
+   },
+   "verify": {
+    "age_h": 35.9,
+    "window_h": 36.4,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50312576/fantasy-basketball-preseason-assumptions-being-challenged",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85e4e918d095",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dennis Schroder"
+   ],
+   "teams": [
+    "hornets",
+    "wizards"
+   ],
+   "claim": "Dennis Schroder: Will play Friday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T06:57:00+00:00",
+   "games": [
+    "401909277",
+    "401909897"
+   ],
+   "player_teams": {
+    "Dennis Schroder": "hornets"
+   },
+   "verify": {
+    "age_h": 15.7,
+    "window_h": 36.4,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/dennis-schroder-3444",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "b32b5cb380b3",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "AJ Dybantsa"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "AJ Dybantsa is available but will remain on a minutes restriction against the Hornets after making his NBA debut Wednesday.",
+   "also": [],
+   "status_word": "available",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:33:00+00:00",
+   "games": [
+    "401909277"
+   ],
+   "player_teams": {
+    "AJ Dybantsa": "wizards"
+   },
+   "verify": {
+    "age_h": 1.1,
+    "window_h": 30.4,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.cbssports.com/fantasy/basketball/news/wizards-aj-dybantsa-will-remain-limited-friday/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "c5b9b0a9c95f",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Naz Reid"
+   ],
+   "teams": [
+    "hornets",
+    "pistons"
+   ],
+   "claim": "Hornets bench Reid at half for not meeting 'our standards'",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:52:25+00:00",
+   "games": [
+    "401909277",
+    "401909279",
+    "401909897"
+   ],
+   "player_teams": {
+    "Naz Reid": "hornets"
+   },
+   "verify": {
+    "age_h": 2.8,
+    "window_h": 504.4,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50313376/hornets-bench-reid-half-not-meeting-our-standards",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "970e8513ec4e",
+   "kind": "status",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Dennis Schroder"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Dennis Schroder has been upgraded to available for tonight's game after earlier being listed questionable and then probable with right foot soreness.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-10-30T21:53:15+00:00",
+   "games": [
+    "401909277",
+    "401909897"
+   ],
+   "player_teams": {
+    "Dennis Schroder": "hornets"
+   },
+   "verify": {
+    "age_h": 0.7,
+    "window_h": 30.4,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/HornetsPR/status/2116287339047580055",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  },
+  {
+   "id": "900257e4e295",
+   "kind": "status",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Tre Johnson"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Tre Johnson has been upgraded to available for tonight's game after being listed questionable with right Achilles soreness and missing Wednesday.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-10-30T22:04:26+00:00",
+   "games": [
+    "401909277"
+   ],
+   "player_teams": {
+    "Tre Johnson": "wizards"
+   },
+   "verify": {
+    "age_h": 0.6,
+    "window_h": 30.4,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/WashWizards/status/2116290156999372989",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/WashWizards"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 3,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

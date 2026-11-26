@@ -1,0 +1,1649 @@
+{
+ "team_key": "ducks",
+ "display_name": "Anaheim Ducks",
+ "abbrev": "ANA",
+ "espn_team_id": "25",
+ "conference": "Western Conference",
+ "division": "Pacific Division",
+ "division_key": "pacific_division",
+ "location": "Anaheim",
+ "roster_size": 29,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401892433",
+   "week": null,
+   "date_utc": "2026-10-03T02:00Z",
+   "name": "Anaheim Ducks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891778",
+   "week": null,
+   "date_utc": "2026-10-05T00:00Z",
+   "name": "Florida Panthers at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892456",
+   "week": null,
+   "date_utc": "2026-10-08T02:00Z",
+   "name": "Edmonton Oilers at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892468",
+   "week": null,
+   "date_utc": "2026-10-10T00:00Z",
+   "name": "Anaheim Ducks at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892480",
+   "week": null,
+   "date_utc": "2026-10-11T02:00Z",
+   "name": "Anaheim Ducks at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892501",
+   "week": null,
+   "date_utc": "2026-10-14T01:45Z",
+   "name": "Calgary Flames at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892518",
+   "week": null,
+   "date_utc": "2026-10-17T02:00Z",
+   "name": "Boston Bruins at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892535",
+   "week": null,
+   "date_utc": "2026-10-19T23:00Z",
+   "name": "Anaheim Ducks at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892541",
+   "week": null,
+   "date_utc": "2026-10-20T23:00Z",
+   "name": "Anaheim Ducks at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892555",
+   "week": null,
+   "date_utc": "2026-10-22T23:00Z",
+   "name": "Anaheim Ducks at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892566",
+   "week": null,
+   "date_utc": "2026-10-24T17:00Z",
+   "name": "Anaheim Ducks at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "5",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892594",
+   "week": null,
+   "date_utc": "2026-10-28T02:00Z",
+   "name": "Vancouver Canucks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892608",
+   "week": null,
+   "date_utc": "2026-10-30T02:00Z",
+   "name": "Buffalo Sabres at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892628",
+   "week": null,
+   "date_utc": "2026-11-02T01:00Z",
+   "name": "Ottawa Senators at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892643",
+   "week": null,
+   "date_utc": "2026-11-04T02:00Z",
+   "name": "Anaheim Ducks at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892657",
+   "week": null,
+   "date_utc": "2026-11-06T01:00Z",
+   "name": "Anaheim Ducks at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892661",
+   "week": null,
+   "date_utc": "2026-11-07T01:00Z",
+   "name": "Anaheim Ducks at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892679",
+   "week": null,
+   "date_utc": "2026-11-09T01:00Z",
+   "name": "Pittsburgh Penguins at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892694",
+   "week": null,
+   "date_utc": "2026-11-12T03:00Z",
+   "name": "Nashville Predators at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892719",
+   "week": null,
+   "date_utc": "2026-11-15T03:00Z",
+   "name": "New York Islanders at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892723",
+   "week": null,
+   "date_utc": "2026-11-16T01:00Z",
+   "name": "Calgary Flames at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892734",
+   "week": null,
+   "date_utc": "2026-11-18T01:00Z",
+   "name": "Anaheim Ducks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892751",
+   "week": null,
+   "date_utc": "2026-11-20T02:00Z",
+   "name": "Anaheim Ducks at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892765",
+   "week": null,
+   "date_utc": "2026-11-22T02:00Z",
+   "name": "Anaheim Ducks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892778",
+   "week": null,
+   "date_utc": "2026-11-24T02:40Z",
+   "name": "Anaheim Ducks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892793",
+   "week": null,
+   "date_utc": "2026-11-26T03:00Z",
+   "name": "San Jose Sharks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892804",
+   "week": null,
+   "date_utc": "2026-11-27T21:00Z",
+   "name": "Los Angeles Kings at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892821",
+   "week": null,
+   "date_utc": "2026-11-29T02:00Z",
+   "name": "Anaheim Ducks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892838",
+   "week": null,
+   "date_utc": "2026-12-02T03:00Z",
+   "name": "Minnesota Wild at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401892858",
+   "week": null,
+   "date_utc": "2026-12-05T03:00Z",
+   "name": "Seattle Kraken at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG"
+   ]
+  },
+  {
+   "event_id": "401892875",
+   "week": null,
+   "date_utc": "2026-12-07T01:00Z",
+   "name": "Winnipeg Jets at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892882",
+   "week": null,
+   "date_utc": "2026-12-09T00:00Z",
+   "name": "Anaheim Ducks at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892895",
+   "week": null,
+   "date_utc": "2026-12-11T00:00Z",
+   "name": "Anaheim Ducks at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892913",
+   "week": null,
+   "date_utc": "2026-12-13T00:00Z",
+   "name": "Anaheim Ducks at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892924",
+   "week": null,
+   "date_utc": "2026-12-14T00:00Z",
+   "name": "Anaheim Ducks at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892944",
+   "week": null,
+   "date_utc": "2026-12-17T02:00Z",
+   "name": "Vancouver Canucks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892958",
+   "week": null,
+   "date_utc": "2026-12-19T01:00Z",
+   "name": "Anaheim Ducks at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892976",
+   "week": null,
+   "date_utc": "2026-12-21T00:00Z",
+   "name": "Anaheim Ducks at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892993",
+   "week": null,
+   "date_utc": "2026-12-23T02:30Z",
+   "name": "Vegas Golden Knights at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893011",
+   "week": null,
+   "date_utc": "2026-12-28T01:00Z",
+   "name": "Colorado Avalanche at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KTTV",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893029",
+   "week": null,
+   "date_utc": "2026-12-30T03:00Z",
+   "name": "Toronto Maple Leafs at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893044",
+   "week": null,
+   "date_utc": "2027-01-01T21:00Z",
+   "name": "New Jersey Devils at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893064",
+   "week": null,
+   "date_utc": "2027-01-04T01:00Z",
+   "name": "Philadelphia Flyers at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893081",
+   "week": null,
+   "date_utc": "2027-01-06T03:00Z",
+   "name": "Minnesota Wild at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893099",
+   "week": null,
+   "date_utc": "2027-01-09T03:00Z",
+   "name": "Dallas Stars at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893116",
+   "week": null,
+   "date_utc": "2027-01-10T20:30Z",
+   "name": "Washington Capitals at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893129",
+   "week": null,
+   "date_utc": "2027-01-13T03:00Z",
+   "name": "New York Rangers at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893145",
+   "week": null,
+   "date_utc": "2027-01-15T03:00Z",
+   "name": "St. Louis Blues at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401893160",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Anaheim Ducks at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893178",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Anaheim Ducks at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893195",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Anaheim Ducks at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893209",
+   "week": null,
+   "date_utc": "2027-01-24T00:00Z",
+   "name": "Anaheim Ducks at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401893217",
+   "week": null,
+   "date_utc": "2027-01-24T22:00Z",
+   "name": "Anaheim Ducks at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893235",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "Anaheim Ducks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893251",
+   "week": null,
+   "date_utc": "2027-01-29T03:00Z",
+   "name": "Chicago Blackhawks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893269",
+   "week": null,
+   "date_utc": "2027-01-31T03:00Z",
+   "name": "Nashville Predators at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893292",
+   "week": null,
+   "date_utc": "2027-02-10T03:00Z",
+   "name": "Detroit Red Wings at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893297",
+   "week": null,
+   "date_utc": "2027-02-12T03:00Z",
+   "name": "Chicago Blackhawks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893305",
+   "week": null,
+   "date_utc": "2027-02-13T18:00Z",
+   "name": "Anaheim Ducks at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893321",
+   "week": null,
+   "date_utc": "2027-02-15T19:00Z",
+   "name": "Anaheim Ducks at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893333",
+   "week": null,
+   "date_utc": "2027-02-17T00:00Z",
+   "name": "Anaheim Ducks at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893345",
+   "week": null,
+   "date_utc": "2027-02-19T00:00Z",
+   "name": "Anaheim Ducks at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893362",
+   "week": null,
+   "date_utc": "2027-02-20T22:00Z",
+   "name": "Anaheim Ducks at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893393",
+   "week": null,
+   "date_utc": "2027-02-25T03:00Z",
+   "name": "Seattle Kraken at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893409",
+   "week": null,
+   "date_utc": "2027-02-27T02:00Z",
+   "name": "Anaheim Ducks at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893418",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "Montreal Canadiens at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893432",
+   "week": null,
+   "date_utc": "2027-03-02T03:00Z",
+   "name": "Anaheim Ducks at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893459",
+   "week": null,
+   "date_utc": "2027-03-06T03:00Z",
+   "name": "Tampa Bay Lightning at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893478",
+   "week": null,
+   "date_utc": "2027-03-08T01:00Z",
+   "name": "Columbus Blue Jackets at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893497",
+   "week": null,
+   "date_utc": "2027-03-11T01:00Z",
+   "name": "Anaheim Ducks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP"
+   ]
+  },
+  {
+   "event_id": "401893515",
+   "week": null,
+   "date_utc": "2027-03-13T23:30Z",
+   "name": "Anaheim Ducks at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893526",
+   "week": null,
+   "date_utc": "2027-03-14T20:30Z",
+   "name": "Anaheim Ducks at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893543",
+   "week": null,
+   "date_utc": "2027-03-17T02:30Z",
+   "name": "Carolina Hurricanes at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893560",
+   "week": null,
+   "date_utc": "2027-03-19T02:00Z",
+   "name": "Utah Mammoth at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893575",
+   "week": null,
+   "date_utc": "2027-03-21T02:30Z",
+   "name": "Vegas Golden Knights at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893586",
+   "week": null,
+   "date_utc": "2027-03-23T02:00Z",
+   "name": "San Jose Sharks at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893601",
+   "week": null,
+   "date_utc": "2027-03-25T02:00Z",
+   "name": "Anaheim Ducks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893613",
+   "week": null,
+   "date_utc": "2027-03-26T01:40Z",
+   "name": "Anaheim Ducks at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP"
+   ]
+  },
+  {
+   "event_id": "401893620",
+   "week": null,
+   "date_utc": "2027-03-27T20:00Z",
+   "name": "Anaheim Ducks at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893649",
+   "week": null,
+   "date_utc": "2027-03-31T02:00Z",
+   "name": "Colorado Avalanche at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893662",
+   "week": null,
+   "date_utc": "2027-04-02T01:00Z",
+   "name": "Anaheim Ducks at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16",
+    "Mammoth+"
+   ]
+  },
+  {
+   "event_id": "401893679",
+   "week": null,
+   "date_utc": "2027-04-04T02:00Z",
+   "name": "Edmonton Oilers at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893702",
+   "week": null,
+   "date_utc": "2027-04-07T02:15Z",
+   "name": "Los Angeles Kings at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893722",
+   "week": null,
+   "date_utc": "2027-04-10T20:00Z",
+   "name": "Anaheim Ducks at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

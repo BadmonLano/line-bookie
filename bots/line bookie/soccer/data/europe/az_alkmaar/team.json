@@ -1,0 +1,1208 @@
+{
+ "team_key": "az_alkmaar",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "AZ Alkmaar",
+ "abbrev": "AZ",
+ "espn_team_id": "140",
+ "espn_slug": "ned.az",
+ "domestic_league": "ned.1",
+ "domestic_league_name": "Dutch Eredivisie",
+ "comps": [
+  "UEL"
+ ],
+ "squad": [
+  {
+   "name": "Jeroen Zoet",
+   "slug": "jeroen_zoet",
+   "espn_player_id": "130177",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "41",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Hobie Verhulst",
+   "slug": "hobie_verhulst",
+   "espn_player_id": "150166",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "12",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Jari De Busser",
+   "slug": "jari_de_busser",
+   "espn_player_id": "255740",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "28",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 16.0,
+    "saves": 22.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Rome-Jayden Owusu-Oduro",
+   "slug": "rome_jayden_owusu_oduro",
+   "espn_player_id": "332466",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Ismail Ka",
+   "slug": "ismail_ka",
+   "espn_player_id": "395894",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "71",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Wesley Hoedt",
+   "slug": "wesley_hoedt",
+   "espn_player_id": "190977",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Mees De Wit",
+   "slug": "mees_de_wit",
+   "espn_player_id": "261596",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Denso Kasius",
+   "slug": "denso_kasius",
+   "espn_player_id": "299530",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Wouter Goes",
+   "slug": "wouter_goes",
+   "espn_player_id": "329972",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Seiya Maikuma",
+   "slug": "seiya_maikuma",
+   "espn_player_id": "333892",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Lewis Schouten",
+   "slug": "lewis_schouten",
+   "espn_player_id": "334064",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 8.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Elijah Dijkstra",
+   "slug": "elijah_dijkstra",
+   "espn_player_id": "343924",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Rion Ichihara",
+   "slug": "rion_ichihara",
+   "espn_player_id": "362961",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Mateo Chávez",
+   "slug": "mateo_chavez",
+   "espn_player_id": "379193",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 3.0,
+    "shots": 12.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Andrea Natali",
+   "slug": "andrea_natali",
+   "espn_player_id": "386238",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Jordy Clasie",
+   "slug": "jordy_clasie",
+   "espn_player_id": "150199",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Calvin Stengs",
+   "slug": "calvin_stengs",
+   "espn_player_id": "248677",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 12.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Peer Koopmeiners",
+   "slug": "peer_koopmeiners",
+   "espn_player_id": "269610",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 14.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 16.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Stije Resink",
+   "slug": "stije_resink",
+   "espn_player_id": "310482",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Valdemar Byskov",
+   "slug": "valdemar_byskov",
+   "espn_player_id": "344870",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 7.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Dave Kwakman",
+   "slug": "dave_kwakman",
+   "espn_player_id": "346269",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 19.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Julian Oerip",
+   "slug": "julian_oerip",
+   "espn_player_id": "347263",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "62",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Kees Smit",
+   "slug": "kees_smit",
+   "espn_player_id": "353365",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 11.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Hessel De Wit",
+   "slug": "hessel_de_wit",
+   "espn_player_id": "402624",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "75",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Jizz Hornkamp",
+   "slug": "jizz_hornkamp",
+   "espn_player_id": "268688",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Mexx Meerdink",
+   "slug": "mexx_meerdink",
+   "espn_player_id": "332465",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 6.0,
+    "assists": 3.0,
+    "shots": 37.0,
+    "shots_on_target": 16.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Ro-Zangelo Daal",
+   "slug": "ro_zangelo_daal",
+   "espn_player_id": "338775",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 5.0,
+    "assists": 1.0,
+    "shots": 25.0,
+    "shots_on_target": 13.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Weslley Patati",
+   "slug": "weslley_patati",
+   "espn_player_id": "338959",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 22.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Jerolldino Bergraaf",
+   "slug": "jerolldino_bergraaf",
+   "espn_player_id": "388592",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "45",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Ayoub Oufkir",
+   "slug": "ayoub_oufkir",
+   "espn_player_id": "389354",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 0.0,
+    "shots": 13.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Wassim Bouziane",
+   "slug": "wassim_bouziane",
+   "espn_player_id": "398766",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  },
+  {
+   "name": "Bendegúz Kovács",
+   "slug": "bendeguz_kovacs",
+   "espn_player_id": "408528",
+   "current_team": "az_alkmaar",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ned.1",
+    "season_display": "2026-27 Dutch Eredivisie"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Jeroen Zoet",
+   "position": "G"
+  },
+  {
+   "name": "Hobie Verhulst",
+   "position": "G"
+  },
+  {
+   "name": "Jari De Busser",
+   "position": "G"
+  },
+  {
+   "name": "Rome-Jayden Owusu-Oduro",
+   "position": "G"
+  },
+  {
+   "name": "Ismail Ka",
+   "position": "G"
+  },
+  {
+   "name": "Wesley Hoedt",
+   "position": "D"
+  },
+  {
+   "name": "Mees De Wit",
+   "position": "D"
+  },
+  {
+   "name": "Denso Kasius",
+   "position": "D"
+  },
+  {
+   "name": "Wouter Goes",
+   "position": "D"
+  },
+  {
+   "name": "Seiya Maikuma",
+   "position": "D"
+  },
+  {
+   "name": "Lewis Schouten",
+   "position": "D"
+  },
+  {
+   "name": "Elijah Dijkstra",
+   "position": "D"
+  },
+  {
+   "name": "Rion Ichihara",
+   "position": "D"
+  },
+  {
+   "name": "Mateo Chávez",
+   "position": "D"
+  },
+  {
+   "name": "Andrea Natali",
+   "position": "D"
+  },
+  {
+   "name": "Jordy Clasie",
+   "position": "M"
+  },
+  {
+   "name": "Calvin Stengs",
+   "position": "M"
+  },
+  {
+   "name": "Peer Koopmeiners",
+   "position": "M"
+  },
+  {
+   "name": "Stije Resink",
+   "position": "M"
+  },
+  {
+   "name": "Valdemar Byskov",
+   "position": "M"
+  },
+  {
+   "name": "Dave Kwakman",
+   "position": "M"
+  },
+  {
+   "name": "Julian Oerip",
+   "position": "M"
+  },
+  {
+   "name": "Kees Smit",
+   "position": "M"
+  },
+  {
+   "name": "Hessel De Wit",
+   "position": "M"
+  },
+  {
+   "name": "Jizz Hornkamp",
+   "position": "F"
+  },
+  {
+   "name": "Mexx Meerdink",
+   "position": "F"
+  },
+  {
+   "name": "Ro-Zangelo Daal",
+   "position": "F"
+  },
+  {
+   "name": "Weslley Patati",
+   "position": "F"
+  },
+  {
+   "name": "Jerolldino Bergraaf",
+   "position": "F"
+  },
+  {
+   "name": "Ayoub Oufkir",
+   "position": "F"
+  },
+  {
+   "name": "Wassim Bouziane",
+   "position": "F"
+  },
+  {
+   "name": "Bendegúz Kovács",
+   "position": "F"
+  }
+ ],
+ "roster_size": 32,
+ "roster_source": "ned.1",
+ "key_players": [
+  "Mexx Meerdink",
+  "Ro-Zangelo Daal",
+  "Mateo Chávez"
+ ],
+ "keeper": "Jari De Busser",
+ "venue": {
+  "stadium": "AFAS Stadion",
+  "city": "Alkmaar",
+  "country": "Netherlands",
+  "lat": 52.632,
+  "lon": 4.749,
+  "tz": "Europe/Amsterdam",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:22.630534+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

@@ -1,0 +1,1061 @@
+{
+ "game": {
+  "event_id": "401909977",
+  "home": "wizards",
+  "away": "pistons",
+  "tip_et": "2026-11-12T19:00-05:00",
+  "hours_to_tip": 0.14
+ },
+ "generated_at": "2026-11-12T18:53:33-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "b51459555a88",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "The Wizards are on the second night of a back-to-back after losing 114-101 at Indiana on Wednesday, while the Pistons have not played since beating Washington on Monday.",
+   "also": [],
+   "status_word": null,
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-11-12T04:33:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 19.3,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.bulletsforever.com/washington-wizards-preview/74051/wizards-host-pistons-preview-washington-returns-from-four-game-road-trip",
+     "via": "grok",
+     "tier": "reported",
+     "key": "bulletsforever.com"
+    },
+    {
+     "url": "https://www.thespread.com/nba-articles/pistons-vs-wizards-prediction-november-12-2026/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "thespread.com"
+    }
+   ]
+  },
+  {
+   "id": "324965ea3665",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Duren"
+   ],
+   "teams": [
+    "pistons"
+   ],
+   "claim": "Jalen Duren is out for Detroit against Washington with a right hamstring strain.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T09:20:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Jalen Duren": "pistons"
+   },
+   "verify": {
+    "age_h": 14.5,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.talkbasket.net/227660-nba-injury-report-embiid-lebron-listed-thursday-november-12",
+     "via": "grok",
+     "tier": "reported",
+     "key": "talkbasket.net"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://www.espn.com/nba/preview/_/gameId/401909977",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b89fb63c8d24",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Isaiah Joe"
+   ],
+   "teams": [
+    "pistons"
+   ],
+   "claim": "Isaiah Joe is out for the Pistons with a right hip contusion and will miss his eighth consecutive game.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T09:20:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Isaiah Joe": "pistons"
+   },
+   "verify": {
+    "age_h": 14.5,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.talkbasket.net/227660-nba-injury-report-embiid-lebron-listed-thursday-november-12",
+     "via": "grok",
+     "tier": "reported",
+     "key": "talkbasket.net"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://athlonsports.com/nba/washington-wizards/final-injury-report-for-pistons-wizards-will-jalen-duren-isaiah-joe-play",
+     "via": "grok",
+     "tier": "reported",
+     "key": "athlonsports.com"
+    }
+   ]
+  },
+  {
+   "id": "c5d56ccd2197",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Reece Beekman"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Reece Beekman is out for the Wizards with a right AC joint injury.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T02:04:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Reece Beekman": "wizards"
+   },
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/preview/_/gameId/401909977",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "ba7236d8b58c",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Justin Champagnie"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Justin Champagnie is out for Washington while recovering from right foot surgery.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T02:04:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Justin Champagnie": "wizards"
+   },
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/preview/_/gameId/401909977",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "fe50ba7db0ee",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tristan Vukcevic"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Tristan Vukcevic is out for the Wizards with a left hip impingement.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T02:04:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Tristan Vukcevic": "wizards"
+   },
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/preview/_/gameId/401909977",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "d9af4975f9e7",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jamir Watkins"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Jamir Watkins is out for the season for the Wizards after left ACL surgery.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T02:04:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Jamir Watkins": "wizards"
+   },
+   "verify": {
+    "age_h": 21.8,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/preview/_/gameId/401909977",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-12_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "4ee3bec53ff6",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ausar Thompson",
+    "Cade Cunningham",
+    "Daniss Jenkins",
+    "Duncan Robinson",
+    "John Collins"
+   ],
+   "teams": [
+    "pistons"
+   ],
+   "claim": "Detroit's confirmed starters against Washington are Cade Cunningham, Daniss Jenkins, Duncan Robinson, Ausar Thompson and John Collins, with Collins at center while Jalen Duren is out.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-11-12T23:37:56+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "John Collins": "pistons",
+    "Ausar Thompson": "pistons",
+    "Daniss Jenkins": "pistons",
+    "Cade Cunningham": "pistons",
+    "Duncan Robinson": "pistons"
+   },
+   "verify": {
+    "age_h": 0.2,
+    "window_h": 20.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/CotyDavis_24/status/2121024726222905615",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/CotyDavis_24"
+    },
+    {
+     "url": "https://x.com/ALLPLAYDFS/status/2121025753458315483",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/ALLPLAYDFS"
+    }
+   ]
+  },
+  {
+   "id": "34b65e3d9f83",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "AJ Dybantsa",
+    "Alex Sarr",
+    "Anthony Davis",
+    "Kyshawn George",
+    "Trae Young"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "Washington's confirmed starters against Detroit are Trae Young, Kyshawn George, AJ Dybantsa, Anthony Davis and Alex Sarr.",
+   "also": [],
+   "status_word": "available",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T23:48:01+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Kyshawn George": "wizards",
+    "Alex Sarr": "wizards",
+    "Anthony Davis": "wizards",
+    "AJ Dybantsa": "wizards",
+    "Trae Young": "wizards"
+   },
+   "verify": {
+    "age_h": 0.1,
+    "window_h": 20.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/ALLPLAYDFS/status/2121027263369974229",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/ALLPLAYDFS"
+    },
+    {
+     "url": "https://x.com/RotoWireNBA/status/2121023806655307910",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/RotoWireNBA"
+    }
+   ]
+  },
+  {
+   "id": "d17b00ebede6",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Davis"
+   ],
+   "teams": [
+    "wizards"
+   ],
+   "claim": "This is a home rematch two days after Detroit beat Washington 122-111 despite Anthony Davis scoring 44 points and grabbing 13 rebounds, and the Wizards have lost five straight.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-11-12T16:39:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Anthony Davis": "wizards"
+   },
+   "verify": {
+    "age_h": 7.2,
+    "window_h": 720.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://fadeawayworld.net/nba/washington-wizards/wizards-vs-pistons-prediction-preview-injury-report-advantages-x-factors-2",
+     "via": "grok",
+     "tier": "reported",
+     "key": "fadeawayworld.net"
+    },
+    {
+     "url": "https://www.espn.com/nba/preview/_/gameId/401909977",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/JoshuaBRobbins/status/2121023233810203134",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/JoshuaBRobbins"
+    }
+   ]
+  },
+  {
+   "id": "907c7e634de1",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Daniss Jenkins",
+    "Duncan Robinson",
+    "Grayson Allen",
+    "Ja'Kobe Walter",
+    "Jakob Poeltl",
+    "Kyrie Irving",
+    "LaMelo Ball",
+    "Paul Reed",
+    "Sion James"
+   ],
+   "teams": [
+    "hornets",
+    "mavericks",
+    "pistons",
+    "raptors",
+    "timberwolves"
+   ],
+   "claim": "Thursday's fantasy hoops adds, top NBA bets: Ride hot streaks of Jenkins, Allen",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:23:39+00:00",
+   "games": [
+    "401909976",
+    "401909977",
+    "401909978",
+    "401909979"
+   ],
+   "player_teams": {
+    "Duncan Robinson": "pistons",
+    "Ja'Kobe Walter": "raptors",
+    "LaMelo Ball": "timberwolves",
+    "Sion James": "hornets",
+    "Jakob Poeltl": "raptors",
+    "Daniss Jenkins": "pistons",
+    "Kyrie Irving": "mavericks",
+    "Paul Reed": "pistons",
+    "Grayson Allen": "hornets"
+   },
+   "verify": {
+    "age_h": 6.5,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50435461/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "116a61e2465e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Amen Thompson",
+    "Andrew Nembhard",
+    "Anthony Black",
+    "Ayo Dosunmu",
+    "Darius Acuff Jr",
+    "Davion Mitchell",
+    "Evan Mobley",
+    "Franz Wagner",
+    "Jalen Green",
+    "Kel'el Ware",
+    "Kyshawn George",
+    "Matas Buzelis",
+    "Norman Powell",
+    "Paul George",
+    "Precious Achiuwa",
+    "Rudy Gobert",
+    "Ty Jerome",
+    "Victor Wembanyama",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "grizzlies",
+    "heat",
+    "kings",
+    "magic",
+    "pacers",
+    "rockets",
+    "spurs",
+    "suns",
+    "timberwolves",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "Expert fantasy hoops roundtable: Is Wemby No. 1? Plus early surprises and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T13:38:46+00:00",
+   "games": [
+    "401909296",
+    "401909297",
+    "401909298",
+    "401909299",
+    "401909300",
+    "401909301",
+    "401909302",
+    "401909303",
+    "401909977",
+    "401909978",
+    "401909979"
+   ],
+   "player_teams": {
+    "Darius Acuff Jr": "kings",
+    "Yaxel Lendeborg": "warriors",
+    "Franz Wagner": "magic",
+    "Andrew Nembhard": "pacers",
+    "Paul George": "celtics",
+    "Kel'el Ware": "bucks",
+    "Ayo Dosunmu": "timberwolves",
+    "Rudy Gobert": "timberwolves",
+    "Ty Jerome": "grizzlies",
+    "Evan Mobley": "cavaliers",
+    "Jalen Green": "suns",
+    "Amen Thompson": "rockets",
+    "Victor Wembanyama": "spurs",
+    "Precious Achiuwa": "kings",
+    "Anthony Black": "magic",
+    "Kyshawn George": "wizards",
+    "Matas Buzelis": "bulls",
+    "Norman Powell": "bulls",
+    "Davion Mitchell": "heat"
+   },
+   "verify": {
+    "age_h": 10.2,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50456190/fantasy-basketball-early-season-takeaways-nba",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "aefc51b0ca88",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "pistons",
+    "wizards"
+   ],
+   "claim": "Wizards take on the Pistons on 5-game skid",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T07:04:44+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 16.8,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909977",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "ffe55c2d87f5",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ivica Zubac",
+    "Pascal Siakam"
+   ],
+   "teams": [
+    "pacers",
+    "wizards"
+   ],
+   "claim": "Siakam, Zubac power the Pacers to a 114-101 win over the Wizards",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T02:42:35+00:00",
+   "games": [
+    "401909296",
+    "401909977"
+   ],
+   "player_teams": {
+    "Pascal Siakam": "pacers",
+    "Ivica Zubac": "pacers"
+   },
+   "verify": {
+    "age_h": 21.1,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909966",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b5f9692d8cfd",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Andrew Nembhard",
+    "Anthony Davis",
+    "Kelly Oubre Jr",
+    "Kyshawn George",
+    "Pascal Siakam",
+    "TJ McConnell"
+   ],
+   "teams": [
+    "pacers",
+    "wizards"
+   ],
+   "claim": "Washington Wizards vs. Indiana Pacers: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T02:37:08+00:00",
+   "games": [
+    "401909296",
+    "401909977"
+   ],
+   "player_teams": {
+    "Kelly Oubre Jr": "pacers",
+    "Pascal Siakam": "pacers",
+    "Kyshawn George": "wizards",
+    "Anthony Davis": "wizards",
+    "TJ McConnell": "pacers",
+    "Andrew Nembhard": "pacers"
+   },
+   "verify": {
+    "age_h": 21.2,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50457748/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e164bb79deb9",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "pacers",
+    "wizards"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Wizards vs. Pacers, Sacramento St. vs. Central Michigan and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T20:30:51+00:00",
+   "games": [
+    "401909296",
+    "401909977"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 27.3,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-wizards-vs-pacers-sacramento-st-vs-central-michigan-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "1ee01d864a63",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "pistons",
+    "wizards"
+   ],
+   "claim": "Pistons vs. Wizards preview: Round two against the Wizards",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:00:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/pistons-vs-wizards-preview-round-170000456.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "2b123fc55a19",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "pacers",
+    "wizards"
+   ],
+   "claim": "What should the Wizards do if their skid continues into December?",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T16:00:00+00:00",
+   "games": [
+    "401909296",
+    "401909977"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/wizards-skid-continues-december-160000581.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "6d69bec90311",
+   "kind": "rest",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "pistons"
+   ],
+   "claim": "The Pistons are rested for the rematch after not playing since their 122-111 win over the Wizards on Monday.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-11-12T04:33:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 19.3,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.bulletsforever.com/washington-wizards-preview/74051/wizards-host-pistons-preview-washington-returns-from-four-game-road-trip",
+     "via": "grok",
+     "tier": "reported",
+     "key": "bulletsforever.com"
+    },
+    {
+     "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51497/pistons-vs-wizards-preview-round-two-against-the-wizards",
+     "via": "grok",
+     "tier": "reported",
+     "key": "detroitbadboys.com"
+    }
+   ]
+  },
+  {
+   "id": "ebab583e01fa",
+   "kind": "role",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Daniss Jenkins",
+    "Javonte Green",
+    "John Collins",
+    "Kevin Huerter"
+   ],
+   "teams": [
+    "pistons"
+   ],
+   "claim": "With Duren and Joe out, Daniss Jenkins and John Collins are starting again after Jenkins scored 22 and Collins had 24 points and 10 rebounds in Monday's win, while Kevin Huerter and Javonte Green are expected to keep larger roles.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-11-12T17:00:00+00:00",
+   "games": [
+    "401909977"
+   ],
+   "player_teams": {
+    "Javonte Green": "pistons",
+    "John Collins": "pistons",
+    "Daniss Jenkins": "pistons",
+    "Kevin Huerter": "pistons"
+   },
+   "verify": {
+    "age_h": 6.9,
+    "window_h": 72.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51497/pistons-vs-wizards-preview-round-two-against-the-wizards",
+     "via": "grok",
+     "tier": "reported",
+     "key": "detroitbadboys.com"
+    },
+    {
+     "url": "https://athlonsports.com/nba/washington-wizards/final-injury-report-for-pistons-wizards-will-jalen-duren-isaiah-joe-play",
+     "via": "grok",
+     "tier": "reported",
+     "key": "athlonsports.com"
+    }
+   ]
+  },
+  {
+   "id": "9586226459ad",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "cavaliers",
+    "celtics",
+    "knicks",
+    "lakers",
+    "pistons",
+    "rockets",
+    "sixers",
+    "spurs",
+    "thunder",
+    "timberwolves"
+   ],
+   "claim": "NBA trade deadline: Big questions for Knicks, Thunder and other top teams",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T16:08:05+00:00",
+   "games": [
+    "401909296",
+    "401909298",
+    "401909301",
+    "401909302",
+    "401909304",
+    "401909976",
+    "401909977",
+    "401909978"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.7,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50434044/early-nba-trade-deadline-questions-top-contenders",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 7,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

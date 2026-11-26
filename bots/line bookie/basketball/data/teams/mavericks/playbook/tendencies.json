@@ -1,0 +1,31 @@
+{
+  "team": "mavericks",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +4.4 (off 113.4, def 109.0), pace 100.91"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net +6.4 over 4 games, off 116.7, TOV% 0.143"
+  ],
+  "situational": [
+    "transition 20% of possessions (+1 vs lg)",
+    "shot diet: rim 25%, mid 14%, 3PA 41% (corner 10%)",
+    "pull-up 21 / catch-and-shoot 26 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

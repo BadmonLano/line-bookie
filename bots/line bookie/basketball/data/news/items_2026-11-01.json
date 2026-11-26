@@ -1,0 +1,3019 @@
+{
+ "updated": "2026-11-01T02:26:59-05:00",
+ "pass": "regular",
+ "counts": {
+  "verified": 50,
+  "unverified": 0,
+  "stale": 24
+ },
+ "runs": 4,
+ "extra": {
+  "grok_calls": 0,
+  "grok_tool_usage": {},
+  "errors": []
+ },
+ "items": [
+  {
+   "id": "94c8d071f764",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Draymond Green"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Steph Curry, Draymond Green ruled out for front end of Warriors&#39; back-to-back",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T14:43:08+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Draymond Green": "warriors"
+   },
+   "verify": {
+    "age_h": 16.7,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/steph-curry-draymond-green-ruled-144308312.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "030844c09e3f",
+   "kind": "coach_comment",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Luka Doncic catches unexpected stray in Ayesha Curry’s Warriors flex",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T20:00:51+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 11.4,
+    "window_h": 66.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/luka-doncic-catches-unexpected-stray-200051376.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "a8c50cb37ff6",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaden McDaniels",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "Timberwolves blow out Clippers 127-101 behind Ball's 24 points for 1st win without Edwards",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T03:19:46+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Jaden McDaniels": "timberwolves"
+   },
+   "verify": {
+    "age_h": 28.1,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909284",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "763f4755091a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Mitchell Robinson"
+   ],
+   "teams": [
+    "celtics"
+   ],
+   "claim": "Mitchell Robinson Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T20:32:00+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Mitchell Robinson": "celtics"
+   },
+   "verify": {
+    "age_h": 10.9,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2bc551d481a6",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Mikel Brown Jr."
+   ],
+   "teams": [
+    "nets"
+   ],
+   "claim": "Mikel Brown Jr. Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T20:58:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Mikel Brown Jr.": "nets"
+   },
+   "verify": {
+    "age_h": 10.5,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a80683577e6b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Gui Santos"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Gui Santos Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T19:54:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Gui Santos": "warriors"
+   },
+   "verify": {
+    "age_h": 11.5,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "71192dbb85c2",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Draymond Green"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Draymond Green Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T19:51:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Draymond Green": "warriors"
+   },
+   "verify": {
+    "age_h": 11.6,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6bd5a4b41c4f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephen Curry"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Stephen Curry Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T19:48:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 11.6,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "339ae26b742b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ivica Zubac"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Ivica Zubac Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T21:14:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Ivica Zubac": "pacers"
+   },
+   "verify": {
+    "age_h": 10.2,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4a2000e340d2",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Aaron Nesmith"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Aaron Nesmith Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T21:13:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Aaron Nesmith": "pacers"
+   },
+   "verify": {
+    "age_h": 10.2,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1efb09ceda7e",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Obi Toppin"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Obi Toppin Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T21:10:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Obi Toppin": "pacers"
+   },
+   "verify": {
+    "age_h": 10.3,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2fe802a9272a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "T.J. McConnell"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "T.J. McConnell Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:09:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "T.J. McConnell": "pacers"
+   },
+   "verify": {
+    "age_h": 36.3,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2bfccc8c2564",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Johnny Furphy"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Johnny Furphy Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:06:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Johnny Furphy": "pacers"
+   },
+   "verify": {
+    "age_h": 36.3,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "94a5339eca6b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ziaire Williams"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Ziaire Williams Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T00:04:00+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Ziaire Williams": "lakers"
+   },
+   "verify": {
+    "age_h": 7.4,
+    "window_h": 48.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c67294c086ea",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Luka Dončić teaches Yaxel Lendeborg a lesson, but Warriors bail their rookie out in comeback win over Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:29:18+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors"
+   },
+   "verify": {
+    "age_h": 15.0,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/luka-doncic-yaxel-lendeborg-warriors-comeback-win-lakers/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "2f804442c6dd",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Mitchell Robinson"
+   ],
+   "teams": [
+    "celtics",
+    "magic"
+   ],
+   "claim": "Celtics injury report against Magic lists one key player",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T23:00:41+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Mitchell Robinson": "celtics"
+   },
+   "verify": {
+    "age_h": 8.4,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/celtics-injury-report-against-magic-230041252.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "0e876330dd15",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jeanie Buss accuses siblings of secret plot to oust her from Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T20:59:28+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 10.5,
+    "window_h": 48.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jeanie-buss-accuses-siblings-secret-205928000.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "bd35a43af321",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Lakers' Jeanie Buss accuses siblings of 'cloak and dagger' tactics",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:36:18+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.8,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50337158/lakers-jeanie-buss-accuses-siblings-cloak-dagger-tactics",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b4489e5ceb9e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "clippers",
+    "warriors"
+   ],
+   "claim": "Los Angeles faces Golden State, looks to break 4-game skid",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T07:02:49+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 24.4,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909905",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e39a9594eeb5",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "raptors"
+   ],
+   "claim": "Los Angeles hosts Toronto after Barnes' 41-point outing",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T07:02:47+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 24.4,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909906",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "f24162748740",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Stephen Curry",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Curry's ankle-breaker on Luka highlights Warriors' stunning 25-point comeback",
+   "also": [
+    "Warriors erase big early deficit and beat the Lakers at home"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:24:50+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers",
+    "Yaxel Lendeborg": "warriors",
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 18.0,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50333810/stephen-curry-leads-warriors-25-point-comeback-lakers",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "adde20674331",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "nets",
+    "pacers"
+   ],
+   "claim": "Pacers take on the Nets on 3-game skid",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T06:03:46+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 25.4,
+    "window_h": 50.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909904",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "6f3f2a9c77ad",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "celtics",
+    "magic"
+   ],
+   "claim": "Celtics play the Magic, look for 5th straight victory",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T06:02:58+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 25.4,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909903",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "464d57d21439",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Stephen Curry"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Stephen Curry scores 31 points and outduels Luka Doncic as Warriors come back to beat Lakers 112-95",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T05:13:47+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Stephen Curry": "warriors",
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 26.2,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909285",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "826dcfab6d3e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Bam Adebayo",
+    "Giannis Antetokounmpo",
+    "Kobe Brown",
+    "Larry Nance Jr",
+    "Quenton Jackson",
+    "Ryan Conwell"
+   ],
+   "teams": [
+    "heat",
+    "pacers"
+   ],
+   "claim": "Indiana Pacers vs. Miami Heat: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:54:58+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Larry Nance Jr": "pacers",
+    "Ryan Conwell": "heat",
+    "Quenton Jackson": "pacers",
+    "Kobe Brown": "pacers",
+    "Bam Adebayo": "heat",
+    "Giannis Antetokounmpo": "heat"
+   },
+   "verify": {
+    "age_h": 28.5,
+    "window_h": 50.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50332897/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c58291683a7c",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Bam Adebayo",
+    "Giannis Antetokounmpo"
+   ],
+   "teams": [
+    "heat",
+    "pacers"
+   ],
+   "claim": "Giannis has triple-double, Heat open NBA Cup play with 145-125 win over Pacers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T03:52:46+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Bam Adebayo": "heat",
+    "Giannis Antetokounmpo": "heat"
+   },
+   "verify": {
+    "age_h": 27.6,
+    "window_h": 50.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909282",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "97b02984959b",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jeanie Buss accuses siblings of 'cloak and dagger' tactics in Lakers' family saga",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:10+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50337158/lakers-jeanie-buss-accuses-siblings-cloak-dagger-tactics",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "7cf1bf33bbbe",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephen Curry"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Curry's ankle-breaker on Luka highlights Warriors' stunning 25-point comeback",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:09+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50333810/stephen-curry-leads-warriors-25-point-comeback-lakers",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "cc63743fff73",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Sources: Walter, Kushner finalize terms of Lakers sale at $12.5B valuation",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:10+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50331319/sources-mark-walter-josh-kushner-finalize-lakers-sale",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "9065bef8e240",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "🏀 Inside the stunning 72-hour Lakers sale and the uncertainty that still looms",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:09+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50287529/los-angeles-lakers-sale-mark-walter-iger-kushner-luka",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a1d58d8506f4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:49:02+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 35.6,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "0860be5be106",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jeanie Buss accuses siblings of conspiring against her as dispute over Lakers stake continues",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:55:21+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.5,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jeanie-buss-lakers-sale-family-dispute/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "076bf3e3275c",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Lakers vs. Warriors picks, odds: Golden State could pull off upset to begin NBA Cup play",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:00:59+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 30.4,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/lakers-vs-warriors-picks-odds-golden-state-could-pull-off-upset-to-begin-nba-cup-play/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "60df5a36ebd3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "lakers",
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Knicks at 76ers, Lakers at Warriors, UCF vs. Baylor and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:42:50+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 32.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-knicks-at-76ers-lakers-at-warriors-ucf-vs-baylor-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "d92bf503b1bd",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephen Curry",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Why Yaxel Lendeborg could be the key to saving what's left of the Warriors' Stephen Curry era",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:21:07+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors",
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 37.1,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/yaxel-lendeborg-saving-warriors-stephen-curry-era/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "38a7b9670ed3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "raptors"
+   ],
+   "claim": "Lakers vs. Raptors Preview: Bounce back game",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:22:27+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.1,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lakers-vs-raptors-preview-bounce-052227452.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "4dcd22cf63c2",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "clippers",
+    "warriors"
+   ],
+   "claim": "Preview: Warriors meet new look Clippers in Chase Center",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T03:30:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.9,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/preview-warriors-meet-look-clippers-033000682.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "aad864176890",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jimmy Butler mocks Luka Doncic with strange ‘only master’ Steph Curry AI post",
+   "also": [
+    "Steph Curry drops Luka Doncic — and finds his joy"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T01:02:22+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 6.4,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jimmy-butler-mocks-luka-doncic-010222496.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "87c238bda52a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jeanie Buss alleges &#39;cloak and dagger&#39; plot by siblings over Lakers sale",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T00:42:31+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.7,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jeanie-buss-alleges-cloak-dagger-004231974.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "33261031fd7f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Julius Randle",
+    "Michael Porter Jr."
+   ],
+   "teams": [
+    "nets"
+   ],
+   "claim": "It’s time for Julius Randle and Michael Porter Jr. to be the leaders the Nets need",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T00:36:02+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Michael Porter Jr.": "nets",
+    "Julius Randle": "nets"
+   },
+   "verify": {
+    "age_h": 6.8,
+    "window_h": 50.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/time-julius-randle-michael-porter-003602595.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "6a776079af38",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "celtics"
+   ],
+   "claim": "Boston Celtics Daily Links 10/31/26",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:37:52+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.8,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/boston-celtics-daily-links-10-183752782.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "926cf1dc20e7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "The one non-Steph Curry play in win over Lakers that truly exemplified Warriors",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:32:01+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 13.9,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/one-non-steph-curry-play-173201800.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "39387c7d65af",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Yaxel Lendeborg admits he ‘wet the bed’ against Luka Doncic",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:15:53+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors",
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 14.2,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/yaxel-lendeborg-admits-wet-bed-171553207.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "ee3a2b2c187e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Warriors’ comeback vs Lakers unprecedented: ‘25, it’s the new 12′",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:45:20+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-comeback-vs-lakers-unprecedented-154520810.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "26fcedeb9374",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "JJ Redick is confused about the lack of consistency in flopping technicals",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:43:10+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.7,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jj-redick-confused-lack-consistency-154310558.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fc4de08d5d53",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Austin Reaves"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Lakers’ Austin Reaves has blunt 4-word response to turnover woes",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:07:38+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Austin Reaves": "lakers"
+   },
+   "verify": {
+    "age_h": 16.3,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lakers-austin-reaves-blunt-4-150738962.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "49cd44643301",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Payton Pritchard"
+   ],
+   "teams": [
+    "bulls",
+    "celtics"
+   ],
+   "claim": "One Possession: The secret to unlocking hugs from Joe Mazzulla",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T14:53:54+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Payton Pritchard": "celtics"
+   },
+   "verify": {
+    "age_h": 16.6,
+    "window_h": 49.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/one-possession-secret-unlocking-hugs-145354281.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fe36bae7ba51",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Warriors make absurd NBA shot-clock era history in huge comeback win over Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:42:29+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 17.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-absurd-nba-shot-clock-134229736.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "2544cd4143d6",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Jaylen Brown insists he never demanded Celtics trade, pushes back on 'false allegations' from Brian Scalabrine",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T14:01:59+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 65.4,
+    "window_h": 517.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jaylen-brown-never-demanded-celtics-trade-false-allegations-brian-scalabrine/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "b88921519a5c",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Elly De La Cruz’s Luka Doncic trolling adds twist to Dodgers trade rumors",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T00:04:31+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 7.4,
+    "window_h": 522.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/elly-la-cruz-luka-doncic-000431033.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "c4b07c198999",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Devin Carter"
+   ],
+   "teams": [
+    "celtics"
+   ],
+   "claim": "Devin Carter Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-18T14:49:00+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Devin Carter": "celtics"
+   },
+   "verify": {
+    "age_h": 328.6,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "814c43aa712d",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Egor Demin"
+   ],
+   "teams": [
+    "nets"
+   ],
+   "claim": "Egor Demin Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T17:09:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Egor Demin": "nets"
+   },
+   "verify": {
+    "age_h": 62.3,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4ae05d08ee5a",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Tyler Bilodeau"
+   ],
+   "teams": [
+    "nets"
+   ],
+   "claim": "Tyler Bilodeau Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-25T17:19:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Tyler Bilodeau": "nets"
+   },
+   "verify": {
+    "age_h": 158.1,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2d9f8e602330",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Kristaps Porzingis"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Kristaps Porzingis Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T14:25:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Kristaps Porzingis": "warriors"
+   },
+   "verify": {
+    "age_h": 89.0,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "114f22b88cc7",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Moses Moody"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Moses Moody Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-16T16:14:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Moses Moody": "warriors"
+   },
+   "verify": {
+    "age_h": 375.2,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "778a1fcd7c60",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jimmy Butler III"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Jimmy Butler III Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-16T16:11:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Jimmy Butler III": "warriors"
+   },
+   "verify": {
+    "age_h": 375.3,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "f4e479338e8e",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Ben Sheppard"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Ben Sheppard Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T21:41:00+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Ben Sheppard": "pacers"
+   },
+   "verify": {
+    "age_h": 81.8,
+    "window_h": 44.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "9d2b39c877de",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Tyrese Haliburton"
+   ],
+   "teams": [
+    "pacers"
+   ],
+   "claim": "Tyrese Haliburton Out",
+   "also": [
+    "Tyrese Haliburton becomes latest injured NBA star: Pacers guard 'week-to-week' with hamstring strain"
+   ],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T21:45:51+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {
+    "Tyrese Haliburton": "pacers"
+   },
+   "verify": {
+    "age_h": 81.7,
+    "window_h": 44.5,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-pacers/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "58b150df337f",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Yanic Konan Niederhauser"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Yanic Konan Niederhauser Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T18:44:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Yanic Konan Niederhauser": "clippers"
+   },
+   "verify": {
+    "age_h": 60.7,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "89c02f2dcaf1",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Max Strus"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Max Strus Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T01:03:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Max Strus": "clippers"
+   },
+   "verify": {
+    "age_h": 78.4,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b022bc9c7470",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Brandon Ingram"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Brandon Ingram Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T01:00:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Brandon Ingram": "clippers"
+   },
+   "verify": {
+    "age_h": 78.4,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b7547e41b3e7",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Bradley Beal"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Bradley Beal Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-15T01:03:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Bradley Beal": "clippers"
+   },
+   "verify": {
+    "age_h": 414.4,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "47be824fdc06",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jordan Miller"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Jordan Miller Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-08-26T20:04:00+00:00",
+   "games": [
+    "401909905"
+   ],
+   "player_teams": {
+    "Jordan Miller": "clippers"
+   },
+   "verify": {
+    "age_h": 1595.4,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4622b2097df5",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Adou Thiero"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Adou Thiero Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T00:05:00+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Adou Thiero": "lakers"
+   },
+   "verify": {
+    "age_h": 55.4,
+    "window_h": 48.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "72964a8718c5",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jonathan Isaac"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Jonathan Isaac Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T18:29:00+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Jonathan Isaac": "magic"
+   },
+   "verify": {
+    "age_h": 61.0,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4f03d175716f",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jalen Suggs"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Jalen Suggs Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T18:44:00+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Jalen Suggs": "magic"
+   },
+   "verify": {
+    "age_h": 132.7,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2db4dd0dcea3",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Paolo Banchero"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Paolo Banchero Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-24T16:47:00+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Paolo Banchero": "magic"
+   },
+   "verify": {
+    "age_h": 182.7,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "bc8667ffab01",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Noah Penda"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Noah Penda Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-17T22:19:00+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Noah Penda": "magic"
+   },
+   "verify": {
+    "age_h": 345.1,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "32cb15062b58",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Izaiyah Nelson"
+   ],
+   "teams": [
+    "magic"
+   ],
+   "claim": "Izaiyah Nelson Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-09-28T21:33:00+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Izaiyah Nelson": "magic"
+   },
+   "verify": {
+    "age_h": 801.9,
+    "window_h": 43.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "5f904be7616c",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Kawhi Leonard"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Kawhi Leonard Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T15:39:00+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Kawhi Leonard": "raptors"
+   },
+   "verify": {
+    "age_h": 63.8,
+    "window_h": 48.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "7b378ea0c0ed",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Nate Bittle"
+   ],
+   "teams": [
+    "raptors"
+   ],
+   "claim": "Nate Bittle Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T19:31:00+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Nate Bittle": "raptors"
+   },
+   "verify": {
+    "age_h": 107.9,
+    "window_h": 48.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "66fd67cfc1bd",
+   "kind": "injury",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jaren Jackson Jr.",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "jazz",
+    "lakers"
+   ],
+   "claim": "Jazz big man Jaren Jackson Jr. (knee) out at least six weeks, which stings even more after Walker Kessler move",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T22:21:21+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Walker Kessler": "lakers",
+    "Jaren Jackson Jr.": "jazz"
+   },
+   "verify": {
+    "age_h": 105.1,
+    "window_h": 48.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jaren-jackson-jr-injury-update-timeline-utah-jazz-lauri-markkanen/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "c2800334dacf",
+   "kind": "lineup",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [],
+   "teams": [
+    "pacers",
+    "sixers"
+   ],
+   "claim": "76ers vs. Pacers prediction, odds, betting preview, start time: NBA picks, best bets on Wednesday, Oct. 28",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T21:49:29+00:00",
+   "games": [
+    "401909904"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 81.6,
+    "window_h": 34.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/76ers-vs-pacers-prediction-odds-betting-preview-start-time-nba-picks-best-bets-on-wednesday-oct-28/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "19a7b2b97850",
+   "kind": "lineup",
+   "status": "stale",
+   "why_not": [
+    "older than window"
+   ],
+   "players": [
+    "Jayson Tatum"
+   ],
+   "teams": [
+    "celtics"
+   ],
+   "claim": "Celtics star Jayson Tatum says he's 'starting to feel like my old self' again after hitting game-winner",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T16:24:48+00:00",
+   "games": [
+    "401909903"
+   ],
+   "player_teams": {
+    "Jayson Tatum": "celtics"
+   },
+   "verify": {
+    "age_h": 87.0,
+    "window_h": 33.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/celtics-jayson-tatum-feel-like-my-old-self-game-winner/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ]
+}

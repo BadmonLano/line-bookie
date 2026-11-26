@@ -1,0 +1,243 @@
+{
+ "team_key": "nevada_wolf_pack",
+ "display_name": "Nevada Wolf Pack",
+ "abbrev": "NEV",
+ "espn_team_id": "2440",
+ "conference": "Mountain West Conference",
+ "conference_key": "mountain_west_conference",
+ "location": "Nevada",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401864432",
+   "week": 1,
+   "date_utc": "2026-09-06T02:30Z",
+   "name": "Western Kentucky Hilltoppers at Nevada Wolf Pack",
+   "home_id": "2440",
+   "home": "NEV",
+   "away_id": "98",
+   "away": "WKU",
+   "venue": "Mackay Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "49",
+   "away_score": "14",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401864500",
+   "week": 2,
+   "date_utc": "2026-09-13T02:30Z",
+   "name": "Montana State Bobcats at Nevada Wolf Pack",
+   "home_id": "2440",
+   "home": "NEV",
+   "away_id": "147",
+   "away": "MTST",
+   "venue": "Mackay Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "7",
+   "away_score": "20",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401864443",
+   "week": 3,
+   "date_utc": "2026-09-19T23:00Z",
+   "name": "Nevada Wolf Pack at Middle Tennessee Blue Raiders",
+   "home_id": "2393",
+   "home": "MTSU",
+   "away_id": "2440",
+   "away": "NEV",
+   "venue": "Johnny \"Red\" Floyd Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "20",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401864509",
+   "week": 4,
+   "date_utc": "2026-09-27T02:30Z",
+   "name": "Air Force Falcons at Nevada Wolf Pack",
+   "home_id": "2440",
+   "home": "NEV",
+   "away_id": "2005",
+   "away": "AFA",
+   "venue": "Mackay Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "36",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401864517",
+   "week": 6,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Nevada Wolf Pack at UTEP Miners",
+   "home_id": "2638",
+   "home": "UTEP",
+   "away_id": "2440",
+   "away": "NEV",
+   "venue": "Sun Bowl",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "30",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401864520",
+   "week": 7,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "Nevada Wolf Pack at North Dakota State Bison",
+   "home_id": "2449",
+   "home": "NDSU",
+   "away_id": "2440",
+   "away": "NEV",
+   "venue": "Fargodome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "31",
+   "away_score": "17",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401864528",
+   "week": 8,
+   "date_utc": "2026-10-24T21:00Z",
+   "name": "San Jos\u00e9 State Spartans at Nevada Wolf Pack",
+   "home_id": "2440",
+   "home": "NEV",
+   "away_id": "23",
+   "away": "SJSU",
+   "venue": "Mackay Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "13",
+   "broadcast": [
+    "MW+"
+   ]
+  },
+  {
+   "event_id": "401858508",
+   "week": 9,
+   "date_utc": "2026-10-31T20:15Z",
+   "name": "Nevada Wolf Pack at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "2440",
+   "away": "NEV",
+   "venue": "Rose Bowl",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401864533",
+   "week": 10,
+   "date_utc": "2026-11-07T02:00Z",
+   "name": "New Mexico Lobos at Nevada Wolf Pack",
+   "home_id": "2440",
+   "home": "NEV",
+   "away_id": "167",
+   "away": "UNM",
+   "venue": "Mackay Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401864536",
+   "week": 11,
+   "date_utc": "2026-11-14T05:00Z",
+   "name": "Nevada Wolf Pack at Northern Illinois Huskies",
+   "home_id": "2459",
+   "home": "NIU",
+   "away_id": "2440",
+   "away": "NEV",
+   "venue": "Huskie Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "MW+"
+   ]
+  },
+  {
+   "event_id": "401864541",
+   "week": 12,
+   "date_utc": "2026-11-21T05:00Z",
+   "name": "Hawai'i Rainbow Warriors at Nevada Wolf Pack",
+   "home_id": "2440",
+   "home": "NEV",
+   "away_id": "62",
+   "away": "HAW",
+   "venue": "Mackay Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": []
+  },
+  {
+   "event_id": "401864548",
+   "week": 13,
+   "date_utc": "2026-11-29T02:00Z",
+   "name": "Nevada Wolf Pack at UNLV Rebels",
+   "home_id": "2439",
+   "home": "UNLV",
+   "away_id": "2440",
+   "away": "NEV",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "CBSSN"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

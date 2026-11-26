@@ -1,0 +1,241 @@
+{
+ "team_key": "liberty_flames",
+ "display_name": "Liberty Flames",
+ "abbrev": "LIB",
+ "espn_team_id": "2335",
+ "conference": "Conference USA",
+ "conference_key": "conference_usa",
+ "location": "Liberty",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401869960",
+   "week": 1,
+   "date_utc": "2026-09-05T16:00Z",
+   "name": "Liberty Flames at James Madison Dukes",
+   "home_id": "256",
+   "home": "JMU",
+   "away_id": "2335",
+   "away": "LIB",
+   "venue": "Bridgeforth Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "13",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401868187",
+   "week": 2,
+   "date_utc": "2026-09-12T16:00Z",
+   "name": "Gardner-Webb Runnin' Bulldogs at Liberty Flames",
+   "home_id": "2335",
+   "home": "LIB",
+   "away_id": "2241",
+   "away": "GWEB",
+   "venue": "Williams Stadium (VA)",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "23",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401866422",
+   "week": 3,
+   "date_utc": "2026-09-19T20:00Z",
+   "name": "Ball State Cardinals at Liberty Flames",
+   "home_id": "2335",
+   "home": "LIB",
+   "away_id": "2050",
+   "away": "BALL",
+   "venue": "Williams Stadium (VA)",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "51",
+   "away_score": "15",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401869941",
+   "week": 4,
+   "date_utc": "2026-09-24T23:30Z",
+   "name": "Liberty Flames at Coastal Carolina Chanticleers",
+   "home_id": "324",
+   "home": "CCU",
+   "away_id": "2335",
+   "away": "LIB",
+   "venue": "Brooks Stadium (SC)",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "34",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401871050",
+   "week": 5,
+   "date_utc": "2026-10-02T23:00Z",
+   "name": "Liberty Flames at Delaware Blue Hens",
+   "home_id": "48",
+   "home": "DEL",
+   "away_id": "2335",
+   "away": "LIB",
+   "venue": "Delaware Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "30",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401870766",
+   "week": 6,
+   "date_utc": "2026-10-08T23:00Z",
+   "name": "Sam Houston Bearkats at Liberty Flames",
+   "home_id": "2335",
+   "home": "LIB",
+   "away_id": "2534",
+   "away": "SHSU",
+   "venue": "Williams Stadium (VA)",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "3",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401871056",
+   "week": 8,
+   "date_utc": "2026-10-22T23:00Z",
+   "name": "Liberty Flames at Kennesaw State Owls",
+   "home_id": "338",
+   "home": "KENN",
+   "away_id": "2335",
+   "away": "LIB",
+   "venue": "Walens Family Field at Fifth Third Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "34",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401871059",
+   "week": 9,
+   "date_utc": "2026-10-31T19:30Z",
+   "name": "Florida International Panthers at Liberty Flames",
+   "home_id": "2335",
+   "home": "LIB",
+   "away_id": "2229",
+   "away": "FIU",
+   "venue": "Williams Stadium (VA)",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401870795",
+   "week": 10,
+   "date_utc": "2026-11-08T01:00Z",
+   "name": "Liberty Flames at New Mexico State Aggies",
+   "home_id": "166",
+   "home": "NMSU",
+   "away_id": "2335",
+   "away": "LIB",
+   "venue": "Aggie Memorial Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401871061",
+   "week": 11,
+   "date_utc": "2026-11-14T20:30Z",
+   "name": "Middle Tennessee Blue Raiders at Liberty Flames",
+   "home_id": "2335",
+   "home": "LIB",
+   "away_id": "2393",
+   "away": "MTSU",
+   "venue": "Williams Stadium (VA)",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401871080",
+   "week": 12,
+   "date_utc": "2026-11-21T18:00Z",
+   "name": "Western Kentucky Hilltoppers at Liberty Flames",
+   "home_id": "2335",
+   "home": "LIB",
+   "away_id": "98",
+   "away": "WKU",
+   "venue": "Williams Stadium (VA)",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": []
+  },
+  {
+   "event_id": "401871063",
+   "week": 13,
+   "date_utc": "2026-11-28T19:00Z",
+   "name": "Liberty Flames at Missouri State Bears",
+   "home_id": "2623",
+   "home": "MOST",
+   "away_id": "2335",
+   "away": "LIB",
+   "venue": "Robert W. Plaster Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": []
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,617 @@
+{
+ "team_key": "boston_college_eagles",
+ "display_name": "Boston College Eagles",
+ "abbrev": "BC",
+ "espn_team_id": "103",
+ "conference": "Atlantic Coast Conference",
+ "conference_key": "atlantic_coast_conference",
+ "location": "Boston College",
+ "roster_size": 14,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401909551",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Wagner Seahawks at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "2681",
+   "away": "WAG",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401909552",
+   "week": null,
+   "date_utc": "2026-11-06T21:00Z",
+   "name": "Massachusetts Minutemen at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "113",
+   "away": "MASS",
+   "venue": "TD Garden",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909553",
+   "week": null,
+   "date_utc": "2026-11-11T00:00Z",
+   "name": "Maryland Eastern Shore Hawks at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "2379",
+   "away": "UMES",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401909554",
+   "week": null,
+   "date_utc": "2026-11-15T18:30Z",
+   "name": "New Hampshire Wildcats at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "160",
+   "away": "UNH",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401909555",
+   "week": null,
+   "date_utc": "2026-11-19T01:00Z",
+   "name": "Boston College Eagles at Harvard Crimson",
+   "home_id": "108",
+   "home": "HARV",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Lavietes Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909556",
+   "week": null,
+   "date_utc": "2026-11-22T22:00Z",
+   "name": "NJIT Highlanders at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "2885",
+   "away": "NJIT",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401929282",
+   "week": null,
+   "date_utc": "2026-11-26T18:30Z",
+   "name": "Boston College Eagles at UCF Knights",
+   "home_id": "2116",
+   "home": "UCF",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "State Farm Field House",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401929283",
+   "week": null,
+   "date_utc": "2026-11-27T21:30Z",
+   "name": "Cincinnati Bearcats at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "2132",
+   "away": "CIN",
+   "venue": "State Farm Field House",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401906785",
+   "week": null,
+   "date_utc": "2026-12-01T22:00Z",
+   "name": "Boston College Eagles at Georgia Bulldogs",
+   "home_id": "61",
+   "home": "UGA",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Stegeman Coliseum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401909557",
+   "week": null,
+   "date_utc": "2026-12-06T00:00Z",
+   "name": "UMass Lowell River Hawks at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "2349",
+   "away": "UML",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401909558",
+   "week": null,
+   "date_utc": "2026-12-10T02:00Z",
+   "name": "Northeastern Huskies at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "111",
+   "away": "NE",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401909559",
+   "week": null,
+   "date_utc": "2026-12-12T17:00Z",
+   "name": "George Washington Revolutionaries at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "45",
+   "away": "GW",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401909560",
+   "week": null,
+   "date_utc": "2026-12-20T17:00Z",
+   "name": "New Haven Chargers at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "2441",
+   "away": "NHVN",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909561",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "Stonehill Skyhawks at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "284",
+   "away": "STO",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918107",
+   "week": null,
+   "date_utc": "2027-01-02T21:00Z",
+   "name": "North Carolina Tar Heels at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918110",
+   "week": null,
+   "date_utc": "2027-01-06T02:00Z",
+   "name": "Clemson Tigers at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "228",
+   "away": "CLEM",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918122",
+   "week": null,
+   "date_utc": "2027-01-10T01:00Z",
+   "name": "Boston College Eagles at Virginia Tech Hokies",
+   "home_id": "259",
+   "home": "VT",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Cassell Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918133",
+   "week": null,
+   "date_utc": "2027-01-14T01:00Z",
+   "name": "Boston College Eagles at Virginia Cavaliers",
+   "home_id": "258",
+   "home": "UVA",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "John Paul Jones Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401918140",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Duke Blue Devils at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "150",
+   "away": "DUKE",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918145",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Boston College Eagles at Syracuse Orange",
+   "home_id": "183",
+   "home": "SYR",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "JMA Wireless Dome",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918151",
+   "week": null,
+   "date_utc": "2027-01-24T00:00Z",
+   "name": "Boston College Eagles at Pittsburgh Panthers",
+   "home_id": "221",
+   "home": "PITT",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Petersen Events Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918161",
+   "week": null,
+   "date_utc": "2027-01-28T00:00Z",
+   "name": "Louisville Cardinals at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "97",
+   "away": "LOU",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918176",
+   "week": null,
+   "date_utc": "2027-02-02T23:00Z",
+   "name": "Boston College Eagles at Wake Forest Demon Deacons",
+   "home_id": "154",
+   "home": "WAKE",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "LJVM Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918188",
+   "week": null,
+   "date_utc": "2027-02-06T22:30Z",
+   "name": "Notre Dame Fighting Irish at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "87",
+   "away": "ND",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918192",
+   "week": null,
+   "date_utc": "2027-02-10T02:00Z",
+   "name": "Georgia Tech Yellow Jackets at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "59",
+   "away": "GT",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918202",
+   "week": null,
+   "date_utc": "2027-02-13T18:00Z",
+   "name": "Boston College Eagles at NC State Wolfpack",
+   "home_id": "152",
+   "home": "NCSU",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401918206",
+   "week": null,
+   "date_utc": "2027-02-17T00:00Z",
+   "name": "SMU Mustangs at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "2567",
+   "away": "SMU",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918219",
+   "week": null,
+   "date_utc": "2027-02-20T17:00Z",
+   "name": "Virginia Tech Hokies at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "259",
+   "away": "VT",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918226",
+   "week": null,
+   "date_utc": "2027-02-25T02:00Z",
+   "name": "Boston College Eagles at California Golden Bears",
+   "home_id": "25",
+   "home": "CAL",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Haas Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918231",
+   "week": null,
+   "date_utc": "2027-02-27T05:00Z",
+   "name": "Boston College Eagles at Stanford Cardinal",
+   "home_id": "24",
+   "home": "STAN",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Maples Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401918243",
+   "week": null,
+   "date_utc": "2027-03-03T23:30Z",
+   "name": "Florida State Seminoles at Boston College Eagles",
+   "home_id": "103",
+   "home": "BC",
+   "away_id": "52",
+   "away": "FSU",
+   "venue": "Conte Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401918247",
+   "week": null,
+   "date_utc": "2027-03-06T19:00Z",
+   "name": "Boston College Eagles at Notre Dame Fighting Irish",
+   "home_id": "87",
+   "home": "ND",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Purcell Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,701 @@
+{
+ "built": "2026-10-23T18:13:35.908500-04:00",
+ "source": "team.json squad (None) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Christian Mathenia",
+   "slug": "christian_mathenia",
+   "espn_player_id": "186390",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "26",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Jan Reichert",
+   "slug": "jan_reichert",
+   "espn_player_id": "306950",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 11.0,
+    "saves": 23.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Nicolas Ortegel",
+   "slug": "nicolas_ortegel",
+   "espn_player_id": "365274",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "46",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Giannis Masouras",
+   "slug": "giannis_masouras",
+   "espn_player_id": "243189",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Styopa Mkrtchyan",
+   "slug": "styopa_mkrtchyan",
+   "espn_player_id": "290049",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Mikayil Faye",
+   "slug": "mikayil_faye",
+   "espn_player_id": "297344",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Fynn Otto",
+   "slug": "fynn_otto",
+   "espn_player_id": "306173",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Alexios Kalogeropoulos",
+   "slug": "alexios_kalogeropoulos",
+   "espn_player_id": "318799",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Andrea Ceresoli",
+   "slug": "andrea_ceresoli",
+   "espn_player_id": "378196",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Tim Janisch",
+   "slug": "tim_janisch",
+   "espn_player_id": "388020",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Finn Becker",
+   "slug": "finn_becker",
+   "espn_player_id": "287600",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 8.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Julian Justvan",
+   "slug": "julian_justvan",
+   "espn_player_id": "303746",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 19.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Adam Markhiev",
+   "slug": "adam_markhiev",
+   "espn_player_id": "326623",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 2.0,
+    "shots": 14.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Rafael Lubach",
+   "slug": "rafael_lubach",
+   "espn_player_id": "365787",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Javier Fernández",
+   "slug": "javier_fernandez",
+   "espn_player_id": "371514",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 3.0,
+    "shots": 13.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Sigurd Haugen",
+   "slug": "sigurd_haugen",
+   "espn_player_id": "235724",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "William Bøving",
+   "slug": "william_bving",
+   "espn_player_id": "303116",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Rayan Ghrieb",
+   "slug": "rayan_ghrieb",
+   "espn_player_id": "356918",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Piet Scobel",
+   "slug": "piet_scobel",
+   "espn_player_id": "406475",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 5.0,
+    "assists": 1.0,
+    "shots": 30.0,
+    "shots_on_target": 14.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  },
+  {
+   "name": "Mohamed Alì Zoma",
+   "slug": "mohamed_ali_zoma",
+   "espn_player_id": "409567",
+   "current_team": "1_fc_nurnberg",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 7.0,
+    "assists": 0.0,
+    "shots": 25.0,
+    "shots_on_target": 13.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.2",
+    "season_display": "2026-27 German Bundesliga 2"
+   }
+  }
+ ],
+ "dropped": [
+  {
+   "name": "Robin Lisewski",
+   "id": "376468",
+   "pos": "G",
+   "why": "ESPN current team 133535 is not a club we hold"
+  },
+  {
+   "name": "Khalid El Haija",
+   "id": "389255",
+   "pos": "D",
+   "why": "ESPN current team 133535 is not a club we hold"
+  },
+  {
+   "name": "Eric Porstner",
+   "id": "403379",
+   "pos": "D",
+   "why": "ESPN current team 133535 is not a club we hold"
+  },
+  {
+   "name": "Kristian Mandic",
+   "id": "406472",
+   "pos": "D",
+   "why": "ESPN current team 133535 is not a club we hold"
+  },
+  {
+   "name": "Tobias Heß",
+   "id": "3105335",
+   "pos": "D",
+   "why": "ESPN current team 133535 is not a club we hold"
+  },
+  {
+   "name": "Winners Osawe",
+   "id": "372036",
+   "pos": "M",
+   "why": "ESPN current team 133535 is not a club we hold"
+  },
+  {
+   "name": "Marko Soldic",
+   "id": "418374",
+   "pos": "M",
+   "why": "ESPN current team 133535 is not a club we hold"
+  },
+  {
+   "name": "Marc Kornwachs Barjuan",
+   "id": "3124980",
+   "pos": "M",
+   "why": "ESPN current team 133535 is not a club we hold"
+  },
+  {
+   "name": "Adriano Grimaldi",
+   "id": "140765",
+   "pos": "F",
+   "why": "ESPN current team 7265 is not a club we hold"
+  },
+  {
+   "name": "Can Moustfa",
+   "id": "406680",
+   "pos": "F",
+   "why": "ESPN current team 133535 is not a club we hold"
+  }
+ ],
+ "added": [],
+ "owner_enforced": "2026-11-10T01:13:26.402399-05:00"
+}

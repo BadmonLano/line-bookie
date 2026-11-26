@@ -1,0 +1,31 @@
+{
+  "_README": [
+    "Pre-game narrative, one entry per game. Fed to each coach before tip-off.",
+    "",
+    "RULE 1 - PRE-GAME ONLY. If an entry mentions how the game went, the blind run is no",
+    "longer blind and it silently becomes the oracle run. Write only what was knowable at",
+    "tip-off: venue, crowd, who is in the building, the storyline going in, injury news.",
+    "",
+    "RULE 2 - SOURCE EVERYTHING. Each claim carries where it came from and when. A narrative",
+    "with a citation is data. One without is a vibe, and vibes are what Brain 2 is built to",
+    "not trust. 'reported' = a source said it. 'unsourced' = someone typed it; the coach is",
+    "told which is which.",
+    "",
+    "Anything you leave out is simply not shown to the coaches."
+  ],
+  "series": "spurs_knicks",
+  "season": 2026,
+  "games": {
+    "1": {
+      "summary": "one or two sentences a coach would actually hear before tip-off",
+      "venue": "Frost Bank Center, San Antonio",
+      "crowd": "what the building is like tonight",
+      "in_the_building": ["notable people courtside, if reported"],
+      "storyline": "what the series is about going in",
+      "injury_news": ["pre-game report only, not who ended up sitting"],
+      "sources": [
+        {"claim": "which claim above", "url": "", "date": "", "confidence": "reported"}
+      ]
+    }
+  }
+}

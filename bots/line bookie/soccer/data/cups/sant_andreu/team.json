@@ -1,0 +1,761 @@
+{
+ "team_key": "sant_andreu",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Sant Andreu",
+ "abbrev": "AND",
+ "espn_team_id": "5424",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Ramón Juan",
+   "slug": "ramon_juan",
+   "espn_player_id": "279555",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iñaki Álvarez",
+   "slug": "inaki_alvarez",
+   "espn_player_id": "299954",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Félix Martí",
+   "slug": "felix_marti",
+   "espn_player_id": "55246",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Blanco",
+   "slug": "carlos_blanco",
+   "espn_player_id": "80358",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Antonio Montoro",
+   "slug": "antonio_montoro",
+   "espn_player_id": "267460",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Andreu",
+   "slug": "andreu",
+   "espn_player_id": "311295",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Emilio Lucas Viña",
+   "slug": "emilio_lucas_vina",
+   "espn_player_id": "311305",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nil Jiménez",
+   "slug": "nil_jimenez",
+   "espn_player_id": "331413",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jordi Méndez",
+   "slug": "jordi_mendez",
+   "espn_player_id": "331777",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javi Gómez",
+   "slug": "javi_gomez",
+   "espn_player_id": "332010",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaume Tovar",
+   "slug": "jaume_tovar",
+   "espn_player_id": "375608",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joan Anaya Balaña",
+   "slug": "joan_anaya_balana",
+   "espn_player_id": "3129134",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Oscar Carrasco",
+   "slug": "oscar_carrasco",
+   "espn_player_id": "103563",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Noel Carbonell",
+   "slug": "noel_carbonell",
+   "espn_player_id": "240169",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Torices",
+   "slug": "daniel_torices",
+   "espn_player_id": "353501",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pau Darbra",
+   "slug": "pau_darbra",
+   "espn_player_id": "353687",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marc Delgado",
+   "slug": "marc_delgado",
+   "espn_player_id": "404797",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alexis García",
+   "slug": "alexis_garcia",
+   "espn_player_id": "412021",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Agudín",
+   "slug": "pablo_agudin",
+   "espn_player_id": "414050",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ryoma Hosoyamada",
+   "slug": "ryoma_hosoyamada",
+   "espn_player_id": "3132558",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mirei Sugiura",
+   "slug": "mirei_sugiura",
+   "espn_player_id": "3132559",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto García",
+   "slug": "alberto_garcia",
+   "espn_player_id": "279938",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Bermejo",
+   "slug": "alex_bermejo",
+   "espn_player_id": "290410",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergi Serrano",
+   "slug": "sergi_serrano",
+   "espn_player_id": "310870",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jeremy De León",
+   "slug": "jeremy_de_leon",
+   "espn_player_id": "375512",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carles Garrido",
+   "slug": "carles_garrido",
+   "espn_player_id": "384040",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergi Armero",
+   "slug": "sergi_armero",
+   "espn_player_id": "389450",
+   "current_team": "sant_andreu",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ramón Juan",
+   "position": "G"
+  },
+  {
+   "name": "Iñaki Álvarez",
+   "position": "G"
+  },
+  {
+   "name": "Félix Martí",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Blanco",
+   "position": "D"
+  },
+  {
+   "name": "Antonio Montoro",
+   "position": "D"
+  },
+  {
+   "name": "Andreu",
+   "position": "D"
+  },
+  {
+   "name": "Emilio Lucas Viña",
+   "position": "D"
+  },
+  {
+   "name": "Nil Jiménez",
+   "position": "D"
+  },
+  {
+   "name": "Jordi Méndez",
+   "position": "D"
+  },
+  {
+   "name": "Javi Gómez",
+   "position": "D"
+  },
+  {
+   "name": "Jaume Tovar",
+   "position": "D"
+  },
+  {
+   "name": "Joan Anaya Balaña",
+   "position": "D"
+  },
+  {
+   "name": "Oscar Carrasco",
+   "position": "M"
+  },
+  {
+   "name": "Noel Carbonell",
+   "position": "M"
+  },
+  {
+   "name": "Daniel Torices",
+   "position": "M"
+  },
+  {
+   "name": "Pau Darbra",
+   "position": "M"
+  },
+  {
+   "name": "Marc Delgado",
+   "position": "M"
+  },
+  {
+   "name": "Alexis García",
+   "position": "M"
+  },
+  {
+   "name": "Pablo Agudín",
+   "position": "M"
+  },
+  {
+   "name": "Ryoma Hosoyamada",
+   "position": "M"
+  },
+  {
+   "name": "Mirei Sugiura",
+   "position": "M"
+  },
+  {
+   "name": "Alberto García",
+   "position": "F"
+  },
+  {
+   "name": "Álex Bermejo",
+   "position": "F"
+  },
+  {
+   "name": "Sergi Serrano",
+   "position": "F"
+  },
+  {
+   "name": "Jeremy De León",
+   "position": "F"
+  },
+  {
+   "name": "Carles Garrido",
+   "position": "F"
+  },
+  {
+   "name": "Sergi Armero",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4531,
+  "def": 2.2072,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "WD",
+  "name": "Sant Andreu",
+  "built": "2026-10-26T17:16:48.118204-04:00"
+ },
+ "key_players": [
+  "Félix Martí",
+  "Carlos Blanco",
+  "Antonio Montoro"
+ ],
+ "keeper": "Ramón Juan",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:49.141311-04:00"
+}

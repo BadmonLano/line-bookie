@@ -1,0 +1,123 @@
+{
+  "name": "Jaden Hardy",
+  "slug": "jaden_hardy",
+  "espn_player_id": null,
+  "nba_player_id": 1630702,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.701327+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.251,
+      "ts_pct": 0.579,
+      "efg_pct": 0.566,
+      "ast_pct": 0.097,
+      "reb_pct": 0.042,
+      "oreb_pct": 0.009,
+      "dreb_pct": 0.076,
+      "pie": 0.065,
+      "off_rating": 111.6,
+      "def_rating": 124.0,
+      "net_rating": -12.4,
+      "pace": 102.38,
+      "tov_pct": 11.1
+    },
+    "averages": {
+      "gp": 23,
+      "min": 20.4,
+      "pts": 12.6,
+      "reb": 1.7,
+      "ast": 1.3,
+      "fga": 10.2,
+      "fgm": 4.5,
+      "tpa": 6.0,
+      "tpm": 2.5,
+      "fta": 1.5,
+      "ftm": 1.0,
+      "tov": 1.5,
+      "stl": 0.3,
+      "blk": 0.2
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 20.4,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with wizards"
+        },
+        "fga": {
+          "mean": 10.2,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with wizards"
+        },
+        "tpa": {
+          "mean": 6.0,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with wizards"
+        },
+        "pts": {
+          "mean": 12.6,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with wizards"
+        },
+        "reb": {
+          "mean": 1.7,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with wizards"
+        },
+        "ast": {
+          "mean": 1.3,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with wizards"
+        },
+        "tpm": {
+          "mean": 2.5,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with wizards"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612764 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.701327+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.701327+00:00",
+  "season_team_abbr": "WAS",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "wizards",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:50.079732+00:00"
+  }
+}

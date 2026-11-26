@@ -1,0 +1,123 @@
+{
+  "name": "Julius Randle",
+  "slug": "julius_randle",
+  "espn_player_id": null,
+  "nba_player_id": 203944,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.671329+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.258,
+      "ts_pct": 0.585,
+      "efg_pct": 0.526,
+      "ast_pct": 0.227,
+      "reb_pct": 0.099,
+      "oreb_pct": 0.05,
+      "dreb_pct": 0.146,
+      "pie": 0.128,
+      "off_rating": 117.0,
+      "def_rating": 113.1,
+      "net_rating": 4.0,
+      "pace": 102.3,
+      "tov_pct": 10.7
+    },
+    "averages": {
+      "gp": 79,
+      "min": 33.0,
+      "pts": 21.1,
+      "reb": 6.7,
+      "ast": 5.0,
+      "fga": 15.3,
+      "fgm": 7.3,
+      "tpa": 4.4,
+      "tpm": 1.4,
+      "fta": 6.3,
+      "ftm": 5.0,
+      "tov": 2.7,
+      "stl": 1.1,
+      "blk": 0.2
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 33.0,
+          "std": null,
+          "n": 79,
+          "source": "2025-26 stint with timberwolves"
+        },
+        "fga": {
+          "mean": 15.3,
+          "std": null,
+          "n": 79,
+          "source": "2025-26 stint with timberwolves"
+        },
+        "tpa": {
+          "mean": 4.4,
+          "std": null,
+          "n": 79,
+          "source": "2025-26 stint with timberwolves"
+        },
+        "pts": {
+          "mean": 21.1,
+          "std": null,
+          "n": 79,
+          "source": "2025-26 stint with timberwolves"
+        },
+        "reb": {
+          "mean": 6.7,
+          "std": null,
+          "n": 79,
+          "source": "2025-26 stint with timberwolves"
+        },
+        "ast": {
+          "mean": 5.0,
+          "std": null,
+          "n": 79,
+          "source": "2025-26 stint with timberwolves"
+        },
+        "tpm": {
+          "mean": 1.4,
+          "std": null,
+          "n": 79,
+          "source": "2025-26 stint with timberwolves"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612750 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.671329+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.671329+00:00",
+  "season_team_abbr": "MIN",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "timberwolves",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:44.840528+00:00"
+  }
+}

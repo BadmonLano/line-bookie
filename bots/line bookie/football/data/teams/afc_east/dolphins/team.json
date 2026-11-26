@@ -1,0 +1,322 @@
+{
+ "team_key": "dolphins",
+ "display_name": "Miami Dolphins",
+ "abbrev": "MIA",
+ "espn_team_id": "15",
+ "conference": "AFC",
+ "division": "AFC East",
+ "division_key": "afc_east",
+ "location": "Miami",
+ "roster_size": 75,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872928",
+   "week": 1,
+   "date_utc": "2026-09-13T20:25Z",
+   "name": "Miami Dolphins at Las Vegas Raiders",
+   "home_id": "13",
+   "home": "LV",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Allegiant Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "13",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872942",
+   "week": 2,
+   "date_utc": "2026-09-20T20:25Z",
+   "name": "Miami Dolphins at San Francisco 49ers",
+   "home_id": "25",
+   "home": "SF",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Levi's Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "13",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872952",
+   "week": 3,
+   "date_utc": "2026-09-27T17:00Z",
+   "name": "Kansas City Chiefs at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "12",
+   "away": "KC",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "10",
+   "away_score": "24",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872974",
+   "week": 4,
+   "date_utc": "2026-10-04T20:05Z",
+   "name": "Miami Dolphins at Minnesota Vikings",
+   "home_id": "16",
+   "home": "MIN",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "U.S. Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "15",
+   "away_score": "10",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872982",
+   "week": 5,
+   "date_utc": "2026-10-11T17:00Z",
+   "name": "Cincinnati Bengals at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "4",
+   "away": "CIN",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "24",
+   "away_score": "31",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873015",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Miami Dolphins at New York Jets",
+   "home_id": "20",
+   "home": "NYJ",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "MetLife Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "25",
+   "away_score": "28",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873034",
+   "week": 8,
+   "date_utc": "2026-11-01T21:25Z",
+   "name": "New England Patriots at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "17",
+   "away": "NE",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873042",
+   "week": 9,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Detroit Lions at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "8",
+   "away": "DET",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873059",
+   "week": 10,
+   "date_utc": "2026-11-15T18:00Z",
+   "name": "Miami Dolphins at Indianapolis Colts",
+   "home_id": "11",
+   "home": "IND",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Lucas Oil Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873070",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Miami Dolphins at Buffalo Bills",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Highmark Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873089",
+   "week": 12,
+   "date_utc": "2026-11-29T18:00Z",
+   "name": "New York Jets at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "20",
+   "away": "NYJ",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873103",
+   "week": 13,
+   "date_utc": "2026-12-06T21:05Z",
+   "name": "Miami Dolphins at Denver Broncos",
+   "home_id": "7",
+   "home": "DEN",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Empower Field at Mile High",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873111",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Chicago Bears at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "3",
+   "away": "CHI",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873133",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Miami Dolphins at Green Bay Packers",
+   "home_id": "9",
+   "home": "GB",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Lambeau Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873150",
+   "week": 16,
+   "date_utc": "2026-12-27T18:00Z",
+   "name": "Los Angeles Chargers at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873161",
+   "week": 17,
+   "date_utc": "2027-01-03T18:00Z",
+   "name": "Buffalo Bills at Miami Dolphins",
+   "home_id": "15",
+   "home": "MIA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873180",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Miami Dolphins at New England Patriots",
+   "home_id": "17",
+   "home": "NE",
+   "away_id": "15",
+   "away": "MIA",
+   "venue": "Gillette Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

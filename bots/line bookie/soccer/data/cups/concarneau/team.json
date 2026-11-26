@@ -1,0 +1,707 @@
+{
+ "team_key": "concarneau",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Concarneau",
+ "abbrev": "CON",
+ "espn_team_id": "7718",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Vincent Viot",
+   "slug": "vincent_viot",
+   "espn_player_id": "176445",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierre Patron",
+   "slug": "pierre_patron",
+   "espn_player_id": "276444",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "40",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Valentin Cenatiempo",
+   "slug": "valentin_cenatiempo",
+   "espn_player_id": "415315",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "16",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Baptiste Etcheverria",
+   "slug": "baptiste_etcheverria",
+   "espn_player_id": "252876",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jimmy Halby Touré",
+   "slug": "jimmy_halby_toure",
+   "espn_player_id": "315269",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Djessine Seba",
+   "slug": "djessine_seba",
+   "espn_player_id": "320670",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Grégory Lafontaine",
+   "slug": "gregory_lafontaine",
+   "espn_player_id": "378389",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Charles Divialle",
+   "slug": "charles_divialle",
+   "espn_player_id": "379010",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kaïs Benabdelouahed",
+   "slug": "kais_benabdelouahed",
+   "espn_player_id": "392477",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Demba Yatera",
+   "slug": "demba_yatera",
+   "espn_player_id": "397849",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thibault Sinquin",
+   "slug": "thibault_sinquin",
+   "espn_player_id": "197862",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Garland Gbelle",
+   "slug": "garland_gbelle",
+   "espn_player_id": "214421",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loic Goujon",
+   "slug": "loic_goujon",
+   "espn_player_id": "240483",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathis Picouleau",
+   "slug": "mathis_picouleau",
+   "espn_player_id": "265913",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nicolas Mercier",
+   "slug": "nicolas_mercier",
+   "espn_player_id": "283867",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Raimane Daou",
+   "slug": "raimane_daou",
+   "espn_player_id": "341747",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Glenn Hocquet",
+   "slug": "glenn_hocquet",
+   "espn_player_id": "415338",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Flavio Da Silva",
+   "slug": "flavio_da_silva",
+   "espn_player_id": "94275",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aly Sidibé",
+   "slug": "aly_sidibe",
+   "espn_player_id": "384479",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Stan Janno",
+   "slug": "stan_janno",
+   "espn_player_id": "397825",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Baptiste Macon",
+   "slug": "baptiste_macon",
+   "espn_player_id": "398460",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lucas Rosier",
+   "slug": "lucas_rosier",
+   "espn_player_id": "414190",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Omar Daf",
+   "slug": "omar_daf",
+   "espn_player_id": "415340",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jules Varvat",
+   "slug": "jules_varvat",
+   "espn_player_id": "418493",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youssef Ben Mahmoud",
+   "slug": "youssef_ben_mahmoud",
+   "espn_player_id": "3121269",
+   "current_team": "concarneau",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Vincent Viot",
+   "position": "G"
+  },
+  {
+   "name": "Pierre Patron",
+   "position": "G"
+  },
+  {
+   "name": "Valentin Cenatiempo",
+   "position": "G"
+  },
+  {
+   "name": "Baptiste Etcheverria",
+   "position": "D"
+  },
+  {
+   "name": "Jimmy Halby Touré",
+   "position": "D"
+  },
+  {
+   "name": "Djessine Seba",
+   "position": "D"
+  },
+  {
+   "name": "Grégory Lafontaine",
+   "position": "D"
+  },
+  {
+   "name": "Charles Divialle",
+   "position": "D"
+  },
+  {
+   "name": "Kaïs Benabdelouahed",
+   "position": "D"
+  },
+  {
+   "name": "Demba Yatera",
+   "position": "D"
+  },
+  {
+   "name": "Thibault Sinquin",
+   "position": "M"
+  },
+  {
+   "name": "Garland Gbelle",
+   "position": "M"
+  },
+  {
+   "name": "Loic Goujon",
+   "position": "M"
+  },
+  {
+   "name": "Mathis Picouleau",
+   "position": "M"
+  },
+  {
+   "name": "Nicolas Mercier",
+   "position": "M"
+  },
+  {
+   "name": "Raimane Daou",
+   "position": "M"
+  },
+  {
+   "name": "Glenn Hocquet",
+   "position": "M"
+  },
+  {
+   "name": "Flavio Da Silva",
+   "position": "F"
+  },
+  {
+   "name": "Aly Sidibé",
+   "position": "F"
+  },
+  {
+   "name": "Stan Janno",
+   "position": "F"
+  },
+  {
+   "name": "Baptiste Macon",
+   "position": "F"
+  },
+  {
+   "name": "Lucas Rosier",
+   "position": "F"
+  },
+  {
+   "name": "Omar Daf",
+   "position": "F"
+  },
+  {
+   "name": "Jules Varvat",
+   "position": "F"
+  },
+  {
+   "name": "Youssef Ben Mahmoud",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4847,
+  "def": 2.0631,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Concarneau",
+  "built": "2026-11-12T19:01:47.414004-05:00"
+ },
+ "key_players": [
+  "Baptiste Etcheverria",
+  "Jimmy Halby Touré",
+  "Djessine Seba"
+ ],
+ "keeper": "Vincent Viot",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:48.534088-05:00"
+}

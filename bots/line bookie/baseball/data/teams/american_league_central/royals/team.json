@@ -1,0 +1,3096 @@
+{
+ "team_key": "royals",
+ "display_name": "Kansas City Royals",
+ "abbrev": "KC",
+ "espn_team_id": "7",
+ "conference": "American League",
+ "division": "American League Central",
+ "division_key": "american_league_central",
+ "location": "Kansas City",
+ "roster_size": 36,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401893774",
+   "week": null,
+   "date_utc": "2027-03-25T04:00Z",
+   "name": "Minnesota Twins at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893794",
+   "week": null,
+   "date_utc": "2027-03-27T04:00Z",
+   "name": "Minnesota Twins at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893807",
+   "week": null,
+   "date_utc": "2027-03-28T04:00Z",
+   "name": "Minnesota Twins at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893817",
+   "week": null,
+   "date_utc": "2027-03-29T04:00Z",
+   "name": "Chicago White Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893832",
+   "week": null,
+   "date_utc": "2027-03-30T04:00Z",
+   "name": "Chicago White Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893846",
+   "week": null,
+   "date_utc": "2027-03-31T04:00Z",
+   "name": "Chicago White Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893858",
+   "week": null,
+   "date_utc": "2027-04-01T04:00Z",
+   "name": "Kansas City Royals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893881",
+   "week": null,
+   "date_utc": "2027-04-03T04:00Z",
+   "name": "Kansas City Royals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893896",
+   "week": null,
+   "date_utc": "2027-04-04T04:00Z",
+   "name": "Kansas City Royals at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893910",
+   "week": null,
+   "date_utc": "2027-04-05T04:00Z",
+   "name": "Kansas City Royals at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893924",
+   "week": null,
+   "date_utc": "2027-04-06T04:00Z",
+   "name": "Kansas City Royals at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893939",
+   "week": null,
+   "date_utc": "2027-04-07T04:00Z",
+   "name": "Kansas City Royals at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893965",
+   "week": null,
+   "date_utc": "2027-04-09T04:00Z",
+   "name": "Pittsburgh Pirates at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893980",
+   "week": null,
+   "date_utc": "2027-04-10T04:00Z",
+   "name": "Pittsburgh Pirates at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893995",
+   "week": null,
+   "date_utc": "2027-04-11T04:00Z",
+   "name": "Pittsburgh Pirates at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894005",
+   "week": null,
+   "date_utc": "2027-04-13T04:00Z",
+   "name": "Athletics Athletics at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894020",
+   "week": null,
+   "date_utc": "2027-04-14T04:00Z",
+   "name": "Athletics Athletics at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894035",
+   "week": null,
+   "date_utc": "2027-04-15T04:00Z",
+   "name": "Athletics Athletics at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "11",
+   "away": "ATH",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894061",
+   "week": null,
+   "date_utc": "2027-04-16T04:00Z",
+   "name": "Tampa Bay Rays at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894076",
+   "week": null,
+   "date_utc": "2027-04-17T04:00Z",
+   "name": "Tampa Bay Rays at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894091",
+   "week": null,
+   "date_utc": "2027-04-18T04:00Z",
+   "name": "Tampa Bay Rays at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894107",
+   "week": null,
+   "date_utc": "2027-04-20T04:00Z",
+   "name": "Kansas City Royals at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894122",
+   "week": null,
+   "date_utc": "2027-04-21T04:00Z",
+   "name": "Kansas City Royals at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894134",
+   "week": null,
+   "date_utc": "2027-04-22T04:00Z",
+   "name": "Kansas City Royals at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894146",
+   "week": null,
+   "date_utc": "2027-04-23T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894161",
+   "week": null,
+   "date_utc": "2027-04-24T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894176",
+   "week": null,
+   "date_utc": "2027-04-25T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894193",
+   "week": null,
+   "date_utc": "2027-04-26T04:00Z",
+   "name": "New York Yankees at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894206",
+   "week": null,
+   "date_utc": "2027-04-27T04:00Z",
+   "name": "New York Yankees at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894221",
+   "week": null,
+   "date_utc": "2027-04-28T04:00Z",
+   "name": "New York Yankees at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894229",
+   "week": null,
+   "date_utc": "2027-04-29T04:00Z",
+   "name": "Kansas City Royals at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894241",
+   "week": null,
+   "date_utc": "2027-04-30T04:00Z",
+   "name": "Kansas City Royals at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894256",
+   "week": null,
+   "date_utc": "2027-05-01T04:00Z",
+   "name": "Kansas City Royals at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894271",
+   "week": null,
+   "date_utc": "2027-05-02T04:00Z",
+   "name": "Kansas City Royals at Texas Rangers",
+   "home_id": "13",
+   "home": "TEX",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Globe Life Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894280",
+   "week": null,
+   "date_utc": "2027-05-03T04:00Z",
+   "name": "Cincinnati Reds at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894293",
+   "week": null,
+   "date_utc": "2027-05-04T04:00Z",
+   "name": "Cincinnati Reds at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894308",
+   "week": null,
+   "date_utc": "2027-05-05T04:00Z",
+   "name": "Cincinnati Reds at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894344",
+   "week": null,
+   "date_utc": "2027-05-07T04:00Z",
+   "name": "Toronto Blue Jays at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894359",
+   "week": null,
+   "date_utc": "2027-05-08T04:00Z",
+   "name": "Toronto Blue Jays at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894374",
+   "week": null,
+   "date_utc": "2027-05-09T04:00Z",
+   "name": "Toronto Blue Jays at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894378",
+   "week": null,
+   "date_utc": "2027-05-10T04:00Z",
+   "name": "Kansas City Royals at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894388",
+   "week": null,
+   "date_utc": "2027-05-11T04:00Z",
+   "name": "Kansas City Royals at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894403",
+   "week": null,
+   "date_utc": "2027-05-12T04:00Z",
+   "name": "Kansas City Royals at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894430",
+   "week": null,
+   "date_utc": "2027-05-14T04:00Z",
+   "name": "Kansas City Royals at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894445",
+   "week": null,
+   "date_utc": "2027-05-15T04:00Z",
+   "name": "Kansas City Royals at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894460",
+   "week": null,
+   "date_utc": "2027-05-16T04:00Z",
+   "name": "Kansas City Royals at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894492",
+   "week": null,
+   "date_utc": "2027-05-18T04:00Z",
+   "name": "Washington Nationals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894507",
+   "week": null,
+   "date_utc": "2027-05-19T04:00Z",
+   "name": "Washington Nationals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894516",
+   "week": null,
+   "date_utc": "2027-05-20T04:00Z",
+   "name": "Washington Nationals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894518",
+   "week": null,
+   "date_utc": "2027-05-21T04:00Z",
+   "name": "Atlanta Braves at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894533",
+   "week": null,
+   "date_utc": "2027-05-22T04:00Z",
+   "name": "Atlanta Braves at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894548",
+   "week": null,
+   "date_utc": "2027-05-23T04:00Z",
+   "name": "Atlanta Braves at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894579",
+   "week": null,
+   "date_utc": "2027-05-25T04:00Z",
+   "name": "Kansas City Royals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894594",
+   "week": null,
+   "date_utc": "2027-05-26T04:00Z",
+   "name": "Kansas City Royals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894603",
+   "week": null,
+   "date_utc": "2027-05-27T04:00Z",
+   "name": "Kansas City Royals at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894616",
+   "week": null,
+   "date_utc": "2027-05-28T04:00Z",
+   "name": "Kansas City Royals at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894631",
+   "week": null,
+   "date_utc": "2027-05-29T04:00Z",
+   "name": "Kansas City Royals at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894646",
+   "week": null,
+   "date_utc": "2027-05-30T04:00Z",
+   "name": "Kansas City Royals at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894659",
+   "week": null,
+   "date_utc": "2027-05-31T04:00Z",
+   "name": "Kansas City Royals at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894674",
+   "week": null,
+   "date_utc": "2027-06-01T04:00Z",
+   "name": "Kansas City Royals at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894689",
+   "week": null,
+   "date_utc": "2027-06-02T04:00Z",
+   "name": "Kansas City Royals at New York Yankees",
+   "home_id": "10",
+   "home": "NYY",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Yankee Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894706",
+   "week": null,
+   "date_utc": "2027-06-04T04:00Z",
+   "name": "Detroit Tigers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894721",
+   "week": null,
+   "date_utc": "2027-06-05T04:00Z",
+   "name": "Detroit Tigers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894735",
+   "week": null,
+   "date_utc": "2027-06-06T04:00Z",
+   "name": "Detroit Tigers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894753",
+   "week": null,
+   "date_utc": "2027-06-07T04:00Z",
+   "name": "New York Mets at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894767",
+   "week": null,
+   "date_utc": "2027-06-08T04:00Z",
+   "name": "New York Mets at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894782",
+   "week": null,
+   "date_utc": "2027-06-09T04:00Z",
+   "name": "New York Mets at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894800",
+   "week": null,
+   "date_utc": "2027-06-11T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894815",
+   "week": null,
+   "date_utc": "2027-06-12T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894830",
+   "week": null,
+   "date_utc": "2027-06-13T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894844",
+   "week": null,
+   "date_utc": "2027-06-14T04:00Z",
+   "name": "Kansas City Royals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894858",
+   "week": null,
+   "date_utc": "2027-06-15T04:00Z",
+   "name": "Kansas City Royals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894873",
+   "week": null,
+   "date_utc": "2027-06-16T04:00Z",
+   "name": "Kansas City Royals at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894894",
+   "week": null,
+   "date_utc": "2027-06-18T04:00Z",
+   "name": "Kansas City Royals at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894909",
+   "week": null,
+   "date_utc": "2027-06-19T04:00Z",
+   "name": "Kansas City Royals at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894924",
+   "week": null,
+   "date_utc": "2027-06-20T04:00Z",
+   "name": "Kansas City Royals at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894934",
+   "week": null,
+   "date_utc": "2027-06-21T04:00Z",
+   "name": "Baltimore Orioles at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894946",
+   "week": null,
+   "date_utc": "2027-06-22T04:00Z",
+   "name": "Baltimore Orioles at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894962",
+   "week": null,
+   "date_utc": "2027-06-23T04:00Z",
+   "name": "Baltimore Orioles at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "1",
+   "away": "BAL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894978",
+   "week": null,
+   "date_utc": "2027-06-24T04:00Z",
+   "name": "Kansas City Royals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894988",
+   "week": null,
+   "date_utc": "2027-06-25T04:00Z",
+   "name": "Kansas City Royals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895003",
+   "week": null,
+   "date_utc": "2027-06-26T04:00Z",
+   "name": "Kansas City Royals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895018",
+   "week": null,
+   "date_utc": "2027-06-27T04:00Z",
+   "name": "Kansas City Royals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895028",
+   "week": null,
+   "date_utc": "2027-06-28T04:00Z",
+   "name": "Houston Astros at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895042",
+   "week": null,
+   "date_utc": "2027-06-29T04:00Z",
+   "name": "Houston Astros at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895057",
+   "week": null,
+   "date_utc": "2027-06-30T04:00Z",
+   "name": "Houston Astros at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895071",
+   "week": null,
+   "date_utc": "2027-07-01T04:00Z",
+   "name": "Houston Astros at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "18",
+   "away": "HOU",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895082",
+   "week": null,
+   "date_utc": "2027-07-02T04:00Z",
+   "name": "Detroit Tigers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895097",
+   "week": null,
+   "date_utc": "2027-07-03T04:00Z",
+   "name": "Detroit Tigers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895112",
+   "week": null,
+   "date_utc": "2027-07-04T04:00Z",
+   "name": "Detroit Tigers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "6",
+   "away": "DET",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895133",
+   "week": null,
+   "date_utc": "2027-07-06T04:00Z",
+   "name": "Kansas City Royals at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895148",
+   "week": null,
+   "date_utc": "2027-07-07T04:00Z",
+   "name": "Kansas City Royals at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895163",
+   "week": null,
+   "date_utc": "2027-07-08T04:00Z",
+   "name": "Kansas City Royals at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895177",
+   "week": null,
+   "date_utc": "2027-07-09T04:00Z",
+   "name": "Kansas City Royals at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895192",
+   "week": null,
+   "date_utc": "2027-07-10T04:00Z",
+   "name": "Kansas City Royals at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895208",
+   "week": null,
+   "date_utc": "2027-07-11T04:00Z",
+   "name": "Kansas City Royals at Seattle Mariners",
+   "home_id": "12",
+   "home": "SEA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "T-Mobile Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895230",
+   "week": null,
+   "date_utc": "2027-07-16T04:00Z",
+   "name": "St. Louis Cardinals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895245",
+   "week": null,
+   "date_utc": "2027-07-17T04:00Z",
+   "name": "St. Louis Cardinals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895260",
+   "week": null,
+   "date_utc": "2027-07-18T04:00Z",
+   "name": "St. Louis Cardinals at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895274",
+   "week": null,
+   "date_utc": "2027-07-19T04:00Z",
+   "name": "Seattle Mariners at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895289",
+   "week": null,
+   "date_utc": "2027-07-20T04:00Z",
+   "name": "Seattle Mariners at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895304",
+   "week": null,
+   "date_utc": "2027-07-21T04:00Z",
+   "name": "Seattle Mariners at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895323",
+   "week": null,
+   "date_utc": "2027-07-23T04:00Z",
+   "name": "Kansas City Royals at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895338",
+   "week": null,
+   "date_utc": "2027-07-24T04:00Z",
+   "name": "Kansas City Royals at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895353",
+   "week": null,
+   "date_utc": "2027-07-25T04:00Z",
+   "name": "Kansas City Royals at Tampa Bay Rays",
+   "home_id": "30",
+   "home": "TB",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Tropicana Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895364",
+   "week": null,
+   "date_utc": "2027-07-26T04:00Z",
+   "name": "Kansas City Royals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895378",
+   "week": null,
+   "date_utc": "2027-07-27T04:00Z",
+   "name": "Kansas City Royals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895393",
+   "week": null,
+   "date_utc": "2027-07-28T04:00Z",
+   "name": "Kansas City Royals at Chicago White Sox",
+   "home_id": "4",
+   "home": "CHW",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rate Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895410",
+   "week": null,
+   "date_utc": "2027-07-29T04:00Z",
+   "name": "Minnesota Twins at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895418",
+   "week": null,
+   "date_utc": "2027-07-30T04:00Z",
+   "name": "Minnesota Twins at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895433",
+   "week": null,
+   "date_utc": "2027-07-31T04:00Z",
+   "name": "Minnesota Twins at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895448",
+   "week": null,
+   "date_utc": "2027-08-01T04:00Z",
+   "name": "Minnesota Twins at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895467",
+   "week": null,
+   "date_utc": "2027-08-03T04:00Z",
+   "name": "Colorado Rockies at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895482",
+   "week": null,
+   "date_utc": "2027-08-04T04:00Z",
+   "name": "Colorado Rockies at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895496",
+   "week": null,
+   "date_utc": "2027-08-05T04:00Z",
+   "name": "Colorado Rockies at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895511",
+   "week": null,
+   "date_utc": "2027-08-06T04:00Z",
+   "name": "Kansas City Royals at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895526",
+   "week": null,
+   "date_utc": "2027-08-07T04:00Z",
+   "name": "Kansas City Royals at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895541",
+   "week": null,
+   "date_utc": "2027-08-08T04:00Z",
+   "name": "Kansas City Royals at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895554",
+   "week": null,
+   "date_utc": "2027-08-09T04:00Z",
+   "name": "Kansas City Royals at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895568",
+   "week": null,
+   "date_utc": "2027-08-10T04:00Z",
+   "name": "Kansas City Royals at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895583",
+   "week": null,
+   "date_utc": "2027-08-11T04:00Z",
+   "name": "Kansas City Royals at Minnesota Twins",
+   "home_id": "9",
+   "home": "MIN",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Target Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895597",
+   "week": null,
+   "date_utc": "2027-08-12T04:00Z",
+   "name": "Boston Red Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Field of Dreams",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895612",
+   "week": null,
+   "date_utc": "2027-08-14T04:00Z",
+   "name": "Boston Red Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895627",
+   "week": null,
+   "date_utc": "2027-08-15T04:00Z",
+   "name": "Boston Red Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "2",
+   "away": "BOS",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895650",
+   "week": null,
+   "date_utc": "2027-08-16T04:00Z",
+   "name": "Texas Rangers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895665",
+   "week": null,
+   "date_utc": "2027-08-17T04:00Z",
+   "name": "Texas Rangers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895680",
+   "week": null,
+   "date_utc": "2027-08-18T04:00Z",
+   "name": "Texas Rangers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895695",
+   "week": null,
+   "date_utc": "2027-08-20T04:00Z",
+   "name": "Kansas City Royals at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895710",
+   "week": null,
+   "date_utc": "2027-08-21T04:00Z",
+   "name": "Kansas City Royals at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895725",
+   "week": null,
+   "date_utc": "2027-08-22T04:00Z",
+   "name": "Kansas City Royals at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895736",
+   "week": null,
+   "date_utc": "2027-08-23T04:00Z",
+   "name": "Kansas City Royals at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895749",
+   "week": null,
+   "date_utc": "2027-08-24T04:00Z",
+   "name": "Kansas City Royals at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895764",
+   "week": null,
+   "date_utc": "2027-08-25T04:00Z",
+   "name": "Kansas City Royals at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895777",
+   "week": null,
+   "date_utc": "2027-08-26T04:00Z",
+   "name": "Kansas City Royals at Toronto Blue Jays",
+   "home_id": "14",
+   "home": "TOR",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Rogers Centre",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895788",
+   "week": null,
+   "date_utc": "2027-08-27T04:00Z",
+   "name": "Kansas City Royals at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895803",
+   "week": null,
+   "date_utc": "2027-08-28T04:00Z",
+   "name": "Kansas City Royals at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895818",
+   "week": null,
+   "date_utc": "2027-08-29T04:00Z",
+   "name": "Kansas City Royals at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895827",
+   "week": null,
+   "date_utc": "2027-08-30T04:00Z",
+   "name": "Chicago White Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895838",
+   "week": null,
+   "date_utc": "2027-08-31T04:00Z",
+   "name": "Chicago White Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895853",
+   "week": null,
+   "date_utc": "2027-09-01T04:00Z",
+   "name": "Chicago White Sox at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895878",
+   "week": null,
+   "date_utc": "2027-09-03T04:00Z",
+   "name": "Los Angeles Dodgers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895893",
+   "week": null,
+   "date_utc": "2027-09-04T04:00Z",
+   "name": "Los Angeles Dodgers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895908",
+   "week": null,
+   "date_utc": "2027-09-05T04:00Z",
+   "name": "Los Angeles Dodgers at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895922",
+   "week": null,
+   "date_utc": "2027-09-06T04:00Z",
+   "name": "Kansas City Royals at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895937",
+   "week": null,
+   "date_utc": "2027-09-07T04:00Z",
+   "name": "Kansas City Royals at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895952",
+   "week": null,
+   "date_utc": "2027-09-08T04:00Z",
+   "name": "Kansas City Royals at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Sutter Health Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895970",
+   "week": null,
+   "date_utc": "2027-09-10T04:00Z",
+   "name": "Kansas City Royals at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895985",
+   "week": null,
+   "date_utc": "2027-09-11T04:00Z",
+   "name": "Kansas City Royals at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896000",
+   "week": null,
+   "date_utc": "2027-09-12T04:00Z",
+   "name": "Kansas City Royals at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896011",
+   "week": null,
+   "date_utc": "2027-09-13T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896023",
+   "week": null,
+   "date_utc": "2027-09-14T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896038",
+   "week": null,
+   "date_utc": "2027-09-15T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896053",
+   "week": null,
+   "date_utc": "2027-09-16T04:00Z",
+   "name": "Cleveland Guardians at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896060",
+   "week": null,
+   "date_utc": "2027-09-17T04:00Z",
+   "name": "Los Angeles Angels at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896075",
+   "week": null,
+   "date_utc": "2027-09-18T04:00Z",
+   "name": "Los Angeles Angels at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896090",
+   "week": null,
+   "date_utc": "2027-09-19T04:00Z",
+   "name": "Los Angeles Angels at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "3",
+   "away": "LAA",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896111",
+   "week": null,
+   "date_utc": "2027-09-21T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896126",
+   "week": null,
+   "date_utc": "2027-09-22T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896140",
+   "week": null,
+   "date_utc": "2027-09-23T04:00Z",
+   "name": "Kansas City Royals at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896154",
+   "week": null,
+   "date_utc": "2027-09-24T04:00Z",
+   "name": "Kansas City Royals at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896169",
+   "week": null,
+   "date_utc": "2027-09-25T04:00Z",
+   "name": "Kansas City Royals at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896184",
+   "week": null,
+   "date_utc": "2027-09-26T04:00Z",
+   "name": "Kansas City Royals at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "7",
+   "away": "KC",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

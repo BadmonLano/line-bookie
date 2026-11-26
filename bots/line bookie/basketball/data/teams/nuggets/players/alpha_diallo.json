@@ -1,0 +1,410 @@
+{
+  "name": "Alpha Diallo",
+  "slug": "alpha_diallo",
+  "espn_player_id": "4065813",
+  "current_team": "nuggets",
+  "position": "F",
+  "jersey": "11",
+  "height": "6' 7\"",
+  "weight": "210 lbs",
+  "age": 29,
+  "reach": null,
+  "first_tracked": "2026-07-26T02:38:14.502928+00:00",
+  "last_roster_confirm": "2026-11-12T23:31:53.179894+00:00",
+  "injury_status": "Active",
+  "role": "deep_bench",
+  "season_stats": {
+    "source": "computed_from_gamelog",
+    "season_year": 2027,
+    "season_display": "2026-27",
+    "gp": 4,
+    "teams_last_season": [
+      "DEN"
+    ],
+    "multi_team": false,
+    "averages": {
+      "gp": 4,
+      "min": 8.2,
+      "pts": 1.0,
+      "reb": 0.8,
+      "ast": 0.5,
+      "stl": 0.2,
+      "blk": 0.0,
+      "tov": 0.8,
+      "pf": 1.0,
+      "fgm": 0.5,
+      "fga": 1.5,
+      "fg_pct": 33.3,
+      "tpm": 0.0,
+      "tpa": 0.8,
+      "tp_pct": 0.0,
+      "ftm": 0.0,
+      "fta": 0.0,
+      "ft_pct": null
+    },
+    "derived": {
+      "distributions": {
+        "pts": {
+          "mean": 1,
+          "n": 4,
+          "min": 0,
+          "max": 4,
+          "std": 1.73,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 3.0
+        },
+        "reb": {
+          "mean": 0.75,
+          "n": 4,
+          "min": 0,
+          "max": 2,
+          "std": 0.83,
+          "p25": 0.0,
+          "p50": 0.5,
+          "p75": 1.8
+        },
+        "ast": {
+          "mean": 0.5,
+          "n": 4,
+          "min": 0,
+          "max": 2,
+          "std": 0.87,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 1.5
+        },
+        "tpm": {
+          "mean": 0,
+          "n": 4,
+          "min": 0,
+          "max": 0,
+          "std": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0
+        },
+        "stl": {
+          "mean": 0.25,
+          "n": 4,
+          "min": 0,
+          "max": 1,
+          "std": 0.43,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.8
+        },
+        "blk": {
+          "mean": 0,
+          "n": 4,
+          "min": 0,
+          "max": 0,
+          "std": 0.0,
+          "p25": 0.0,
+          "p50": 0.0,
+          "p75": 0.0
+        },
+        "min": {
+          "mean": 8.25,
+          "n": 4,
+          "min": 1,
+          "max": 22,
+          "std": 8.14,
+          "p25": 1.8,
+          "p50": 5.0,
+          "p75": 18.0
+        },
+        "fga": {
+          "mean": 1.5,
+          "n": 4,
+          "min": 0,
+          "max": 4,
+          "std": 1.5,
+          "p25": 0.2,
+          "p50": 1.0,
+          "p75": 3.2
+        },
+        "tpa": {
+          "mean": 0.75,
+          "n": 4,
+          "min": 0,
+          "max": 2,
+          "std": 0.83,
+          "p25": 0.0,
+          "p50": 0.5,
+          "p75": 1.8
+        }
+      },
+      "ft_rate": 0.0,
+      "ast_to_ratio": 0.67,
+      "home_split": {
+        "pts": 0.0,
+        "reb": 0.5,
+        "ast": 0.0,
+        "tpm": 0.0,
+        "min": 5.0,
+        "gp": 2
+      },
+      "road_split": {
+        "pts": 2.0,
+        "reb": 1.0,
+        "ast": 1.0,
+        "tpm": 0.0,
+        "min": 11.5,
+        "gp": 2
+      }
+    },
+    "espn_reported": {
+      "gp": 4,
+      "gs": 0,
+      "min": 8,
+      "fgm": 0.5,
+      "fga": 1.5,
+      "fg_pct": 33.3,
+      "tpm": 0,
+      "tpa": 0.8,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "oreb": 0.3,
+      "dreb": 0.5,
+      "reb": 0.8,
+      "ast": 0.5,
+      "blk": 0,
+      "stl": 0.3,
+      "pf": 1,
+      "tov": 0.8,
+      "pts": 1
+    },
+    "history": [
+      {
+        "season_year": 2027,
+        "season_display": "2026-27",
+        "gp": 4,
+        "min": 8,
+        "pts": 1,
+        "reb": 0.8,
+        "ast": 0.5
+      }
+    ],
+    "advanced": {
+      "usg_pct": 0.115,
+      "ts_pct": 0.333,
+      "efg_pct": 0.333,
+      "ast_pct": 0.1,
+      "reb_pct": 0.046,
+      "oreb_pct": 0.033,
+      "dreb_pct": 0.057,
+      "tov_pct": 27.3,
+      "pie": -0.018,
+      "off_rating": 85.9,
+      "def_rating": 98.5,
+      "net_rating": -12.5,
+      "pace": 97.11
+    },
+    "shooting": {
+      "zones": {
+        "Restricted Area": {
+          "fgm": 0.7,
+          "fga": 1.0,
+          "fg_pct": 0.667
+        },
+        "In The Paint (Non-RA)": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Mid-Range": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Left Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Right Corner 3": {
+          "fgm": 0.0,
+          "fga": 1.0,
+          "fg_pct": 0.0
+        },
+        "Above the Break 3": {
+          "fgm": 0.0,
+          "fga": 0.7,
+          "fg_pct": 0.0
+        },
+        "Backcourt": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Corner 3": {
+          "fgm": 0.0,
+          "fga": 1.0,
+          "fg_pct": 0.0
+        }
+      },
+      "catch_shoot": {
+        "fgm": 0.0,
+        "fga": 0.8,
+        "fg_pct": 0.0,
+        "fg3m": 0.0,
+        "fg3a": 0.8,
+        "efg_pct": 0.0,
+        "pts": 0.0
+      },
+      "pull_up": {
+        "fgm": 0.0,
+        "fga": 0.0,
+        "fg_pct": null,
+        "fg3m": 0.0,
+        "fg3a": 0.0,
+        "efg_pct": null,
+        "pts": 0.0
+      },
+      "season": "2026-27"
+    },
+    "clutch": {
+      "gp": 1,
+      "min": 0.1,
+      "pts": 0.0,
+      "fg_pct": 0.0,
+      "fg3_pct": 0.0,
+      "ft_pct": 0.0,
+      "fga": 0.0,
+      "plus_minus": -1.0
+    },
+    "advanced_season": "2026-27"
+  },
+  "game_logs": [
+    {
+      "event_id": "401909094",
+      "date": "2026-10-23",
+      "team": "DEN",
+      "opponent": "OKC",
+      "opponent_name": "Oklahoma City Thunder",
+      "home_away": "away",
+      "result": "L",
+      "score": "96-84",
+      "min": 22,
+      "fgm": 2,
+      "fga": 4,
+      "fg_pct": 50,
+      "tpm": 0,
+      "tpa": 2,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 2,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1,
+      "pf": 2,
+      "tov": 2,
+      "pts": 4
+    },
+    {
+      "event_id": "401909918",
+      "date": "2026-11-03",
+      "team": "DEN",
+      "opponent": "POR",
+      "opponent_name": "Portland Trail Blazers",
+      "home_away": "home",
+      "result": "L",
+      "score": "118-110",
+      "min": 6,
+      "fgm": 0,
+      "fga": 1,
+      "fg_pct": 0,
+      "tpm": 0,
+      "tpa": 0,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 1,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0,
+      "pf": 1,
+      "tov": 0,
+      "pts": 0
+    },
+    {
+      "event_id": "401909931",
+      "date": "2026-11-05",
+      "team": "DEN",
+      "opponent": "TOR",
+      "opponent_name": "Toronto Raptors",
+      "home_away": "home",
+      "result": "W",
+      "score": "128-109",
+      "min": 4,
+      "fgm": 0,
+      "fga": 1,
+      "fg_pct": 0,
+      "tpm": 0,
+      "tpa": 1,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0,
+      "pf": 1,
+      "tov": 1,
+      "pts": 0
+    },
+    {
+      "event_id": "401909957",
+      "date": "2026-11-10",
+      "team": "DEN",
+      "opponent": "HOU",
+      "opponent_name": "Houston Rockets",
+      "home_away": "away",
+      "result": "L",
+      "score": "110-100",
+      "min": 1,
+      "fgm": 0,
+      "fga": 0,
+      "fg_pct": 0,
+      "tpm": 0,
+      "tpa": 0,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 0,
+      "ast": 0,
+      "blk": 0,
+      "stl": 0,
+      "pf": 0,
+      "tov": 0,
+      "pts": 0
+    }
+  ],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "roster_status": "arrived",
+  "on_roster_season": null,
+  "off_roster_reason": "no 2025-26 minutes for nuggets (leaguedashplayerstats TeamID=1610612743). Likely an offseason arrival whose stats belong to another team.",
+  "on_current_roster": true,
+  "roster_move": null,
+  "roster_absence": null,
+  "injury_detail": null,
+  "roster_status_fixed_at": "2026-10-17T21:17:33.634132+00:00",
+  "stats_last_backfilled": "2026-11-12T23:32:05.523444+00:00",
+  "nba_player_id": 1643813,
+  "advanced_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "shooting_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "clutch_last_updated": "2026-11-12T23:47:36.123643+00:00"
+}

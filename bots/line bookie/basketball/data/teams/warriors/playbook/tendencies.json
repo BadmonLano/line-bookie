@@ -1,0 +1,31 @@
+{
+  "team": "warriors",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net -7.3 (off 105.9, def 113.1), pace 103.17"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net +4.9 over 4 games, off 112.2, TOV% 0.146"
+  ],
+  "situational": [
+    "transition 16% of possessions (-3 vs lg)",
+    "shot diet: rim 22%, mid 7%, 3PA 48% (corner 14%)",
+    "pull-up 19 / catch-and-shoot 30 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

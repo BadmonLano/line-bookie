@@ -1,0 +1,613 @@
+{
+ "team_key": "lsu_tigers",
+ "display_name": "LSU Tigers",
+ "abbrev": "LSU",
+ "espn_team_id": "99",
+ "conference": "Southeastern Conference",
+ "conference_key": "southeastern_conference",
+ "location": "LSU",
+ "roster_size": 14,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401921808",
+   "week": null,
+   "date_utc": "2026-11-04T01:00Z",
+   "name": "LSU New Orleans Privateers at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2443",
+   "away": "NOLA",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401921809",
+   "week": null,
+   "date_utc": "2026-11-07T01:00Z",
+   "name": "Texas Southern Tigers at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2640",
+   "away": "TXSO",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401921810",
+   "week": null,
+   "date_utc": "2026-11-10T01:00Z",
+   "name": "Louisiana Tech Bulldogs at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2348",
+   "away": "LT",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401921689",
+   "week": null,
+   "date_utc": "2026-11-14T20:30Z",
+   "name": "LSU Tigers at Gonzaga Bulldogs",
+   "home_id": "2250",
+   "home": "GONZ",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Spokane Numerica Veterans Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401917982",
+   "week": null,
+   "date_utc": "2026-11-19T01:00Z",
+   "name": "UL Monroe Warhawks at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2433",
+   "away": "ULM",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401921811",
+   "week": null,
+   "date_utc": "2026-11-21T05:00Z",
+   "name": "Queens University Royals at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2511",
+   "away": "QUC",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401921669",
+   "week": null,
+   "date_utc": "2026-11-25T19:00Z",
+   "name": "Arizona State Sun Devils at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "9",
+   "away": "ASU",
+   "venue": "Acrisure Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918972",
+   "week": null,
+   "date_utc": "2026-11-27T00:00Z",
+   "name": "SMU Mustangs at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2567",
+   "away": "SMU",
+   "venue": "Acrisure Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909731",
+   "week": null,
+   "date_utc": "2026-12-02T02:00Z",
+   "name": "Wake Forest Demon Deacons at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "154",
+   "away": "WAKE",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401921812",
+   "week": null,
+   "date_utc": "2026-12-05T19:00Z",
+   "name": "Hofstra Pride at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2275",
+   "away": "HOF",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401921705",
+   "week": null,
+   "date_utc": "2026-12-13T20:30Z",
+   "name": "LSU Tigers at Houston Cougars",
+   "home_id": "248",
+   "home": "HOU",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Toyota Center (Houston)",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401920419",
+   "week": null,
+   "date_utc": "2026-12-19T01:00Z",
+   "name": "High Point Panthers at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2272",
+   "away": "HPU",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401921813",
+   "week": null,
+   "date_utc": "2026-12-22T23:00Z",
+   "name": "Louisiana Ragin' Cajuns at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "309",
+   "away": "UL",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401921814",
+   "week": null,
+   "date_utc": "2026-12-29T01:00Z",
+   "name": "Washington State Cougars at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "265",
+   "away": "WSU",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401902304",
+   "week": null,
+   "date_utc": "2027-01-02T20:30Z",
+   "name": "South Carolina Gamecocks at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902311",
+   "week": null,
+   "date_utc": "2027-01-06T00:00Z",
+   "name": "LSU Tigers at Alabama Crimson Tide",
+   "home_id": "333",
+   "home": "ALA",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Coleman Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902321",
+   "week": null,
+   "date_utc": "2027-01-10T01:30Z",
+   "name": "Tennessee Volunteers at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2633",
+   "away": "TENN",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902333",
+   "week": null,
+   "date_utc": "2027-01-14T00:00Z",
+   "name": "LSU Tigers at Kentucky Wildcats",
+   "home_id": "96",
+   "home": "UK",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Rupp Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902338",
+   "week": null,
+   "date_utc": "2027-01-16T23:00Z",
+   "name": "LSU Tigers at Texas A&M Aggies",
+   "home_id": "245",
+   "home": "TA&M",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Reed Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902343",
+   "week": null,
+   "date_utc": "2027-01-20T02:00Z",
+   "name": "Texas Longhorns at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "251",
+   "away": "TEX",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902351",
+   "week": null,
+   "date_utc": "2027-01-23T20:30Z",
+   "name": "Auburn Tigers at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2",
+   "away": "AUB",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902360",
+   "week": null,
+   "date_utc": "2027-01-27T02:00Z",
+   "name": "LSU Tigers at Arkansas Razorbacks",
+   "home_id": "8",
+   "home": "ARK",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Bud Walton Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902368",
+   "week": null,
+   "date_utc": "2027-01-30T20:30Z",
+   "name": "LSU Tigers at Georgia Bulldogs",
+   "home_id": "61",
+   "home": "UGA",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Stegeman Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902374",
+   "week": null,
+   "date_utc": "2027-02-03T02:00Z",
+   "name": "Vanderbilt Commodores at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "238",
+   "away": "VAN",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401902378",
+   "week": null,
+   "date_utc": "2027-02-06T21:00Z",
+   "name": "Ole Miss Rebels at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "145",
+   "away": "MISS",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401902393",
+   "week": null,
+   "date_utc": "2027-02-13T18:00Z",
+   "name": "LSU Tigers at Oklahoma Sooners",
+   "home_id": "201",
+   "home": "OU",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Lloyd Noble Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902403",
+   "week": null,
+   "date_utc": "2027-02-18T01:00Z",
+   "name": "Florida Gators at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "57",
+   "away": "FLA",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902408",
+   "week": null,
+   "date_utc": "2027-02-20T23:00Z",
+   "name": "LSU Tigers at Mississippi State Bulldogs",
+   "home_id": "344",
+   "home": "MSST",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Humphrey Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902419",
+   "week": null,
+   "date_utc": "2027-02-25T00:00Z",
+   "name": "LSU Tigers at Auburn Tigers",
+   "home_id": "2",
+   "home": "AUB",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Neville Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902425",
+   "week": null,
+   "date_utc": "2027-02-28T01:30Z",
+   "name": "Texas A&M Aggies at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "245",
+   "away": "TA&M",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902431",
+   "week": null,
+   "date_utc": "2027-03-03T02:00Z",
+   "name": "Arkansas Razorbacks at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "8",
+   "away": "ARK",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401902441",
+   "week": null,
+   "date_utc": "2027-03-06T19:00Z",
+   "name": "LSU Tigers at Missouri Tigers",
+   "home_id": "142",
+   "home": "MIZ",
+   "away_id": "99",
+   "away": "LSU",
+   "venue": "Mizzou Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

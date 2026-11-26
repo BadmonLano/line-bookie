@@ -1,0 +1,615 @@
+{
+ "team_key": "south_carolina_gamecocks",
+ "display_name": "South Carolina Gamecocks",
+ "abbrev": "SC",
+ "espn_team_id": "2579",
+ "conference": "Southeastern Conference",
+ "conference_key": "southeastern_conference",
+ "location": "South Carolina",
+ "roster_size": 15,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401921819",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Stetson Hatters at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "56",
+   "away": "STET",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401921820",
+   "week": null,
+   "date_utc": "2026-11-08T18:00Z",
+   "name": "Southeast Missouri State Redhawks at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2546",
+   "away": "SEMO",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401921821",
+   "week": null,
+   "date_utc": "2026-11-12T00:00Z",
+   "name": "Saint Peter's Peacocks at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2612",
+   "away": "SPU",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401911392",
+   "week": null,
+   "date_utc": "2026-11-14T19:00Z",
+   "name": "Gardner-Webb Runnin' Bulldogs at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2241",
+   "away": "GWEB",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SECN+"
+   ]
+  },
+  {
+   "event_id": "401921141",
+   "week": null,
+   "date_utc": "2026-11-19T00:00Z",
+   "name": "Elon Phoenix at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2210",
+   "away": "ELON",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401921670",
+   "week": null,
+   "date_utc": "2026-11-25T21:30Z",
+   "name": "South Carolina Gamecocks at USC Trojans",
+   "home_id": "30",
+   "home": "USC",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Acrisure Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401921674",
+   "week": null,
+   "date_utc": "2026-11-26T19:00Z",
+   "name": "South Carolina Gamecocks at Arizona State Sun Devils",
+   "home_id": "9",
+   "home": "ASU",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Acrisure Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918962",
+   "week": null,
+   "date_utc": "2026-12-02T00:00Z",
+   "name": "South Carolina Gamecocks at NC State Wolfpack",
+   "home_id": "152",
+   "home": "NCSU",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ACC Network"
+   ]
+  },
+  {
+   "event_id": "401921822",
+   "week": null,
+   "date_utc": "2026-12-06T17:00Z",
+   "name": "UT Martin Skyhawks at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2630",
+   "away": "UTM",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920757",
+   "week": null,
+   "date_utc": "2026-12-12T21:00Z",
+   "name": "Youngstown State Penguins at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2754",
+   "away": "YSU",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401918080",
+   "week": null,
+   "date_utc": "2026-12-16T02:00Z",
+   "name": "Clemson Tigers at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "228",
+   "away": "CLEM",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401916301",
+   "week": null,
+   "date_utc": "2026-12-19T18:00Z",
+   "name": "South Carolina Gamecocks at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "CFG Bank Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921823",
+   "week": null,
+   "date_utc": "2026-12-22T21:00Z",
+   "name": "North Carolina Central Eagles at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2428",
+   "away": "NCCU",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401921824",
+   "week": null,
+   "date_utc": "2026-12-29T21:00Z",
+   "name": "South Carolina State Bulldogs at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2569",
+   "away": "SCST",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401902304",
+   "week": null,
+   "date_utc": "2027-01-02T20:30Z",
+   "name": "South Carolina Gamecocks at LSU Tigers",
+   "home_id": "99",
+   "home": "LSU",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Pete Maravich Assembly Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902318",
+   "week": null,
+   "date_utc": "2027-01-07T02:00Z",
+   "name": "Arkansas Razorbacks at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "8",
+   "away": "ARK",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902326",
+   "week": null,
+   "date_utc": "2027-01-09T20:30Z",
+   "name": "Texas A&M Aggies at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "245",
+   "away": "TA&M",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902330",
+   "week": null,
+   "date_utc": "2027-01-13T02:00Z",
+   "name": "South Carolina Gamecocks at Vanderbilt Commodores",
+   "home_id": "238",
+   "home": "VAN",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Memorial Gymnasium (TN)",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902337",
+   "week": null,
+   "date_utc": "2027-01-16T18:00Z",
+   "name": "South Carolina Gamecocks at Missouri Tigers",
+   "home_id": "142",
+   "home": "MIZ",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Mizzou Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902349",
+   "week": null,
+   "date_utc": "2027-01-20T23:00Z",
+   "name": "Alabama Crimson Tide at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "333",
+   "away": "ALA",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902352",
+   "week": null,
+   "date_utc": "2027-01-23T18:00Z",
+   "name": "South Carolina Gamecocks at Mississippi State Bulldogs",
+   "home_id": "344",
+   "home": "MSST",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Humphrey Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902363",
+   "week": null,
+   "date_utc": "2027-01-28T01:00Z",
+   "name": "Texas Longhorns at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "251",
+   "away": "TEX",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902367",
+   "week": null,
+   "date_utc": "2027-01-30T18:00Z",
+   "name": "South Carolina Gamecocks at Oklahoma Sooners",
+   "home_id": "201",
+   "home": "OU",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Lloyd Noble Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902377",
+   "week": null,
+   "date_utc": "2027-02-02T05:00Z",
+   "name": "South Carolina Gamecocks at Florida Gators",
+   "home_id": "57",
+   "home": "FLA",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Stephen C. O'Connell Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902384",
+   "week": null,
+   "date_utc": "2027-02-07T01:30Z",
+   "name": "Georgia Bulldogs at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "61",
+   "away": "UGA",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902388",
+   "week": null,
+   "date_utc": "2027-02-11T01:00Z",
+   "name": "South Carolina Gamecocks at Kentucky Wildcats",
+   "home_id": "96",
+   "home": "UK",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Rupp Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902397",
+   "week": null,
+   "date_utc": "2027-02-13T23:00Z",
+   "name": "Auburn Tigers at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "2",
+   "away": "AUB",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902413",
+   "week": null,
+   "date_utc": "2027-02-20T20:30Z",
+   "name": "Ole Miss Rebels at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "145",
+   "away": "MISS",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902416",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "South Carolina Gamecocks at Tennessee Volunteers",
+   "home_id": "2633",
+   "home": "TENN",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Food City Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902429",
+   "week": null,
+   "date_utc": "2027-02-27T18:00Z",
+   "name": "Mississippi State Bulldogs at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "344",
+   "away": "MSST",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902438",
+   "week": null,
+   "date_utc": "2027-03-03T01:00Z",
+   "name": "Florida Gators at South Carolina Gamecocks",
+   "home_id": "2579",
+   "home": "SC",
+   "away_id": "57",
+   "away": "FLA",
+   "venue": "Colonial Life Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  },
+  {
+   "event_id": "401902445",
+   "week": null,
+   "date_utc": "2027-03-06T17:00Z",
+   "name": "South Carolina Gamecocks at Georgia Bulldogs",
+   "home_id": "61",
+   "home": "UGA",
+   "away_id": "2579",
+   "away": "SC",
+   "venue": "Stegeman Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "SEC Network"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

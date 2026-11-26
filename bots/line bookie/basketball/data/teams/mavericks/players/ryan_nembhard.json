@@ -1,0 +1,123 @@
+{
+  "name": "Ryan Nembhard",
+  "slug": "ryan_nembhard",
+  "espn_player_id": null,
+  "nba_player_id": 1642948,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.537145+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.173,
+      "ts_pct": 0.492,
+      "efg_pct": 0.477,
+      "ast_pct": 0.353,
+      "reb_pct": 0.054,
+      "oreb_pct": 0.011,
+      "dreb_pct": 0.095,
+      "pie": 0.087,
+      "off_rating": 111.2,
+      "def_rating": 113.1,
+      "net_rating": -1.9,
+      "pace": 101.89,
+      "tov_pct": 10.6
+    },
+    "averages": {
+      "gp": 60,
+      "min": 19.5,
+      "pts": 6.6,
+      "reb": 2.2,
+      "ast": 5.3,
+      "fga": 6.5,
+      "fgm": 2.7,
+      "tpa": 2.3,
+      "tpm": 0.8,
+      "fta": 0.5,
+      "ftm": 0.4,
+      "tov": 1.4,
+      "stl": 0.4,
+      "blk": 0.0
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 19.5,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with mavericks"
+        },
+        "fga": {
+          "mean": 6.5,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with mavericks"
+        },
+        "tpa": {
+          "mean": 2.3,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with mavericks"
+        },
+        "pts": {
+          "mean": 6.6,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with mavericks"
+        },
+        "reb": {
+          "mean": 2.2,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with mavericks"
+        },
+        "ast": {
+          "mean": 5.3,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with mavericks"
+        },
+        "tpm": {
+          "mean": 0.8,
+          "std": null,
+          "n": 60,
+          "source": "2025-26 stint with mavericks"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612742 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.537145+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.537145+00:00",
+  "season_team_abbr": "DAL",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "mavericks",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:40.005451+00:00"
+  }
+}

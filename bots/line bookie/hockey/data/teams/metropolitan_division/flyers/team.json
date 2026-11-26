@@ -1,0 +1,1611 @@
+{
+ "team_key": "flyers",
+ "display_name": "Philadelphia Flyers",
+ "abbrev": "PHI",
+ "espn_team_id": "15",
+ "conference": "Eastern Conference",
+ "division": "Metropolitan Division",
+ "division_key": "metropolitan_division",
+ "location": "Philadelphia",
+ "roster_size": 27,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891817",
+   "week": null,
+   "date_utc": "2026-10-01T23:00Z",
+   "name": "Philadelphia Flyers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892435",
+   "week": null,
+   "date_utc": "2026-10-03T23:00Z",
+   "name": "Carolina Hurricanes at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892445",
+   "week": null,
+   "date_utc": "2026-10-05T23:00Z",
+   "name": "Philadelphia Flyers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401891820",
+   "week": null,
+   "date_utc": "2026-10-08T23:00Z",
+   "name": "Philadelphia Flyers at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892469",
+   "week": null,
+   "date_utc": "2026-10-10T17:00Z",
+   "name": "Philadelphia Flyers at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "1",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892484",
+   "week": null,
+   "date_utc": "2026-10-11T23:00Z",
+   "name": "Carolina Hurricanes at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892492",
+   "week": null,
+   "date_utc": "2026-10-13T23:00Z",
+   "name": "Seattle Kraken at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892508",
+   "week": null,
+   "date_utc": "2026-10-15T23:30Z",
+   "name": "Philadelphia Flyers at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892526",
+   "week": null,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "Ottawa Senators at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892536",
+   "week": null,
+   "date_utc": "2026-10-19T23:00Z",
+   "name": "Colorado Avalanche at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892550",
+   "week": null,
+   "date_utc": "2026-10-21T23:30Z",
+   "name": "Philadelphia Flyers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "3",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892566",
+   "week": null,
+   "date_utc": "2026-10-24T17:00Z",
+   "name": "Anaheim Ducks at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "5",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892585",
+   "week": null,
+   "date_utc": "2026-10-27T23:00Z",
+   "name": "Columbus Blue Jackets at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892596",
+   "week": null,
+   "date_utc": "2026-10-28T23:30Z",
+   "name": "Philadelphia Flyers at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892626",
+   "week": null,
+   "date_utc": "2026-11-01T21:00Z",
+   "name": "Utah Mammoth at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892638",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Minnesota Wild at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892653",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Philadelphia Flyers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892678",
+   "week": null,
+   "date_utc": "2026-11-09T00:00Z",
+   "name": "Philadelphia Flyers at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892681",
+   "week": null,
+   "date_utc": "2026-11-10T02:30Z",
+   "name": "Philadelphia Flyers at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892692",
+   "week": null,
+   "date_utc": "2026-11-12T02:00Z",
+   "name": "Philadelphia Flyers at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892715",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Philadelphia Flyers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892721",
+   "week": null,
+   "date_utc": "2026-11-16T00:30Z",
+   "name": "Edmonton Oilers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892732",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Buffalo Sabres at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892743",
+   "week": null,
+   "date_utc": "2026-11-20T00:00Z",
+   "name": "Philadelphia Flyers at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892760",
+   "week": null,
+   "date_utc": "2026-11-22T00:00Z",
+   "name": "Philadelphia Flyers at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892787",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "Philadelphia Flyers at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892800",
+   "week": null,
+   "date_utc": "2026-11-27T20:00Z",
+   "name": "Vancouver Canucks at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892818",
+   "week": null,
+   "date_utc": "2026-11-29T00:30Z",
+   "name": "New York Islanders at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892828",
+   "week": null,
+   "date_utc": "2026-12-01T00:30Z",
+   "name": "Philadelphia Flyers at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892847",
+   "week": null,
+   "date_utc": "2026-12-04T00:30Z",
+   "name": "New York Islanders at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892868",
+   "week": null,
+   "date_utc": "2026-12-06T01:00Z",
+   "name": "Philadelphia Flyers at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401892887",
+   "week": null,
+   "date_utc": "2026-12-09T01:00Z",
+   "name": "Philadelphia Flyers at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401892906",
+   "week": null,
+   "date_utc": "2026-12-12T00:00Z",
+   "name": "Calgary Flames at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401892927",
+   "week": null,
+   "date_utc": "2026-12-15T00:00Z",
+   "name": "Florida Panthers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401892942",
+   "week": null,
+   "date_utc": "2026-12-17T00:30Z",
+   "name": "New York Rangers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892956",
+   "week": null,
+   "date_utc": "2026-12-19T00:00Z",
+   "name": "Detroit Red Wings at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401892970",
+   "week": null,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "Philadelphia Flyers at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401892980",
+   "week": null,
+   "date_utc": "2026-12-22T00:00Z",
+   "name": "Columbus Blue Jackets at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893005",
+   "week": null,
+   "date_utc": "2026-12-27T20:00Z",
+   "name": "Philadelphia Flyers at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893028",
+   "week": null,
+   "date_utc": "2026-12-30T02:40Z",
+   "name": "Philadelphia Flyers at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893045",
+   "week": null,
+   "date_utc": "2027-01-01T21:00Z",
+   "name": "Philadelphia Flyers at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893064",
+   "week": null,
+   "date_utc": "2027-01-04T01:00Z",
+   "name": "Philadelphia Flyers at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893071",
+   "week": null,
+   "date_utc": "2027-01-05T03:00Z",
+   "name": "Philadelphia Flyers at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil +"
+   ]
+  },
+  {
+   "event_id": "401893089",
+   "week": null,
+   "date_utc": "2027-01-08T00:00Z",
+   "name": "Toronto Maple Leafs at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893105",
+   "week": null,
+   "date_utc": "2027-01-10T00:00Z",
+   "name": "Philadelphia Flyers at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893114",
+   "week": null,
+   "date_utc": "2027-01-11T00:30Z",
+   "name": "Chicago Blackhawks at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893125",
+   "week": null,
+   "date_utc": "2027-01-13T01:00Z",
+   "name": "Philadelphia Flyers at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893147",
+   "week": null,
+   "date_utc": "2027-01-16T00:00Z",
+   "name": "Philadelphia Flyers at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893156",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Montreal Canadiens at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893180",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Philadelphia Flyers at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893194",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Nashville Predators at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893212",
+   "week": null,
+   "date_utc": "2027-01-24T00:30Z",
+   "name": "New Jersey Devils at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG2"
+   ]
+  },
+  {
+   "event_id": "401893231",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Florida Panthers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893242",
+   "week": null,
+   "date_utc": "2027-01-29T00:30Z",
+   "name": "Los Angeles Kings at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893256",
+   "week": null,
+   "date_utc": "2027-01-30T18:00Z",
+   "name": "Winnipeg Jets at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893270",
+   "week": null,
+   "date_utc": "2027-01-31T17:00Z",
+   "name": "Philadelphia Flyers at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893282",
+   "week": null,
+   "date_utc": "2027-02-04T00:30Z",
+   "name": "Tampa Bay Lightning at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893315",
+   "week": null,
+   "date_utc": "2027-02-14T00:30Z",
+   "name": "New Jersey Devils at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893328",
+   "week": null,
+   "date_utc": "2027-02-16T01:00Z",
+   "name": "Philadelphia Flyers at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893349",
+   "week": null,
+   "date_utc": "2027-02-19T02:00Z",
+   "name": "Philadelphia Flyers at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893359",
+   "week": null,
+   "date_utc": "2027-02-20T17:30Z",
+   "name": "New York Rangers at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893377",
+   "week": null,
+   "date_utc": "2027-02-22T19:00Z",
+   "name": "Montreal Canadiens at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893390",
+   "week": null,
+   "date_utc": "2027-02-25T00:00Z",
+   "name": "Buffalo Sabres at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893403",
+   "week": null,
+   "date_utc": "2027-02-27T00:00Z",
+   "name": "Philadelphia Flyers at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893414",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "San Jose Sharks at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893437",
+   "week": null,
+   "date_utc": "2027-03-03T00:00Z",
+   "name": "Vegas Golden Knights at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893455",
+   "week": null,
+   "date_utc": "2027-03-06T00:00Z",
+   "name": "Dallas Stars at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893472",
+   "week": null,
+   "date_utc": "2027-03-07T20:30Z",
+   "name": "St. Louis Blues at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893492",
+   "week": null,
+   "date_utc": "2027-03-10T02:00Z",
+   "name": "Philadelphia Flyers at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893507",
+   "week": null,
+   "date_utc": "2027-03-12T03:00Z",
+   "name": "Philadelphia Flyers at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil +"
+   ]
+  },
+  {
+   "event_id": "401893513",
+   "week": null,
+   "date_utc": "2027-03-13T22:00Z",
+   "name": "Philadelphia Flyers at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893540",
+   "week": null,
+   "date_utc": "2027-03-16T23:00Z",
+   "name": "Detroit Red Wings at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893557",
+   "week": null,
+   "date_utc": "2027-03-18T23:00Z",
+   "name": "Boston Bruins at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893567",
+   "week": null,
+   "date_utc": "2027-03-20T19:00Z",
+   "name": "Philadelphia Flyers at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893589",
+   "week": null,
+   "date_utc": "2027-03-23T23:00Z",
+   "name": "Philadelphia Flyers at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893604",
+   "week": null,
+   "date_utc": "2027-03-25T22:30Z",
+   "name": "Philadelphia Flyers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893621",
+   "week": null,
+   "date_utc": "2027-03-27T22:00Z",
+   "name": "Philadelphia Flyers at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893644",
+   "week": null,
+   "date_utc": "2027-03-30T23:00Z",
+   "name": "Pittsburgh Penguins at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893657",
+   "week": null,
+   "date_utc": "2027-04-01T23:30Z",
+   "name": "Washington Capitals at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893676",
+   "week": null,
+   "date_utc": "2027-04-04T00:00Z",
+   "name": "Philadelphia Flyers at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893687",
+   "week": null,
+   "date_utc": "2027-04-05T18:00Z",
+   "name": "Philadelphia Flyers at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893710",
+   "week": null,
+   "date_utc": "2027-04-08T23:30Z",
+   "name": "Philadelphia Flyers at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893720",
+   "week": null,
+   "date_utc": "2027-04-10T16:30Z",
+   "name": "Washington Capitals at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

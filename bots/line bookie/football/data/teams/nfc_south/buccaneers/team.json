@@ -1,0 +1,318 @@
+{
+ "team_key": "buccaneers",
+ "display_name": "Tampa Bay Buccaneers",
+ "abbrev": "TB",
+ "espn_team_id": "27",
+ "conference": "NFC",
+ "division": "NFC South",
+ "division_key": "nfc_south",
+ "location": "Tampa Bay",
+ "roster_size": 74,
+ "roster_last_synced": "2026-10-27T18:00:19+00:00",
+ "schedule": [
+  {
+   "event_id": "401872925",
+   "week": 1,
+   "date_utc": "2026-09-13T17:00Z",
+   "name": "Tampa Bay Buccaneers at Cincinnati Bengals",
+   "home_id": "4",
+   "home": "CIN",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Paycor Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "33",
+   "away_score": "27",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872935",
+   "week": 2,
+   "date_utc": "2026-09-20T17:00Z",
+   "name": "Cleveland Browns at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "19",
+   "away_score": "23",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401872959",
+   "week": 3,
+   "date_utc": "2026-09-27T20:05Z",
+   "name": "Minnesota Vikings at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "16",
+   "away": "MIN",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "23",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872968",
+   "week": 4,
+   "date_utc": "2026-10-04T17:00Z",
+   "name": "Green Bay Packers at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "9",
+   "away": "GB",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "14",
+   "away_score": "17",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401872980",
+   "week": 5,
+   "date_utc": "2026-10-09T00:15Z",
+   "name": "Tampa Bay Buccaneers at Dallas Cowboys",
+   "home_id": "6",
+   "home": "DAL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "24",
+   "broadcast": [
+    "Prime Video"
+   ]
+  },
+  {
+   "event_id": "401873002",
+   "week": 6,
+   "date_utc": "2026-10-18T17:00Z",
+   "name": "Pittsburgh Steelers at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "19",
+   "away_score": "26",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873018",
+   "week": 7,
+   "date_utc": "2026-10-25T17:00Z",
+   "name": "Tampa Bay Buccaneers at Carolina Panthers",
+   "home_id": "29",
+   "home": "CAR",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Bank of America Stadium",
+   "neutral": false,
+   "status": "STATUS_FINAL",
+   "home_score": "13",
+   "away_score": "43",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873025",
+   "week": 8,
+   "date_utc": "2026-11-01T18:00Z",
+   "name": "Atlanta Falcons at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "1",
+   "away": "ATL",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873050",
+   "week": 9,
+   "date_utc": "2026-11-09T01:20Z",
+   "name": "Tampa Bay Buccaneers at Chicago Bears",
+   "home_id": "3",
+   "home": "CHI",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Soldier Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401873072",
+   "week": 11,
+   "date_utc": "2026-11-22T18:00Z",
+   "name": "Tampa Bay Buccaneers at Detroit Lions",
+   "home_id": "8",
+   "home": "DET",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Ford Field",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873094",
+   "week": 12,
+   "date_utc": "2026-12-01T01:15Z",
+   "name": "Carolina Panthers at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "29",
+   "away": "CAR",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401873101",
+   "week": 13,
+   "date_utc": "2026-12-06T18:00Z",
+   "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "24",
+   "away": "LAC",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401873116",
+   "week": 14,
+   "date_utc": "2026-12-13T18:00Z",
+   "name": "Tampa Bay Buccaneers at Baltimore Ravens",
+   "home_id": "33",
+   "home": "BAL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "M&T Bank Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873134",
+   "week": 15,
+   "date_utc": "2026-12-20T18:00Z",
+   "name": "New Orleans Saints at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "18",
+   "away": "NO",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401873146",
+   "week": 16,
+   "date_utc": "2026-12-27T05:00Z",
+   "name": "Tampa Bay Buccaneers at Atlanta Falcons",
+   "home_id": "1",
+   "home": "ATL",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Mercedes-Benz Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873159",
+   "week": 17,
+   "date_utc": "2027-01-03T05:00Z",
+   "name": "Los Angeles Rams at Tampa Bay Buccaneers",
+   "home_id": "27",
+   "home": "TB",
+   "away_id": "14",
+   "away": "LAR",
+   "venue": "Raymond James Stadium",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401873186",
+   "week": 18,
+   "date_utc": "2027-01-10T05:00Z",
+   "name": "Tampa Bay Buccaneers at New Orleans Saints",
+   "home_id": "18",
+   "home": "NO",
+   "away_id": "27",
+   "away": "TB",
+   "venue": "Caesars Superdome",
+   "neutral": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:00:19+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

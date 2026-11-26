@@ -1,0 +1,815 @@
+{
+ "team_key": "villefranche",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Villefranche",
+ "abbrev": "VIL",
+ "espn_team_id": "10235",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Sullivan Péan",
+   "slug": "sullivan_pean",
+   "espn_player_id": "308909",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Titouan Wilzius",
+   "slug": "titouan_wilzius",
+   "espn_player_id": "3110418",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Roman Laspalles",
+   "slug": "roman_laspalles",
+   "espn_player_id": "240482",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Dembo Gassama",
+   "slug": "dembo_gassama",
+   "espn_player_id": "252138",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Saïd Bakari",
+   "slug": "said_bakari",
+   "espn_player_id": "262736",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxime Etuin",
+   "slug": "maxime_etuin",
+   "espn_player_id": "268807",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Boris Sebastian Moltenis",
+   "slug": "boris_sebastian_moltenis",
+   "espn_player_id": "277519",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marvin Tshibuabua",
+   "slug": "marvin_tshibuabua",
+   "espn_player_id": "283972",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jason Ngouabilougagui",
+   "slug": "jason_ngouabilougagui",
+   "espn_player_id": "305662",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kemryk Nagera",
+   "slug": "kemryk_nagera",
+   "espn_player_id": "362972",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Fred Onambele",
+   "slug": "fred_onambele",
+   "espn_player_id": "416428",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yacine Sofiane",
+   "slug": "yacine_sofiane",
+   "espn_player_id": "3110413",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Saidou Ouedraogo",
+   "slug": "saidou_ouedraogo",
+   "espn_player_id": "3110414",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Guessouma Fofana",
+   "slug": "guessouma_fofana",
+   "espn_player_id": "238390",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loic Onana Etoga",
+   "slug": "loic_onana_etoga",
+   "espn_player_id": "297095",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathieu Cachbach",
+   "slug": "mathieu_cachbach",
+   "espn_player_id": "320950",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Anfane Ahamada M'Ze",
+   "slug": "anfane_ahamada_m_ze",
+   "espn_player_id": "322884",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marvin De Lima",
+   "slug": "marvin_de_lima",
+   "espn_player_id": "346958",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mourad Louzif",
+   "slug": "mourad_louzif",
+   "espn_player_id": "387810",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Paolo Limon",
+   "slug": "paolo_limon",
+   "espn_player_id": "416462",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adel Lenny Djouad",
+   "slug": "adel_lenny_djouad",
+   "espn_player_id": "3110411",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yohan Scordo",
+   "slug": "yohan_scordo",
+   "espn_player_id": "3124079",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Titouan Nordé",
+   "slug": "titouan_norde",
+   "espn_player_id": "3124080",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Adama Diakité",
+   "slug": "adama_diakite",
+   "espn_player_id": "147227",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jean-Pierre Tiehi",
+   "slug": "jean_pierre_tiehi",
+   "espn_player_id": "306942",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Malick Assef",
+   "slug": "malick_assef",
+   "espn_player_id": "356520",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nassim Sabihi",
+   "slug": "nassim_sabihi",
+   "espn_player_id": "415889",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yohan Tade",
+   "slug": "yohan_tade",
+   "espn_player_id": "416102",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loïck Piquionne",
+   "slug": "loick_piquionne",
+   "espn_player_id": "3117066",
+   "current_team": "villefranche",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Sullivan Péan",
+   "position": "G"
+  },
+  {
+   "name": "Titouan Wilzius",
+   "position": "G"
+  },
+  {
+   "name": "Roman Laspalles",
+   "position": "D"
+  },
+  {
+   "name": "Dembo Gassama",
+   "position": "D"
+  },
+  {
+   "name": "Saïd Bakari",
+   "position": "D"
+  },
+  {
+   "name": "Maxime Etuin",
+   "position": "D"
+  },
+  {
+   "name": "Boris Sebastian Moltenis",
+   "position": "D"
+  },
+  {
+   "name": "Marvin Tshibuabua",
+   "position": "D"
+  },
+  {
+   "name": "Jason Ngouabilougagui",
+   "position": "D"
+  },
+  {
+   "name": "Kemryk Nagera",
+   "position": "D"
+  },
+  {
+   "name": "Fred Onambele",
+   "position": "D"
+  },
+  {
+   "name": "Yacine Sofiane",
+   "position": "D"
+  },
+  {
+   "name": "Saidou Ouedraogo",
+   "position": "D"
+  },
+  {
+   "name": "Guessouma Fofana",
+   "position": "M"
+  },
+  {
+   "name": "Loic Onana Etoga",
+   "position": "M"
+  },
+  {
+   "name": "Mathieu Cachbach",
+   "position": "M"
+  },
+  {
+   "name": "Anfane Ahamada M'Ze",
+   "position": "M"
+  },
+  {
+   "name": "Marvin De Lima",
+   "position": "M"
+  },
+  {
+   "name": "Mourad Louzif",
+   "position": "M"
+  },
+  {
+   "name": "Paolo Limon",
+   "position": "M"
+  },
+  {
+   "name": "Adel Lenny Djouad",
+   "position": "M"
+  },
+  {
+   "name": "Yohan Scordo",
+   "position": "M"
+  },
+  {
+   "name": "Titouan Nordé",
+   "position": "M"
+  },
+  {
+   "name": "Adama Diakité",
+   "position": "F"
+  },
+  {
+   "name": "Jean-Pierre Tiehi",
+   "position": "F"
+  },
+  {
+   "name": "Malick Assef",
+   "position": "F"
+  },
+  {
+   "name": "Nassim Sabihi",
+   "position": "F"
+  },
+  {
+   "name": "Yohan Tade",
+   "position": "F"
+  },
+  {
+   "name": "Loïck Piquionne",
+   "position": "F"
+  }
+ ],
+ "roster_size": 29,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Villefranche",
+  "built": "2026-11-12T19:02:55.805745-05:00"
+ },
+ "key_players": [
+  "Roman Laspalles",
+  "Dembo Gassama",
+  "Saïd Bakari"
+ ],
+ "keeper": "Sullivan Péan",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:02:56.844511-05:00"
+}

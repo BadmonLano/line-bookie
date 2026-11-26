@@ -1,0 +1,31 @@
+{
+  "team": "hornets",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net -3.9 (off 101.8, def 105.8), pace 100.36"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -0.8 over 4 games, off 104.0, TOV% 0.2"
+  ],
+  "situational": [
+    "transition 16% of possessions (-2 vs lg)",
+    "shot diet: rim 25%, mid 8%, 3PA 51% (corner 12%)",
+    "pull-up 20 / catch-and-shoot 34 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

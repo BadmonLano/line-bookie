@@ -1,0 +1,134 @@
+{
+  "built": "2026-11-10T01:43:20-05:00",
+  "source": "soccer/diag/bt_season.py; algorithm unchanged, isolated data snapshot; current mismatch+h2h settings",
+  "sims_per_match": 40,
+  "patterns": {
+    "soccer:sports:sim_total_goals:all:after_mismatch": {
+      "n": 500,
+      "mean_err": 0.14825000000000002,
+      "sd": 1.7484349393025604,
+      "t": 1.89596461505497,
+      "significant": false
+    },
+    "soccer:sports:sim_total_goals:lopsided:after_mismatch": {
+      "n": 110,
+      "mean_err": 0.0018181818181818561,
+      "sd": 1.753275797381786,
+      "t": 0.010876356026467068,
+      "significant": false
+    },
+    "soccer:sports:sim_total_goals:normal:after_mismatch": {
+      "n": 390,
+      "mean_err": 0.18955128205128208,
+      "sd": 1.7471004598029263,
+      "t": 2.1426002520800966,
+      "significant": true
+    }
+  },
+  "leagues": {
+    "epl": {
+      "status": "ok",
+      "n": 100,
+      "skipped": [],
+      "actual_minus_model_goals": 0.11324999999999999,
+      "sd": 1.7174478033031184,
+      "last_game": "2026-11-08T16:30Z"
+    },
+    "la_liga": {
+      "status": "ok",
+      "n": 119,
+      "skipped": [],
+      "actual_minus_model_goals": 0.016596638655462233,
+      "sd": 1.7491168392296557,
+      "last_game": "2026-11-08T20:00Z"
+    },
+    "bundesliga": {
+      "status": "ok",
+      "n": 81,
+      "skipped": [],
+      "actual_minus_model_goals": 0.2472222222222222,
+      "sd": 1.8995558691441534,
+      "last_game": "2026-11-08T18:30Z"
+    },
+    "ligue_1": {
+      "status": "ok",
+      "n": 90,
+      "skipped": [],
+      "actual_minus_model_goals": 0.06722222222222227,
+      "sd": 1.7276243855300701,
+      "last_game": "2026-11-08T19:45Z"
+    },
+    "serie_a": {
+      "status": "ok",
+      "n": 110,
+      "skipped": [],
+      "actual_minus_model_goals": 0.3159090909090909,
+      "sd": 1.6904166173708686,
+      "last_game": "2026-11-08T19:45Z"
+    }
+  },
+  "historical_reference": {
+    "built": "2026-10-30",
+    "source": "soccer/diag/bt_season.py 200 sims, 5 leagues 2026-27 point-in-time",
+    "patterns": {
+      "soccer:sports:sim_total_goals:all:before": {
+        "n": 404,
+        "mean_err": 0.335,
+        "sd": 1.783,
+        "t": 3.78,
+        "significant": true
+      },
+      "soccer:sports:sim_total_goals:all:after_mismatch": {
+        "n": 404,
+        "mean_err": 0.246,
+        "sd": 1.779,
+        "t": 2.78,
+        "significant": true
+      },
+      "soccer:sports:sim_total_goals:lopsided:before": {
+        "n": 64,
+        "mean_err": 0.503,
+        "sd": 2.043,
+        "t": 1.97,
+        "significant": false
+      },
+      "soccer:sports:sim_total_goals:lopsided:after_mismatch": {
+        "n": 64,
+        "mean_err": 0.112,
+        "sd": 2.032,
+        "t": 0.44,
+        "significant": false
+      },
+      "soccer:sports:sim_total_goals:normal:before": {
+        "n": 340,
+        "mean_err": 0.304,
+        "sd": 1.731,
+        "t": 3.23,
+        "significant": true
+      },
+      "soccer:sports:sim_total_goals:normal:after_mismatch": {
+        "n": 340,
+        "mean_err": 0.271,
+        "sd": 1.729,
+        "t": 2.89,
+        "significant": true
+      }
+    }
+  },
+  "comparison_status": "Current-settings rerun only; old before-control metrics retained under historical_reference, not a paired new intervention estimate.",
+  "lopsided_definition": "abs(current simulated home-win minus away-win probability)>=0.45",
+  "automatic_adjustment": 0,
+  "new_goal_scale_adjustment_applied": false,
+  "caveats": [
+    "40 MC draws per match: aggregate mean-bias diagnostic, not fine-grained individual probability validation.",
+    "Existing Side.__slots__ missing xi_source was repaired so actual simulations can run; metadata contract only, no scoring coefficients changed.",
+    "Understat refresh failed; retained current-season xG caches fetched October 31 ET. ESPN roster, match and model-squad inputs refreshed; not a fully refreshed xG backtest.",
+    "Retrospective reconstruction, not a forward validation. Current squads and season-level profiles/formations can leak future information.",
+    "Player rates remain whole-season rates with sample weights scaled, not true archived pregame player data.",
+    "No weather/news manager-bounce in backtest; no per-match correction or tuning applied."
+  ],
+  "source_sha256": "9dc5b737ac4dc05b5a491c111b1d20df536d28471e9898ced5de85e9627d3d01",
+  "engine_sha256": "9918f8dd90e376b57a9d30fe7ae58f75865ed61917e6ddb62fbd528e6c8223fc",
+  "report_path": "backups\\readiness_refresh_20261109_235719\\soccer_refreshed_backtest_report.json",
+  "latest_match_date": "2026-11-08T20:00Z"
+}

@@ -1,0 +1,600 @@
+{
+ "team_key": "georgetown_hoyas",
+ "display_name": "Georgetown Hoyas",
+ "abbrev": "GTWN",
+ "espn_team_id": "46",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "Georgetown",
+ "roster_size": 15,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401921264",
+   "week": null,
+   "date_utc": "2026-11-02T23:30Z",
+   "name": "Loyola Maryland Greyhounds at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2352",
+   "away": "L-MD",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909513",
+   "week": null,
+   "date_utc": "2026-11-08T00:30Z",
+   "name": "Maryland Terrapins at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "120",
+   "away": "MD",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909514",
+   "week": null,
+   "date_utc": "2026-11-10T23:30Z",
+   "name": "Delaware State Hornets at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2169",
+   "away": "DSU",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909515",
+   "week": null,
+   "date_utc": "2026-11-13T23:00Z",
+   "name": "Georgetown Hoyas at Clemson Tigers",
+   "home_id": "228",
+   "home": "CLEM",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Littlejohn Coliseum",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401909516",
+   "week": null,
+   "date_utc": "2026-11-18T23:30Z",
+   "name": "Navy Midshipmen at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2426",
+   "away": "NAVY",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401909517",
+   "week": null,
+   "date_utc": "2026-11-21T23:00Z",
+   "name": "Coppin State Eagles at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2154",
+   "away": "COPP",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401906869",
+   "week": null,
+   "date_utc": "2026-11-26T19:30Z",
+   "name": "Georgetown Hoyas at Texas Longhorns",
+   "home_id": "251",
+   "home": "TEX",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Jenny Craig Pavilion",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401909518",
+   "week": null,
+   "date_utc": "2026-12-02T23:30Z",
+   "name": "UMass Lowell River Hawks at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2349",
+   "away": "UML",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909519",
+   "week": null,
+   "date_utc": "2026-12-09T23:30Z",
+   "name": "Rider Broncs at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2520",
+   "away": "RID",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909520",
+   "week": null,
+   "date_utc": "2026-12-12T17:00Z",
+   "name": "North Carolina Tar Heels at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401909521",
+   "week": null,
+   "date_utc": "2026-12-16T23:30Z",
+   "name": "Sacred Heart Pioneers at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2529",
+   "away": "SHU",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920571",
+   "week": null,
+   "date_utc": "2026-12-19T17:00Z",
+   "name": "Seton Hall Pirates at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920578",
+   "week": null,
+   "date_utc": "2026-12-23T20:00Z",
+   "name": "Georgetown Hoyas at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920579",
+   "week": null,
+   "date_utc": "2026-12-31T01:00Z",
+   "name": "Xavier Musketeers at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920588",
+   "week": null,
+   "date_utc": "2027-01-03T17:00Z",
+   "name": "Villanova Wildcats at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920592",
+   "week": null,
+   "date_utc": "2027-01-07T00:00Z",
+   "name": "Georgetown Hoyas at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920596",
+   "week": null,
+   "date_utc": "2027-01-09T17:00Z",
+   "name": "Creighton Bluejays at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920604",
+   "week": null,
+   "date_utc": "2027-01-16T01:00Z",
+   "name": "Georgetown Hoyas at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920609",
+   "week": null,
+   "date_utc": "2027-01-18T23:30Z",
+   "name": "Georgetown Hoyas at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920617",
+   "week": null,
+   "date_utc": "2027-01-23T23:00Z",
+   "name": "Providence Friars at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920619",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "UConn Huskies at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920626",
+   "week": null,
+   "date_utc": "2027-01-30T20:30Z",
+   "name": "Georgetown Hoyas at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920633",
+   "week": null,
+   "date_utc": "2027-02-04T01:30Z",
+   "name": "DePaul Blue Demons at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920634",
+   "week": null,
+   "date_utc": "2027-02-06T18:30Z",
+   "name": "Georgetown Hoyas at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920639",
+   "week": null,
+   "date_utc": "2027-02-10T00:00Z",
+   "name": "Georgetown Hoyas at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920644",
+   "week": null,
+   "date_utc": "2027-02-13T17:00Z",
+   "name": "Butler Bulldogs at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920649",
+   "week": null,
+   "date_utc": "2027-02-17T02:00Z",
+   "name": "Georgetown Hoyas at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920658",
+   "week": null,
+   "date_utc": "2027-02-20T18:00Z",
+   "name": "St. John's Red Storm at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920659",
+   "week": null,
+   "date_utc": "2027-02-24T01:00Z",
+   "name": "Georgetown Hoyas at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920669",
+   "week": null,
+   "date_utc": "2027-03-02T23:30Z",
+   "name": "Marquette Golden Eagles at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920676",
+   "week": null,
+   "date_utc": "2027-03-06T17:30Z",
+   "name": "Georgetown Hoyas at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "Finneran Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

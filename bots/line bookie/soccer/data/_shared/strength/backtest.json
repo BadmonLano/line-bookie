@@ -1,0 +1,353 @@
+{
+ "built": "2026-11-12T19:00:13.462056-05:00",
+ "months": [
+  "202507",
+  "202508",
+  "202509",
+  "202510",
+  "202511",
+  "202512",
+  "202601",
+  "202602",
+  "202603",
+  "202604",
+  "202605"
+ ],
+ "gamma_scan": {
+  "0.6": {
+   "n": 592,
+   "rps": 0.2163,
+   "brier": 0.593,
+   "logloss": 0.9937
+  },
+  "0.7": {
+   "n": 592,
+   "rps": 0.2148,
+   "brier": 0.5897,
+   "logloss": 0.989
+  },
+  "0.8": {
+   "n": 592,
+   "rps": 0.2136,
+   "brier": 0.5872,
+   "logloss": 0.9854
+  },
+  "0.9": {
+   "n": 592,
+   "rps": 0.2128,
+   "brier": 0.5855,
+   "logloss": 0.9828
+  },
+  "1.0": {
+   "n": 592,
+   "rps": 0.2124,
+   "brier": 0.5845,
+   "logloss": 0.9813
+  },
+  "1.1": {
+   "n": 592,
+   "rps": 0.2122,
+   "brier": 0.5843,
+   "logloss": 0.9808
+  },
+  "1.2": {
+   "n": 592,
+   "rps": 0.2124,
+   "brier": 0.5847,
+   "logloss": 0.9814
+  }
+ },
+ "gamma": 1.1,
+ "model": {
+  "n": 592,
+  "rps": 0.2122,
+  "brier": 0.5843,
+  "logloss": 0.9808
+ },
+ "model_gamma1_main_draw": {
+  "n": 516,
+  "rps": 0.2112,
+  "brier": 0.5719,
+  "logloss": 0.9631
+ },
+ "model_gamma1_cross_league": {
+  "n": 535,
+  "rps": 0.2116,
+  "brier": 0.583,
+  "logloss": 0.9793
+ },
+ "baseline_base_rates": {
+  "n": 592,
+  "rps": 0.2345,
+  "brier": 0.6306,
+  "logloss": 1.0445
+ },
+ "baseline_no_links": {
+  "n": 592,
+  "rps": 0.2264,
+  "brier": 0.6147,
+  "logloss": 1.0256
+ },
+ "calibration": [
+  {
+   "bin": "0.0-0.1",
+   "n": 27,
+   "pred": 0.078,
+   "obs": 0.074
+  },
+  {
+   "bin": "0.1-0.2",
+   "n": 212,
+   "pred": 0.163,
+   "obs": 0.142
+  },
+  {
+   "bin": "0.2-0.3",
+   "n": 733,
+   "pred": 0.248,
+   "obs": 0.228
+  },
+  {
+   "bin": "0.3-0.4",
+   "n": 309,
+   "pred": 0.351,
+   "obs": 0.382
+  },
+  {
+   "bin": "0.4-0.5",
+   "n": 218,
+   "pred": 0.448,
+   "obs": 0.445
+  },
+  {
+   "bin": "0.5-0.6",
+   "n": 158,
+   "pred": 0.547,
+   "obs": 0.595
+  },
+  {
+   "bin": "0.6-0.7",
+   "n": 81,
+   "pred": 0.646,
+   "obs": 0.691
+  },
+  {
+   "bin": "0.7-0.8",
+   "n": 32,
+   "pred": 0.744,
+   "obs": 0.781
+  },
+  {
+   "bin": "0.8-0.9",
+   "n": 6,
+   "pred": 0.825,
+   "obs": 0.5
+  }
+ ],
+ "wdl_rate": {
+  "pred": [
+   0.441,
+   0.238,
+   0.321
+  ],
+  "obs": [
+   0.481,
+   0.199,
+   0.319
+  ]
+ },
+ "sample": [
+  {
+   "date": "2026-04-30",
+   "comp": "uefa.europa.conf",
+   "main": true,
+   "home": "Shakhtar Donetsk",
+   "away": "Crystal Palace",
+   "score": "1-3",
+   "p": [
+    0.294,
+    0.299,
+    0.407
+   ],
+   "o": 2,
+   "lh": "uefa-only",
+   "la": "eng.1"
+  },
+  {
+   "date": "2026-04-30",
+   "comp": "uefa.europa",
+   "main": true,
+   "home": "Braga",
+   "away": "SC Freiburg",
+   "score": "2-1",
+   "p": [
+    0.487,
+    0.26,
+    0.252
+   ],
+   "o": 0,
+   "lh": "por.1",
+   "la": "ger.1"
+  },
+  {
+   "date": "2026-04-30",
+   "comp": "uefa.europa",
+   "main": true,
+   "home": "Nottingham Forest",
+   "away": "Aston Villa",
+   "score": "1-0",
+   "p": [
+    0.397,
+    0.271,
+    0.332
+   ],
+   "o": 0,
+   "lh": "eng.1",
+   "la": "eng.1"
+  },
+  {
+   "date": "2026-05-05",
+   "comp": "uefa.champions",
+   "main": true,
+   "home": "Arsenal",
+   "away": "Atlético Madrid",
+   "score": "1-0",
+   "p": [
+    0.61,
+    0.219,
+    0.171
+   ],
+   "o": 0,
+   "lh": "eng.1",
+   "la": "esp.1"
+  },
+  {
+   "date": "2026-05-06",
+   "comp": "uefa.champions",
+   "main": true,
+   "home": "Bayern Munich",
+   "away": "Paris Saint-Germain",
+   "score": "1-1",
+   "p": [
+    0.498,
+    0.209,
+    0.293
+   ],
+   "o": 1,
+   "lh": "ger.1",
+   "la": "fra.1"
+  },
+  {
+   "date": "2026-05-07",
+   "comp": "uefa.europa.conf",
+   "main": true,
+   "home": "Crystal Palace",
+   "away": "Shakhtar Donetsk",
+   "score": "2-1",
+   "p": [
+    0.544,
+    0.257,
+    0.199
+   ],
+   "o": 0,
+   "lh": "eng.1",
+   "la": "uefa-only"
+  },
+  {
+   "date": "2026-05-07",
+   "comp": "uefa.europa.conf",
+   "main": true,
+   "home": "Strasbourg",
+   "away": "Rayo Vallecano",
+   "score": "0-1",
+   "p": [
+    0.426,
+    0.255,
+    0.319
+   ],
+   "o": 2,
+   "lh": "fra.1",
+   "la": "esp.1"
+  },
+  {
+   "date": "2026-05-07",
+   "comp": "uefa.europa",
+   "main": true,
+   "home": "Aston Villa",
+   "away": "Nottingham Forest",
+   "score": "4-0",
+   "p": [
+    0.439,
+    0.262,
+    0.299
+   ],
+   "o": 0,
+   "lh": "eng.1",
+   "la": "eng.1"
+  },
+  {
+   "date": "2026-05-07",
+   "comp": "uefa.europa",
+   "main": true,
+   "home": "SC Freiburg",
+   "away": "Braga",
+   "score": "3-1",
+   "p": [
+    0.371,
+    0.271,
+    0.358
+   ],
+   "o": 0,
+   "lh": "ger.1",
+   "la": "por.1"
+  },
+  {
+   "date": "2026-05-20",
+   "comp": "uefa.europa",
+   "main": true,
+   "home": "SC Freiburg",
+   "away": "Aston Villa",
+   "score": "0-3",
+   "p": [
+    0.304,
+    0.256,
+    0.44
+   ],
+   "o": 2,
+   "lh": "ger.1",
+   "la": "eng.1"
+  },
+  {
+   "date": "2026-05-27",
+   "comp": "uefa.europa.conf",
+   "main": true,
+   "home": "Crystal Palace",
+   "away": "Rayo Vallecano",
+   "score": "1-0",
+   "p": [
+    0.501,
+    0.265,
+    0.234
+   ],
+   "o": 0,
+   "lh": "eng.1",
+   "la": "esp.1"
+  },
+  {
+   "date": "2026-05-30",
+   "comp": "uefa.champions",
+   "main": true,
+   "home": "Paris Saint-Germain",
+   "away": "Arsenal",
+   "score": "1-1",
+   "p": [
+    0.391,
+    0.267,
+    0.342
+   ],
+   "o": 1,
+   "lh": "fra.1",
+   "la": "eng.1"
+  }
+ ]
+}

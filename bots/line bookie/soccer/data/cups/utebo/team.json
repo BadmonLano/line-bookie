@@ -1,0 +1,734 @@
+{
+ "team_key": "utebo",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Utebo",
+ "abbrev": "UTB",
+ "espn_team_id": "21723",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Jorge Chanza",
+   "slug": "jorge_chanza",
+   "espn_player_id": "300263",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nono",
+   "slug": "nono",
+   "espn_player_id": "367940",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Pereda Franco",
+   "slug": "adrian_pereda_franco",
+   "espn_player_id": "390042",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Erik Adrian Stoica",
+   "slug": "erik_adrian_stoica",
+   "espn_player_id": "3144378",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Adán",
+   "slug": "jorge_adan",
+   "espn_player_id": "209594",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Meseguer",
+   "slug": "alvaro_meseguer",
+   "espn_player_id": "214687",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Royo",
+   "slug": "royo",
+   "espn_player_id": "240613",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Lasure",
+   "slug": "daniel_lasure",
+   "espn_player_id": "245949",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Rivera",
+   "slug": "david_rivera",
+   "espn_player_id": "413330",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Santiago Berdun",
+   "slug": "david_santiago_berdun",
+   "espn_player_id": "3111252",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Mariano Blas",
+   "slug": "jorge_mariano_blas",
+   "espn_player_id": "3143373",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Marín",
+   "slug": "david_marin",
+   "espn_player_id": "95682",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rabe Gbizie",
+   "slug": "rabe_gbizie",
+   "espn_player_id": "279573",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Llamas",
+   "slug": "carlos_llamas",
+   "espn_player_id": "331587",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Camilo Leiton",
+   "slug": "camilo_leiton",
+   "espn_player_id": "374622",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Tudela",
+   "slug": "javier_tudela",
+   "espn_player_id": "393792",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Bueso Guinot",
+   "slug": "alejandro_bueso_guinot",
+   "espn_player_id": "3127506",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pol Canillo Fort",
+   "slug": "pol_canillo_fort",
+   "espn_player_id": "3143372",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Felipe Rodríguez Portilla",
+   "slug": "adrian_felipe_rodriguez_portilla",
+   "espn_player_id": "5324297",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Suárez",
+   "slug": "diego_suarez",
+   "espn_player_id": "95547",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "William De Camargo",
+   "slug": "william_de_camargo",
+   "espn_player_id": "273394",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Aparicio",
+   "slug": "david_aparicio",
+   "espn_player_id": "311310",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Francisco Viñuela",
+   "slug": "francisco_vinuela",
+   "espn_player_id": "311882",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Barrero",
+   "slug": "alvaro_barrero",
+   "espn_player_id": "354492",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Lyubomirov",
+   "slug": "daniel_lyubomirov",
+   "espn_player_id": "370007",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joel Castillo Ruiz",
+   "slug": "joel_castillo_ruiz",
+   "espn_player_id": "3135776",
+   "current_team": "utebo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Jorge Chanza",
+   "position": "G"
+  },
+  {
+   "name": "Nono",
+   "position": "G"
+  },
+  {
+   "name": "Adrián Pereda Franco",
+   "position": "G"
+  },
+  {
+   "name": "Erik Adrian Stoica",
+   "position": "G"
+  },
+  {
+   "name": "Jorge Adán",
+   "position": "D"
+  },
+  {
+   "name": "Álvaro Meseguer",
+   "position": "D"
+  },
+  {
+   "name": "Royo",
+   "position": "D"
+  },
+  {
+   "name": "Daniel Lasure",
+   "position": "D"
+  },
+  {
+   "name": "David Rivera",
+   "position": "D"
+  },
+  {
+   "name": "David Santiago Berdun",
+   "position": "D"
+  },
+  {
+   "name": "Jorge Mariano Blas",
+   "position": "D"
+  },
+  {
+   "name": "David Marín",
+   "position": "M"
+  },
+  {
+   "name": "Rabe Gbizie",
+   "position": "M"
+  },
+  {
+   "name": "Carlos Llamas",
+   "position": "M"
+  },
+  {
+   "name": "Camilo Leiton",
+   "position": "M"
+  },
+  {
+   "name": "Javier Tudela",
+   "position": "M"
+  },
+  {
+   "name": "Alejandro Bueso Guinot",
+   "position": "M"
+  },
+  {
+   "name": "Pol Canillo Fort",
+   "position": "M"
+  },
+  {
+   "name": "Adrián Felipe Rodríguez Portilla",
+   "position": "M"
+  },
+  {
+   "name": "Diego Suárez",
+   "position": "F"
+  },
+  {
+   "name": "William De Camargo",
+   "position": "F"
+  },
+  {
+   "name": "David Aparicio",
+   "position": "F"
+  },
+  {
+   "name": "Francisco Viñuela",
+   "position": "F"
+  },
+  {
+   "name": "Álvaro Barrero",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Lyubomirov",
+   "position": "F"
+  },
+  {
+   "name": "Joel Castillo Ruiz",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4767,
+  "def": 2.0976,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Utebo",
+  "built": "2026-11-12T19:06:04.754188-05:00"
+ },
+ "key_players": [
+  "Jorge Adán",
+  "Álvaro Meseguer",
+  "Royo"
+ ],
+ "keeper": "Jorge Chanza",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:06:05.792915-05:00"
+}

@@ -1,0 +1,123 @@
+{
+  "name": "Sandro Mamukelashvili",
+  "slug": "sandro_mamukelashvili",
+  "espn_player_id": null,
+  "nba_player_id": 1630572,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.598152+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.181,
+      "ts_pct": 0.637,
+      "efg_pct": 0.614,
+      "ast_pct": 0.123,
+      "reb_pct": 0.111,
+      "oreb_pct": 0.06,
+      "dreb_pct": 0.163,
+      "pie": 0.123,
+      "off_rating": 114.9,
+      "def_rating": 109.7,
+      "net_rating": 5.3,
+      "pace": 101.19,
+      "tov_pct": 7.3
+    },
+    "averages": {
+      "gp": 80,
+      "min": 21.9,
+      "pts": 11.2,
+      "reb": 4.9,
+      "ast": 1.9,
+      "fga": 7.9,
+      "fgm": 4.1,
+      "tpa": 3.7,
+      "tpm": 1.4,
+      "fta": 2.0,
+      "ftm": 1.5,
+      "tov": 0.8,
+      "stl": 0.8,
+      "blk": 0.5
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 21.9,
+          "std": null,
+          "n": 80,
+          "source": "2025-26 stint with raptors"
+        },
+        "fga": {
+          "mean": 7.9,
+          "std": null,
+          "n": 80,
+          "source": "2025-26 stint with raptors"
+        },
+        "tpa": {
+          "mean": 3.7,
+          "std": null,
+          "n": 80,
+          "source": "2025-26 stint with raptors"
+        },
+        "pts": {
+          "mean": 11.2,
+          "std": null,
+          "n": 80,
+          "source": "2025-26 stint with raptors"
+        },
+        "reb": {
+          "mean": 4.9,
+          "std": null,
+          "n": 80,
+          "source": "2025-26 stint with raptors"
+        },
+        "ast": {
+          "mean": 1.9,
+          "std": null,
+          "n": 80,
+          "source": "2025-26 stint with raptors"
+        },
+        "tpm": {
+          "mean": 1.4,
+          "std": null,
+          "n": 80,
+          "source": "2025-26 stint with raptors"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612761 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.598152+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.598152+00:00",
+  "season_team_abbr": "TOR",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "raptors",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:49.302691+00:00"
+  }
+}

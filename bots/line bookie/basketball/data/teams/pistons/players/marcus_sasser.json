@@ -1,0 +1,123 @@
+{
+  "name": "Marcus Sasser",
+  "slug": "marcus_sasser",
+  "espn_player_id": null,
+  "nba_player_id": 1631204,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.589145+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.197,
+      "ts_pct": 0.533,
+      "efg_pct": 0.514,
+      "ast_pct": 0.217,
+      "reb_pct": 0.044,
+      "oreb_pct": 0.016,
+      "dreb_pct": 0.07,
+      "pie": 0.078,
+      "off_rating": 116.4,
+      "def_rating": 103.1,
+      "net_rating": 13.4,
+      "pace": 101.68,
+      "tov_pct": 10.7
+    },
+    "averages": {
+      "gp": 38,
+      "min": 12.0,
+      "pts": 5.2,
+      "reb": 1.0,
+      "ast": 2.0,
+      "fga": 4.7,
+      "fgm": 1.8,
+      "tpa": 2.8,
+      "tpm": 1.2,
+      "fta": 0.5,
+      "ftm": 0.4,
+      "tov": 0.8,
+      "stl": 0.5,
+      "blk": 0.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 12.0,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pistons"
+        },
+        "fga": {
+          "mean": 4.7,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pistons"
+        },
+        "tpa": {
+          "mean": 2.8,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pistons"
+        },
+        "pts": {
+          "mean": 5.2,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pistons"
+        },
+        "reb": {
+          "mean": 1.0,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pistons"
+        },
+        "ast": {
+          "mean": 2.0,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pistons"
+        },
+        "tpm": {
+          "mean": 1.2,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with pistons"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612765 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.589145+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.589145+00:00",
+  "season_team_abbr": "DET",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "pistons",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:40.876469+00:00"
+  }
+}

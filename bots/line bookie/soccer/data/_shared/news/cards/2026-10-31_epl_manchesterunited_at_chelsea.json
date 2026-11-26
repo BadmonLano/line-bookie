@@ -1,0 +1,398 @@
+{
+ "fixture": {
+  "event_id": "401879248",
+  "league": "epl",
+  "code": "eng.1",
+  "tip": "2026-10-31T12:30:00+00:00",
+  "hours_to_tip": 1.88,
+  "et_date": "2026-10-31",
+  "home": "Chelsea",
+  "away": "Manchester United",
+  "home_id": "363",
+  "away_id": "360"
+ },
+ "generated_at": "2026-10-31T06:37:12-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "lineup",
+   "status": "verified",
+   "claim": "Premier League live updates: Chelsea host Man United in early matchup",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T09:53:43+00:00",
+   "verify": {
+    "age_h": 0.7,
+    "window_h": 21.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50319491/premier-league-live-updates-chelsea-manchester-united-manchester-city-tottenham",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Transfer rumors, news: Man United to replace Fernandes with Fermin?",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T09:44:39+00:00",
+   "verify": {
+    "age_h": 0.9,
+    "window_h": 37.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50334181/transfer-rumors-news-man-united-replace-bruno-fernandes-fermin-lopez",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Andrey Santos names Man United player who impressed him in Chelsea clash",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T08:01:14+00:00",
+   "verify": {
+    "age_h": 2.6,
+    "window_h": 37.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50327080/andrey-santos-names-man-united-player-impressed-chelsea-clash",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "manager",
+   "status": "verified",
+   "claim": "Michael Carrick: 'Hard truths' have been shared amid Man United slump",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:31:03+00:00",
+   "verify": {
+    "age_h": 12.1,
+    "window_h": 337.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50329748/man-united-michael-carrick-coach-players-talks",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Burley: Alonso and Carrick both under pressure ahead of Man United-Chelsea clash",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:00:40+00:00",
+   "verify": {
+    "age_h": 12.6,
+    "window_h": 37.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50331086/alonso-carrick-pressure-ahead-man-united-chelsea-clash",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "lineup",
+   "status": "verified",
+   "claim": "Virgil van Dijk: Liverpool must 'take that risk' under Andoni Iraola playing style",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:30:15+00:00",
+   "verify": {
+    "age_h": 17.1,
+    "window_h": 21.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50329062/virgil-van-dijk-liverpool-take-risk-andoni-iraola-playstyle",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Are Man City fans right about a Premier League 'Red Cartel' that's out to get them?",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:01:38+00:00",
+   "verify": {
+    "age_h": 17.6,
+    "window_h": 31.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50321217/man-city-premier-league-red-cartel-allegation-liverpool-man-united-arsenal",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Chelsea boss Xabi Alonso: 'No discussion' over Estêvão loan move",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:57:29+00:00",
+   "verify": {
+    "age_h": 18.7,
+    "window_h": 37.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50328614/chelsea-boss-xabi-alonso-no-discussion-estevao-loan-move",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "manager",
+   "status": "verified",
+   "claim": "Youri Tielemans backs Michael Carrick at Man United: 'We don't want a big change'",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T14:51:45+00:00",
+   "verify": {
+    "age_h": 19.8,
+    "window_h": 337.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50328168/youri-tielemans-backs-michael-carrick-man-united-want-big-change",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Global power ranking: The top 20 soccer teams in the world, ranked!",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:06:05+00:00",
+   "verify": {
+    "age_h": 22.5,
+    "window_h": 37.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Man United Munich air disaster memorial vandalised",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T08:56:03+00:00",
+   "verify": {
+    "age_h": 25.7,
+    "window_h": 37.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50326324/man-united-munich-air-disaster-memorial-vandalised",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Nicol: Carrick only at Manchester United because club has no solution",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T23:22:48+00:00",
+   "verify": {
+    "age_h": 35.2,
+    "window_h": 37.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50323003/carrick-only-manchester-united-club-no-solution",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "manager",
+   "status": "verified",
+   "claim": "Michael Carrick: Bruno Fernandes retains Man United captaincy",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T16:09:48+00:00",
+   "verify": {
+    "age_h": 42.5,
+    "window_h": 337.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50318019/bruno-fernandes-man-united-captaincy-michael-carrick",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "manager",
+   "status": "verified",
+   "claim": "Michael Carrick: 'Not surprised' to still be Man United manager",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T16:10:40+00:00",
+   "verify": {
+    "age_h": 42.4,
+    "window_h": 337.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50318018/michael-carrick-not-surprised-man-united-manager",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "manager",
+   "status": "verified",
+   "claim": "Man United's Michael Carrick and Bruno Fernandes hold 'clear-the-air' talks - reports",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T16:57:15+00:00",
+   "verify": {
+    "age_h": 65.7,
+    "window_h": 337.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50306999/michael-carrick-bruno-fernandes-man-united-clear-air-talks-reports",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "manager",
+   "status": "verified",
+   "claim": "Michael Carrick to lead Man United vs. Chelsea amid uncertain future - sources",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T12:56:50+00:00",
+   "verify": {
+    "age_h": 93.7,
+    "window_h": 337.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50296572/carrick-lead-man-united-chelsea-uncertain-future-sources",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "manager",
+   "status": "verified",
+   "claim": "Man United tight-lipped with Carrick back at Carrington on Tuesday",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-27T11:20:34+00:00",
+   "verify": {
+    "age_h": 95.3,
+    "window_h": 337.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50287797/man-united-michael-carrick-pressure-carrington-omar-berrada-jason-wilcox",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "derby",
+   "status": "verified",
+   "claim": "Real Madrid best Barça in brilliant Clásico; Man United mess deepens; Spurs win again",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-26T13:04:26+00:00",
+   "verify": {
+    "age_h": 117.5,
+    "window_h": 721.9,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50284670/marcotti-musings-analysis-clasico-real-madrid-barcelona-man-united-carrick-tottenham-chelsea",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 31
+}

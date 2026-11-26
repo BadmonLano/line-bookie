@@ -1,0 +1,1638 @@
+{
+ "team_key": "stars",
+ "display_name": "Dallas Stars",
+ "abbrev": "DAL",
+ "espn_team_id": "9",
+ "conference": "Western Conference",
+ "division": "Central Division",
+ "division_key": "central_division",
+ "location": "Dallas",
+ "roster_size": 30,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891782",
+   "week": null,
+   "date_utc": "2026-10-03T01:00Z",
+   "name": "St. Louis Blues at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "4",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892438",
+   "week": null,
+   "date_utc": "2026-10-04T00:00Z",
+   "name": "Dallas Stars at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892448",
+   "week": null,
+   "date_utc": "2026-10-06T00:00Z",
+   "name": "San Jose Sharks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892458",
+   "week": null,
+   "date_utc": "2026-10-08T23:00Z",
+   "name": "Dallas Stars at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892475",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Dallas Stars at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892498",
+   "week": null,
+   "date_utc": "2026-10-14T00:45Z",
+   "name": "Colorado Avalanche at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892505",
+   "week": null,
+   "date_utc": "2026-10-15T00:30Z",
+   "name": "Dallas Stars at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "3",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892528",
+   "week": null,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "Dallas Stars at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892545",
+   "week": null,
+   "date_utc": "2026-10-21T00:00Z",
+   "name": "Boston Bruins at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892559",
+   "week": null,
+   "date_utc": "2026-10-23T00:00Z",
+   "name": "Winnipeg Jets at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892579",
+   "week": null,
+   "date_utc": "2026-10-25T22:00Z",
+   "name": "New York Islanders at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892590",
+   "week": null,
+   "date_utc": "2026-10-28T00:00Z",
+   "name": "New Jersey Devils at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892606",
+   "week": null,
+   "date_utc": "2026-10-30T00:00Z",
+   "name": "Montreal Canadiens at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892622",
+   "week": null,
+   "date_utc": "2026-11-01T00:00Z",
+   "name": "Columbus Blue Jackets at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892640",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Dallas Stars at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892655",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Dallas Stars at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892669",
+   "week": null,
+   "date_utc": "2026-11-08T01:00Z",
+   "name": "San Jose Sharks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892703",
+   "week": null,
+   "date_utc": "2026-11-13T01:00Z",
+   "name": "Winnipeg Jets at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892717",
+   "week": null,
+   "date_utc": "2026-11-15T01:00Z",
+   "name": "Buffalo Sabres at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892722",
+   "week": null,
+   "date_utc": "2026-11-16T01:00Z",
+   "name": "Florida Panthers at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892737",
+   "week": null,
+   "date_utc": "2026-11-18T03:00Z",
+   "name": "Dallas Stars at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892753",
+   "week": null,
+   "date_utc": "2026-11-20T03:00Z",
+   "name": "Dallas Stars at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892771",
+   "week": null,
+   "date_utc": "2026-11-23T00:00Z",
+   "name": "Pittsburgh Penguins at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892790",
+   "week": null,
+   "date_utc": "2026-11-26T01:00Z",
+   "name": "Nashville Predators at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892798",
+   "week": null,
+   "date_utc": "2026-11-27T19:00Z",
+   "name": "Dallas Stars at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892819",
+   "week": null,
+   "date_utc": "2026-11-29T01:00Z",
+   "name": "Utah Mammoth at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892837",
+   "week": null,
+   "date_utc": "2026-12-02T02:40Z",
+   "name": "Dallas Stars at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892852",
+   "week": null,
+   "date_utc": "2026-12-04T03:00Z",
+   "name": "Dallas Stars at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892870",
+   "week": null,
+   "date_utc": "2026-12-06T03:00Z",
+   "name": "Dallas Stars at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892892",
+   "week": null,
+   "date_utc": "2026-12-10T00:30Z",
+   "name": "Toronto Maple Leafs at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KDFI",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892918",
+   "week": null,
+   "date_utc": "2026-12-13T01:00Z",
+   "name": "St. Louis Blues at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Blues App",
+    "BN+"
+   ]
+  },
+  {
+   "event_id": "401892941",
+   "week": null,
+   "date_utc": "2026-12-16T02:30Z",
+   "name": "Washington Capitals at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892952",
+   "week": null,
+   "date_utc": "2026-12-18T01:00Z",
+   "name": "Dallas Stars at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892968",
+   "week": null,
+   "date_utc": "2026-12-20T00:00Z",
+   "name": "Dallas Stars at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892973",
+   "week": null,
+   "date_utc": "2026-12-20T23:00Z",
+   "name": "Dallas Stars at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401892990",
+   "week": null,
+   "date_utc": "2026-12-23T01:00Z",
+   "name": "Calgary Flames at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)",
+    "KDFW 4"
+   ]
+  },
+  {
+   "event_id": "401893008",
+   "week": null,
+   "date_utc": "2026-12-28T00:00Z",
+   "name": "Dallas Stars at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893020",
+   "week": null,
+   "date_utc": "2026-12-30T00:00Z",
+   "name": "Dallas Stars at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893041",
+   "week": null,
+   "date_utc": "2027-01-01T02:00Z",
+   "name": "New York Rangers at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893056",
+   "week": null,
+   "date_utc": "2027-01-03T01:00Z",
+   "name": "Chicago Blackhawks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893069",
+   "week": null,
+   "date_utc": "2027-01-05T01:00Z",
+   "name": "Detroit Red Wings at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893085",
+   "week": null,
+   "date_utc": "2027-01-07T03:00Z",
+   "name": "Dallas Stars at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893099",
+   "week": null,
+   "date_utc": "2027-01-09T03:00Z",
+   "name": "Dallas Stars at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893110",
+   "week": null,
+   "date_utc": "2027-01-10T02:00Z",
+   "name": "Dallas Stars at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893126",
+   "week": null,
+   "date_utc": "2027-01-13T01:00Z",
+   "name": "Ottawa Senators at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KDFW 4",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893135",
+   "week": null,
+   "date_utc": "2027-01-15T00:00Z",
+   "name": "Dallas Stars at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893146",
+   "week": null,
+   "date_utc": "2027-01-16T00:00Z",
+   "name": "Dallas Stars at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893165",
+   "week": null,
+   "date_utc": "2027-01-17T23:00Z",
+   "name": "Dallas Stars at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893179",
+   "week": null,
+   "date_utc": "2027-01-20T00:00Z",
+   "name": "Dallas Stars at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893188",
+   "week": null,
+   "date_utc": "2027-01-21T00:30Z",
+   "name": "Dallas Stars at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401893202",
+   "week": null,
+   "date_utc": "2027-01-23T01:00Z",
+   "name": "Colorado Avalanche at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893218",
+   "week": null,
+   "date_utc": "2027-01-24T22:00Z",
+   "name": "Dallas Stars at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Altitude Sports"
+   ]
+  },
+  {
+   "event_id": "401893235",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "Anaheim Ducks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893246",
+   "week": null,
+   "date_utc": "2027-01-29T01:00Z",
+   "name": "Vancouver Canucks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)",
+    "KDFW 4"
+   ]
+  },
+  {
+   "event_id": "401893267",
+   "week": null,
+   "date_utc": "2027-01-31T02:00Z",
+   "name": "Dallas Stars at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTP"
+   ]
+  },
+  {
+   "event_id": "401893288",
+   "week": null,
+   "date_utc": "2027-02-09T01:00Z",
+   "name": "Los Angeles Kings at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KDFI",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893299",
+   "week": null,
+   "date_utc": "2027-02-13T00:00Z",
+   "name": "Dallas Stars at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893307",
+   "week": null,
+   "date_utc": "2027-02-13T23:00Z",
+   "name": "Dallas Stars at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893335",
+   "week": null,
+   "date_utc": "2027-02-17T01:00Z",
+   "name": "Minnesota Wild at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTC"
+   ]
+  },
+  {
+   "event_id": "401893349",
+   "week": null,
+   "date_utc": "2027-02-19T02:00Z",
+   "name": "Philadelphia Flyers at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401891813",
+   "week": null,
+   "date_utc": "2027-02-21T01:00Z",
+   "name": "Vegas Golden Knights at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "AT&T Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893388",
+   "week": null,
+   "date_utc": "2027-02-24T01:00Z",
+   "name": "Vancouver Canucks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893401",
+   "week": null,
+   "date_utc": "2027-02-26T01:00Z",
+   "name": "Tampa Bay Lightning at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893411",
+   "week": null,
+   "date_utc": "2027-02-27T20:00Z",
+   "name": "Edmonton Oilers at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893426",
+   "week": null,
+   "date_utc": "2027-03-01T02:00Z",
+   "name": "Dallas Stars at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893442",
+   "week": null,
+   "date_utc": "2027-03-04T01:00Z",
+   "name": "Minnesota Wild at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL",
+    "KSTC"
+   ]
+  },
+  {
+   "event_id": "401893455",
+   "week": null,
+   "date_utc": "2027-03-06T00:00Z",
+   "name": "Dallas Stars at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports Phil"
+   ]
+  },
+  {
+   "event_id": "401893466",
+   "week": null,
+   "date_utc": "2027-03-07T00:00Z",
+   "name": "Dallas Stars at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "DSN"
+   ]
+  },
+  {
+   "event_id": "401893481",
+   "week": null,
+   "date_utc": "2027-03-09T00:30Z",
+   "name": "Dallas Stars at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)",
+    "KDFW 4"
+   ]
+  },
+  {
+   "event_id": "401893497",
+   "week": null,
+   "date_utc": "2027-03-11T01:00Z",
+   "name": "Anaheim Ducks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KCOP"
+   ]
+  },
+  {
+   "event_id": "401893522",
+   "week": null,
+   "date_utc": "2027-03-14T02:00Z",
+   "name": "Dallas Stars at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABTV"
+   ]
+  },
+  {
+   "event_id": "401893533",
+   "week": null,
+   "date_utc": "2027-03-16T01:00Z",
+   "name": "Dallas Stars at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893548",
+   "week": null,
+   "date_utc": "2027-03-18T01:30Z",
+   "name": "Dallas Stars at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893568",
+   "week": null,
+   "date_utc": "2027-03-20T19:30Z",
+   "name": "Dallas Stars at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893592",
+   "week": null,
+   "date_utc": "2027-03-24T00:00Z",
+   "name": "Carolina Hurricanes at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CARNHL"
+   ]
+  },
+  {
+   "event_id": "401893607",
+   "week": null,
+   "date_utc": "2027-03-25T23:00Z",
+   "name": "Dallas Stars at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KDFI",
+    "Prime Video (Local)"
+   ]
+  },
+  {
+   "event_id": "401893629",
+   "week": null,
+   "date_utc": "2027-03-28T00:00Z",
+   "name": "Nashville Predators at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893647",
+   "week": null,
+   "date_utc": "2027-03-31T00:00Z",
+   "name": "Calgary Flames at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Prime Video (Local)",
+    "KDFW 4"
+   ]
+  },
+  {
+   "event_id": "401893665",
+   "week": null,
+   "date_utc": "2027-04-03T00:00Z",
+   "name": "Dallas Stars at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MINNHL"
+   ]
+  },
+  {
+   "event_id": "401893673",
+   "week": null,
+   "date_utc": "2027-04-03T22:00Z",
+   "name": "Chicago Blackhawks at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893690",
+   "week": null,
+   "date_utc": "2027-04-06T00:00Z",
+   "name": "Seattle Kraken at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "KONG"
+   ]
+  },
+  {
+   "event_id": "401893706",
+   "week": null,
+   "date_utc": "2027-04-08T01:00Z",
+   "name": "Dallas Stars at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893719",
+   "week": null,
+   "date_utc": "2027-04-10T00:00Z",
+   "name": "Utah Mammoth at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893728",
+   "week": null,
+   "date_utc": "2027-04-10T23:00Z",
+   "name": "Dallas Stars at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

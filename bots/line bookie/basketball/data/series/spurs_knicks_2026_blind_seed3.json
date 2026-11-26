@@ -1,0 +1,2332 @@
+{
+ "a": "spurs",
+ "b": "knicks",
+ "season": 2026,
+ "mode": "blind",
+ "coaches": {
+  "spurs": "heuristic",
+  "knicks": "heuristic"
+ },
+ "wins": {
+  "spurs": 4,
+  "knicks": 2
+ },
+ "games": [
+  {
+   "home": "spurs",
+   "away": "knicks",
+   "score": {
+    "home": 109,
+    "away": 112
+   },
+   "margin": -3,
+   "total": 221,
+   "winner": "knicks",
+   "quarters": [
+    {
+     "home": 28,
+     "away": 29
+    },
+    {
+     "home": 27,
+     "away": 25
+    },
+    {
+     "home": 27,
+     "away": 22
+    },
+    {
+     "home": 27,
+     "away": 36
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 2,
+    "away": 2
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "8:00",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "down 6, outscored by 8 since the last stoppage: hunt threes, ball to Devin Vassell"
+    },
+    {
+     "q": 2,
+     "clock": "10:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "0, no change"
+    },
+    {
+     "q": 3,
+     "clock": "7:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "-3, no change"
+    },
+    {
+     "q": 4,
+     "clock": "4:30",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "0, no change"
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 24.0,
+     "reb": 2.0,
+     "ast": 3.0,
+     "fgm": 9.0,
+     "fga": 12.0,
+     "fg_pct": 75,
+     "tpm": 6.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 20.0,
+     "reb": 4.0,
+     "ast": 3.0,
+     "fgm": 9.0,
+     "fga": 13.0,
+     "fg_pct": 69,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 19.0,
+     "reb": 9.0,
+     "ast": 5.0,
+     "fgm": 8.0,
+     "fga": 15.0,
+     "fg_pct": 53,
+     "tpm": 3.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 14.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 5.0,
+     "fga": 6.0,
+     "fg_pct": 83,
+     "tpm": 4.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 12.0,
+     "reb": 7.0,
+     "ast": 2.0,
+     "fgm": 5.0,
+     "fga": 11.0,
+     "fg_pct": 45,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 9.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 10.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 6.0,
+     "reb": 4.0,
+     "ast": 2.0,
+     "fgm": 3.0,
+     "fga": 7.0,
+     "fg_pct": 43,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 3.0,
+     "reb": 1.0,
+     "ast": 2.0,
+     "fgm": 1.0,
+     "fga": 2.0,
+     "fg_pct": 50,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 2.0,
+     "reb": 1.0,
+     "ast": 1.0,
+     "fgm": 1.0,
+     "fga": 1.0,
+     "fg_pct": 100,
+     "tpm": 0.0,
+     "tpa": 0.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 21.0,
+     "reb": 5.0,
+     "ast": 1.0,
+     "fgm": 10.0,
+     "fga": 15.0,
+     "fg_pct": 67,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 19.0,
+     "reb": 4.0,
+     "ast": 7.0,
+     "fgm": 9.0,
+     "fga": 20.0,
+     "fg_pct": 45,
+     "tpm": 1.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 14.0,
+     "reb": 4.0,
+     "ast": 4.0,
+     "fgm": 6.0,
+     "fga": 11.0,
+     "fg_pct": 55,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 14.0,
+     "reb": 6.0,
+     "ast": 5.0,
+     "fgm": 7.0,
+     "fga": 14.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 14.0,
+     "reb": 0.0,
+     "ast": 5.0,
+     "fgm": 5.0,
+     "fga": 7.0,
+     "fg_pct": 71,
+     "tpm": 4.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 11.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 4.0,
+     "fga": 6.0,
+     "fg_pct": 67,
+     "tpm": 3.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 10.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 5.0,
+     "fga": 6.0,
+     "fg_pct": 83,
+     "tpm": 0.0,
+     "tpa": 0.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 5.0,
+     "reb": 3.0,
+     "ast": 3.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 4.0,
+     "reb": 8.0,
+     "ast": 0.0,
+     "fgm": 2.0,
+     "fga": 2.0,
+     "fg_pct": 100,
+     "tpm": 0.0,
+     "tpa": 0.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.12,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "devinvassell": 1.2
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Misc": 4,
+     "OffRebound": 4,
+     "PRBallHandler": 9,
+     "Spotup": 20,
+     "Isolation": 9,
+     "Handoff": 8,
+     "Cut": 9,
+     "Transition": 11,
+     "OffScreen": 3
+    },
+    "away": {
+     "Handoff": 4,
+     "Cut": 3,
+     "Transition": 16,
+     "Postup": 6,
+     "PRBallHandler": 10,
+     "PRRollman": 3,
+     "Spotup": 20,
+     "OffScreen": 5,
+     "Isolation": 7,
+     "OffRebound": 4,
+     "Misc": 6
+    }
+   },
+   "game_no": 1,
+   "pregame_dials": {
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "pregame_notes": {
+    "spurs": "no context signal; all dials neutral",
+    "knicks": "no context signal; all dials neutral"
+   },
+   "series_score_before": "spurs 0 - 0 knicks"
+  },
+  {
+   "home": "spurs",
+   "away": "knicks",
+   "score": {
+    "home": 108,
+    "away": 103
+   },
+   "margin": 5,
+   "total": 211,
+   "winner": "spurs",
+   "quarters": [
+    {
+     "home": 34,
+     "away": 22
+    },
+    {
+     "home": 24,
+     "away": 22
+    },
+    {
+     "home": 21,
+     "away": 26
+    },
+    {
+     "home": 29,
+     "away": 33
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 4,
+    "away": 5
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "5:30",
+     "side": "away",
+     "outscored_by": 10,
+     "note": "down 8, outscored by 10 since the last stoppage: hunt threes, ball to OG Anunoby"
+    },
+    {
+     "q": 1,
+     "clock": "1:00",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "down 14, outscored by 9 since the last stoppage: hunt threes, ball to Jordan Clarkson"
+    },
+    {
+     "q": 2,
+     "clock": "4:30",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "down 14, outscored by 9 since the last stoppage: hunt threes, ball to Mikal Bridges"
+    },
+    {
+     "q": 2,
+     "clock": "1:00",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "down 20, outscored by 9 since the last stoppage: hunt threes, ball to Mikal Bridges"
+    },
+    {
+     "q": 3,
+     "clock": "11:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "up 12: shorten it, value the ball"
+    },
+    {
+     "q": 3,
+     "clock": "8:30",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "down 21, outscored by 9 since the last stoppage: hunt threes, ball to Mikal Bridges"
+    },
+    {
+     "q": 3,
+     "clock": "6:00",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "up 13: shorten it, value the ball"
+    },
+    {
+     "q": 4,
+     "clock": "11:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "+7, no change"
+    },
+    {
+     "q": 4,
+     "clock": "7:00",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "-1, no change"
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 35.0,
+     "reb": 12.0,
+     "ast": 3.0,
+     "fgm": 15.0,
+     "fga": 26.0,
+     "fg_pct": 58,
+     "tpm": 5.0,
+     "tpa": 10.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 19.0,
+     "reb": 0.0,
+     "ast": 6.0,
+     "fgm": 9.0,
+     "fga": 14.0,
+     "fg_pct": 64,
+     "tpm": 1.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 15.0,
+     "reb": 3.0,
+     "ast": 2.0,
+     "fgm": 6.0,
+     "fga": 10.0,
+     "fg_pct": 60,
+     "tpm": 3.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 12.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 6.0,
+     "fga": 9.0,
+     "fg_pct": 67,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 8.0,
+     "reb": 4.0,
+     "ast": 6.0,
+     "fgm": 4.0,
+     "fga": 9.0,
+     "fg_pct": 44,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 8.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 3.0,
+     "fga": 3.0,
+     "fg_pct": 100,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 5.0,
+     "reb": 6.0,
+     "ast": 2.0,
+     "fgm": 2.0,
+     "fga": 6.0,
+     "fg_pct": 33,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 4.0,
+     "reb": 5.0,
+     "ast": 3.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 2.0,
+     "reb": 5.0,
+     "ast": 2.0,
+     "fgm": 1.0,
+     "fga": 4.0,
+     "fg_pct": 25,
+     "tpm": 0.0,
+     "tpa": 2.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 18.0,
+     "reb": 1.0,
+     "ast": 4.0,
+     "fgm": 8.0,
+     "fga": 17.0,
+     "fg_pct": 47,
+     "tpm": 2.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 15.0,
+     "reb": 7.0,
+     "ast": 0.0,
+     "fgm": 6.0,
+     "fga": 11.0,
+     "fg_pct": 55,
+     "tpm": 3.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 15.0,
+     "reb": 2.0,
+     "ast": 5.0,
+     "fgm": 6.0,
+     "fga": 10.0,
+     "fg_pct": 60,
+     "tpm": 3.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 14.0,
+     "reb": 13.0,
+     "ast": 2.0,
+     "fgm": 7.0,
+     "fga": 12.0,
+     "fg_pct": 58,
+     "tpm": 0.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 14.0,
+     "reb": 2.0,
+     "ast": 0.0,
+     "fgm": 5.0,
+     "fga": 9.0,
+     "fg_pct": 56,
+     "tpm": 4.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 7.0,
+     "reb": 2.0,
+     "ast": 6.0,
+     "fgm": 3.0,
+     "fga": 6.0,
+     "fg_pct": 50,
+     "tpm": 1.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 7.0,
+     "reb": 2.0,
+     "ast": 5.0,
+     "fgm": 3.0,
+     "fga": 4.0,
+     "fg_pct": 75,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 7.0,
+     "reb": 2.0,
+     "ast": 3.0,
+     "fgm": 3.0,
+     "fga": 8.0,
+     "fg_pct": 38,
+     "tpm": 1.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 6.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 2.0,
+     "tpa": 3.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 0.92,
+     "tov_mult": 0.95,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.12,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "mikalbridges": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Handoff": 6,
+     "Transition": 19,
+     "Spotup": 19,
+     "Misc": 7,
+     "PRRollman": 8,
+     "OffScreen": 1,
+     "PRBallHandler": 7,
+     "OffRebound": 5,
+     "Isolation": 6,
+     "Cut": 2,
+     "Postup": 4
+    },
+    "away": {
+     "Spotup": 26,
+     "PRBallHandler": 9,
+     "OffRebound": 6,
+     "Transition": 16,
+     "PRRollman": 6,
+     "Handoff": 2,
+     "OffScreen": 2,
+     "Postup": 2,
+     "Isolation": 3,
+     "Misc": 6,
+     "Cut": 2
+    }
+   },
+   "game_no": 2,
+   "pregame_dials": {
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "pregame_notes": {
+    "spurs": "no context signal; all dials neutral",
+    "knicks": "no context signal; all dials neutral"
+   },
+   "series_score_before": "spurs 0 - 1 knicks"
+  },
+  {
+   "home": "knicks",
+   "away": "spurs",
+   "score": {
+    "home": 111,
+    "away": 94
+   },
+   "margin": 17,
+   "total": 205,
+   "winner": "knicks",
+   "quarters": [
+    {
+     "home": 25,
+     "away": 18
+    },
+    {
+     "home": 35,
+     "away": 27
+    },
+    {
+     "home": 25,
+     "away": 29
+    },
+    {
+     "home": 26,
+     "away": 20
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 2,
+    "away": 5
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "6:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "down 8, outscored by 8 since the last stoppage: hunt threes, ball to Victor Wembanyama"
+    },
+    {
+     "q": 2,
+     "clock": "11:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "down 10, outscored by 8 since the last stoppage: hunt threes, ball to Victor Wembanyama"
+    },
+    {
+     "q": 2,
+     "clock": "7:30",
+     "side": "away",
+     "outscored_by": 10,
+     "note": "down 18, outscored by 10 since the last stoppage: hunt threes, ball to Victor Wembanyama"
+    },
+    {
+     "q": 2,
+     "clock": "0:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "up 15: shorten it, value the ball"
+    },
+    {
+     "q": 3,
+     "clock": "0:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "up 11: shorten it, value the ball"
+    },
+    {
+     "q": 4,
+     "clock": "7:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "down 15, outscored by 8 since the last stoppage: hunt threes, ball to Victor Wembanyama"
+    },
+    {
+     "q": 4,
+     "clock": "3:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "down 21, outscored by 8 since the last stoppage: hunt threes, ball to Victor Wembanyama"
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 23.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 9.0,
+     "fga": 12.0,
+     "fg_pct": 75,
+     "tpm": 5.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 20.0,
+     "reb": 6.0,
+     "ast": 1.0,
+     "fgm": 8.0,
+     "fga": 19.0,
+     "fg_pct": 42,
+     "tpm": 4.0,
+     "tpa": 11.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 19.0,
+     "reb": 6.0,
+     "ast": 1.0,
+     "fgm": 8.0,
+     "fga": 12.0,
+     "fg_pct": 67,
+     "tpm": 3.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 18.0,
+     "reb": 6.0,
+     "ast": 3.0,
+     "fgm": 8.0,
+     "fga": 13.0,
+     "fg_pct": 62,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 13.0,
+     "reb": 5.0,
+     "ast": 7.0,
+     "fgm": 6.0,
+     "fga": 16.0,
+     "fg_pct": 38,
+     "tpm": 1.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 7.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 3.0,
+     "fga": 5.0,
+     "fg_pct": 60,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 7.0,
+     "reb": 5.0,
+     "ast": 2.0,
+     "fgm": 3.0,
+     "fga": 4.0,
+     "fg_pct": 75,
+     "tpm": 1.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 2.0,
+     "reb": 3.0,
+     "ast": 2.0,
+     "fgm": 1.0,
+     "fga": 4.0,
+     "fg_pct": 25,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 2.0,
+     "reb": 2.0,
+     "ast": 2.0,
+     "fgm": 1.0,
+     "fga": 2.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 0.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 44.0,
+     "reb": 7.0,
+     "ast": 0.0,
+     "fgm": 20.0,
+     "fga": 32.0,
+     "fg_pct": 62,
+     "tpm": 4.0,
+     "tpa": 11.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 10.0,
+     "reb": 5.0,
+     "ast": 6.0,
+     "fgm": 4.0,
+     "fga": 12.0,
+     "fg_pct": 33,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 10.0,
+     "reb": 5.0,
+     "ast": 3.0,
+     "fgm": 5.0,
+     "fga": 8.0,
+     "fg_pct": 62,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 10.0,
+     "reb": 0.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 6.0,
+     "fg_pct": 67,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 10.0,
+     "reb": 6.0,
+     "ast": 2.0,
+     "fgm": 5.0,
+     "fga": 9.0,
+     "fg_pct": 56,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 5.0,
+     "reb": 1.0,
+     "ast": 3.0,
+     "fgm": 2.0,
+     "fga": 7.0,
+     "fg_pct": 29,
+     "tpm": 1.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 3.0,
+     "reb": 7.0,
+     "ast": 1.0,
+     "fgm": 1.0,
+     "fga": 3.0,
+     "fg_pct": 33,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 2.0,
+     "reb": 3.0,
+     "ast": 2.0,
+     "fgm": 1.0,
+     "fga": 2.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 0.0,
+     "reb": 6.0,
+     "ast": 2.0,
+     "fgm": 0.0,
+     "fga": 1.0,
+     "fg_pct": 0,
+     "tpm": 0.0,
+     "tpa": 0.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 0.92,
+     "tov_mult": 0.95,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.12,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "victorwembanyama": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Isolation": 3,
+     "PRBallHandler": 18,
+     "OffScreen": 1,
+     "Misc": 4,
+     "Spotup": 24,
+     "Transition": 17,
+     "OffRebound": 5,
+     "Postup": 4,
+     "PRRollman": 5,
+     "Cut": 4,
+     "Handoff": 2
+    },
+    "away": {
+     "Cut": 6,
+     "Spotup": 19,
+     "Transition": 25,
+     "PRBallHandler": 6,
+     "OffRebound": 4,
+     "Misc": 2,
+     "Handoff": 3,
+     "Isolation": 7,
+     "Postup": 2,
+     "PRRollman": 3,
+     "OffScreen": 3
+    }
+   },
+   "game_no": 3,
+   "pregame_dials": {
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "pregame_notes": {
+    "knicks": "no context signal; all dials neutral",
+    "spurs": "no context signal; all dials neutral"
+   },
+   "series_score_before": "spurs 1 - 1 knicks"
+  },
+  {
+   "home": "knicks",
+   "away": "spurs",
+   "score": {
+    "home": 101,
+    "away": 120
+   },
+   "margin": -19,
+   "total": 221,
+   "winner": "spurs",
+   "quarters": [
+    {
+     "home": 26,
+     "away": 32
+    },
+    {
+     "home": 25,
+     "away": 32
+    },
+    {
+     "home": 27,
+     "away": 25
+    },
+    {
+     "home": 23,
+     "away": 31
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 4,
+    "away": 3
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "6:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "down 8, outscored by 8 since the last stoppage: hunt threes, ball to OG Anunoby"
+    },
+    {
+     "q": 2,
+     "clock": "7:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "down 14, outscored by 8 since the last stoppage: hunt threes, ball to OG Anunoby"
+    },
+    {
+     "q": 3,
+     "clock": "11:00",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "down 17, outscored by 8 since the last stoppage: hunt threes, ball to Jalen Brunson"
+    },
+    {
+     "q": 3,
+     "clock": "6:30",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "up 14: shorten it, value the ball"
+    },
+    {
+     "q": 3,
+     "clock": "1:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "up 9: shorten it, value the ball"
+    },
+    {
+     "q": 4,
+     "clock": "8:00",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "down 18, outscored by 9 since the last stoppage: hunt threes, ball to Jalen Brunson"
+    },
+    {
+     "q": 4,
+     "clock": "4:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "up 12: shorten it, value the ball"
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 33.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 15.0,
+     "fga": 22.0,
+     "fg_pct": 68,
+     "tpm": 3.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 17.0,
+     "reb": 8.0,
+     "ast": 4.0,
+     "fgm": 7.0,
+     "fga": 12.0,
+     "fg_pct": 58,
+     "tpm": 3.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 11.0,
+     "reb": 3.0,
+     "ast": 0.0,
+     "fgm": 4.0,
+     "fga": 9.0,
+     "fg_pct": 44,
+     "tpm": 3.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 11.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 11.0,
+     "fg_pct": 36,
+     "tpm": 3.0,
+     "tpa": 10.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 9.0,
+     "reb": 11.0,
+     "ast": 4.0,
+     "fgm": 4.0,
+     "fga": 10.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 6.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 5.0,
+     "reb": 3.0,
+     "ast": 3.0,
+     "fgm": 2.0,
+     "fga": 7.0,
+     "fg_pct": 29,
+     "tpm": 1.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 5.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 4.0,
+     "reb": 6.0,
+     "ast": 4.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 0.0,
+     "tpa": 3.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 29.0,
+     "reb": 4.0,
+     "ast": 3.0,
+     "fgm": 12.0,
+     "fga": 17.0,
+     "fg_pct": 71,
+     "tpm": 5.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 22.0,
+     "reb": 4.0,
+     "ast": 10.0,
+     "fgm": 10.0,
+     "fga": 17.0,
+     "fg_pct": 59,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 15.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 7.0,
+     "fga": 10.0,
+     "fg_pct": 70,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 14.0,
+     "reb": 3.0,
+     "ast": 0.0,
+     "fgm": 6.0,
+     "fga": 10.0,
+     "fg_pct": 60,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 14.0,
+     "reb": 6.0,
+     "ast": 0.0,
+     "fgm": 5.0,
+     "fga": 7.0,
+     "fg_pct": 71,
+     "tpm": 4.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 13.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 6.0,
+     "fga": 8.0,
+     "fg_pct": 75,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 7.0,
+     "reb": 3.0,
+     "ast": 7.0,
+     "fgm": 3.0,
+     "fga": 6.0,
+     "fg_pct": 50,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 4.0,
+     "reb": 4.0,
+     "ast": 2.0,
+     "fgm": 2.0,
+     "fga": 8.0,
+     "fg_pct": 25,
+     "tpm": 0.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 2.0,
+     "reb": 5.0,
+     "ast": 1.0,
+     "fgm": 1.0,
+     "fga": 1.0,
+     "fg_pct": 100,
+     "tpm": 0.0,
+     "tpa": 0.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.12,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "jalenbrunson": 1.2
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 0.92,
+     "tov_mult": 0.95,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Spotup": 29,
+     "Isolation": 5,
+     "Transition": 14,
+     "OffScreen": 3,
+     "PRBallHandler": 17,
+     "Cut": 2,
+     "Misc": 4,
+     "Postup": 3,
+     "OffRebound": 3,
+     "PRRollman": 4
+    },
+    "away": {
+     "PRRollman": 2,
+     "Postup": 2,
+     "OffScreen": 5,
+     "Transition": 18,
+     "Spotup": 21,
+     "Cut": 6,
+     "OffRebound": 5,
+     "Misc": 6,
+     "Handoff": 6,
+     "Isolation": 4,
+     "PRBallHandler": 9
+    }
+   },
+   "game_no": 4,
+   "pregame_dials": {
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "pregame_notes": {
+    "knicks": "no context signal; all dials neutral",
+    "spurs": "no context signal; all dials neutral"
+   },
+   "series_score_before": "spurs 1 - 2 knicks"
+  },
+  {
+   "home": "spurs",
+   "away": "knicks",
+   "score": {
+    "home": 122,
+    "away": 104
+   },
+   "margin": 18,
+   "total": 226,
+   "winner": "spurs",
+   "quarters": [
+    {
+     "home": 28,
+     "away": 25
+    },
+    {
+     "home": 35,
+     "away": 25
+    },
+    {
+     "home": 26,
+     "away": 25
+    },
+    {
+     "home": 33,
+     "away": 29
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 1,
+    "away": 5
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "4:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "0, no change"
+    },
+    {
+     "q": 2,
+     "clock": "11:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "down 5, outscored by 8 since the last stoppage: hunt threes, ball to Josh Hart"
+    },
+    {
+     "q": 2,
+     "clock": "5:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "down 13, outscored by 8 since the last stoppage: hunt threes, ball to Jalen Brunson"
+    },
+    {
+     "q": 4,
+     "clock": "8:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "down 19, outscored by 8 since the last stoppage: hunt threes, ball to Jalen Brunson"
+    },
+    {
+     "q": 4,
+     "clock": "5:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "down 26, outscored by 8 since the last stoppage: hunt threes, ball to Jalen Brunson"
+    },
+    {
+     "q": 4,
+     "clock": "1:00",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "up 18: shorten it, value the ball"
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 23.0,
+     "reb": 6.0,
+     "ast": 2.0,
+     "fgm": 10.0,
+     "fga": 18.0,
+     "fg_pct": 56,
+     "tpm": 3.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 16.0,
+     "reb": 6.0,
+     "ast": 3.0,
+     "fgm": 6.0,
+     "fga": 11.0,
+     "fg_pct": 55,
+     "tpm": 4.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 16.0,
+     "reb": 3.0,
+     "ast": 2.0,
+     "fgm": 8.0,
+     "fga": 9.0,
+     "fg_pct": 89,
+     "tpm": 0.0,
+     "tpa": 0.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 15.0,
+     "reb": 6.0,
+     "ast": 1.0,
+     "fgm": 6.0,
+     "fga": 12.0,
+     "fg_pct": 50,
+     "tpm": 3.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 12.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 5.0,
+     "fga": 8.0,
+     "fg_pct": 62,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 11.0,
+     "reb": 6.0,
+     "ast": 2.0,
+     "fgm": 4.0,
+     "fga": 4.0,
+     "fg_pct": 100,
+     "tpm": 3.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 10.0,
+     "reb": 10.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 8.0,
+     "fg_pct": 50,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 10.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 4.0,
+     "fga": 10.0,
+     "fg_pct": 40,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 9.0,
+     "reb": 3.0,
+     "ast": 8.0,
+     "fgm": 4.0,
+     "fga": 10.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 2.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 25.0,
+     "reb": 4.0,
+     "ast": 5.0,
+     "fgm": 10.0,
+     "fga": 19.0,
+     "fg_pct": 53,
+     "tpm": 5.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 15.0,
+     "reb": 5.0,
+     "ast": 2.0,
+     "fgm": 7.0,
+     "fga": 11.0,
+     "fg_pct": 64,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 12.0,
+     "reb": 6.0,
+     "ast": 2.0,
+     "fgm": 5.0,
+     "fga": 10.0,
+     "fg_pct": 50,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 12.0,
+     "reb": 2.0,
+     "ast": 0.0,
+     "fgm": 4.0,
+     "fga": 5.0,
+     "fg_pct": 80,
+     "tpm": 4.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 11.0,
+     "reb": 3.0,
+     "ast": 0.0,
+     "fgm": 5.0,
+     "fga": 10.0,
+     "fg_pct": 50,
+     "tpm": 1.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 10.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 7.0,
+     "fg_pct": 57,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 8.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 3.0,
+     "fga": 9.0,
+     "fg_pct": 33,
+     "tpm": 2.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 6.0,
+     "reb": 8.0,
+     "ast": 3.0,
+     "fgm": 3.0,
+     "fga": 9.0,
+     "fg_pct": 33,
+     "tpm": 0.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 5.0,
+     "reb": 5.0,
+     "ast": 0.0,
+     "fgm": 2.0,
+     "fga": 8.0,
+     "fg_pct": 25,
+     "tpm": 1.0,
+     "tpa": 4.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 0.92,
+     "tov_mult": 0.95,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.12,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "jalenbrunson": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Transition": 23,
+     "Spotup": 27,
+     "Misc": 5,
+     "OffRebound": 6,
+     "PRBallHandler": 14,
+     "PRRollman": 2,
+     "Cut": 4,
+     "OffScreen": 4,
+     "Handoff": 2,
+     "Postup": 1,
+     "Isolation": 2
+    },
+    "away": {
+     "Spotup": 20,
+     "Misc": 7,
+     "Transition": 21,
+     "PRBallHandler": 12,
+     "Cut": 5,
+     "Handoff": 6,
+     "PRRollman": 4,
+     "Isolation": 5,
+     "OffRebound": 4,
+     "OffScreen": 2,
+     "Postup": 2
+    }
+   },
+   "game_no": 5,
+   "pregame_dials": {
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "pregame_notes": {
+    "spurs": "no context signal; all dials neutral",
+    "knicks": "no context signal; all dials neutral"
+   },
+   "series_score_before": "spurs 2 - 2 knicks"
+  },
+  {
+   "home": "knicks",
+   "away": "spurs",
+   "score": {
+    "home": 104,
+    "away": 106
+   },
+   "margin": -2,
+   "total": 210,
+   "winner": "spurs",
+   "quarters": [
+    {
+     "home": 28,
+     "away": 26
+    },
+    {
+     "home": 18,
+     "away": 30
+    },
+    {
+     "home": 35,
+     "away": 34
+    },
+    {
+     "home": 23,
+     "away": 16
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 2,
+    "away": 5
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "1:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "-4, no change"
+    },
+    {
+     "q": 2,
+     "clock": "7:30",
+     "side": "home",
+     "outscored_by": 10,
+     "note": "down 6, outscored by 10 since the last stoppage: hunt threes, ball to Jalen Brunson"
+    },
+    {
+     "q": 3,
+     "clock": "11:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "down 13, outscored by 8 since the last stoppage: hunt threes, ball to Jalen Brunson"
+    },
+    {
+     "q": 3,
+     "clock": "7:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "up 9: shorten it, value the ball"
+    },
+    {
+     "q": 3,
+     "clock": "2:00",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "+6, no change"
+    },
+    {
+     "q": 4,
+     "clock": "8:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "+5, no change"
+    },
+    {
+     "q": 4,
+     "clock": "5:00",
+     "side": "away",
+     "outscored_by": 11,
+     "note": "-2, no change"
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 21.0,
+     "reb": 4.0,
+     "ast": 2.0,
+     "fgm": 8.0,
+     "fga": 11.0,
+     "fg_pct": 73,
+     "tpm": 5.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 18.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 7.0,
+     "fga": 9.0,
+     "fg_pct": 78,
+     "tpm": 4.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 13.0,
+     "reb": 3.0,
+     "ast": 7.0,
+     "fgm": 6.0,
+     "fga": 15.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 12.0,
+     "reb": 7.0,
+     "ast": 3.0,
+     "fgm": 6.0,
+     "fga": 10.0,
+     "fg_pct": 60,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 11.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 4.0,
+     "fga": 7.0,
+     "fg_pct": 57,
+     "tpm": 3.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 9.0,
+     "reb": 4.0,
+     "ast": 0.0,
+     "fgm": 4.0,
+     "fga": 10.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 8.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 3.0,
+     "fga": 7.0,
+     "fg_pct": 43,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 8.0,
+     "reb": 2.0,
+     "ast": 3.0,
+     "fgm": 3.0,
+     "fga": 7.0,
+     "fg_pct": 43,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 4.0,
+     "reb": 11.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 0.0,
+     "tpa": 3.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 19.0,
+     "reb": 10.0,
+     "ast": 3.0,
+     "fgm": 8.0,
+     "fga": 17.0,
+     "fg_pct": 47,
+     "tpm": 3.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 17.0,
+     "reb": 1.0,
+     "ast": 2.0,
+     "fgm": 8.0,
+     "fga": 13.0,
+     "fg_pct": 62,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 16.0,
+     "reb": 3.0,
+     "ast": 5.0,
+     "fgm": 7.0,
+     "fga": 10.0,
+     "fg_pct": 70,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 13.0,
+     "reb": 4.0,
+     "ast": 4.0,
+     "fgm": 6.0,
+     "fga": 9.0,
+     "fg_pct": 67,
+     "tpm": 1.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 12.0,
+     "reb": 3.0,
+     "ast": 0.0,
+     "fgm": 5.0,
+     "fga": 7.0,
+     "fg_pct": 71,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 10.0,
+     "reb": 5.0,
+     "ast": 0.0,
+     "fgm": 4.0,
+     "fga": 4.0,
+     "fg_pct": 100,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 9.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 11.0,
+     "fg_pct": 36,
+     "tpm": 1.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 8.0,
+     "reb": 3.0,
+     "ast": 2.0,
+     "fgm": 3.0,
+     "fga": 10.0,
+     "fg_pct": 30,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 2.0,
+     "reb": 4.0,
+     "ast": 2.0,
+     "fgm": 1.0,
+     "fga": 1.0,
+     "fg_pct": 100,
+     "tpm": 0.0,
+     "tpa": 0.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.12,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "jalenbrunson": 1.2
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 0.92,
+     "tov_mult": 0.95,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Spotup": 27,
+     "Isolation": 4,
+     "PRBallHandler": 11,
+     "PRRollman": 4,
+     "Transition": 15,
+     "Misc": 3,
+     "Cut": 5,
+     "Postup": 2,
+     "Handoff": 5,
+     "OffRebound": 5
+    },
+    "away": {
+     "Spotup": 25,
+     "Isolation": 4,
+     "Transition": 18,
+     "OffScreen": 5,
+     "Postup": 3,
+     "PRBallHandler": 7,
+     "PRRollman": 5,
+     "Misc": 4,
+     "Handoff": 5,
+     "OffRebound": 4,
+     "Cut": 2
+    }
+   },
+   "game_no": 6,
+   "pregame_dials": {
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "pregame_notes": {
+    "knicks": "no context signal; all dials neutral",
+    "spurs": "no context signal; all dials neutral"
+   },
+   "series_score_before": "spurs 3 - 2 knicks"
+  }
+ ]
+}

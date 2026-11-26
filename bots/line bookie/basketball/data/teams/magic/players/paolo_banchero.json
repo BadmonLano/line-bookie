@@ -1,0 +1,785 @@
+{
+  "name": "Paolo Banchero",
+  "slug": "paolo_banchero",
+  "espn_player_id": "4432573",
+  "current_team": "magic",
+  "position": "F",
+  "jersey": "5",
+  "height": "6' 10\"",
+  "weight": "250 lbs",
+  "age": 24,
+  "reach": null,
+  "first_tracked": "2026-07-26T02:45:10.815932+00:00",
+  "last_roster_confirm": "2026-11-12T23:40:14.842226+00:00",
+  "injury_status": "Out",
+  "role": "starter",
+  "season_stats": {
+    "source": "computed_from_gamelog",
+    "season_year": 2027,
+    "season_display": "2026-27",
+    "gp": 2,
+    "teams_last_season": [
+      "ORL"
+    ],
+    "multi_team": false,
+    "averages": {
+      "gp": 2,
+      "min": 33.5,
+      "pts": 24.5,
+      "reb": 6.5,
+      "ast": 7.5,
+      "stl": 1.0,
+      "blk": 0.0,
+      "tov": 4.0,
+      "pf": 2.5,
+      "fgm": 8.0,
+      "fga": 11.5,
+      "fg_pct": 69.6,
+      "tpm": 1.5,
+      "tpa": 3.0,
+      "tp_pct": 50.0,
+      "ftm": 7.0,
+      "fta": 10.0,
+      "ft_pct": 70.0
+    },
+    "derived": {
+      "distributions": {
+        "pts": {
+          "mean": 24.5,
+          "n": 2,
+          "min": 14,
+          "max": 35,
+          "std": 10.5
+        },
+        "reb": {
+          "mean": 6.5,
+          "n": 2,
+          "min": 6,
+          "max": 7,
+          "std": 0.5
+        },
+        "ast": {
+          "mean": 7.5,
+          "n": 2,
+          "min": 5,
+          "max": 10,
+          "std": 2.5
+        },
+        "tpm": {
+          "mean": 1.5,
+          "n": 2,
+          "min": 0,
+          "max": 3,
+          "std": 1.5
+        },
+        "stl": {
+          "mean": 1,
+          "n": 2,
+          "min": 1,
+          "max": 1,
+          "std": 0.0
+        },
+        "blk": {
+          "mean": 0,
+          "n": 2,
+          "min": 0,
+          "max": 0,
+          "std": 0.0
+        },
+        "min": {
+          "mean": 33.5,
+          "n": 2,
+          "min": 26,
+          "max": 41,
+          "std": 7.5
+        },
+        "fga": {
+          "mean": 11.5,
+          "n": 2,
+          "min": 11,
+          "max": 12,
+          "std": 0.5
+        },
+        "tpa": {
+          "mean": 3,
+          "n": 2,
+          "min": 2,
+          "max": 4,
+          "std": 1.0
+        }
+      },
+      "ft_rate": 0.87,
+      "ast_to_ratio": 1.88,
+      "home_split": {
+        "pts": 24.5,
+        "reb": 6.5,
+        "ast": 7.5,
+        "tpm": 1.5,
+        "min": 33.5,
+        "gp": 2
+      },
+      "road_split": null
+    },
+    "espn_reported": {
+      "gp": 2,
+      "gs": 2,
+      "min": 34,
+      "fgm": 8,
+      "fga": 11.5,
+      "fg_pct": 69.6,
+      "tpm": 1.5,
+      "tpa": 3,
+      "tp_pct": 50,
+      "ftm": 7,
+      "fta": 10,
+      "ft_pct": 70,
+      "oreb": 0.5,
+      "dreb": 6,
+      "reb": 6.5,
+      "ast": 7.5,
+      "blk": 0,
+      "stl": 1,
+      "pf": 2.5,
+      "tov": 4,
+      "pts": 24.5
+    },
+    "history": [
+      {
+        "season_year": 2023,
+        "season_display": "2022-23",
+        "gp": 72,
+        "min": 33.8,
+        "pts": 20,
+        "reb": 6.9,
+        "ast": 3.7
+      },
+      {
+        "season_year": 2024,
+        "season_display": "2023-24",
+        "gp": 80,
+        "min": 35,
+        "pts": 22.6,
+        "reb": 6.9,
+        "ast": 5.4
+      },
+      {
+        "season_year": 2025,
+        "season_display": "2024-25",
+        "gp": 46,
+        "min": 34.4,
+        "pts": 25.9,
+        "reb": 7.5,
+        "ast": 4.8
+      },
+      {
+        "season_year": 2026,
+        "season_display": "2025-26",
+        "gp": 72,
+        "min": 34.8,
+        "pts": 22.2,
+        "reb": 8.4,
+        "ast": 5.2
+      },
+      {
+        "season_year": 2027,
+        "season_display": "2026-27",
+        "gp": 2,
+        "min": 34,
+        "pts": 24.5,
+        "reb": 6.5,
+        "ast": 7.5
+      }
+    ],
+    "advanced": {
+      "usg_pct": 0.242,
+      "ts_pct": 0.77,
+      "efg_pct": 0.761,
+      "ast_pct": 0.405,
+      "reb_pct": 0.087,
+      "oreb_pct": 0.014,
+      "dreb_pct": 0.15,
+      "tov_pct": 14.5,
+      "pie": 0.182,
+      "off_rating": 103.3,
+      "def_rating": 118.2,
+      "net_rating": -14.9,
+      "pace": 105.84
+    },
+    "shooting": {
+      "zones": {
+        "Restricted Area": {
+          "fgm": 3.0,
+          "fga": 3.0,
+          "fg_pct": 1.0
+        },
+        "In The Paint (Non-RA)": {
+          "fgm": 3.0,
+          "fga": 3.5,
+          "fg_pct": 0.857
+        },
+        "Mid-Range": {
+          "fgm": 0.5,
+          "fga": 2.0,
+          "fg_pct": 0.25
+        },
+        "Left Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.5,
+          "fg_pct": 0.0
+        },
+        "Right Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Above the Break 3": {
+          "fgm": 1.5,
+          "fga": 2.5,
+          "fg_pct": 0.6
+        },
+        "Backcourt": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.5,
+          "fg_pct": 0.0
+        }
+      },
+      "catch_shoot": {
+        "fgm": 0.5,
+        "fga": 1.5,
+        "fg_pct": 0.333,
+        "fg3m": 0.5,
+        "fg3a": 1.5,
+        "efg_pct": 0.5,
+        "pts": 1.5
+      },
+      "pull_up": {
+        "fgm": 3.0,
+        "fga": 4.5,
+        "fg_pct": 0.667,
+        "fg3m": 1.0,
+        "fg3a": 1.5,
+        "efg_pct": 0.778,
+        "pts": 7.0
+      },
+      "season": "2026-27"
+    },
+    "clutch": {
+      "gp": 1,
+      "min": 4.6,
+      "pts": 4.0,
+      "fg_pct": 0.667,
+      "fg3_pct": 0.0,
+      "ft_pct": 0.0,
+      "fga": 3.0,
+      "plus_minus": -8.0
+    },
+    "advanced_season": "2026-27"
+  },
+  "game_logs": [
+    {
+      "event_id": "401909834",
+      "date": "2026-10-21",
+      "team": "ORL",
+      "opponent": "ATL",
+      "opponent_name": "Atlanta Hawks",
+      "home_away": "home",
+      "result": "L",
+      "score": "132-125",
+      "min": 41,
+      "fgm": 10,
+      "fga": 12,
+      "fg_pct": 83.3,
+      "tpm": 3,
+      "tpa": 4,
+      "tp_pct": 75,
+      "ftm": 12,
+      "fta": 16,
+      "ft_pct": 75,
+      "reb": 7,
+      "ast": 10,
+      "blk": 0,
+      "stl": 1,
+      "pf": 2,
+      "tov": 6,
+      "pts": 35
+    },
+    {
+      "event_id": "401909845",
+      "date": "2026-10-23",
+      "team": "ORL",
+      "opponent": "MIN",
+      "opponent_name": "Minnesota Timberwolves",
+      "home_away": "home",
+      "result": "L",
+      "score": "115-93",
+      "min": 26,
+      "fgm": 6,
+      "fga": 11,
+      "fg_pct": 54.5,
+      "tpm": 0,
+      "tpa": 2,
+      "tp_pct": 0,
+      "ftm": 2,
+      "fta": 4,
+      "ft_pct": 50,
+      "reb": 6,
+      "ast": 5,
+      "blk": 0,
+      "stl": 1,
+      "pf": 3,
+      "tov": 2,
+      "pts": 14
+    }
+  ],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [
+      {
+        "play_type": "PRBallHandler",
+        "freq": 0.325,
+        "ppp": 0.769,
+        "percentile": 0.377,
+        "poss_pg": 6.5
+      }
+    ],
+    "gameplan_notes": [],
+    "matchup_notes": [],
+    "play_types": {
+      "PRBallHandler": {
+        "poss_pct": 0.325,
+        "ppp": 0.769,
+        "percentile": 0.377,
+        "fg_pct": 0.6,
+        "efg_pct": 0.6,
+        "poss": 6.5,
+        "pts": 5.0,
+        "gp": 2
+      }
+    },
+    "primary_playtypes": [
+      {
+        "play_type": "PRBallHandler",
+        "poss_pct": 0.325
+      }
+    ],
+    "defense_play_types": {
+      "Isolation": {
+        "poss_pct": 0.134,
+        "ppp": 0.966,
+        "percentile": 0.42,
+        "fg_pct": 0.427,
+        "efg_pct": 0.479,
+        "poss": 1.7,
+        "pts": 1.6,
+        "gp": 70
+      },
+      "PRBallHandler": {
+        "poss_pct": 0.304,
+        "ppp": 1.008,
+        "percentile": 0.152,
+        "fg_pct": 0.467,
+        "efg_pct": 0.542,
+        "poss": 3.7,
+        "pts": 3.8,
+        "gp": 70
+      },
+      "PRRollman": {
+        "poss_pct": 0.081,
+        "ppp": 1.257,
+        "percentile": 0.258,
+        "fg_pct": 0.576,
+        "efg_pct": 0.653,
+        "poss": 1.0,
+        "pts": 1.3,
+        "gp": 70
+      },
+      "Postup": {
+        "poss_pct": 0.043,
+        "ppp": 1.054,
+        "percentile": 0.412,
+        "fg_pct": 0.515,
+        "efg_pct": 0.515,
+        "poss": 0.5,
+        "pts": 0.6,
+        "gp": 70
+      },
+      "Spotup": {
+        "poss_pct": 0.312,
+        "ppp": 1.059,
+        "percentile": 0.486,
+        "fg_pct": 0.408,
+        "efg_pct": 0.535,
+        "poss": 3.8,
+        "pts": 4.1,
+        "gp": 70
+      },
+      "Handoff": {
+        "poss_pct": 0.044,
+        "ppp": 0.974,
+        "percentile": 0.465,
+        "fg_pct": 0.424,
+        "efg_pct": 0.515,
+        "poss": 0.5,
+        "pts": 0.5,
+        "gp": 70
+      },
+      "OffScreen": {
+        "poss_pct": 0.059,
+        "ppp": 0.745,
+        "percentile": 0.813,
+        "fg_pct": 0.311,
+        "efg_pct": 0.356,
+        "poss": 0.7,
+        "pts": 0.5,
+        "gp": 70
+      }
+    },
+    "primary_defense": [
+      {
+        "play_type": "Spotup",
+        "poss_pct": 0.312
+      },
+      {
+        "play_type": "PRBallHandler",
+        "poss_pct": 0.304
+      },
+      {
+        "play_type": "Isolation",
+        "poss_pct": 0.134
+      }
+    ],
+    "synergy_season": "2026-27",
+    "tendencies_source": "nba_synergy_play_types 2026-27",
+    "tendencies_built_at": "2026-11-12T23:47:40.686470+00:00"
+  },
+  "stats_last_backfilled": "2026-11-12T23:40:20.645655+00:00",
+  "nba_player_id": 1631094,
+  "synergy_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "on_off_last_updated": "2026-07-26T02:57:15.913007+00:00",
+  "advanced_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "clutch_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "shooting_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "matchup_history": [
+    {
+      "defender": "Jalen Johnson",
+      "defender_id": 1630552,
+      "gp": 4,
+      "matchup_min": "25:55",
+      "poss": 137.6,
+      "pts": 23,
+      "fgm": 8,
+      "fga": 23,
+      "fg_pct": 0.348,
+      "fg3m": 0,
+      "fg3a": 4,
+      "ast": 7,
+      "tov": 5
+    },
+    {
+      "defender": "Miles Bridges",
+      "defender_id": 1628970,
+      "gp": 4,
+      "matchup_min": "30:20",
+      "poss": 135.3,
+      "pts": 37,
+      "fgm": 12,
+      "fga": 25,
+      "fg_pct": 0.48,
+      "fg3m": 3,
+      "fg3a": 6,
+      "ast": 11,
+      "tov": 2
+    },
+    {
+      "defender": "Scottie Barnes",
+      "defender_id": 1630567,
+      "gp": 3,
+      "matchup_min": "22:05",
+      "poss": 103.8,
+      "pts": 18,
+      "fgm": 6,
+      "fga": 17,
+      "fg_pct": 0.353,
+      "fg3m": 0,
+      "fg3a": 4,
+      "ast": 6,
+      "tov": 4
+    },
+    {
+      "defender": "Pascal Siakam",
+      "defender_id": 1627783,
+      "gp": 3,
+      "matchup_min": "19:16",
+      "poss": 99.2,
+      "pts": 22,
+      "fgm": 9,
+      "fga": 22,
+      "fg_pct": 0.409,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ast": 4,
+      "tov": 3
+    },
+    {
+      "defender": "Andrew Wiggins",
+      "defender_id": 203952,
+      "gp": 4,
+      "matchup_min": "16:09",
+      "poss": 83.2,
+      "pts": 30,
+      "fgm": 10,
+      "fga": 24,
+      "fg_pct": 0.417,
+      "fg3m": 1,
+      "fg3a": 4,
+      "ast": 3,
+      "tov": 0
+    },
+    {
+      "defender": "Bam Adebayo",
+      "defender_id": 1628389,
+      "gp": 5,
+      "matchup_min": "16:10",
+      "poss": 81.5,
+      "pts": 19,
+      "fgm": 7,
+      "fga": 16,
+      "fg_pct": 0.438,
+      "fg3m": 2,
+      "fg3a": 4,
+      "ast": 4,
+      "tov": 3
+    },
+    {
+      "defender": "Bilal Coulibaly",
+      "defender_id": 1641731,
+      "gp": 4,
+      "matchup_min": "15:15",
+      "poss": 80.2,
+      "pts": 15,
+      "fgm": 5,
+      "fga": 12,
+      "fg_pct": 0.417,
+      "fg3m": 1,
+      "fg3a": 5,
+      "ast": 5,
+      "tov": 4
+    },
+    {
+      "defender": "Jaren Jackson Jr.",
+      "defender_id": 1628991,
+      "gp": 3,
+      "matchup_min": "14:24",
+      "poss": 72.3,
+      "pts": 22,
+      "fgm": 8,
+      "fga": 17,
+      "fg_pct": 0.471,
+      "fg3m": 5,
+      "fg3a": 8,
+      "ast": 6,
+      "tov": 3
+    },
+    {
+      "defender": "Precious Achiuwa",
+      "defender_id": 1630173,
+      "gp": 2,
+      "matchup_min": "15:01",
+      "poss": 70.1,
+      "pts": 18,
+      "fgm": 7,
+      "fga": 17,
+      "fg_pct": 0.412,
+      "fg3m": 2,
+      "fg3a": 4,
+      "ast": 8,
+      "tov": 2
+    },
+    {
+      "defender": "Evan Mobley",
+      "defender_id": 1630596,
+      "gp": 4,
+      "matchup_min": "14:13",
+      "poss": 67.9,
+      "pts": 41,
+      "fgm": 14,
+      "fga": 27,
+      "fg_pct": 0.519,
+      "fg3m": 4,
+      "fg3a": 8,
+      "ast": 2,
+      "tov": 1
+    },
+    {
+      "defender": "Patrick Williams",
+      "defender_id": 1630172,
+      "gp": 3,
+      "matchup_min": "13:29",
+      "poss": 65.1,
+      "pts": 1,
+      "fgm": 0,
+      "fga": 13,
+      "fg_pct": 0.0,
+      "fg3m": 0,
+      "fg3a": 4,
+      "ast": 2,
+      "tov": 3
+    },
+    {
+      "defender": "Toumani Camara",
+      "defender_id": 1641739,
+      "gp": 2,
+      "matchup_min": "12:30",
+      "poss": 61.8,
+      "pts": 6,
+      "fgm": 3,
+      "fga": 7,
+      "fg_pct": 0.429,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 4,
+      "tov": 2
+    },
+    {
+      "defender": "Tobias Harris",
+      "defender_id": 202699,
+      "gp": 2,
+      "matchup_min": "10:55",
+      "poss": 60.7,
+      "pts": 6,
+      "fgm": 2,
+      "fga": 9,
+      "fg_pct": 0.222,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ast": 5,
+      "tov": 3
+    },
+    {
+      "defender": "Jordan Walsh",
+      "defender_id": 1641775,
+      "gp": 3,
+      "matchup_min": "9:54",
+      "poss": 55.0,
+      "pts": 16,
+      "fgm": 5,
+      "fga": 11,
+      "fg_pct": 0.455,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ast": 3,
+      "tov": 4
+    },
+    {
+      "defender": "Dean Wade",
+      "defender_id": 1629731,
+      "gp": 4,
+      "matchup_min": "11:24",
+      "poss": 54.7,
+      "pts": 10,
+      "fgm": 2,
+      "fga": 8,
+      "fg_pct": 0.25,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ast": 5,
+      "tov": 2
+    },
+    {
+      "defender": "Jaime Jaquez Jr.",
+      "defender_id": 1631170,
+      "gp": 5,
+      "matchup_min": "11:24",
+      "poss": 53.4,
+      "pts": 15,
+      "fgm": 4,
+      "fga": 10,
+      "fg_pct": 0.4,
+      "fg3m": 1,
+      "fg3a": 2,
+      "ast": 1,
+      "tov": 1
+    },
+    {
+      "defender": "Jericho Sims",
+      "defender_id": 1630579,
+      "gp": 3,
+      "matchup_min": "11:45",
+      "poss": 52.5,
+      "pts": 12,
+      "fgm": 4,
+      "fga": 9,
+      "fg_pct": 0.444,
+      "fg3m": 2,
+      "fg3a": 3,
+      "ast": 1,
+      "tov": 0
+    },
+    {
+      "defender": "Zion Williamson",
+      "defender_id": 1629627,
+      "gp": 2,
+      "matchup_min": "10:22",
+      "poss": 51.9,
+      "pts": 11,
+      "fgm": 3,
+      "fga": 6,
+      "fg_pct": 0.5,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 4,
+      "tov": 2
+    },
+    {
+      "defender": "Josh Hart",
+      "defender_id": 1628404,
+      "gp": 3,
+      "matchup_min": "10:13",
+      "poss": 51.9,
+      "pts": 18,
+      "fgm": 6,
+      "fga": 11,
+      "fg_pct": 0.545,
+      "fg3m": 1,
+      "fg3a": 3,
+      "ast": 3,
+      "tov": 4
+    },
+    {
+      "defender": "Mouhamed Gueye",
+      "defender_id": 1631243,
+      "gp": 4,
+      "matchup_min": "10:25",
+      "poss": 47.9,
+      "pts": 5,
+      "fgm": 1,
+      "fga": 9,
+      "fg_pct": 0.111,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ast": 2,
+      "tov": 3
+    }
+  ],
+  "matchups_last_updated": "2026-07-26T03:14:16.496402+00:00",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "roster_status": "active",
+  "on_current_roster": true,
+  "roster_move": null,
+  "roster_absence": null,
+  "injury_detail": {
+    "status": "Out",
+    "type": "out",
+    "detail": "Sprain",
+    "location": "Leg",
+    "return_date": "2026-11-22",
+    "comment": "Banchero is expected to be sidelined for the next four-to-six weeks due to a right high-ankle sprain, Shams Charania of ESPN reports.",
+    "as_of": "2026-10-24T16:47Z"
+  }
+}

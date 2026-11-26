@@ -1,0 +1,996 @@
+{
+ "game": {
+  "event_id": "401909906",
+  "home": "lakers",
+  "away": "raptors",
+  "tip_et": "2026-11-01T21:00-05:00",
+  "hours_to_tip": 18.55
+ },
+ "generated_at": "2026-11-01T02:26:59-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "030844c09e3f",
+   "kind": "coach_comment",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Luka Doncic catches unexpected stray in Ayesha Curry’s Warriors flex",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T20:00:51+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 11.4,
+    "window_h": 66.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/luka-doncic-catches-unexpected-stray-200051376.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "94a5339eca6b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ziaire Williams"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Ziaire Williams Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T00:04:00+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Ziaire Williams": "lakers"
+   },
+   "verify": {
+    "age_h": 7.4,
+    "window_h": 48.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "c67294c086ea",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Luka Dončić teaches Yaxel Lendeborg a lesson, but Warriors bail their rookie out in comeback win over Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:29:18+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors"
+   },
+   "verify": {
+    "age_h": 15.0,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/luka-doncic-yaxel-lendeborg-warriors-comeback-win-lakers/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "0e876330dd15",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jeanie Buss accuses siblings of secret plot to oust her from Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T20:59:28+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 10.5,
+    "window_h": 48.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jeanie-buss-accuses-siblings-secret-205928000.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "bd35a43af321",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Lakers' Jeanie Buss accuses siblings of 'cloak and dagger' tactics",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:36:18+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.8,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50337158/lakers-jeanie-buss-accuses-siblings-cloak-dagger-tactics",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e39a9594eeb5",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "raptors"
+   ],
+   "claim": "Los Angeles hosts Toronto after Barnes' 41-point outing",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T07:02:47+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 24.4,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909906",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "f24162748740",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Stephen Curry",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Curry's ankle-breaker on Luka highlights Warriors' stunning 25-point comeback",
+   "also": [
+    "Warriors erase big early deficit and beat the Lakers at home"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:24:50+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers",
+    "Yaxel Lendeborg": "warriors",
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 18.0,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50333810/stephen-curry-leads-warriors-25-point-comeback-lakers",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "464d57d21439",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Stephen Curry"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Stephen Curry scores 31 points and outduels Luka Doncic as Warriors come back to beat Lakers 112-95",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T05:13:47+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Stephen Curry": "warriors",
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 26.2,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909285",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "97b02984959b",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jeanie Buss accuses siblings of 'cloak and dagger' tactics in Lakers' family saga",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:10+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50337158/lakers-jeanie-buss-accuses-siblings-cloak-dagger-tactics",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "7cf1bf33bbbe",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephen Curry"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Curry's ankle-breaker on Luka highlights Warriors' stunning 25-point comeback",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:09+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50333810/stephen-curry-leads-warriors-25-point-comeback-lakers",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "cc63743fff73",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Sources: Walter, Kushner finalize terms of Lakers sale at $12.5B valuation",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:10+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50331319/sources-mark-walter-josh-kushner-finalize-lakers-sale",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "9065bef8e240",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "🏀 Inside the stunning 72-hour Lakers sale and the uncertainty that still looms",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:24:09+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.0,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50287529/los-angeles-lakers-sale-mark-walter-iger-kushner-luka",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "0860be5be106",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jeanie Buss accuses siblings of conspiring against her as dispute over Lakers stake continues",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:55:21+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.5,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jeanie-buss-lakers-sale-family-dispute/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "076bf3e3275c",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Lakers vs. Warriors picks, odds: Golden State could pull off upset to begin NBA Cup play",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:00:59+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 30.4,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/lakers-vs-warriors-picks-odds-golden-state-could-pull-off-upset-to-begin-nba-cup-play/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "60df5a36ebd3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "lakers",
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Knicks at 76ers, Lakers at Warriors, UCF vs. Baylor and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:42:50+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 32.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-knicks-at-76ers-lakers-at-warriors-ucf-vs-baylor-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "38a7b9670ed3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "raptors"
+   ],
+   "claim": "Lakers vs. Raptors Preview: Bounce back game",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T05:22:27+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.1,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lakers-vs-raptors-preview-bounce-052227452.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "aad864176890",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jimmy Butler mocks Luka Doncic with strange ‘only master’ Steph Curry AI post",
+   "also": [
+    "Steph Curry drops Luka Doncic — and finds his joy"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T01:02:22+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 6.4,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jimmy-butler-mocks-luka-doncic-010222496.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "87c238bda52a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jeanie Buss alleges &#39;cloak and dagger&#39; plot by siblings over Lakers sale",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T00:42:31+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.7,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jeanie-buss-alleges-cloak-dagger-004231974.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "926cf1dc20e7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "The one non-Steph Curry play in win over Lakers that truly exemplified Warriors",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:32:01+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 13.9,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/one-non-steph-curry-play-173201800.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "39387c7d65af",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Yaxel Lendeborg admits he ‘wet the bed’ against Luka Doncic",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:15:53+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors",
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 14.2,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/yaxel-lendeborg-admits-wet-bed-171553207.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "ee3a2b2c187e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Warriors’ comeback vs Lakers unprecedented: ‘25, it’s the new 12′",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:45:20+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-comeback-vs-lakers-unprecedented-154520810.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "26fcedeb9374",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "JJ Redick is confused about the lack of consistency in flopping technicals",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:43:10+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.7,
+    "window_h": 54.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jj-redick-confused-lack-consistency-154310558.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fc4de08d5d53",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Austin Reaves"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Lakers’ Austin Reaves has blunt 4-word response to turnover woes",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:07:38+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {
+    "Austin Reaves": "lakers"
+   },
+   "verify": {
+    "age_h": 16.3,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lakers-austin-reaves-blunt-4-150738962.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fe36bae7ba51",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Warriors make absurd NBA shot-clock era history in huge comeback win over Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:42:29+00:00",
+   "games": [
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 17.7,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-absurd-nba-shot-clock-134229736.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "b88921519a5c",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Elly De La Cruz’s Luka Doncic trolling adds twist to Dodgers trade rumors",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-01T00:04:31+00:00",
+   "games": [
+    "401909906"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 7.4,
+    "window_h": 522.5,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/elly-la-cruz-luka-doncic-000431033.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 4,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

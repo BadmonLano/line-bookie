@@ -1,0 +1,979 @@
+{
+ "team_key": "bristol_rovers",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Bristol Rovers",
+ "abbrev": "BRI",
+ "espn_team_id": "308",
+ "domestic_league": "eng.4",
+ "squad": [
+  {
+   "name": "Charlie Binns",
+   "slug": "charlie_binns",
+   "espn_player_id": "229898",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "32",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Brad Young",
+   "slug": "brad_young",
+   "espn_player_id": "291098",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 20.0,
+    "saves": 23.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Tom James",
+   "slug": "tom_james",
+   "espn_player_id": "165262",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 12.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 16.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Ben Purrington",
+   "slug": "ben_purrington",
+   "espn_player_id": "188497",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Macauley Southam",
+   "slug": "macauley_southam",
+   "espn_player_id": "211287",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Alfie Kilgour",
+   "slug": "alfie_kilgour",
+   "espn_player_id": "227010",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Ciaran Kelly",
+   "slug": "ciaran_kelly",
+   "espn_player_id": "237942",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Kofi Balmer",
+   "slug": "kofi_balmer",
+   "espn_player_id": "257996",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 5.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 20.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jack Sparkes",
+   "slug": "jack_sparkes",
+   "espn_player_id": "259030",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Clinton Mola",
+   "slug": "clinton_mola",
+   "espn_player_id": "283793",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 1.0,
+    "shots": 17.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 19.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Riley Harbottle",
+   "slug": "riley_harbottle",
+   "espn_player_id": "316553",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Richard Smallwood",
+   "slug": "richard_smallwood",
+   "espn_player_id": "104233",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Jack Aitchison",
+   "slug": "jack_aitchison",
+   "espn_player_id": "236332",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Ryan De Havilland",
+   "slug": "ryan_de_havilland",
+   "espn_player_id": "296631",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Tommy Leigh",
+   "slug": "tommy_leigh",
+   "espn_player_id": "324435",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 2.0,
+    "red_cards": 2.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 17.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Ryan Howley",
+   "slug": "ryan_howley",
+   "espn_player_id": "324488",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Reiss-Alexander Russell-Denny",
+   "slug": "reiss_alexander_russell_denny",
+   "espn_player_id": "372596",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Keenan Gough",
+   "slug": "keenan_gough",
+   "espn_player_id": "408857",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 9.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Philip Sanyaolu",
+   "slug": "philip_sanyaolu",
+   "espn_player_id": "3124479",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Stan Dunne",
+   "slug": "stan_dunne",
+   "espn_player_id": "3144553",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Ellis Harrison",
+   "slug": "ellis_harrison",
+   "espn_player_id": "157565",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 17.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Joe Quigley",
+   "slug": "joe_quigley",
+   "espn_player_id": "223863",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Arvin Appiah",
+   "slug": "arvin_appiah",
+   "espn_player_id": "279183",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Bobby Kamwa",
+   "slug": "bobby_kamwa",
+   "espn_player_id": "310357",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 0.0,
+    "shots": 22.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Shaqai Forde",
+   "slug": "shaqai_forde",
+   "espn_player_id": "333422",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 29.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  },
+  {
+   "name": "Fabrizio Cavegn",
+   "slug": "fabrizio_cavegn",
+   "espn_player_id": "350122",
+   "current_team": "bristol_rovers",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 24.0,
+    "shots_on_target": 11.0,
+    "goals_conceded": 16.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_eng.4",
+    "season_display": "2026-27 English League Two"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Charlie Binns",
+   "position": "G"
+  },
+  {
+   "name": "Brad Young",
+   "position": "G"
+  },
+  {
+   "name": "Tom James",
+   "position": "D"
+  },
+  {
+   "name": "Ben Purrington",
+   "position": "D"
+  },
+  {
+   "name": "Macauley Southam",
+   "position": "D"
+  },
+  {
+   "name": "Alfie Kilgour",
+   "position": "D"
+  },
+  {
+   "name": "Ciaran Kelly",
+   "position": "D"
+  },
+  {
+   "name": "Kofi Balmer",
+   "position": "D"
+  },
+  {
+   "name": "Jack Sparkes",
+   "position": "D"
+  },
+  {
+   "name": "Clinton Mola",
+   "position": "D"
+  },
+  {
+   "name": "Riley Harbottle",
+   "position": "D"
+  },
+  {
+   "name": "Richard Smallwood",
+   "position": "M"
+  },
+  {
+   "name": "Jack Aitchison",
+   "position": "M"
+  },
+  {
+   "name": "Ryan De Havilland",
+   "position": "M"
+  },
+  {
+   "name": "Tommy Leigh",
+   "position": "M"
+  },
+  {
+   "name": "Ryan Howley",
+   "position": "M"
+  },
+  {
+   "name": "Reiss-Alexander Russell-Denny",
+   "position": "M"
+  },
+  {
+   "name": "Keenan Gough",
+   "position": "M"
+  },
+  {
+   "name": "Philip Sanyaolu",
+   "position": "M"
+  },
+  {
+   "name": "Stan Dunne",
+   "position": "M"
+  },
+  {
+   "name": "Ellis Harrison",
+   "position": "F"
+  },
+  {
+   "name": "Joe Quigley",
+   "position": "F"
+  },
+  {
+   "name": "Arvin Appiah",
+   "position": "F"
+  },
+  {
+   "name": "Bobby Kamwa",
+   "position": "F"
+  },
+  {
+   "name": "Shaqai Forde",
+   "position": "F"
+  },
+  {
+   "name": "Fabrizio Cavegn",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.3276,
+  "def": 2.7776,
+  "source": "strength model (88 ESPN results, eng.4)",
+  "form": "LLLLD",
+  "name": "Bristol Rovers",
+  "built": "2026-10-26T17:19:47.794729-04:00"
+ },
+ "key_players": [
+  "Fabrizio Cavegn",
+  "Bobby Kamwa",
+  "Tommy Leigh"
+ ],
+ "keeper": "Brad Young",
+ "venue": {
+  "stadium": "Memorial Stadium",
+  "city": "Bristol",
+  "country": "England",
+  "lat": 51.455,
+  "lon": -2.597,
+  "tz": "Europe/London",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule eng.4"
+ },
+ "schedule": [],
+ "built": "2026-10-26T17:19:48.874000-04:00"
+}

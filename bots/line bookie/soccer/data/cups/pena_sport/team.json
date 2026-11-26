@@ -1,0 +1,626 @@
+{
+ "team_key": "pena_sport",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Peña Sport",
+ "abbrev": "PEN",
+ "espn_team_id": "7041",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Gabriel Torres Muruzabal",
+   "slug": "gabriel_torres_muruzabal",
+   "espn_player_id": "3124551",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Ibáñez Ortueta",
+   "slug": "ander_ibanez_ortueta",
+   "espn_player_id": "3139131",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Bravo",
+   "slug": "ivan_bravo",
+   "espn_player_id": "307499",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javi Moreno",
+   "slug": "javi_moreno",
+   "espn_player_id": "354227",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Moratalla",
+   "slug": "carlos_moratalla",
+   "espn_player_id": "354364",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo Terés",
+   "slug": "hugo_teres",
+   "espn_player_id": "376149",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iñaki Rodríguez Cortés",
+   "slug": "inaki_rodriguez_cortes",
+   "espn_player_id": "3124553",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Alonso Pascual",
+   "slug": "carlos_alonso_pascual",
+   "espn_player_id": "3124557",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Velaz Lorente",
+   "slug": "alvaro_velaz_lorente",
+   "espn_player_id": "3139130",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Ozcariz",
+   "slug": "javier_ozcariz",
+   "espn_player_id": "331853",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aitor Albizu",
+   "slug": "aitor_albizu",
+   "espn_player_id": "375609",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gonzalo Amado Gazapo",
+   "slug": "gonzalo_amado_gazapo",
+   "espn_player_id": "3139129",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Imanol Urdaniz González",
+   "slug": "imanol_urdaniz_gonzalez",
+   "espn_player_id": "3139132",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Asiron Prieto",
+   "slug": "juan_asiron_prieto",
+   "espn_player_id": "3139142",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samuel Sánchez Sánchez",
+   "slug": "samuel_sanchez_sanchez",
+   "espn_player_id": "3139144",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joaquín Recalde",
+   "slug": "joaquin_recalde",
+   "espn_player_id": "353853",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ibai Gonzalez Torrecilla",
+   "slug": "ibai_gonzalez_torrecilla",
+   "espn_player_id": "3124547",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Castillo Chueca",
+   "slug": "alejandro_castillo_chueca",
+   "espn_player_id": "3124548",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eduardo Izura Sota",
+   "slug": "eduardo_izura_sota",
+   "espn_player_id": "3124554",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Omar Ugartemendía Sagastibeltza",
+   "slug": "omar_ugartemendia_sagastibeltza",
+   "espn_player_id": "3139143",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Pérez Matute",
+   "slug": "daniel_perez_matute",
+   "espn_player_id": "3139145",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker Gil Etxabarri",
+   "slug": "iker_gil_etxabarri",
+   "espn_player_id": "3139146",
+   "current_team": "pena_sport",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Gabriel Torres Muruzabal",
+   "position": "G"
+  },
+  {
+   "name": "Ander Ibáñez Ortueta",
+   "position": "G"
+  },
+  {
+   "name": "Iván Bravo",
+   "position": "D"
+  },
+  {
+   "name": "Javi Moreno",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Moratalla",
+   "position": "D"
+  },
+  {
+   "name": "Hugo Terés",
+   "position": "D"
+  },
+  {
+   "name": "Iñaki Rodríguez Cortés",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Alonso Pascual",
+   "position": "D"
+  },
+  {
+   "name": "Álvaro Velaz Lorente",
+   "position": "D"
+  },
+  {
+   "name": "Javier Ozcariz",
+   "position": "M"
+  },
+  {
+   "name": "Aitor Albizu",
+   "position": "M"
+  },
+  {
+   "name": "Gonzalo Amado Gazapo",
+   "position": "M"
+  },
+  {
+   "name": "Imanol Urdaniz González",
+   "position": "M"
+  },
+  {
+   "name": "Juan Asiron Prieto",
+   "position": "M"
+  },
+  {
+   "name": "Samuel Sánchez Sánchez",
+   "position": "M"
+  },
+  {
+   "name": "Joaquín Recalde",
+   "position": "F"
+  },
+  {
+   "name": "Ibai Gonzalez Torrecilla",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Castillo Chueca",
+   "position": "F"
+  },
+  {
+   "name": "Eduardo Izura Sota",
+   "position": "F"
+  },
+  {
+   "name": "Omar Ugartemendía Sagastibeltza",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Pérez Matute",
+   "position": "F"
+  },
+  {
+   "name": "Iker Gil Etxabarri",
+   "position": "F"
+  }
+ ],
+ "roster_size": 22,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Peña Sport",
+  "built": "2026-10-26T17:17:20.307573-04:00"
+ },
+ "key_players": [
+  "Iván Bravo",
+  "Javi Moreno",
+  "Carlos Moratalla"
+ ],
+ "keeper": "Gabriel Torres Muruzabal",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:21.279787-04:00"
+}

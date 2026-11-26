@@ -1,0 +1,123 @@
+{
+  "name": "Elijah Harkless",
+  "slug": "elijah_harkless",
+  "espn_player_id": null,
+  "nba_player_id": 1641989,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.472146+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.162,
+      "ts_pct": 0.471,
+      "efg_pct": 0.401,
+      "ast_pct": 0.177,
+      "reb_pct": 0.047,
+      "oreb_pct": 0.018,
+      "dreb_pct": 0.077,
+      "pie": 0.055,
+      "off_rating": 113.5,
+      "def_rating": 116.0,
+      "net_rating": -2.5,
+      "pace": 103.83,
+      "tov_pct": 8.9
+    },
+    "averages": {
+      "gp": 26,
+      "min": 21.0,
+      "pts": 6.8,
+      "reb": 2.0,
+      "ast": 2.9,
+      "fga": 6.2,
+      "fgm": 2.1,
+      "tpa": 3.4,
+      "tpm": 0.8,
+      "fta": 2.5,
+      "ftm": 1.9,
+      "tov": 1.0,
+      "stl": 1.2,
+      "blk": 0.2
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 21.0,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with jazz"
+        },
+        "fga": {
+          "mean": 6.2,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with jazz"
+        },
+        "tpa": {
+          "mean": 3.4,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with jazz"
+        },
+        "pts": {
+          "mean": 6.8,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with jazz"
+        },
+        "reb": {
+          "mean": 2.0,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with jazz"
+        },
+        "ast": {
+          "mean": 2.9,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with jazz"
+        },
+        "tpm": {
+          "mean": 0.8,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with jazz"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612762 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.472146+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.472146+00:00",
+  "season_team_abbr": "UTA",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "jazz",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:49.607697+00:00"
+  }
+}

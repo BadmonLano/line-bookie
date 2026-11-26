@@ -43,26 +43,19 @@ bots/line bookie/owner_inbox/
 *.log
 *.lock
 
-# sport data, caches and packets (users sync their own)
-bots/line bookie/basketball/data/*
-!bots/line bookie/basketball/data/teams/
-bots/line bookie/basketball/data/teams/*
-!bots/line bookie/basketball/data/teams/_TEAMS_CONFIG.json
-bots/line bookie/basketball/cache/*
-bots/line bookie/basketball/logs/*
-bots/line bookie/basketball/packets/*
-bots/line bookie/basketball/diag/
-bots/line bookie/soccer/data/*
-bots/line bookie/soccer/cache/*
-bots/line bookie/soccer/logs/*
-bots/line bookie/soccer/packets/*
-bots/line bookie/soccer/diag/
-bots/line bookie/soccer/shadow/
-bots/line bookie/weather/cache/*
-bots/line bookie/weather/logs/*
-bots/line bookie/weather/diag/*
-bots/line bookie/weather/shadow/
-bots/line bookie/weather/packets/
+# sport data: the fetched data SHIPS (bots/line bookie/<sport>/data/**) so a fresh clone works at boot.
+# Runtime output never ships: caches, logs, packets, diag, shadow sims, per-team LEARNINGS notebooks.
+bots/line bookie/*/cache/*
+bots/line bookie/*/logs/*
+bots/line bookie/*/packets/*
+bots/line bookie/*/diag/
+bots/line bookie/*/shadow/
+bots/line bookie/*/data/**/LEARNINGS.md
+bots/line bookie/*/data/**/*.tmp*
+!bots/line bookie/*/data/**/*.jsonl
+!bots/line bookie/state/extra_patterns/
+bots/line bookie/state/extra_patterns/*
+!bots/line bookie/state/extra_patterns/soccer_mismatch_backtest.json
 
 # python / caches
 __pycache__/

@@ -1,0 +1,976 @@
+{
+ "team_key": "rot_weiss_essen",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Rot-Weiss Essen",
+ "abbrev": "RWE",
+ "espn_team_id": "9705",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Eric Verstappen",
+   "slug": "eric_verstappen",
+   "espn_player_id": "159259",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Jakob Golz",
+   "slug": "jakob_golz",
+   "espn_player_id": "306993",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 2.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Felix Bernd Wienand",
+   "slug": "felix_bernd_wienand",
+   "espn_player_id": "332324",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "35",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Romero Gerres",
+   "slug": "romero_gerres",
+   "espn_player_id": "417629",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "45",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Ekin Celebi",
+   "slug": "ekin_celebi",
+   "espn_player_id": "290560",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Max Geschwill",
+   "slug": "max_geschwill",
+   "espn_player_id": "312543",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Luca Bazzoli",
+   "slug": "luca_bazzoli",
+   "espn_player_id": "324322",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Janne Sietan",
+   "slug": "janne_sietan",
+   "espn_player_id": "330205",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Franci Bouebari",
+   "slug": "franci_bouebari",
+   "espn_player_id": "355864",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Jannik Hofmann",
+   "slug": "jannik_hofmann",
+   "espn_player_id": "359689",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "37",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "José-Enrique Ríos Alonso",
+   "slug": "jose_enrique_rios_alonso",
+   "espn_player_id": "364798",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Michael Kostka",
+   "slug": "michael_kostka",
+   "espn_player_id": "406658",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Ben Hüning",
+   "slug": "ben_huning",
+   "espn_player_id": "408357",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "James Gnagnon",
+   "slug": "james_gnagnon",
+   "espn_player_id": "415749",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "36",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Ruben Reisig",
+   "slug": "ruben_reisig",
+   "espn_player_id": "221663",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Nick Batzner",
+   "slug": "nick_batzner",
+   "espn_player_id": "304766",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Tony Menzel",
+   "slug": "tony_menzel",
+   "espn_player_id": "386432",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Noah Pesch",
+   "slug": "noah_pesch",
+   "espn_player_id": "397565",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Lucas Brumme",
+   "slug": "lucas_brumme",
+   "espn_player_id": "277626",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Dickson Abiama",
+   "slug": "dickson_abiama",
+   "espn_player_id": "304801",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Marvin Obuz",
+   "slug": "marvin_obuz",
+   "espn_player_id": "312337",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Semir Telalovic",
+   "slug": "semir_telalovic",
+   "espn_player_id": "341845",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Marek Janssen",
+   "slug": "marek_janssen",
+   "espn_player_id": "343598",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Aiman Dardari",
+   "slug": "aiman_dardari",
+   "espn_player_id": "370129",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Jaka Cuber Potocnik",
+   "slug": "jaka_cuber_potocnik",
+   "espn_player_id": "386468",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Fadih Vasic",
+   "slug": "fadih_vasic",
+   "espn_player_id": "422146",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  },
+  {
+   "name": "Rami Malaeb",
+   "slug": "rami_malaeb",
+   "espn_player_id": "5323773",
+   "current_team": "rot_weiss_essen",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_ger.dfb_pokal",
+    "season_display": "2026-27 German Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Eric Verstappen",
+   "position": "G"
+  },
+  {
+   "name": "Jakob Golz",
+   "position": "G"
+  },
+  {
+   "name": "Felix Bernd Wienand",
+   "position": "G"
+  },
+  {
+   "name": "Romero Gerres",
+   "position": "G"
+  },
+  {
+   "name": "Ekin Celebi",
+   "position": "D"
+  },
+  {
+   "name": "Max Geschwill",
+   "position": "D"
+  },
+  {
+   "name": "Luca Bazzoli",
+   "position": "D"
+  },
+  {
+   "name": "Janne Sietan",
+   "position": "D"
+  },
+  {
+   "name": "Franci Bouebari",
+   "position": "D"
+  },
+  {
+   "name": "Jannik Hofmann",
+   "position": "D"
+  },
+  {
+   "name": "José-Enrique Ríos Alonso",
+   "position": "D"
+  },
+  {
+   "name": "Michael Kostka",
+   "position": "D"
+  },
+  {
+   "name": "Ben Hüning",
+   "position": "D"
+  },
+  {
+   "name": "James Gnagnon",
+   "position": "D"
+  },
+  {
+   "name": "Ruben Reisig",
+   "position": "M"
+  },
+  {
+   "name": "Nick Batzner",
+   "position": "M"
+  },
+  {
+   "name": "Tony Menzel",
+   "position": "M"
+  },
+  {
+   "name": "Noah Pesch",
+   "position": "M"
+  },
+  {
+   "name": "Lucas Brumme",
+   "position": "F"
+  },
+  {
+   "name": "Dickson Abiama",
+   "position": "F"
+  },
+  {
+   "name": "Marvin Obuz",
+   "position": "F"
+  },
+  {
+   "name": "Semir Telalovic",
+   "position": "F"
+  },
+  {
+   "name": "Marek Janssen",
+   "position": "F"
+  },
+  {
+   "name": "Aiman Dardari",
+   "position": "F"
+  },
+  {
+   "name": "Jaka Cuber Potocnik",
+   "position": "F"
+  },
+  {
+   "name": "Fadih Vasic",
+   "position": "F"
+  },
+  {
+   "name": "Rami Malaeb",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4767,
+  "def": 2.0977,
+  "source": "tier prior (tier 5) + 2 results",
+  "form": "LW",
+  "name": "Rot-Weiss Essen",
+  "built": "2026-10-26T17:16:12.624805-04:00"
+ },
+ "key_players": [
+  "Marek Janssen",
+  "Semir Telalovic",
+  "Jannik Hofmann"
+ ],
+ "keeper": "Jakob Golz",
+ "venue": {
+  "stadium": "Stadion an der Hafenstraße",
+  "city": "Essen",
+  "country": "Germany",
+  "lat": 51.457,
+  "lon": 7.012,
+  "tz": "Europe/Berlin",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule ger.dfb_pokal"
+ },
+ "schedule": [],
+ "built": "2026-10-26T17:16:12.626809-04:00"
+}

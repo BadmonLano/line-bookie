@@ -1,0 +1,761 @@
+{
+ "team_key": "afc_hornchurch",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "AFC Hornchurch",
+ "abbrev": "HOR",
+ "espn_team_id": "10167",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Rhys Byrne",
+   "slug": "rhys_byrne",
+   "espn_player_id": "322973",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Arthur Nasta",
+   "slug": "arthur_nasta",
+   "espn_player_id": "387992",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jack Baldwin",
+   "slug": "jack_baldwin",
+   "espn_player_id": "163159",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ryan Inniss",
+   "slug": "ryan_inniss",
+   "espn_player_id": "172971",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Sam Ling",
+   "slug": "sam_ling",
+   "espn_player_id": "197007",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Thomas Dallison-Lisbon",
+   "slug": "thomas_dallison_lisbon",
+   "espn_player_id": "234130",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joe Kizzi",
+   "slug": "joe_kizzi",
+   "espn_player_id": "269743",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "William Greenidge",
+   "slug": "william_greenidge",
+   "espn_player_id": "294379",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Maxwell Mcknight",
+   "slug": "maxwell_mcknight",
+   "espn_player_id": "350669",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Makai Welch",
+   "slug": "makai_welch",
+   "espn_player_id": "376369",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Frankie Moralee",
+   "slug": "frankie_moralee",
+   "espn_player_id": "388830",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Frankie Edwards",
+   "slug": "frankie_edwards",
+   "espn_player_id": "393644",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jack Powell",
+   "slug": "jack_powell",
+   "espn_player_id": "194362",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Nathan Ferguson",
+   "slug": "nathan_ferguson",
+   "espn_player_id": "207600",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tom Wraight",
+   "slug": "tom_wraight",
+   "espn_player_id": "257745",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Mohammed Sagaf",
+   "slug": "mohammed_sagaf",
+   "espn_player_id": "268091",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Aaron Rowe",
+   "slug": "aaron_rowe",
+   "espn_player_id": "286829",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Pegrum",
+   "slug": "charlie_pegrum",
+   "espn_player_id": "367133",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Alfie Massey",
+   "slug": "alfie_massey",
+   "espn_player_id": "388659",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Asher Yearwood",
+   "slug": "asher_yearwood",
+   "espn_player_id": "3106183",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Myles Weston",
+   "slug": "myles_weston",
+   "espn_player_id": "85297",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 38,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ángelo Balanta",
+   "slug": "angelo_balanta",
+   "espn_player_id": "113237",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Dominic Poleon",
+   "slug": "dominic_poleon",
+   "espn_player_id": "177170",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ryan Loft",
+   "slug": "ryan_loft",
+   "espn_player_id": "234863",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Walker",
+   "slug": "josh_walker",
+   "espn_player_id": "276612",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Henry Sandat",
+   "slug": "henry_sandat",
+   "espn_player_id": "347446",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Henry Roy Hearn",
+   "slug": "henry_roy_hearn",
+   "espn_player_id": "3111226",
+   "current_team": "afc_hornchurch",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Rhys Byrne",
+   "position": "G"
+  },
+  {
+   "name": "Arthur Nasta",
+   "position": "G"
+  },
+  {
+   "name": "Jack Baldwin",
+   "position": "D"
+  },
+  {
+   "name": "Ryan Inniss",
+   "position": "D"
+  },
+  {
+   "name": "Sam Ling",
+   "position": "D"
+  },
+  {
+   "name": "Thomas Dallison-Lisbon",
+   "position": "D"
+  },
+  {
+   "name": "Joe Kizzi",
+   "position": "D"
+  },
+  {
+   "name": "William Greenidge",
+   "position": "D"
+  },
+  {
+   "name": "Maxwell Mcknight",
+   "position": "D"
+  },
+  {
+   "name": "Makai Welch",
+   "position": "D"
+  },
+  {
+   "name": "Frankie Moralee",
+   "position": "D"
+  },
+  {
+   "name": "Frankie Edwards",
+   "position": "D"
+  },
+  {
+   "name": "Jack Powell",
+   "position": "M"
+  },
+  {
+   "name": "Nathan Ferguson",
+   "position": "M"
+  },
+  {
+   "name": "Tom Wraight",
+   "position": "M"
+  },
+  {
+   "name": "Mohammed Sagaf",
+   "position": "M"
+  },
+  {
+   "name": "Aaron Rowe",
+   "position": "M"
+  },
+  {
+   "name": "Charlie Pegrum",
+   "position": "M"
+  },
+  {
+   "name": "Alfie Massey",
+   "position": "M"
+  },
+  {
+   "name": "Asher Yearwood",
+   "position": "M"
+  },
+  {
+   "name": "Myles Weston",
+   "position": "F"
+  },
+  {
+   "name": "Ángelo Balanta",
+   "position": "F"
+  },
+  {
+   "name": "Dominic Poleon",
+   "position": "F"
+  },
+  {
+   "name": "Ryan Loft",
+   "position": "F"
+  },
+  {
+   "name": "Josh Walker",
+   "position": "F"
+  },
+  {
+   "name": "Henry Sandat",
+   "position": "F"
+  },
+  {
+   "name": "Henry Roy Hearn",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "AFC Hornchurch",
+  "built": "2026-10-26T17:19:29.029256-04:00"
+ },
+ "key_players": [
+  "Jack Baldwin",
+  "Ryan Inniss",
+  "Sam Ling"
+ ],
+ "keeper": "Rhys Byrne",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:19:31.134616-04:00"
+}

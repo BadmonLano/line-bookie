@@ -1,0 +1,680 @@
+{
+ "team_key": "alcala",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Alcalá",
+ "abbrev": "ALC",
+ "espn_team_id": "131463",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Adrian Fernández",
+   "slug": "adrian_fernandez",
+   "espn_player_id": "353499",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marc Prat",
+   "slug": "marc_prat",
+   "espn_player_id": "360925",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Popirlan",
+   "slug": "sergio_popirlan",
+   "espn_player_id": "413668",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Chete",
+   "slug": "chete",
+   "espn_player_id": "300737",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eduardo Viaña Campuzano",
+   "slug": "eduardo_viana_campuzano",
+   "espn_player_id": "309278",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alvaro Santiago Hernandez",
+   "slug": "alvaro_santiago_hernandez",
+   "espn_player_id": "354395",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javier Jiménez",
+   "slug": "javier_jimenez",
+   "espn_player_id": "413295",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marco López",
+   "slug": "marco_lopez",
+   "espn_player_id": "413308",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Moyá Vega",
+   "slug": "pablo_moya_vega",
+   "espn_player_id": "3113511",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Robles Cuesta",
+   "slug": "diego_robles_cuesta",
+   "espn_player_id": "3128689",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Dariel Boiga Montero",
+   "slug": "dariel_boiga_montero",
+   "espn_player_id": "3145836",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Pérez",
+   "slug": "adrian_perez",
+   "espn_player_id": "112902",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Marcos",
+   "slug": "sergio_marcos",
+   "espn_player_id": "216860",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Manuel Ramírez Hurtado",
+   "slug": "manuel_ramirez_hurtado",
+   "espn_player_id": "217669",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Javi Hernández",
+   "slug": "javi_hernandez",
+   "espn_player_id": "259451",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aitor González Ramírez",
+   "slug": "aitor_gonzalez_ramirez",
+   "espn_player_id": "309277",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ato",
+   "slug": "ato",
+   "espn_player_id": "417999",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Ángel Sánchez Mantecón",
+   "slug": "miguel_angel_sanchez_mantecon",
+   "espn_player_id": "3132503",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Sanchez Lopez",
+   "slug": "carlos_sanchez_lopez",
+   "espn_player_id": "3142544",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alberto Alburquerque",
+   "slug": "alberto_alburquerque",
+   "espn_player_id": "300292",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Kevin Manzano Cortés",
+   "slug": "kevin_manzano_cortes",
+   "espn_player_id": "325060",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jaime Garrido",
+   "slug": "jaime_garrido",
+   "espn_player_id": "329884",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Lorenzo Sánchez",
+   "slug": "lorenzo_sanchez",
+   "espn_player_id": "354491",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Simón Pecharromán",
+   "slug": "luis_simon_pecharroman",
+   "espn_player_id": "3126316",
+   "current_team": "alcala",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Adrian Fernández",
+   "position": "G"
+  },
+  {
+   "name": "Marc Prat",
+   "position": "G"
+  },
+  {
+   "name": "Sergio Popirlan",
+   "position": "G"
+  },
+  {
+   "name": "Chete",
+   "position": "D"
+  },
+  {
+   "name": "Eduardo Viaña Campuzano",
+   "position": "D"
+  },
+  {
+   "name": "Alvaro Santiago Hernandez",
+   "position": "D"
+  },
+  {
+   "name": "Javier Jiménez",
+   "position": "D"
+  },
+  {
+   "name": "Marco López",
+   "position": "D"
+  },
+  {
+   "name": "Pablo Moyá Vega",
+   "position": "D"
+  },
+  {
+   "name": "Diego Robles Cuesta",
+   "position": "D"
+  },
+  {
+   "name": "Dariel Boiga Montero",
+   "position": "D"
+  },
+  {
+   "name": "Adrián Pérez",
+   "position": "M"
+  },
+  {
+   "name": "Sergio Marcos",
+   "position": "M"
+  },
+  {
+   "name": "Manuel Ramírez Hurtado",
+   "position": "M"
+  },
+  {
+   "name": "Javi Hernández",
+   "position": "M"
+  },
+  {
+   "name": "Aitor González Ramírez",
+   "position": "M"
+  },
+  {
+   "name": "Ato",
+   "position": "M"
+  },
+  {
+   "name": "Miguel Ángel Sánchez Mantecón",
+   "position": "M"
+  },
+  {
+   "name": "Carlos Sanchez Lopez",
+   "position": "M"
+  },
+  {
+   "name": "Alberto Alburquerque",
+   "position": "F"
+  },
+  {
+   "name": "Kevin Manzano Cortés",
+   "position": "F"
+  },
+  {
+   "name": "Jaime Garrido",
+   "position": "F"
+  },
+  {
+   "name": "Lorenzo Sánchez",
+   "position": "F"
+  },
+  {
+   "name": "Luis Simón Pecharromán",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4746,
+  "def": 2.1071,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Alcalá",
+  "built": "2026-10-26T17:16:27.967153-04:00"
+ },
+ "key_players": [
+  "Chete",
+  "Eduardo Viaña Campuzano",
+  "Alvaro Santiago Hernandez"
+ ],
+ "keeper": "Adrian Fernández",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:28.980070-04:00"
+}

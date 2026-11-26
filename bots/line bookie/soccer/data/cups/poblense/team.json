@@ -1,0 +1,707 @@
+{
+ "team_key": "poblense",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Poblense",
+ "abbrev": "POB",
+ "espn_team_id": "9414",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Elías Ramírez",
+   "slug": "elias_ramirez",
+   "espn_player_id": "374999",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aarón Gómez Villar",
+   "slug": "aaron_gomez_villar",
+   "espn_player_id": "3118123",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aldo One",
+   "slug": "aldo_one",
+   "espn_player_id": "220125",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Joan Salva",
+   "slug": "joan_salva",
+   "espn_player_id": "311594",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pere Amer",
+   "slug": "pere_amer",
+   "espn_player_id": "375812",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Raúl Prada",
+   "slug": "raul_prada",
+   "espn_player_id": "394754",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pep Payeras",
+   "slug": "pep_payeras",
+   "espn_player_id": "395070",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Tomás Balcedo",
+   "slug": "tomas_balcedo",
+   "espn_player_id": "3103773",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ignacio Bonet Aparicio",
+   "slug": "ignacio_bonet_aparicio",
+   "espn_player_id": "3115929",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Francesc Fullana",
+   "slug": "francesc_fullana",
+   "espn_player_id": "264082",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego López",
+   "slug": "diego_lopez",
+   "espn_player_id": "328461",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Thomas Giaquinto",
+   "slug": "thomas_giaquinto",
+   "espn_player_id": "333335",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Montiel",
+   "slug": "luis_montiel",
+   "espn_player_id": "362367",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marco Alarcón",
+   "slug": "marco_alarcon",
+   "espn_player_id": "395060",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ragnheidur Jónsdóttir",
+   "slug": "ragnheidur_jonsdottir",
+   "espn_player_id": "410593",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marc Ramón",
+   "slug": "marc_ramon",
+   "espn_player_id": "413199",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Ramos Barceló",
+   "slug": "daniel_ramos_barcelo",
+   "espn_player_id": "3136328",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejo Galiano Tesouro",
+   "slug": "alejo_galiano_tesouro",
+   "espn_player_id": "3136331",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miquel Alorda",
+   "slug": "miquel_alorda",
+   "espn_player_id": "375513",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Andrés García",
+   "slug": "andres_garcia",
+   "espn_player_id": "395617",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Luis Alomar",
+   "slug": "luis_alomar",
+   "espn_player_id": "412004",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juanmi Durán",
+   "slug": "juanmi_duran",
+   "espn_player_id": "414032",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Cristian Perez Heredia",
+   "slug": "cristian_perez_heredia",
+   "espn_player_id": "3132556",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergi Frau Llodrá",
+   "slug": "sergi_frau_llodra",
+   "espn_player_id": "3136329",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Santiago Olman Riverón Palumbo",
+   "slug": "santiago_olman_riveron_palumbo",
+   "espn_player_id": "3136330",
+   "current_team": "poblense",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Elías Ramírez",
+   "position": "G"
+  },
+  {
+   "name": "Aarón Gómez Villar",
+   "position": "G"
+  },
+  {
+   "name": "Aldo One",
+   "position": "D"
+  },
+  {
+   "name": "Joan Salva",
+   "position": "D"
+  },
+  {
+   "name": "Pere Amer",
+   "position": "D"
+  },
+  {
+   "name": "Raúl Prada",
+   "position": "D"
+  },
+  {
+   "name": "Pep Payeras",
+   "position": "D"
+  },
+  {
+   "name": "Tomás Balcedo",
+   "position": "D"
+  },
+  {
+   "name": "Ignacio Bonet Aparicio",
+   "position": "D"
+  },
+  {
+   "name": "Francesc Fullana",
+   "position": "M"
+  },
+  {
+   "name": "Diego López",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Giaquinto",
+   "position": "M"
+  },
+  {
+   "name": "Luis Montiel",
+   "position": "M"
+  },
+  {
+   "name": "Marco Alarcón",
+   "position": "M"
+  },
+  {
+   "name": "Ragnheidur Jónsdóttir",
+   "position": "D"
+  },
+  {
+   "name": "Marc Ramón",
+   "position": "M"
+  },
+  {
+   "name": "Daniel Ramos Barceló",
+   "position": "M"
+  },
+  {
+   "name": "Alejo Galiano Tesouro",
+   "position": "M"
+  },
+  {
+   "name": "Miquel Alorda",
+   "position": "F"
+  },
+  {
+   "name": "Andrés García",
+   "position": "F"
+  },
+  {
+   "name": "Luis Alomar",
+   "position": "F"
+  },
+  {
+   "name": "Juanmi Durán",
+   "position": "F"
+  },
+  {
+   "name": "Cristian Perez Heredia",
+   "position": "F"
+  },
+  {
+   "name": "Sergi Frau Llodrá",
+   "position": "F"
+  },
+  {
+   "name": "Santiago Olman Riverón Palumbo",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4817,
+  "def": 2.0758,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Poblense",
+  "built": "2026-10-26T17:17:23.402440-04:00"
+ },
+ "key_players": [
+  "Aldo One",
+  "Joan Salva",
+  "Pere Amer"
+ ],
+ "keeper": "Elías Ramírez",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:24.486436-04:00"
+}

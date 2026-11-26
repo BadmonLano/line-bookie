@@ -1,0 +1,873 @@
+{
+ "team_key": "huesca",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Huesca",
+ "abbrev": "HUE",
+ "espn_team_id": "5413",
+ "domestic_league": "esp.2",
+ "squad": [
+  {
+   "name": "Jaime García",
+   "slug": "jaime_garcia",
+   "espn_player_id": "70101",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "40",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Juan Pérez",
+   "slug": "juan_perez",
+   "espn_player_id": "218563",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Alvaro Carrillo",
+   "slug": "alvaro_carrillo",
+   "espn_player_id": "128045",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 33.0,
+    "yellow_cards": 4.0,
+    "red_cards": 1.0,
+    "goals": 3.0,
+    "assists": 3.0,
+    "shots": 19.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 40.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Iñigo",
+   "slug": "inigo",
+   "espn_player_id": "210853",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 34.0,
+    "yellow_cards": 8.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 11.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 50.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Joaquín",
+   "slug": "joaquin",
+   "espn_player_id": "231395",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Julio Alonso",
+   "slug": "julio_alonso",
+   "espn_player_id": "285282",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 30.0,
+    "yellow_cards": 8.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 33.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "José Antonio Abad",
+   "slug": "jose_antonio_abad",
+   "espn_player_id": "300216",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 27.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 8.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 27.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Jordi Martín",
+   "slug": "jordi_martin",
+   "espn_player_id": "331710",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 18.0,
+    "yellow_cards": 5.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 16.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Rodrigo Abajas",
+   "slug": "rodrigo_abajas",
+   "espn_player_id": "362872",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 21.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 8.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 12.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Marc Aznar",
+   "slug": "marc_aznar",
+   "espn_player_id": "394610",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Jesús Álvarez",
+   "slug": "jesus_alvarez",
+   "espn_player_id": "102805",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 36.0,
+    "yellow_cards": 7.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 20.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 32.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Oscar Sielva",
+   "slug": "oscar_sielva",
+   "espn_player_id": "122444",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 36.0,
+    "yellow_cards": 9.0,
+    "red_cards": 0.0,
+    "goals": 7.0,
+    "assists": 5.0,
+    "shots": 32.0,
+    "shots_on_target": 11.0,
+    "goals_conceded": 50.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Jaime Seoane",
+   "slug": "jaime_seoane",
+   "espn_player_id": "268555",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 7.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Michael Agbekpornu",
+   "slug": "michael_agbekpornu",
+   "espn_player_id": "363825",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Pablo Osán Ascaso",
+   "slug": "pablo_osan_ascaso",
+   "espn_player_id": "3095895",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "35",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Daniel Ojeda",
+   "slug": "daniel_ojeda",
+   "espn_player_id": "124671",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 28.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 2.0,
+    "shots": 29.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 23.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Sergi Enrich",
+   "slug": "sergi_enrich",
+   "espn_player_id": "144480",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 35.0,
+    "yellow_cards": 4.0,
+    "red_cards": 1.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 34.0,
+    "shots_on_target": 13.0,
+    "goals_conceded": 33.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Francisco Portillo",
+   "slug": "francisco_portillo",
+   "espn_player_id": "144490",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 39.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 3.0,
+    "shots": 28.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 40.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Liberto Beltrán",
+   "slug": "liberto_beltran",
+   "espn_player_id": "225175",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 26.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 34.0,
+    "shots_on_target": 9.0,
+    "goals_conceded": 18.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Jordi Escobar",
+   "slug": "jordi_escobar",
+   "espn_player_id": "276349",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 16.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 19.0,
+    "shots_on_target": 13.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Alejandro Cantero",
+   "slug": "alejandro_cantero",
+   "espn_player_id": "318513",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 14.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Enol Rodríguez",
+   "slug": "enol_rodriguez",
+   "espn_player_id": "359361",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 34.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 5.0,
+    "assists": 1.0,
+    "shots": 47.0,
+    "shots_on_target": 17.0,
+    "goals_conceded": 26.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  },
+  {
+   "name": "Diego Aznar",
+   "slug": "diego_aznar",
+   "espn_player_id": "362358",
+   "current_team": "huesca",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "31",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_esp.2",
+    "season_display": "2026-27 Spanish LALIGA 2"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Jaime García",
+   "position": "G"
+  },
+  {
+   "name": "Juan Pérez",
+   "position": "G"
+  },
+  {
+   "name": "Alvaro Carrillo",
+   "position": "D"
+  },
+  {
+   "name": "Iñigo",
+   "position": "D"
+  },
+  {
+   "name": "Joaquín",
+   "position": "D"
+  },
+  {
+   "name": "Julio Alonso",
+   "position": "D"
+  },
+  {
+   "name": "José Antonio Abad",
+   "position": "D"
+  },
+  {
+   "name": "Jordi Martín",
+   "position": "D"
+  },
+  {
+   "name": "Rodrigo Abajas",
+   "position": "D"
+  },
+  {
+   "name": "Marc Aznar",
+   "position": "D"
+  },
+  {
+   "name": "Jesús Álvarez",
+   "position": "M"
+  },
+  {
+   "name": "Oscar Sielva",
+   "position": "M"
+  },
+  {
+   "name": "Jaime Seoane",
+   "position": "M"
+  },
+  {
+   "name": "Michael Agbekpornu",
+   "position": "M"
+  },
+  {
+   "name": "Pablo Osán Ascaso",
+   "position": "M"
+  },
+  {
+   "name": "Daniel Ojeda",
+   "position": "F"
+  },
+  {
+   "name": "Sergi Enrich",
+   "position": "F"
+  },
+  {
+   "name": "Francisco Portillo",
+   "position": "F"
+  },
+  {
+   "name": "Liberto Beltrán",
+   "position": "F"
+  },
+  {
+   "name": "Jordi Escobar",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Cantero",
+   "position": "F"
+  },
+  {
+   "name": "Enol Rodríguez",
+   "position": "F"
+  },
+  {
+   "name": "Diego Aznar",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4469,
+  "def": 2.0257,
+  "source": "strength model (67 ESPN results, esp.2)",
+  "form": "LLDLD",
+  "name": "Huesca",
+  "built": "2026-10-26T17:17:21.651325-04:00"
+ },
+ "key_players": [
+  "Oscar Sielva",
+  "Enol Rodríguez",
+  "Alvaro Carrillo"
+ ],
+ "keeper": "Jaime García",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:22.788859-04:00"
+}

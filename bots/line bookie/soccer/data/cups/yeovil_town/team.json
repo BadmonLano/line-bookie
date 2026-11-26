@@ -1,0 +1,653 @@
+{
+ "team_key": "yeovil_town",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Yeovil Town",
+ "abbrev": "YEO",
+ "espn_team_id": "284",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Matthew Gould",
+   "slug": "matthew_gould",
+   "espn_player_id": "211532",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "22",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josiah Alexander Barker",
+   "slug": "josiah_alexander_barker",
+   "espn_player_id": "3101195",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ryan Jones",
+   "slug": "ryan_jones",
+   "espn_player_id": "75564",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Archie Davies",
+   "slug": "archie_davies",
+   "espn_player_id": "243613",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joy Mukena",
+   "slug": "joy_mukena",
+   "espn_player_id": "270650",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joseph Gubbins",
+   "slug": "joseph_gubbins",
+   "espn_player_id": "301269",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Hayden Muller",
+   "slug": "hayden_muller",
+   "espn_player_id": "303889",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Loick Ayina",
+   "slug": "loick_ayina",
+   "espn_player_id": "312551",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ben Radcliffe",
+   "slug": "ben_radcliffe",
+   "espn_player_id": "324898",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jack Kingdon",
+   "slug": "jack_kingdon",
+   "espn_player_id": "351336",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Sebastian Naylor",
+   "slug": "sebastian_naylor",
+   "espn_player_id": "365338",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jordan Zion Wilford Norville-Williams",
+   "slug": "jordan_zion_wilford_norville_williams",
+   "espn_player_id": "3101194",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Zain Westbrooke",
+   "slug": "zain_westbrooke",
+   "espn_player_id": "255837",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Brett Mcgavin",
+   "slug": "brett_mcgavin",
+   "espn_player_id": "296888",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Johl Powell",
+   "slug": "johl_powell",
+   "espn_player_id": "301270",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joe Haigh",
+   "slug": "joe_haigh",
+   "espn_player_id": "325535",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Mason Charlie Y Obeng",
+   "slug": "mason_charlie_y_obeng",
+   "espn_player_id": "3101193",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "James Daly",
+   "slug": "james_daly",
+   "espn_player_id": "239173",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Stephen Walker",
+   "slug": "stephen_walker",
+   "espn_player_id": "243678",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Slavi Spasov",
+   "slug": "slavi_spasov",
+   "espn_player_id": "279783",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Lennon",
+   "slug": "charlie_lennon",
+   "espn_player_id": "382781",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Liam Nardiello",
+   "slug": "liam_nardiello",
+   "espn_player_id": "421482",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "37",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Owen Dean",
+   "slug": "owen_dean",
+   "espn_player_id": "3121488",
+   "current_team": "yeovil_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Matthew Gould",
+   "position": "G"
+  },
+  {
+   "name": "Josiah Alexander Barker",
+   "position": "G"
+  },
+  {
+   "name": "Ryan Jones",
+   "position": "D"
+  },
+  {
+   "name": "Archie Davies",
+   "position": "D"
+  },
+  {
+   "name": "Joy Mukena",
+   "position": "D"
+  },
+  {
+   "name": "Joseph Gubbins",
+   "position": "D"
+  },
+  {
+   "name": "Hayden Muller",
+   "position": "D"
+  },
+  {
+   "name": "Loick Ayina",
+   "position": "D"
+  },
+  {
+   "name": "Ben Radcliffe",
+   "position": "D"
+  },
+  {
+   "name": "Jack Kingdon",
+   "position": "D"
+  },
+  {
+   "name": "Sebastian Naylor",
+   "position": "D"
+  },
+  {
+   "name": "Jordan Zion Wilford Norville-Williams",
+   "position": "D"
+  },
+  {
+   "name": "Zain Westbrooke",
+   "position": "M"
+  },
+  {
+   "name": "Brett Mcgavin",
+   "position": "M"
+  },
+  {
+   "name": "Johl Powell",
+   "position": "M"
+  },
+  {
+   "name": "Joe Haigh",
+   "position": "M"
+  },
+  {
+   "name": "Mason Charlie Y Obeng",
+   "position": "M"
+  },
+  {
+   "name": "James Daly",
+   "position": "F"
+  },
+  {
+   "name": "Stephen Walker",
+   "position": "F"
+  },
+  {
+   "name": "Slavi Spasov",
+   "position": "F"
+  },
+  {
+   "name": "Charlie Lennon",
+   "position": "F"
+  },
+  {
+   "name": "Liam Nardiello",
+   "position": "F"
+  },
+  {
+   "name": "Owen Dean",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Yeovil Town",
+  "built": "2026-10-26T17:20:11.108696-04:00"
+ },
+ "key_players": [
+  "Ryan Jones",
+  "Archie Davies",
+  "Joy Mukena"
+ ],
+ "keeper": "Matthew Gould",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:20:12.803385-04:00"
+}

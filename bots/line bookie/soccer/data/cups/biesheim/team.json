@@ -1,0 +1,707 @@
+{
+ "team_key": "biesheim",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Biesheim",
+ "abbrev": "BIE",
+ "espn_team_id": "18901",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Karim Djerrah",
+   "slug": "karim_djerrah",
+   "espn_player_id": "5332788",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jerome Idir",
+   "slug": "jerome_idir",
+   "espn_player_id": "165646",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Rauch",
+   "slug": "hugo_rauch",
+   "espn_player_id": "387384",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexis Weber",
+   "slug": "alexis_weber",
+   "espn_player_id": "5328897",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathis Louiserre",
+   "slug": "mathis_louiserre",
+   "espn_player_id": "397314",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathis Cohade",
+   "slug": "mathis_cohade",
+   "espn_player_id": "5328896",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Xavier Decroix",
+   "slug": "xavier_decroix",
+   "espn_player_id": "5328900",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mara Wagué",
+   "slug": "mara_wague",
+   "espn_player_id": "5328901",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nolan Hamard",
+   "slug": "nolan_hamard",
+   "espn_player_id": "5328902",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Léo Chuard",
+   "slug": "leo_chuard",
+   "espn_player_id": "5328904",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Doel Osei Bonsu",
+   "slug": "doel_osei_bonsu",
+   "espn_player_id": "5328906",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nathan Ramos",
+   "slug": "nathan_ramos",
+   "espn_player_id": "5328909",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Romain Deiss",
+   "slug": "romain_deiss",
+   "espn_player_id": "5328898",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Samuel Yebra",
+   "slug": "samuel_yebra",
+   "espn_player_id": "5328899",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "MéDhi Kadi",
+   "slug": "medhi_kadi",
+   "espn_player_id": "5328903",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Christian Némouthé",
+   "slug": "thomas_christian_nemouthe",
+   "espn_player_id": "5328908",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Louis Valentin Graner Adjoby Aboua",
+   "slug": "louis_valentin_graner_adjoby_aboua",
+   "espn_player_id": "5328910",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Elie Maurin",
+   "slug": "elie_maurin",
+   "espn_player_id": "5328911",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdoulaye Baradji",
+   "slug": "abdoulaye_baradji",
+   "espn_player_id": "285271",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alain Reppert",
+   "slug": "alain_reppert",
+   "espn_player_id": "415999",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ansley Steven Landry Panelle",
+   "slug": "ansley_steven_landry_panelle",
+   "espn_player_id": "5328895",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Julien Tell",
+   "slug": "julien_tell",
+   "espn_player_id": "5328905",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gamaël Dorvil",
+   "slug": "gamael_dorvil",
+   "espn_player_id": "5328907",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Arbeit",
+   "slug": "tom_arbeit",
+   "espn_player_id": "5328912",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Richard Da Sylva",
+   "slug": "richard_da_sylva",
+   "espn_player_id": "5331147",
+   "current_team": "biesheim",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Karim Djerrah",
+   "position": ""
+  },
+  {
+   "name": "Jerome Idir",
+   "position": "G"
+  },
+  {
+   "name": "Hugo Rauch",
+   "position": "G"
+  },
+  {
+   "name": "Alexis Weber",
+   "position": "G"
+  },
+  {
+   "name": "Mathis Louiserre",
+   "position": "D"
+  },
+  {
+   "name": "Mathis Cohade",
+   "position": "D"
+  },
+  {
+   "name": "Xavier Decroix",
+   "position": "D"
+  },
+  {
+   "name": "Mara Wagué",
+   "position": "D"
+  },
+  {
+   "name": "Nolan Hamard",
+   "position": "D"
+  },
+  {
+   "name": "Léo Chuard",
+   "position": "D"
+  },
+  {
+   "name": "Doel Osei Bonsu",
+   "position": "D"
+  },
+  {
+   "name": "Nathan Ramos",
+   "position": "D"
+  },
+  {
+   "name": "Romain Deiss",
+   "position": "M"
+  },
+  {
+   "name": "Samuel Yebra",
+   "position": "M"
+  },
+  {
+   "name": "MéDhi Kadi",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Christian Némouthé",
+   "position": "M"
+  },
+  {
+   "name": "Louis Valentin Graner Adjoby Aboua",
+   "position": "M"
+  },
+  {
+   "name": "Elie Maurin",
+   "position": "M"
+  },
+  {
+   "name": "Abdoulaye Baradji",
+   "position": "F"
+  },
+  {
+   "name": "Alain Reppert",
+   "position": "F"
+  },
+  {
+   "name": "Ansley Steven Landry Panelle",
+   "position": "F"
+  },
+  {
+   "name": "Julien Tell",
+   "position": "F"
+  },
+  {
+   "name": "Gamaël Dorvil",
+   "position": "F"
+  },
+  {
+   "name": "Tom Arbeit",
+   "position": "F"
+  },
+  {
+   "name": "Richard Da Sylva",
+   "position": "F"
+  }
+ ],
+ "roster_size": 25,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4779,
+  "def": 2.0923,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Biesheim",
+  "built": "2026-11-12T19:01:50.803586-05:00"
+ },
+ "key_players": [
+  "Karim Djerrah",
+  "Mathis Louiserre",
+  "Mathis Cohade"
+ ],
+ "keeper": "Jerome Idir",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:51.878268-05:00"
+}

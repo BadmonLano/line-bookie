@@ -1,0 +1,761 @@
+{
+ "team_key": "versailles_78",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Versailles 78",
+ "abbrev": "VER",
+ "espn_team_id": "10675",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Rubens Adélaïde",
+   "slug": "rubens_adelaide",
+   "espn_player_id": "378035",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nathan Yavorsky",
+   "slug": "nathan_yavorsky",
+   "espn_player_id": "3116619",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Romain Sallard",
+   "slug": "romain_sallard",
+   "espn_player_id": "3116621",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Raphaël Calvet",
+   "slug": "raphael_calvet",
+   "espn_player_id": "164166",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathias Fischer",
+   "slug": "mathias_fischer",
+   "espn_player_id": "257119",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdourahmane Barry",
+   "slug": "abdourahmane_barry",
+   "espn_player_id": "274912",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jérémi Santini",
+   "slug": "jeremi_santini",
+   "espn_player_id": "284264",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ryan Mbiayi",
+   "slug": "ryan_mbiayi",
+   "espn_player_id": "358358",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ange Badey",
+   "slug": "ange_badey",
+   "espn_player_id": "388876",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Djibril Khouma",
+   "slug": "djibril_khouma",
+   "espn_player_id": "397816",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Emric Goumot",
+   "slug": "emric_goumot",
+   "espn_player_id": "415337",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Bilal Cissé",
+   "slug": "bilal_cisse",
+   "espn_player_id": "3116613",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Deen Adehoumi",
+   "slug": "deen_adehoumi",
+   "espn_player_id": "3116614",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jordan Leborgne",
+   "slug": "jordan_leborgne",
+   "espn_player_id": "222434",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kenny Rocha",
+   "slug": "kenny_rocha",
+   "espn_player_id": "251692",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Romain Basque",
+   "slug": "romain_basque",
+   "espn_player_id": "252186",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Artur Zakharyan",
+   "slug": "artur_zakharyan",
+   "espn_player_id": "285324",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jawad Kalai",
+   "slug": "jawad_kalai",
+   "espn_player_id": "333433",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexis Kabamba",
+   "slug": "alexis_kabamba",
+   "espn_player_id": "379075",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ali Ouchen",
+   "slug": "ali_ouchen",
+   "espn_player_id": "397391",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexis Dos Santos",
+   "slug": "alexis_dos_santos",
+   "espn_player_id": "416085",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Amir Etien",
+   "slug": "amir_etien",
+   "espn_player_id": "416138",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kurtis Chadet",
+   "slug": "kurtis_chadet",
+   "espn_player_id": "3116618",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cedric Odzoumo",
+   "slug": "cedric_odzoumo",
+   "espn_player_id": "269268",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Simon Cara",
+   "slug": "simon_cara",
+   "espn_player_id": "392882",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ismaël Aouad",
+   "slug": "ismael_aouad",
+   "espn_player_id": "404676",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Shelton Guillaume",
+   "slug": "shelton_guillaume",
+   "espn_player_id": "3116612",
+   "current_team": "versailles_78",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Rubens Adélaïde",
+   "position": "G"
+  },
+  {
+   "name": "Nathan Yavorsky",
+   "position": "G"
+  },
+  {
+   "name": "Romain Sallard",
+   "position": "G"
+  },
+  {
+   "name": "Raphaël Calvet",
+   "position": "D"
+  },
+  {
+   "name": "Mathias Fischer",
+   "position": "D"
+  },
+  {
+   "name": "Abdourahmane Barry",
+   "position": "D"
+  },
+  {
+   "name": "Jérémi Santini",
+   "position": "D"
+  },
+  {
+   "name": "Ryan Mbiayi",
+   "position": "D"
+  },
+  {
+   "name": "Ange Badey",
+   "position": "D"
+  },
+  {
+   "name": "Djibril Khouma",
+   "position": "D"
+  },
+  {
+   "name": "Emric Goumot",
+   "position": "D"
+  },
+  {
+   "name": "Bilal Cissé",
+   "position": "D"
+  },
+  {
+   "name": "Deen Adehoumi",
+   "position": "D"
+  },
+  {
+   "name": "Jordan Leborgne",
+   "position": "M"
+  },
+  {
+   "name": "Kenny Rocha",
+   "position": "M"
+  },
+  {
+   "name": "Romain Basque",
+   "position": "M"
+  },
+  {
+   "name": "Artur Zakharyan",
+   "position": "M"
+  },
+  {
+   "name": "Jawad Kalai",
+   "position": "M"
+  },
+  {
+   "name": "Alexis Kabamba",
+   "position": "M"
+  },
+  {
+   "name": "Ali Ouchen",
+   "position": "M"
+  },
+  {
+   "name": "Alexis Dos Santos",
+   "position": "M"
+  },
+  {
+   "name": "Amir Etien",
+   "position": "M"
+  },
+  {
+   "name": "Kurtis Chadet",
+   "position": "M"
+  },
+  {
+   "name": "Cedric Odzoumo",
+   "position": "F"
+  },
+  {
+   "name": "Simon Cara",
+   "position": "F"
+  },
+  {
+   "name": "Ismaël Aouad",
+   "position": "F"
+  },
+  {
+   "name": "Shelton Guillaume",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Versailles 78",
+  "built": "2026-11-12T19:01:08.638194-05:00"
+ },
+ "key_players": [
+  "Raphaël Calvet",
+  "Mathias Fischer",
+  "Abdourahmane Barry"
+ ],
+ "keeper": "Rubens Adélaïde",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:09.635962-05:00"
+}

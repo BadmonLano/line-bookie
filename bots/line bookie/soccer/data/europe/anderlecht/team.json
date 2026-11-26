@@ -1,0 +1,1235 @@
+{
+ "team_key": "anderlecht",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Anderlecht",
+ "abbrev": "AND",
+ "espn_team_id": "441",
+ "espn_slug": "bel.anderlecht",
+ "domestic_league": "bel.1",
+ "domestic_league_name": "Belgian Pro League",
+ "comps": [
+  "UEL"
+ ],
+ "squad": [
+  {
+   "name": "Colin Coosemans",
+   "slug": "colin_coosemans",
+   "espn_player_id": "152749",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "26",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 12.0,
+    "saves": 36.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Justin Heekeren",
+   "slug": "justin_heekeren",
+   "espn_player_id": "343985",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "32",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Michiel Haentjens",
+   "slug": "michiel_haentjens",
+   "espn_player_id": "394419",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "66",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Mattis Seghers",
+   "slug": "mattis_seghers",
+   "espn_player_id": "410533",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "33",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Ludwig Augustinsson",
+   "slug": "ludwig_augustinsson",
+   "espn_player_id": "192475",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Léo Pétrot",
+   "slug": "leo_petrot",
+   "espn_player_id": "231780",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 9.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Oleg Reabciuk",
+   "slug": "oleg_reabciuk",
+   "espn_player_id": "272239",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Giulian Biancone",
+   "slug": "giulian_biancone",
+   "espn_player_id": "283681",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 5.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 8.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 10.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Andrew Omobamidele",
+   "slug": "andrew_omobamidele",
+   "espn_player_id": "290101",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Killian Sardella",
+   "slug": "killian_sardella",
+   "espn_player_id": "291359",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "54",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Lucas Hey",
+   "slug": "lucas_hey",
+   "espn_player_id": "319468",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Ilay Camara",
+   "slug": "ilay_camara",
+   "espn_player_id": "370492",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Zoumana Keita",
+   "slug": "zoumana_keita",
+   "espn_player_id": "376625",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Ali Maamar",
+   "slug": "ali_maamar",
+   "espn_player_id": "395942",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "79",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 12.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Kaïs Houdoussi Barry",
+   "slug": "kais_houdoussi_barry",
+   "espn_player_id": "3116725",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "50",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Enric Llansana",
+   "slug": "enric_llansana",
+   "espn_player_id": "287172",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Marco Kana",
+   "slug": "marco_kana",
+   "espn_player_id": "291360",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "55",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Thelo Aasgaard",
+   "slug": "thelo_aasgaard",
+   "espn_player_id": "307477",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Ilias Koutsoupias",
+   "slug": "ilias_koutsoupias",
+   "espn_player_id": "307971",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Mario Stroeykens",
+   "slug": "mario_stroeykens",
+   "espn_player_id": "312187",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Amane Romeo",
+   "slug": "amane_romeo",
+   "espn_player_id": "334004",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Lukás Ambros",
+   "slug": "lukas_ambros",
+   "espn_player_id": "351860",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 12.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Tristan Degreef",
+   "slug": "tristan_degreef",
+   "espn_player_id": "365988",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "83",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Joshua-Williame Nga Kana",
+   "slug": "joshua_williame_nga_kana",
+   "espn_player_id": "410539",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "61",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Noa Cobiella",
+   "slug": "noa_cobiella",
+   "espn_player_id": "410543",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "53",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Noah Kalonji",
+   "slug": "noah_kalonji",
+   "espn_player_id": "422946",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "68",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Adriano Bertaccini",
+   "slug": "adriano_bertaccini",
+   "espn_player_id": "277376",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "91",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Oliver Antman",
+   "slug": "oliver_antman",
+   "espn_player_id": "285974",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Danylo Sikan",
+   "slug": "danylo_sikan",
+   "espn_player_id": "288490",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 27.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Marten Winkler",
+   "slug": "marten_winkler",
+   "espn_player_id": "319271",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 8.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Mihajlo Cvetkovic",
+   "slug": "mihajlo_cvetkovic",
+   "espn_player_id": "369978",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 10.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 19.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Tawfik Bentayeb",
+   "slug": "tawfik_bentayeb",
+   "espn_player_id": "382432",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 10.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  },
+  {
+   "name": "Jayden Onia-Seke",
+   "slug": "jayden_onia_seke",
+   "espn_player_id": "410536",
+   "current_team": "anderlecht",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "49",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_bel.1",
+    "season_display": "2026-27 Belgian Pro League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Colin Coosemans",
+   "position": "G"
+  },
+  {
+   "name": "Justin Heekeren",
+   "position": "G"
+  },
+  {
+   "name": "Michiel Haentjens",
+   "position": "G"
+  },
+  {
+   "name": "Mattis Seghers",
+   "position": "G"
+  },
+  {
+   "name": "Ludwig Augustinsson",
+   "position": "D"
+  },
+  {
+   "name": "Léo Pétrot",
+   "position": "D"
+  },
+  {
+   "name": "Oleg Reabciuk",
+   "position": "D"
+  },
+  {
+   "name": "Giulian Biancone",
+   "position": "D"
+  },
+  {
+   "name": "Andrew Omobamidele",
+   "position": "D"
+  },
+  {
+   "name": "Killian Sardella",
+   "position": "D"
+  },
+  {
+   "name": "Lucas Hey",
+   "position": "D"
+  },
+  {
+   "name": "Ilay Camara",
+   "position": "D"
+  },
+  {
+   "name": "Zoumana Keita",
+   "position": "D"
+  },
+  {
+   "name": "Ali Maamar",
+   "position": "D"
+  },
+  {
+   "name": "Kaïs Houdoussi Barry",
+   "position": "D"
+  },
+  {
+   "name": "Enric Llansana",
+   "position": "M"
+  },
+  {
+   "name": "Marco Kana",
+   "position": "M"
+  },
+  {
+   "name": "Thelo Aasgaard",
+   "position": "M"
+  },
+  {
+   "name": "Ilias Koutsoupias",
+   "position": "M"
+  },
+  {
+   "name": "Mario Stroeykens",
+   "position": "M"
+  },
+  {
+   "name": "Amane Romeo",
+   "position": "M"
+  },
+  {
+   "name": "Lukás Ambros",
+   "position": "M"
+  },
+  {
+   "name": "Tristan Degreef",
+   "position": "M"
+  },
+  {
+   "name": "Joshua-Williame Nga Kana",
+   "position": "M"
+  },
+  {
+   "name": "Noa Cobiella",
+   "position": "M"
+  },
+  {
+   "name": "Noah Kalonji",
+   "position": "M"
+  },
+  {
+   "name": "Adriano Bertaccini",
+   "position": "F"
+  },
+  {
+   "name": "Oliver Antman",
+   "position": "F"
+  },
+  {
+   "name": "Danylo Sikan",
+   "position": "F"
+  },
+  {
+   "name": "Marten Winkler",
+   "position": "F"
+  },
+  {
+   "name": "Mihajlo Cvetkovic",
+   "position": "F"
+  },
+  {
+   "name": "Tawfik Bentayeb",
+   "position": "F"
+  },
+  {
+   "name": "Jayden Onia-Seke",
+   "position": "F"
+  }
+ ],
+ "roster_size": 33,
+ "roster_source": "bel.1",
+ "key_players": [
+  "Tawfik Bentayeb",
+  "Mihajlo Cvetkovic",
+  "Adriano Bertaccini"
+ ],
+ "keeper": "Colin Coosemans",
+ "venue": {
+  "stadium": "Lotto Park",
+  "city": "Brussels",
+  "country": "Belgium",
+  "lat": 50.85,
+  "lon": 4.349,
+  "tz": "Europe/Brussels",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:23.013350+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

@@ -1,0 +1,1198 @@
+{
+ "team_key": "aek_athens",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "AEK Athens",
+ "abbrev": "AEK",
+ "espn_team_id": "887",
+ "espn_slug": "gre.aek_athens",
+ "domestic_league": "gre.1",
+ "domestic_league_name": "Greek Super League",
+ "comps": [
+  "UCL"
+ ],
+ "squad": [
+  {
+   "name": "Alberto Brignoli",
+   "slug": "alberto_brignoli",
+   "espn_player_id": "175264",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "91",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 12.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Thomas Strakosha",
+   "slug": "thomas_strakosha",
+   "espn_player_id": "180047",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 5.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Marios Balamotis",
+   "slug": "marios_balamotis",
+   "espn_player_id": "409595",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "41",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Georgios Sarakasidis",
+   "slug": "georgios_sarakasidis",
+   "espn_player_id": "3100717",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "31",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Domagoj Vida",
+   "slug": "domagoj_vida",
+   "espn_player_id": "148110",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Charalampos Lykogiannis",
+   "slug": "charalampos_lykogiannis",
+   "espn_player_id": "170670",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Harold Moukoudi",
+   "slug": "harold_moukoudi",
+   "espn_player_id": "218951",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Stavros Pilios",
+   "slug": "stavros_pilios",
+   "espn_player_id": "285427",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 6.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Lazaros Rota",
+   "slug": "lazaros_rota",
+   "espn_player_id": "302487",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 9.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Filipe Relvas",
+   "slug": "filipe_relvas",
+   "espn_player_id": "324593",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Christos Alexiou",
+   "slug": "christos_alexiou",
+   "espn_player_id": "387831",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Martin Georgiev",
+   "slug": "martin_georgiev",
+   "espn_player_id": "391467",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Spyros Christakopoulos",
+   "slug": "spyros_christakopoulos",
+   "espn_player_id": "3127084",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "57",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "João Mário",
+   "slug": "joao_mario",
+   "espn_player_id": "169402",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Mijat Gacinovic",
+   "slug": "mijat_gacinovic",
+   "espn_player_id": "192943",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 5.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Petros Mantalos",
+   "slug": "petros_mantalos",
+   "espn_player_id": "213392",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 9.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Oleksandr Zubkov",
+   "slug": "oleksandr_zubkov",
+   "espn_player_id": "228267",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Kaan Kairinen",
+   "slug": "kaan_kairinen",
+   "espn_player_id": "235669",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Lovro Majer",
+   "slug": "lovro_majer",
+   "espn_player_id": "237549",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 3.0,
+    "shots": 11.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Dereck Kutesa",
+   "slug": "dereck_kutesa",
+   "espn_player_id": "238490",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Razvan Marin",
+   "slug": "razvan_marin",
+   "espn_player_id": "239738",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 1.0,
+    "goals": 1.0,
+    "assists": 4.0,
+    "shots": 11.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Kervin Arriaga",
+   "slug": "kervin_arriaga",
+   "espn_player_id": "260554",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Hakim Sahabo",
+   "slug": "hakim_sahabo",
+   "espn_player_id": "360869",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "80",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Milán Vitális",
+   "slug": "milan_vitalis",
+   "espn_player_id": "364626",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 6.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Dimitrios Kaloskamis",
+   "slug": "dimitrios_kaloskamis",
+   "espn_player_id": "366062",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Luka Jovic",
+   "slug": "luka_jovic",
+   "espn_player_id": "221332",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 5.0,
+    "assists": 0.0,
+    "shots": 23.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Barnabás Varga",
+   "slug": "barnabas_varga",
+   "espn_player_id": "246666",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 6.0,
+    "assists": 0.0,
+    "shots": 19.0,
+    "shots_on_target": 9.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Frantzdy Pierrot",
+   "slug": "frantzdy_pierrot",
+   "espn_player_id": "250241",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Aboubakary Koita",
+   "slug": "aboubakary_koita",
+   "espn_player_id": "260026",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 25.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Zini",
+   "slug": "zini",
+   "espn_player_id": "297754",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 0.0,
+    "shots": 17.0,
+    "shots_on_target": 10.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Zois Karargyris",
+   "slug": "zois_karargyris",
+   "espn_player_id": "411005",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "39",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Argyris Argyriou",
+   "slug": "argyris_argyriou",
+   "espn_player_id": "3137951",
+   "current_team": "aek_athens",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "76",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Alberto Brignoli",
+   "position": "G"
+  },
+  {
+   "name": "Thomas Strakosha",
+   "position": "G"
+  },
+  {
+   "name": "Marios Balamotis",
+   "position": "G"
+  },
+  {
+   "name": "Georgios Sarakasidis",
+   "position": "G"
+  },
+  {
+   "name": "Domagoj Vida",
+   "position": "D"
+  },
+  {
+   "name": "Charalampos Lykogiannis",
+   "position": "D"
+  },
+  {
+   "name": "Harold Moukoudi",
+   "position": "D"
+  },
+  {
+   "name": "Stavros Pilios",
+   "position": "D"
+  },
+  {
+   "name": "Lazaros Rota",
+   "position": "D"
+  },
+  {
+   "name": "Filipe Relvas",
+   "position": "D"
+  },
+  {
+   "name": "Christos Alexiou",
+   "position": "D"
+  },
+  {
+   "name": "Martin Georgiev",
+   "position": "D"
+  },
+  {
+   "name": "Spyros Christakopoulos",
+   "position": "D"
+  },
+  {
+   "name": "João Mário",
+   "position": "M"
+  },
+  {
+   "name": "Mijat Gacinovic",
+   "position": "M"
+  },
+  {
+   "name": "Petros Mantalos",
+   "position": "M"
+  },
+  {
+   "name": "Oleksandr Zubkov",
+   "position": "M"
+  },
+  {
+   "name": "Kaan Kairinen",
+   "position": "M"
+  },
+  {
+   "name": "Lovro Majer",
+   "position": "M"
+  },
+  {
+   "name": "Dereck Kutesa",
+   "position": "M"
+  },
+  {
+   "name": "Razvan Marin",
+   "position": "M"
+  },
+  {
+   "name": "Kervin Arriaga",
+   "position": "M"
+  },
+  {
+   "name": "Hakim Sahabo",
+   "position": "M"
+  },
+  {
+   "name": "Milán Vitális",
+   "position": "M"
+  },
+  {
+   "name": "Dimitrios Kaloskamis",
+   "position": "M"
+  },
+  {
+   "name": "Luka Jovic",
+   "position": "F"
+  },
+  {
+   "name": "Barnabás Varga",
+   "position": "F"
+  },
+  {
+   "name": "Frantzdy Pierrot",
+   "position": "F"
+  },
+  {
+   "name": "Aboubakary Koita",
+   "position": "F"
+  },
+  {
+   "name": "Zini",
+   "position": "F"
+  },
+  {
+   "name": "Zois Karargyris",
+   "position": "F"
+  },
+  {
+   "name": "Argyris Argyriou",
+   "position": "F"
+  }
+ ],
+ "roster_size": 32,
+ "roster_source": "gre.1",
+ "key_players": [
+  "Barnabás Varga",
+  "Luka Jovic",
+  "Razvan Marin"
+ ],
+ "keeper": "Alberto Brignoli",
+ "venue": {
+  "stadium": "OPAP Arena",
+  "city": "Athens",
+  "country": "Greece",
+  "lat": 37.984,
+  "lon": 23.728,
+  "tz": "Europe/Athens",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:17.472404+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

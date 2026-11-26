@@ -1,0 +1,922 @@
+{
+ "game": {
+  "event_id": "401909978",
+  "home": "timberwolves",
+  "away": "mavericks",
+  "tip_et": "2026-11-12T20:00-05:00",
+  "hours_to_tip": 0.1
+ },
+ "generated_at": "2026-11-12T19:53:59-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "f61a4c77b13f",
+   "kind": "congestion",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Thursday is the first game of a three-game road trip, with Dallas also playing at Cleveland on Saturday and Boston on Sunday.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T21:45:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 27.1,
+    "window_h": 168.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://dallassportsjournal.com/dusty-may-mavericks-lamelo-ball-timberwolves-anthony-edwards/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "dallassportsjournal.com"
+    },
+    {
+     "url": "https://clutchpoints.com/nba/nba-stories/mavericks-vs-timberwolves-injury-report-morez-johnson-jr-among-players-listed",
+     "via": "grok",
+     "tier": "reported",
+     "key": "clutchpoints.com"
+    }
+   ]
+  },
+  {
+   "id": "37e5cb423639",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dereck Lively II"
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Dereck Lively II Out",
+   "also": [
+    "Dereck Lively II is out following right foot surgery."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "reb",
+   "published": "2026-11-12T01:25:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Dereck Lively II": "mavericks"
+   },
+   "verify": {
+    "age_h": 23.5,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://dallassportsjournal.com/mavericks-timberwolves-injury-report-morez-johnson-anthony-edwards/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "dallassportsjournal.com"
+    },
+    {
+     "url": "https://x.com/GrantAfseth/status/2121022266121031688",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/GrantAfseth"
+    }
+   ]
+  },
+  {
+   "id": "6e6cad65a932",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tarik Biberovic",
+    "Tarik Biberović"
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Tarik Biberovic Out",
+   "also": [
+    "Tarik Biberović is out with right heel bursitis."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T01:25:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Tarik Biberović": "mavericks",
+    "Tarik Biberovic": "mavericks"
+   },
+   "verify": {
+    "age_h": 23.5,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://mavsinfocus.com/news/mavericks-timberwolves-injury-report-november-2026/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "mavsinfocus.com"
+    },
+    {
+     "url": "https://x.com/GrantAfseth/status/2121022266121031688",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/GrantAfseth"
+    }
+   ]
+  },
+  {
+   "id": "c404b00cef53",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Sergio de Larrea"
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Sergio de Larrea Out",
+   "also": [
+    "Sergio de Larrea is out with a right knee sprain."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T01:25:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Sergio de Larrea": "mavericks"
+   },
+   "verify": {
+    "age_h": 23.5,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://dallassportsjournal.com/mavericks-timberwolves-injury-report-morez-johnson-anthony-edwards/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "dallassportsjournal.com"
+    },
+    {
+     "url": "https://x.com/GrantAfseth/status/2121022266121031688",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/GrantAfseth"
+    }
+   ]
+  },
+  {
+   "id": "ab53a37e4f92",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Edwards"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Anthony Edwards is out against Dallas after right knee arthroscopy.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-11-11T22:05:22+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Anthony Edwards": "timberwolves"
+   },
+   "verify": {
+    "age_h": 26.8,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/Twolves_PR/status/2120639044447252675",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Twolves_PR"
+    },
+    {
+     "url": "https://dallassportsjournal.com/mavericks-timberwolves-injury-report-morez-johnson-anthony-edwards/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "dallassportsjournal.com"
+    }
+   ]
+  },
+  {
+   "id": "4c78b31730e1",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Donte DiVincenzo"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Donte DiVincenzo is out while recovering from right Achilles tendon repair surgery.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-11-11T22:05:22+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Donte DiVincenzo": "timberwolves"
+   },
+   "verify": {
+    "age_h": 26.8,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/Twolves_PR/status/2120639044447252675",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Twolves_PR"
+    },
+    {
+     "url": "https://mavsinfocus.com/news/mavericks-timberwolves-injury-report-november-2026/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "mavsinfocus.com"
+    }
+   ]
+  },
+  {
+   "id": "9f69b94aa176",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Edwards",
+    "Cooper Flagg",
+    "LeBron James"
+   ],
+   "teams": [
+    "mavericks",
+    "sixers",
+    "timberwolves"
+   ],
+   "claim": "Cooper Flagg beats LeBron James, Anthony Edwards to NBA history: How the Mavericks star leveled up",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-10T18:27:57+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Anthony Edwards": "timberwolves",
+    "LeBron James": "sixers",
+    "Cooper Flagg": "mavericks"
+   },
+   "verify": {
+    "age_h": 54.4,
+    "window_h": 720.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/cooper-flagg-nba-history-teenager-mavericks/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "907c7e634de1",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Daniss Jenkins",
+    "Duncan Robinson",
+    "Grayson Allen",
+    "Ja'Kobe Walter",
+    "Jakob Poeltl",
+    "Kyrie Irving",
+    "LaMelo Ball",
+    "Paul Reed",
+    "Sion James"
+   ],
+   "teams": [
+    "hornets",
+    "mavericks",
+    "pistons",
+    "raptors",
+    "timberwolves"
+   ],
+   "claim": "Thursday's fantasy hoops adds, top NBA bets: Ride hot streaks of Jenkins, Allen",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:23:39+00:00",
+   "games": [
+    "401909978",
+    "401909979"
+   ],
+   "player_teams": {
+    "Duncan Robinson": "pistons",
+    "Sion James": "hornets",
+    "Ja'Kobe Walter": "raptors",
+    "Daniss Jenkins": "pistons",
+    "Kyrie Irving": "mavericks",
+    "Jakob Poeltl": "raptors",
+    "LaMelo Ball": "timberwolves",
+    "Paul Reed": "pistons",
+    "Grayson Allen": "hornets"
+   },
+   "verify": {
+    "age_h": 7.5,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50435461/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "116a61e2465e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Amen Thompson",
+    "Andrew Nembhard",
+    "Anthony Black",
+    "Ayo Dosunmu",
+    "Darius Acuff Jr",
+    "Davion Mitchell",
+    "Evan Mobley",
+    "Franz Wagner",
+    "Jalen Green",
+    "Kel'el Ware",
+    "Kyshawn George",
+    "Matas Buzelis",
+    "Norman Powell",
+    "Paul George",
+    "Precious Achiuwa",
+    "Rudy Gobert",
+    "Ty Jerome",
+    "Victor Wembanyama",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "grizzlies",
+    "heat",
+    "kings",
+    "magic",
+    "pacers",
+    "rockets",
+    "spurs",
+    "suns",
+    "timberwolves",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "Expert fantasy hoops roundtable: Is Wemby No. 1? Plus early surprises and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T13:38:46+00:00",
+   "games": [
+    "401909296",
+    "401909297",
+    "401909298",
+    "401909299",
+    "401909300",
+    "401909301",
+    "401909302",
+    "401909303",
+    "401909978",
+    "401909979"
+   ],
+   "player_teams": {
+    "Andrew Nembhard": "pacers",
+    "Anthony Black": "magic",
+    "Precious Achiuwa": "kings",
+    "Evan Mobley": "cavaliers",
+    "Jalen Green": "suns",
+    "Amen Thompson": "rockets",
+    "Victor Wembanyama": "spurs",
+    "Norman Powell": "bulls",
+    "Kel'el Ware": "bucks",
+    "Matas Buzelis": "bulls",
+    "Franz Wagner": "magic",
+    "Ayo Dosunmu": "timberwolves",
+    "Yaxel Lendeborg": "warriors",
+    "Kyshawn George": "wizards",
+    "Darius Acuff Jr": "kings",
+    "Ty Jerome": "grizzlies",
+    "Rudy Gobert": "timberwolves",
+    "Davion Mitchell": "heat",
+    "Paul George": "celtics"
+   },
+   "verify": {
+    "age_h": 11.3,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50456190/fantasy-basketball-early-season-takeaways-nba",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "15df550013a9",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Minnesota Timberwolves: First Quarter Conferences",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T18:00:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/minnesota-timberwolves-first-quarter-conferences-180000975.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "60903d09f1cd",
+   "kind": "rest",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Minnesota enters with three full days of rest after beating Utah on Sunday.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": null,
+   "published": "2026-11-12T00:00:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 24.9,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.canishoopus.com/timberwolves-game-previews/71724/game-preview-12-minnesota-timberwolves-dallas-mavericks",
+     "via": "grok",
+     "tier": "reported",
+     "key": "canishoopus.com"
+    },
+    {
+     "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/63858/dallas-mavericks-at-minnesota-timberwolves-november-12-game-preview-cooper-flagg-anthony-edwards",
+     "via": "grok",
+     "tier": "reported",
+     "key": "mavsmoneyball.com"
+    }
+   ]
+  },
+  {
+   "id": "9bf937a47553",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Morez Johnson Jr."
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Morez Johnson Jr. was upgraded to available with a left shin/tibia contusion after missing Monday and being listed probable.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-11-12T23:28:09+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Morez Johnson Jr.": "mavericks"
+   },
+   "verify": {
+    "age_h": 1.4,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/GrantAfseth/status/2121022266121031688",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/GrantAfseth"
+    },
+    {
+     "url": "https://x.com/NBAInjuryAlert/status/2121023018298159600",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/NBAInjuryAlert"
+    }
+   ]
+  },
+  {
+   "id": "f91d574393bc",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Caleb Martin"
+   ],
+   "teams": [
+    "mavericks"
+   ],
+   "claim": "Caleb Martin is available while continuing to wear a right thumb splint.",
+   "also": [],
+   "status_word": "available",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T01:25:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Caleb Martin": "mavericks"
+   },
+   "verify": {
+    "age_h": 23.5,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://mavsinfocus.com/news/mavericks-timberwolves-injury-report-november-2026/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "mavsinfocus.com"
+    },
+    {
+     "url": "https://clutchpoints.com/nba/nba-stories/mavericks-vs-timberwolves-injury-report-morez-johnson-jr-among-players-listed",
+     "via": "grok",
+     "tier": "reported",
+     "key": "clutchpoints.com"
+    }
+   ]
+  },
+  {
+   "id": "e82f44d1ab81",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joan Beringer"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Joan Beringer is available and will play with a face mask.",
+   "also": [],
+   "status_word": "available",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T22:05:22+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Joan Beringer": "timberwolves"
+   },
+   "verify": {
+    "age_h": 26.8,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/Twolves_PR/status/2120639044447252675",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Twolves_PR"
+    },
+    {
+     "url": "https://mavsinfocus.com/news/mavericks-timberwolves-injury-report-november-2026/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "mavsinfocus.com"
+    }
+   ]
+  },
+  {
+   "id": "9586226459ad",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "cavaliers",
+    "celtics",
+    "knicks",
+    "lakers",
+    "pistons",
+    "rockets",
+    "sixers",
+    "spurs",
+    "thunder",
+    "timberwolves"
+   ],
+   "claim": "NBA trade deadline: Big questions for Knicks, Thunder and other top teams",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T16:08:05+00:00",
+   "games": [
+    "401909296",
+    "401909298",
+    "401909301",
+    "401909302",
+    "401909304",
+    "401909978"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 8.8,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50434044/early-nba-trade-deadline-questions-top-contenders",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "cd8658ed244a",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "LaMelo Ball",
+    "Naz Reid"
+   ],
+   "teams": [
+    "hornets",
+    "timberwolves"
+   ],
+   "claim": "Naz Reid landing spots: Four NBA contenders that make sense if Hornets look to move sharp-shooting big man",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T22:34:36+00:00",
+   "games": [
+    "401909978",
+    "401909979"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Naz Reid": "hornets"
+   },
+   "verify": {
+    "age_h": 2.3,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/naz-reid-trade-rumors-landing-spots-hornets-warriors-raptors-cavaliers-pistons/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "fcb4ab566b79",
+   "kind": "coach_comment",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Dusty May",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "mavericks",
+    "timberwolves"
+   ],
+   "claim": "Dusty May said after Wednesday practice that everyone who played Monday is good to go and that Minnesota is still really good without Anthony Edwards, calling LaMelo Ball special.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-11T21:45:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Dusty May": null
+   },
+   "verify": {
+    "age_h": 27.1,
+    "window_h": 48.1,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": [
+     "Dusty May"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://dallassportsjournal.com/dusty-may-mavericks-lamelo-ball-timberwolves-anthony-edwards/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "dallassportsjournal.com"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  },
+  {
+   "id": "33249c4f52ac",
+   "kind": "role",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Ayo Dosunmu"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Ayo Dosunmu has moved into the starting lineup and a larger role while Anthony Edwards is out.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-11-11T21:45:00+00:00",
+   "games": [
+    "401909978"
+   ],
+   "player_teams": {
+    "Ayo Dosunmu": "timberwolves"
+   },
+   "verify": {
+    "age_h": 27.1,
+    "window_h": 72.1,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://dallassportsjournal.com/dusty-may-mavericks-lamelo-ball-timberwolves-anthony-edwards/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "dallassportsjournal.com"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 2,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

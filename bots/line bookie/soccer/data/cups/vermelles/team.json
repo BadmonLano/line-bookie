@@ -1,0 +1,140 @@
+{
+ "team_key": "vermelles",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Vermelles",
+ "abbrev": "VER",
+ "espn_team_id": "134145",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Quentin Dussautoir",
+   "slug": "quentin_dussautoir",
+   "espn_player_id": "5331682",
+   "current_team": "vermelles",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Cortequise",
+   "slug": "tom_cortequise",
+   "espn_player_id": "5331683",
+   "current_team": "vermelles",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexy Level",
+   "slug": "alexy_level",
+   "espn_player_id": "5331684",
+   "current_team": "vermelles",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Axel Letendart",
+   "slug": "axel_letendart",
+   "espn_player_id": "5331677",
+   "current_team": "vermelles",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Quentin Dussautoir",
+   "position": ""
+  },
+  {
+   "name": "Tom Cortequise",
+   "position": ""
+  },
+  {
+   "name": "Alexy Level",
+   "position": ""
+  },
+  {
+   "name": "Axel Letendart",
+   "position": "G"
+  }
+ ],
+ "roster_size": 4,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Vermelles",
+  "built": "2026-11-12T19:05:44.152031-05:00"
+ },
+ "key_players": [
+  "Quentin Dussautoir",
+  "Tom Cortequise",
+  "Alexy Level"
+ ],
+ "keeper": "Axel Letendart",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:05:45.208098-05:00"
+}

@@ -1,0 +1,123 @@
+{
+  "name": "Bogdan Bogdanovi\u0107",
+  "slug": "bogdan_bogdanovic",
+  "espn_player_id": null,
+  "nba_player_id": 203992,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.415143+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.185,
+      "ts_pct": 0.525,
+      "efg_pct": 0.497,
+      "ast_pct": 0.184,
+      "reb_pct": 0.066,
+      "oreb_pct": 0.014,
+      "dreb_pct": 0.112,
+      "pie": 0.069,
+      "off_rating": 109.1,
+      "def_rating": 113.5,
+      "net_rating": -4.4,
+      "pace": 96.68,
+      "tov_pct": 11.2
+    },
+    "averages": {
+      "gp": 23,
+      "min": 19.7,
+      "pts": 7.4,
+      "reb": 2.6,
+      "ast": 2.2,
+      "fga": 6.6,
+      "fgm": 2.6,
+      "tpa": 4.1,
+      "tpm": 1.4,
+      "fta": 1.1,
+      "ftm": 0.9,
+      "tov": 1.2,
+      "stl": 0.4,
+      "blk": 0.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 19.7,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with clippers"
+        },
+        "fga": {
+          "mean": 6.6,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with clippers"
+        },
+        "tpa": {
+          "mean": 4.1,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with clippers"
+        },
+        "pts": {
+          "mean": 7.4,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with clippers"
+        },
+        "reb": {
+          "mean": 2.6,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with clippers"
+        },
+        "ast": {
+          "mean": 2.2,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with clippers"
+        },
+        "tpm": {
+          "mean": 1.4,
+          "std": null,
+          "n": 23,
+          "source": "2025-26 stint with clippers"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612746 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.415143+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.415143+00:00",
+  "season_team_abbr": "LAC",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "clippers",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:42.436489+00:00"
+  }
+}

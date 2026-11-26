@@ -1,0 +1,1628 @@
+{
+ "team_key": "sabres",
+ "display_name": "Buffalo Sabres",
+ "abbrev": "BUF",
+ "espn_team_id": "2",
+ "conference": "Eastern Conference",
+ "division": "Atlantic Division",
+ "division_key": "atlantic_division",
+ "location": "Buffalo",
+ "roster_size": 29,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891781",
+   "week": null,
+   "date_utc": "2026-10-01T23:00Z",
+   "name": "Buffalo Sabres at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891776",
+   "week": null,
+   "date_utc": "2026-10-03T23:00Z",
+   "name": "Chicago Blackhawks at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892453",
+   "week": null,
+   "date_utc": "2026-10-06T23:00Z",
+   "name": "Minnesota Wild at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892458",
+   "week": null,
+   "date_utc": "2026-10-08T23:00Z",
+   "name": "Dallas Stars at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "0",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892472",
+   "week": null,
+   "date_utc": "2026-10-10T23:00Z",
+   "name": "Utah Mammoth at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892485",
+   "week": null,
+   "date_utc": "2026-10-12T17:00Z",
+   "name": "Florida Panthers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892490",
+   "week": null,
+   "date_utc": "2026-10-13T22:30Z",
+   "name": "Buffalo Sabres at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892506",
+   "week": null,
+   "date_utc": "2026-10-15T23:00Z",
+   "name": "Buffalo Sabres at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892524",
+   "week": null,
+   "date_utc": "2026-10-17T23:00Z",
+   "name": "Buffalo Sabres at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892550",
+   "week": null,
+   "date_utc": "2026-10-21T23:30Z",
+   "name": "Philadelphia Flyers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "1",
+   "away_score": "3",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892571",
+   "week": null,
+   "date_utc": "2026-10-24T23:00Z",
+   "name": "Buffalo Sabres at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892595",
+   "week": null,
+   "date_utc": "2026-10-28T02:30Z",
+   "name": "Buffalo Sabres at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892608",
+   "week": null,
+   "date_utc": "2026-10-30T02:00Z",
+   "name": "Buffalo Sabres at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892618",
+   "week": null,
+   "date_utc": "2026-10-31T20:00Z",
+   "name": "Buffalo Sabres at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892644",
+   "week": null,
+   "date_utc": "2026-11-05T00:30Z",
+   "name": "Ottawa Senators at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892659",
+   "week": null,
+   "date_utc": "2026-11-07T00:00Z",
+   "name": "Columbus Blue Jackets at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892675",
+   "week": null,
+   "date_utc": "2026-11-08T20:30Z",
+   "name": "Vegas Golden Knights at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892690",
+   "week": null,
+   "date_utc": "2026-11-12T00:00Z",
+   "name": "Tampa Bay Lightning at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892702",
+   "week": null,
+   "date_utc": "2026-11-13T01:00Z",
+   "name": "Buffalo Sabres at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892717",
+   "week": null,
+   "date_utc": "2026-11-15T01:00Z",
+   "name": "Buffalo Sabres at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892732",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Buffalo Sabres at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892746",
+   "week": null,
+   "date_utc": "2026-11-20T00:00Z",
+   "name": "Buffalo Sabres at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892756",
+   "week": null,
+   "date_utc": "2026-11-21T23:00Z",
+   "name": "Buffalo Sabres at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892769",
+   "week": null,
+   "date_utc": "2026-11-22T22:00Z",
+   "name": "Buffalo Sabres at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892782",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "New York Rangers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892808",
+   "week": null,
+   "date_utc": "2026-11-28T01:00Z",
+   "name": "Pittsburgh Penguins at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892836",
+   "week": null,
+   "date_utc": "2026-12-02T01:00Z",
+   "name": "Buffalo Sabres at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892850",
+   "week": null,
+   "date_utc": "2026-12-04T01:00Z",
+   "name": "Buffalo Sabres at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892857",
+   "week": null,
+   "date_utc": "2026-12-05T02:00Z",
+   "name": "Buffalo Sabres at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892876",
+   "week": null,
+   "date_utc": "2026-12-07T01:00Z",
+   "name": "Buffalo Sabres at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892894",
+   "week": null,
+   "date_utc": "2026-12-11T00:00Z",
+   "name": "Edmonton Oilers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892913",
+   "week": null,
+   "date_utc": "2026-12-13T00:00Z",
+   "name": "Anaheim Ducks at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892926",
+   "week": null,
+   "date_utc": "2026-12-14T19:00Z",
+   "name": "Buffalo Sabres at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892932",
+   "week": null,
+   "date_utc": "2026-12-16T00:00Z",
+   "name": "Calgary Flames at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892954",
+   "week": null,
+   "date_utc": "2026-12-19T00:30Z",
+   "name": "Montreal Canadiens at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892972",
+   "week": null,
+   "date_utc": "2026-12-20T23:00Z",
+   "name": "Los Angeles Kings at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892986",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "Buffalo Sabres at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401892996",
+   "week": null,
+   "date_utc": "2026-12-27T00:00Z",
+   "name": "New Jersey Devils at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893013",
+   "week": null,
+   "date_utc": "2026-12-29T00:00Z",
+   "name": "Detroit Red Wings at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893031",
+   "week": null,
+   "date_utc": "2026-12-31T00:00Z",
+   "name": "Buffalo Sabres at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893049",
+   "week": null,
+   "date_utc": "2027-01-03T00:00Z",
+   "name": "Buffalo Sabres at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893066",
+   "week": null,
+   "date_utc": "2027-01-05T00:30Z",
+   "name": "Winnipeg Jets at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893075",
+   "week": null,
+   "date_utc": "2027-01-06T00:30Z",
+   "name": "Buffalo Sabres at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893096",
+   "week": null,
+   "date_utc": "2027-01-09T00:00Z",
+   "name": "Buffalo Sabres at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893104",
+   "week": null,
+   "date_utc": "2027-01-10T00:00Z",
+   "name": "Carolina Hurricanes at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893121",
+   "week": null,
+   "date_utc": "2027-01-13T00:00Z",
+   "name": "New Jersey Devils at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893136",
+   "week": null,
+   "date_utc": "2027-01-15T00:30Z",
+   "name": "Colorado Avalanche at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893153",
+   "week": null,
+   "date_utc": "2027-01-17T00:00Z",
+   "name": "Nashville Predators at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893168",
+   "week": null,
+   "date_utc": "2027-01-18T19:00Z",
+   "name": "Montreal Canadiens at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893185",
+   "week": null,
+   "date_utc": "2027-01-21T00:00Z",
+   "name": "Buffalo Sabres at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893190",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Seattle Kraken at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893216",
+   "week": null,
+   "date_utc": "2027-01-24T20:00Z",
+   "name": "Buffalo Sabres at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893240",
+   "week": null,
+   "date_utc": "2027-01-28T02:00Z",
+   "name": "Buffalo Sabres at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893250",
+   "week": null,
+   "date_utc": "2027-01-29T03:00Z",
+   "name": "Buffalo Sabres at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893260",
+   "week": null,
+   "date_utc": "2027-01-30T22:00Z",
+   "name": "Buffalo Sabres at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893279",
+   "week": null,
+   "date_utc": "2027-02-04T00:00Z",
+   "name": "New York Islanders at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893313",
+   "week": null,
+   "date_utc": "2027-02-14T00:00Z",
+   "name": "Buffalo Sabres at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893323",
+   "week": null,
+   "date_utc": "2027-02-15T23:00Z",
+   "name": "Buffalo Sabres at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893343",
+   "week": null,
+   "date_utc": "2027-02-19T00:00Z",
+   "name": "Carolina Hurricanes at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893360",
+   "week": null,
+   "date_utc": "2027-02-20T18:30Z",
+   "name": "Buffalo Sabres at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893369",
+   "week": null,
+   "date_utc": "2027-02-21T20:30Z",
+   "name": "Buffalo Sabres at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893390",
+   "week": null,
+   "date_utc": "2027-02-25T00:00Z",
+   "name": "Buffalo Sabres at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893406",
+   "week": null,
+   "date_utc": "2027-02-27T00:30Z",
+   "name": "Ottawa Senators at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893413",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "Toronto Maple Leafs at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893434",
+   "week": null,
+   "date_utc": "2027-03-03T00:00Z",
+   "name": "Pittsburgh Penguins at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893447",
+   "week": null,
+   "date_utc": "2027-03-05T00:00Z",
+   "name": "St. Louis Blues at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893463",
+   "week": null,
+   "date_utc": "2027-03-06T20:00Z",
+   "name": "New York Rangers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893476",
+   "week": null,
+   "date_utc": "2027-03-07T20:00Z",
+   "name": "Buffalo Sabres at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893483",
+   "week": null,
+   "date_utc": "2027-03-10T00:00Z",
+   "name": "Vancouver Canucks at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893508",
+   "week": null,
+   "date_utc": "2027-03-13T00:00Z",
+   "name": "Buffalo Sabres at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893528",
+   "week": null,
+   "date_utc": "2027-03-14T23:00Z",
+   "name": "Buffalo Sabres at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893531",
+   "week": null,
+   "date_utc": "2027-03-15T23:00Z",
+   "name": "San Jose Sharks at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893551",
+   "week": null,
+   "date_utc": "2027-03-18T23:30Z",
+   "name": "Washington Capitals at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893565",
+   "week": null,
+   "date_utc": "2027-03-20T17:00Z",
+   "name": "Florida Panthers at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893578",
+   "week": null,
+   "date_utc": "2027-03-21T19:00Z",
+   "name": "Buffalo Sabres at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893587",
+   "week": null,
+   "date_utc": "2027-03-23T23:00Z",
+   "name": "Buffalo Sabres at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893603",
+   "week": null,
+   "date_utc": "2027-03-25T23:00Z",
+   "name": "Toronto Maple Leafs at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893634",
+   "week": null,
+   "date_utc": "2027-03-29T00:30Z",
+   "name": "Buffalo Sabres at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893646",
+   "week": null,
+   "date_utc": "2027-03-31T00:00Z",
+   "name": "Buffalo Sabres at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893659",
+   "week": null,
+   "date_utc": "2027-04-01T23:00Z",
+   "name": "Boston Bruins at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893674",
+   "week": null,
+   "date_utc": "2027-04-03T23:00Z",
+   "name": "Buffalo Sabres at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893688",
+   "week": null,
+   "date_utc": "2027-04-05T23:00Z",
+   "name": "Tampa Bay Lightning at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893703",
+   "week": null,
+   "date_utc": "2027-04-07T23:30Z",
+   "name": "Boston Bruins at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893724",
+   "week": null,
+   "date_utc": "2027-04-10T22:00Z",
+   "name": "Detroit Red Wings at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

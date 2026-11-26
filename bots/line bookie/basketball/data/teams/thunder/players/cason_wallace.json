@@ -1,0 +1,822 @@
+{
+  "name": "Cason Wallace",
+  "slug": "cason_wallace",
+  "espn_player_id": "4683692",
+  "current_team": "thunder",
+  "position": "G",
+  "jersey": "22",
+  "height": "6' 3\"",
+  "weight": "195 lbs",
+  "age": 23,
+  "reach": 80.5,
+  "first_tracked": "2026-07-26T02:44:43.388701+00:00",
+  "last_roster_confirm": "2026-11-12T23:39:41.168067+00:00",
+  "injury_status": "Out",
+  "role": "starter",
+  "season_stats": {
+    "source": "computed_from_gamelog",
+    "season_year": 2027,
+    "season_display": "2026-27",
+    "gp": 3,
+    "teams_last_season": [
+      "OKC"
+    ],
+    "multi_team": false,
+    "averages": {
+      "gp": 3,
+      "min": 16.3,
+      "pts": 6.3,
+      "reb": 2.7,
+      "ast": 1.3,
+      "stl": 2.3,
+      "blk": 0.0,
+      "tov": 1.0,
+      "pf": 2.3,
+      "fgm": 2.7,
+      "fga": 6.7,
+      "fg_pct": 40.0,
+      "tpm": 1.0,
+      "tpa": 3.3,
+      "tp_pct": 30.0,
+      "ftm": 0.0,
+      "fta": 0.0,
+      "ft_pct": null
+    },
+    "derived": {
+      "distributions": {
+        "pts": {
+          "mean": 6.33,
+          "n": 3,
+          "min": 4,
+          "max": 9,
+          "std": 2.05
+        },
+        "reb": {
+          "mean": 2.67,
+          "n": 3,
+          "min": 2,
+          "max": 3,
+          "std": 0.47
+        },
+        "ast": {
+          "mean": 1.33,
+          "n": 3,
+          "min": 1,
+          "max": 2,
+          "std": 0.47
+        },
+        "tpm": {
+          "mean": 1,
+          "n": 3,
+          "min": 0,
+          "max": 3,
+          "std": 1.41
+        },
+        "stl": {
+          "mean": 2.33,
+          "n": 3,
+          "min": 1,
+          "max": 4,
+          "std": 1.25
+        },
+        "blk": {
+          "mean": 0,
+          "n": 3,
+          "min": 0,
+          "max": 0,
+          "std": 0.0
+        },
+        "min": {
+          "mean": 16.33,
+          "n": 3,
+          "min": 6,
+          "max": 24,
+          "std": 7.59
+        },
+        "fga": {
+          "mean": 6.67,
+          "n": 3,
+          "min": 4,
+          "max": 8,
+          "std": 1.89
+        },
+        "tpa": {
+          "mean": 3.33,
+          "n": 3,
+          "min": 0,
+          "max": 6,
+          "std": 2.49
+        }
+      },
+      "ft_rate": 0.0,
+      "ast_to_ratio": 1.33,
+      "home_split": {
+        "pts": 6.5,
+        "reb": 2.5,
+        "ast": 1.0,
+        "tpm": 1.5,
+        "min": 15.0,
+        "gp": 2
+      },
+      "road_split": {
+        "pts": 6.0,
+        "reb": 3.0,
+        "ast": 2.0,
+        "tpm": 0.0,
+        "min": 19.0,
+        "gp": 1
+      }
+    },
+    "espn_reported": {
+      "gp": 3,
+      "gs": 3,
+      "min": 16.3,
+      "fgm": 2.7,
+      "fga": 6.7,
+      "fg_pct": 40,
+      "tpm": 1,
+      "tpa": 3.3,
+      "tp_pct": 30,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "oreb": 0.3,
+      "dreb": 2.3,
+      "reb": 2.7,
+      "ast": 1.3,
+      "blk": 0,
+      "stl": 2.3,
+      "pf": 2.3,
+      "tov": 1,
+      "pts": 6.3
+    },
+    "history": [
+      {
+        "season_year": 2024,
+        "season_display": "2023-24",
+        "gp": 82,
+        "min": 20.6,
+        "pts": 6.8,
+        "reb": 2.3,
+        "ast": 1.5
+      },
+      {
+        "season_year": 2025,
+        "season_display": "2024-25",
+        "gp": 68,
+        "min": 27.6,
+        "pts": 8.4,
+        "reb": 3.4,
+        "ast": 2.5
+      },
+      {
+        "season_year": 2026,
+        "season_display": "2025-26",
+        "gp": 77,
+        "min": 26.6,
+        "pts": 8.6,
+        "reb": 3.1,
+        "ast": 2.6
+      },
+      {
+        "season_year": 2027,
+        "season_display": "2026-27",
+        "gp": 3,
+        "min": 16.3,
+        "pts": 6.3,
+        "reb": 2.7,
+        "ast": 1.3
+      }
+    ],
+    "advanced": {
+      "usg_pct": 0.192,
+      "ts_pct": 0.475,
+      "efg_pct": 0.475,
+      "ast_pct": 0.129,
+      "reb_pct": 0.073,
+      "oreb_pct": 0.018,
+      "dreb_pct": 0.13,
+      "tov_pct": 11.1,
+      "pie": 0.086,
+      "off_rating": 106.8,
+      "def_rating": 101.0,
+      "net_rating": 5.8,
+      "pace": 101.65
+    },
+    "shooting": {
+      "zones": {
+        "Restricted Area": {
+          "fgm": 1.0,
+          "fga": 2.0,
+          "fg_pct": 0.5
+        },
+        "In The Paint (Non-RA)": {
+          "fgm": 0.7,
+          "fga": 1.3,
+          "fg_pct": 0.5
+        },
+        "Mid-Range": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Left Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Right Corner 3": {
+          "fgm": 0.3,
+          "fga": 1.3,
+          "fg_pct": 0.25
+        },
+        "Above the Break 3": {
+          "fgm": 0.7,
+          "fga": 2.0,
+          "fg_pct": 0.333
+        },
+        "Backcourt": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Corner 3": {
+          "fgm": 0.3,
+          "fga": 1.3,
+          "fg_pct": 0.25
+        }
+      },
+      "catch_shoot": {
+        "fgm": 1.0,
+        "fga": 3.3,
+        "fg_pct": 0.3,
+        "fg3m": 1.0,
+        "fg3a": 3.3,
+        "efg_pct": 0.45,
+        "pts": 3.0
+      },
+      "pull_up": {
+        "fgm": 0.7,
+        "fga": 0.7,
+        "fg_pct": 1.0,
+        "fg3m": 0.0,
+        "fg3a": 0.0,
+        "efg_pct": 1.0,
+        "pts": 1.3
+      },
+      "season": "2026-27"
+    },
+    "clutch": {
+      "gp": 27,
+      "min": 3.0,
+      "pts": 0.8,
+      "fg_pct": 0.533,
+      "fg3_pct": 0.429,
+      "ft_pct": 1.0,
+      "fga": 0.6,
+      "plus_minus": 1.4
+    },
+    "advanced_season": "2026-27"
+  },
+  "game_logs": [
+    {
+      "event_id": "401909090",
+      "date": "2026-10-21",
+      "team": "OKC",
+      "opponent": "SA",
+      "opponent_name": "San Antonio Spurs",
+      "home_away": "away",
+      "result": "W",
+      "score": "116-104",
+      "min": 19,
+      "fgm": 3,
+      "fga": 8,
+      "fg_pct": 37.5,
+      "tpm": 0,
+      "tpa": 4,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 3,
+      "ast": 2,
+      "blk": 0,
+      "stl": 1,
+      "pf": 3,
+      "tov": 1,
+      "pts": 6
+    },
+    {
+      "event_id": "401909094",
+      "date": "2026-10-23",
+      "team": "OKC",
+      "opponent": "DEN",
+      "opponent_name": "Denver Nuggets",
+      "home_away": "home",
+      "result": "W",
+      "score": "96-84",
+      "min": 24,
+      "fgm": 3,
+      "fga": 8,
+      "fg_pct": 37.5,
+      "tpm": 3,
+      "tpa": 6,
+      "tp_pct": 50,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 2,
+      "ast": 1,
+      "blk": 0,
+      "stl": 4,
+      "pf": 4,
+      "tov": 0,
+      "pts": 9
+    },
+    {
+      "event_id": "401909865",
+      "date": "2026-10-25",
+      "team": "OKC",
+      "opponent": "LAC",
+      "opponent_name": "LA Clippers",
+      "home_away": "home",
+      "result": "W",
+      "score": "108-101",
+      "min": 6,
+      "fgm": 2,
+      "fga": 4,
+      "fg_pct": 50,
+      "tpm": 0,
+      "tpa": 0,
+      "tp_pct": 0,
+      "ftm": 0,
+      "fta": 0,
+      "ft_pct": 0,
+      "reb": 3,
+      "ast": 1,
+      "blk": 0,
+      "stl": 2,
+      "pf": 0,
+      "tov": 2,
+      "pts": 4
+    }
+  ],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [
+      {
+        "play_type": "Spotup",
+        "freq": 0.522,
+        "ppp": 0.917,
+        "percentile": 0.343,
+        "poss_pg": 4.0
+      }
+    ],
+    "gameplan_notes": [],
+    "matchup_notes": [],
+    "play_types": {
+      "Spotup": {
+        "poss_pct": 0.522,
+        "ppp": 0.917,
+        "percentile": 0.343,
+        "fg_pct": 0.333,
+        "efg_pct": 0.458,
+        "poss": 4.0,
+        "pts": 3.7,
+        "gp": 3
+      }
+    },
+    "primary_playtypes": [
+      {
+        "play_type": "Spotup",
+        "poss_pct": 0.522
+      }
+    ],
+    "defense_play_types": {
+      "Isolation": {
+        "poss_pct": 0.065,
+        "ppp": 1.016,
+        "percentile": 0.323,
+        "fg_pct": 0.512,
+        "efg_pct": 0.561,
+        "poss": 0.8,
+        "pts": 0.9,
+        "gp": 72
+      },
+      "PRBallHandler": {
+        "poss_pct": 0.354,
+        "ppp": 0.804,
+        "percentile": 0.783,
+        "fg_pct": 0.417,
+        "efg_pct": 0.472,
+        "poss": 4.6,
+        "pts": 3.7,
+        "gp": 72
+      },
+      "PRRollman": {
+        "poss_pct": 0.077,
+        "ppp": 1.014,
+        "percentile": 0.777,
+        "fg_pct": 0.517,
+        "efg_pct": 0.55,
+        "poss": 1.0,
+        "pts": 1.0,
+        "gp": 72
+      },
+      "Postup": {
+        "poss_pct": 0.057,
+        "ppp": 0.736,
+        "percentile": 0.869,
+        "fg_pct": 0.425,
+        "efg_pct": 0.425,
+        "poss": 0.7,
+        "pts": 0.5,
+        "gp": 72
+      },
+      "Spotup": {
+        "poss_pct": 0.302,
+        "ppp": 0.975,
+        "percentile": 0.751,
+        "fg_pct": 0.366,
+        "efg_pct": 0.506,
+        "poss": 3.9,
+        "pts": 3.8,
+        "gp": 72
+      },
+      "Handoff": {
+        "poss_pct": 0.063,
+        "ppp": 0.797,
+        "percentile": 0.753,
+        "fg_pct": 0.347,
+        "efg_pct": 0.408,
+        "poss": 0.8,
+        "pts": 0.7,
+        "gp": 72
+      },
+      "OffScreen": {
+        "poss_pct": 0.062,
+        "ppp": 0.948,
+        "percentile": 0.556,
+        "fg_pct": 0.4,
+        "efg_pct": 0.52,
+        "poss": 0.8,
+        "pts": 0.8,
+        "gp": 72
+      }
+    },
+    "primary_defense": [
+      {
+        "play_type": "PRBallHandler",
+        "poss_pct": 0.354
+      },
+      {
+        "play_type": "Spotup",
+        "poss_pct": 0.302
+      },
+      {
+        "play_type": "PRRollman",
+        "poss_pct": 0.077
+      }
+    ],
+    "synergy_season": "2026-27",
+    "tendencies_source": "nba_synergy_play_types 2026-27",
+    "tendencies_built_at": "2026-11-12T23:47:40.510462+00:00"
+  },
+  "stats_last_backfilled": "2026-11-12T23:40:09.099420+00:00",
+  "nba_player_id": 1641717,
+  "synergy_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "on_off_last_updated": "2026-07-26T02:57:11.573067+00:00",
+  "advanced_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "clutch_last_updated": "2026-07-26T03:12:05.055206+00:00",
+  "shooting_last_updated": "2026-11-12T23:47:36.123643+00:00",
+  "matchup_history": [
+    {
+      "defender": "De'Aaron Fox",
+      "defender_id": 1628368,
+      "gp": 5,
+      "matchup_min": "12:20",
+      "poss": 59.7,
+      "pts": 18,
+      "fgm": 8,
+      "fga": 13,
+      "fg_pct": 0.615,
+      "fg3m": 2,
+      "fg3a": 7,
+      "ast": 1,
+      "tov": 1
+    },
+    {
+      "defender": "Collin Gillespie",
+      "defender_id": 1631221,
+      "gp": 4,
+      "matchup_min": "10:23",
+      "poss": 58.3,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 2,
+      "fg_pct": 1.0,
+      "fg3m": 0,
+      "fg3a": 0,
+      "ast": 4,
+      "tov": 0
+    },
+    {
+      "defender": "Keyonte George",
+      "defender_id": 1641718,
+      "gp": 3,
+      "matchup_min": "9:29",
+      "poss": 54.8,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 1,
+      "fg_pct": 1.0,
+      "fg3m": 1,
+      "fg3a": 1,
+      "ast": 1,
+      "tov": 1
+    },
+    {
+      "defender": "Jamal Murray",
+      "defender_id": 1627750,
+      "gp": 3,
+      "matchup_min": "9:40",
+      "poss": 52.6,
+      "pts": 15,
+      "fgm": 5,
+      "fga": 11,
+      "fg_pct": 0.455,
+      "fg3m": 3,
+      "fg3a": 6,
+      "ast": 2,
+      "tov": 1
+    },
+    {
+      "defender": "Donte DiVincenzo",
+      "defender_id": 1628978,
+      "gp": 4,
+      "matchup_min": "10:57",
+      "poss": 50.1,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 3,
+      "fg_pct": 0.667,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ast": 2,
+      "tov": 1
+    },
+    {
+      "defender": "Collin Sexton",
+      "defender_id": 1629012,
+      "gp": 4,
+      "matchup_min": "8:52",
+      "poss": 45.3,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 3,
+      "fg_pct": 0.0,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ast": 1,
+      "tov": 0
+    },
+    {
+      "defender": "Immanuel Quickley",
+      "defender_id": 1630193,
+      "gp": 2,
+      "matchup_min": "8:56",
+      "poss": 42.8,
+      "pts": 14,
+      "fgm": 6,
+      "fga": 7,
+      "fg_pct": 0.857,
+      "fg3m": 2,
+      "fg3a": 3,
+      "ast": 3,
+      "tov": 0
+    },
+    {
+      "defender": "Luke Kennard",
+      "defender_id": 1628379,
+      "gp": 5,
+      "matchup_min": "7:45",
+      "poss": 42.8,
+      "pts": 9,
+      "fgm": 3,
+      "fga": 6,
+      "fg_pct": 0.5,
+      "fg3m": 3,
+      "fg3a": 5,
+      "ast": 3,
+      "tov": 0
+    },
+    {
+      "defender": "Jeremiah Fears",
+      "defender_id": 1642847,
+      "gp": 2,
+      "matchup_min": "7:57",
+      "poss": 42.1,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 4,
+      "fg_pct": 0.75,
+      "fg3m": 2,
+      "fg3a": 2,
+      "ast": 2,
+      "tov": 0
+    },
+    {
+      "defender": "Julian Champagnie",
+      "defender_id": 1630577,
+      "gp": 5,
+      "matchup_min": "8:07",
+      "poss": 41.4,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 4,
+      "fg_pct": 0.25,
+      "fg3m": 1,
+      "fg3a": 2,
+      "ast": 2,
+      "tov": 0
+    },
+    {
+      "defender": "Luka Don\u010di\u0107",
+      "defender_id": 1629029,
+      "gp": 2,
+      "matchup_min": "7:54",
+      "poss": 41.4,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 2,
+      "fg_pct": 0.5,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ast": 0,
+      "tov": 0
+    },
+    {
+      "defender": "Brandin Podziemski",
+      "defender_id": 1641764,
+      "gp": 4,
+      "matchup_min": "7:06",
+      "poss": 39.2,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 2,
+      "fg_pct": 0.5,
+      "fg3m": 1,
+      "fg3a": 1,
+      "ast": 1,
+      "tov": 1
+    },
+    {
+      "defender": "Kevin Durant",
+      "defender_id": 201142,
+      "gp": 3,
+      "matchup_min": "7:06",
+      "poss": 39.0,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 6,
+      "fg_pct": 0.167,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ast": 2,
+      "tov": 1
+    },
+    {
+      "defender": "Dylan Harper",
+      "defender_id": 1642844,
+      "gp": 4,
+      "matchup_min": "7:39",
+      "poss": 38.6,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 4,
+      "fg_pct": 0.25,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ast": 0,
+      "tov": 0
+    },
+    {
+      "defender": "Jalen Brunson",
+      "defender_id": 1628973,
+      "gp": 2,
+      "matchup_min": "6:47",
+      "poss": 38.4,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 5,
+      "fg_pct": 0.4,
+      "fg3m": 0,
+      "fg3a": 2,
+      "ast": 0,
+      "tov": 0
+    },
+    {
+      "defender": "Anthony Edwards",
+      "defender_id": 1630162,
+      "gp": 4,
+      "matchup_min": "7:12",
+      "poss": 37.6,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 8,
+      "fg_pct": 0.125,
+      "fg3m": 0,
+      "fg3a": 3,
+      "ast": 3,
+      "tov": 0
+    },
+    {
+      "defender": "Sidy Cissoko",
+      "defender_id": 1631321,
+      "gp": 3,
+      "matchup_min": "5:48",
+      "poss": 37.6,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 4,
+      "fg_pct": 0.25,
+      "fg3m": 1,
+      "fg3a": 3,
+      "ast": 1,
+      "tov": 0
+    },
+    {
+      "defender": "Deni Avdija",
+      "defender_id": 1630166,
+      "gp": 4,
+      "matchup_min": "5:52",
+      "poss": 36.9,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 2,
+      "fg_pct": 0.0,
+      "fg3m": 0,
+      "fg3a": 1,
+      "ast": 2,
+      "tov": 0
+    },
+    {
+      "defender": "James Harden",
+      "defender_id": 201935,
+      "gp": 2,
+      "matchup_min": "5:29",
+      "poss": 36.7,
+      "pts": 15,
+      "fgm": 6,
+      "fga": 10,
+      "fg_pct": 0.6,
+      "fg3m": 3,
+      "fg3a": 4,
+      "ast": 4,
+      "tov": 0
+    },
+    {
+      "defender": "Zach LaVine",
+      "defender_id": 203897,
+      "gp": 3,
+      "matchup_min": "5:34",
+      "poss": 36.0,
+      "pts": 12,
+      "fgm": 5,
+      "fga": 6,
+      "fg_pct": 0.833,
+      "fg3m": 2,
+      "fg3a": 3,
+      "ast": 1,
+      "tov": 0
+    }
+  ],
+  "matchups_last_updated": "2026-07-26T03:14:16.228833+00:00",
+  "wingspan": 80.5,
+  "standing_reach": 101.0,
+  "combine": {
+    "wingspan": 80.5,
+    "standing_reach": 101.0,
+    "height_wo_shoes": 74.5,
+    "combine_year": "2023-24"
+  },
+  "reach_last_updated": "2026-07-26T03:14:52.032805+00:00",
+  "roster_status": "active",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": true,
+  "roster_move": null,
+  "roster_absence": null,
+  "injury_detail": {
+    "status": "Out",
+    "type": "out",
+    "detail": "Surgery",
+    "location": "Arm",
+    "return_date": "2027-03-02",
+    "comment": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports.",
+    "as_of": "2026-10-31T01:16Z"
+  }
+}

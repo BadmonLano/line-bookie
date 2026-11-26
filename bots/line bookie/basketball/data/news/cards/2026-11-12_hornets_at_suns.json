@@ -1,0 +1,773 @@
+{
+ "game": {
+  "event_id": "401909979",
+  "home": "suns",
+  "away": "hornets",
+  "tip_et": "2026-11-12T21:00-05:00",
+  "hours_to_tip": 0.1
+ },
+ "generated_at": "2026-11-12T20:54:16-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "4d40f7076376",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Brandon Miller"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Brandon Miller Out",
+   "also": [
+    "Brandon Miller is out for Thursday's game at the Suns with a right hip strain and will miss a second consecutive game."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-11-12T00:06:00+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Brandon Miller": "hornets"
+   },
+   "verify": {
+    "age_h": 25.8,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/HornetsPR/status/2120667974986342582",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-21/hornets-start-schroeder-sion-james-miller-reid-diabate",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nbcsports.com"
+    }
+   ]
+  },
+  {
+   "id": "8345d3849fea",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Mark Williams"
+   ],
+   "teams": [
+    "suns"
+   ],
+   "claim": "Mark Williams is out for the Suns with a left shoulder surgery and has not played this season.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "reb",
+   "published": "2026-11-12T00:03:02+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Mark Williams": "suns"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/DuaneRankin/status/2120668656552317119",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/DuaneRankin"
+    },
+    {
+     "url": "https://www.si.com/nba/suns/onsi/phoenix-suns-reveal-encouraging-injury-report-charlotte-hornets",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    }
+   ]
+  },
+  {
+   "id": "43f0c35adfd9",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Sion James"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "With Brandon Miller out, Sion James is projected to start again after starting Monday's win over Cleveland.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-11-12T14:26:00+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Sion James": "hornets"
+   },
+   "verify": {
+    "age_h": 11.5,
+    "window_h": 20.1,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/11/12/hornets-vs-suns-how-to-watch-projected-lineups-streaming-more/92738414007/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "therookiewire.usatoday.com"
+    },
+    {
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-21/hornets-start-schroeder-sion-james-miller-reid-diabate",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nbcsports.com"
+    }
+   ]
+  },
+  {
+   "id": "2196ffac1bad",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Miles Bridges"
+   ],
+   "teams": [
+    "suns"
+   ],
+   "claim": "Miles Bridges faces the Hornets for the first time since the offseason trade and said he had the game circled after spending eight or nine years in Charlotte.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T18:54:00+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Miles Bridges": "suns"
+   },
+   "verify": {
+    "age_h": 7.0,
+    "window_h": 720.1,
+    "sources": 3,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=VdaIORdZf0c",
+     "via": "grok",
+     "tier": "reported",
+     "key": "youtube.com"
+    },
+    {
+     "url": "https://x.com/OwenOConnorNBA/status/2121002549276770459",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/OwenOConnorNBA"
+    },
+    {
+     "url": "https://www.azcentral.com/story/sports/nba/suns/2026/11/12/phoenix-suns-vs-charlotte-hornets-live-updates-nba-analysis--live/92740875007/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "azcentral.com"
+    }
+   ]
+  },
+  {
+   "id": "f8386bc2102d",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Grayson Allen",
+    "Royce O'Neale"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Grayson Allen and Royce O'Neale play in Phoenix for the first time since being traded to Charlotte for Miles Bridges this summer.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T21:00:00+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Grayson Allen": "hornets",
+    "Royce O'Neale": "hornets"
+   },
+   "verify": {
+    "age_h": 4.9,
+    "window_h": 720.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.brightsideofthesun.com/suns-game/113564/suns-hornets-preview-grayson-allen-royce-oneale-miles-bridges-trade-reunion",
+     "via": "grok",
+     "tier": "reported",
+     "key": "brightsideofthesun.com"
+    },
+    {
+     "url": "https://x.com/DuaneRankin/status/2121042214105321954",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/DuaneRankin"
+    }
+   ]
+  },
+  {
+   "id": "907c7e634de1",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Daniss Jenkins",
+    "Duncan Robinson",
+    "Grayson Allen",
+    "Ja'Kobe Walter",
+    "Jakob Poeltl",
+    "Kyrie Irving",
+    "LaMelo Ball",
+    "Paul Reed",
+    "Sion James"
+   ],
+   "teams": [
+    "hornets",
+    "mavericks",
+    "pistons",
+    "raptors",
+    "timberwolves"
+   ],
+   "claim": "Thursday's fantasy hoops adds, top NBA bets: Ride hot streaks of Jenkins, Allen",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:23:39+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Daniss Jenkins": "pistons",
+    "Jakob Poeltl": "raptors",
+    "Sion James": "hornets",
+    "Paul Reed": "pistons",
+    "Ja'Kobe Walter": "raptors",
+    "LaMelo Ball": "timberwolves",
+    "Grayson Allen": "hornets",
+    "Kyrie Irving": "mavericks",
+    "Duncan Robinson": "pistons"
+   },
+   "verify": {
+    "age_h": 8.5,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50435461/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "116a61e2465e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Amen Thompson",
+    "Andrew Nembhard",
+    "Anthony Black",
+    "Ayo Dosunmu",
+    "Darius Acuff Jr",
+    "Davion Mitchell",
+    "Evan Mobley",
+    "Franz Wagner",
+    "Jalen Green",
+    "Kel'el Ware",
+    "Kyshawn George",
+    "Matas Buzelis",
+    "Norman Powell",
+    "Paul George",
+    "Precious Achiuwa",
+    "Rudy Gobert",
+    "Ty Jerome",
+    "Victor Wembanyama",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "grizzlies",
+    "heat",
+    "kings",
+    "magic",
+    "pacers",
+    "rockets",
+    "spurs",
+    "suns",
+    "timberwolves",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "Expert fantasy hoops roundtable: Is Wemby No. 1? Plus early surprises and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T13:38:46+00:00",
+   "games": [
+    "401909296",
+    "401909297",
+    "401909298",
+    "401909299",
+    "401909300",
+    "401909301",
+    "401909302",
+    "401909303",
+    "401909979"
+   ],
+   "player_teams": {
+    "Kyshawn George": "wizards",
+    "Rudy Gobert": "timberwolves",
+    "Franz Wagner": "magic",
+    "Amen Thompson": "rockets",
+    "Jalen Green": "suns",
+    "Kel'el Ware": "bucks",
+    "Norman Powell": "bulls",
+    "Precious Achiuwa": "kings",
+    "Evan Mobley": "cavaliers",
+    "Darius Acuff Jr": "kings",
+    "Yaxel Lendeborg": "warriors",
+    "Paul George": "celtics",
+    "Victor Wembanyama": "spurs",
+    "Ty Jerome": "grizzlies",
+    "Matas Buzelis": "bulls",
+    "Anthony Black": "magic",
+    "Ayo Dosunmu": "timberwolves",
+    "Davion Mitchell": "heat",
+    "Andrew Nembhard": "pacers"
+   },
+   "verify": {
+    "age_h": 12.3,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50456190/fantasy-basketball-early-season-takeaways-nba",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "2a4403e79e41",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Khaman Maluach"
+   ],
+   "teams": [
+    "suns"
+   ],
+   "claim": "This move has aided the development of Khaman Maluach and the Phoenix Suns",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T17:00:00+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Khaman Maluach": "suns"
+   },
+   "verify": {
+    "age_h": 8.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/move-aided-development-khaman-maluach-170000475.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "d378562460da",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Miles Bridges"
+   ],
+   "teams": [
+    "suns"
+   ],
+   "claim": "Miles Bridges said the Hornets have multiple scorers including Naz Reid, Coby White and Grayson Allen and that Phoenix's keys are forcing turnovers and keeping Charlotte off the offensive glass.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T18:49:01+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Miles Bridges": "suns"
+   },
+   "verify": {
+    "age_h": 7.1,
+    "window_h": 36.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/DuaneRankin/status/2120952020689695095",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/DuaneRankin"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VdaIORdZf0c",
+     "via": "grok",
+     "tier": "reported",
+     "key": "youtube.com"
+    }
+   ]
+  },
+  {
+   "id": "0e749821e7de",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Moussa Diabate"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "The Hornets upgraded Moussa Diabate from probable to available for the Suns game after shootaround as he deals with right quadriceps tendinopathy.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "reb",
+   "published": "2026-11-12T18:49:36+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Moussa Diabate": "hornets"
+   },
+   "verify": {
+    "age_h": 7.1,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/HornetsPR/status/2120952166588596436",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://x.com/DuaneRankin/status/2120972691939398062",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/DuaneRankin"
+    }
+   ]
+  },
+  {
+   "id": "c30bdd532182",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Grant Williams"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Grant Williams was upgraded to available and is set to make his season debut against the Suns after missing the start of the season with a right hamstring strain.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-11-12T18:49:36+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Grant Williams": "hornets"
+   },
+   "verify": {
+    "age_h": 7.1,
+    "window_h": 30.1,
+    "sources": 3,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/HornetsPR/status/2120952166588596436",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://x.com/OwenOConnorNBA/status/2120952894455230887",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/OwenOConnorNBA"
+    },
+    {
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-12/grant-williams-hamstring-to-debut-thursday",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nbcsports.com"
+    }
+   ]
+  },
+  {
+   "id": "cd8658ed244a",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "LaMelo Ball",
+    "Naz Reid"
+   ],
+   "teams": [
+    "hornets",
+    "timberwolves"
+   ],
+   "claim": "Naz Reid landing spots: Four NBA contenders that make sense if Hornets look to move sharp-shooting big man",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T22:34:36+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Naz Reid": "hornets"
+   },
+   "verify": {
+    "age_h": 3.3,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/naz-reid-trade-rumors-landing-spots-hornets-warriors-raptors-cavaliers-pistons/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "69381541dcae",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "hornets",
+    "lakers"
+   ],
+   "claim": "NBA's biggest winners and losers of the week: Luka's Lakers look amazing, are Hornets regretting LaMelo trade?",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-09T15:26:16+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 82.5,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/nba-biggest-winners-and-losers-week-luka-doncic-lakers-lamelo-ball-nov-9/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "aea3ba0ab6f3",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Grayson Allen",
+    "Miles Bridges"
+   ],
+   "teams": [
+    "hornets",
+    "suns"
+   ],
+   "claim": "Game Preview: Suns host Hornets in first matchup since Miles Bridges trade",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T21:00:00+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Grayson Allen": "hornets",
+    "Miles Bridges": "suns"
+   },
+   "verify": {
+    "age_h": 4.9,
+    "window_h": 504.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/game-preview-suns-host-hornets-210000913.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "b317a805aa13",
+   "kind": "role",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Moussa Diabate",
+    "Ryan Kalkbrenner"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Moussa Diabate's expected return from a two-game absence is projected to leave fewer minutes for Ryan Kalkbrenner.",
+   "also": [],
+   "status_word": null,
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-11-12T16:55:00+00:00",
+   "games": [
+    "401909979"
+   ],
+   "player_teams": {
+    "Moussa Diabate": "hornets",
+    "Ryan Kalkbrenner": "hornets"
+   },
+   "verify": {
+    "age_h": 9.0,
+    "window_h": 72.1,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://clutchpoints.com/nba/charlotte-hornets/injuries",
+     "via": "grok",
+     "tier": "reported",
+     "key": "clutchpoints.com"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 3,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

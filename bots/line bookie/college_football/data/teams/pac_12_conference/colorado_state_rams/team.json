@@ -1,0 +1,243 @@
+{
+ "team_key": "colorado_state_rams",
+ "display_name": "Colorado State Rams",
+ "abbrev": "CSU",
+ "espn_team_id": "36",
+ "conference": "Pac-12 Conference",
+ "conference_key": "pac_12_conference",
+ "location": "Colorado State",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401860878",
+   "week": 1,
+   "date_utc": "2026-09-05T22:00Z",
+   "name": "Wyoming Cowboys at Colorado State Rams",
+   "home_id": "36",
+   "home": "CSU",
+   "away_id": "2751",
+   "away": "WYO",
+   "venue": "Canvas Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "13",
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401860882",
+   "week": 2,
+   "date_utc": "2026-09-12T23:00Z",
+   "name": "Southern Utah Thunderbirds at Colorado State Rams",
+   "home_id": "36",
+   "home": "CSU",
+   "away_id": "253",
+   "away": "SUU",
+   "venue": "Canvas Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "58",
+   "away_score": "24",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401856795",
+   "week": 3,
+   "date_utc": "2026-09-20T00:15Z",
+   "name": "BYU Cougars at Colorado State Rams",
+   "home_id": "36",
+   "home": "CSU",
+   "away_id": "252",
+   "away": "BYU",
+   "venue": "Canvas Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "23",
+   "away_score": "41",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401860896",
+   "week": 4,
+   "date_utc": "2026-09-26T16:00Z",
+   "name": "Colorado State Rams at UTSA Roadrunners",
+   "home_id": "2636",
+   "home": "UTSA",
+   "away_id": "36",
+   "away": "CSU",
+   "venue": "Alamodome",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_FINAL",
+   "home_score": "59",
+   "away_score": "45",
+   "broadcast": [
+    "ESPNU"
+   ]
+  },
+  {
+   "event_id": "401860899",
+   "week": 5,
+   "date_utc": "2026-10-03T22:00Z",
+   "name": "Oregon State Beavers at Colorado State Rams",
+   "home_id": "36",
+   "home": "CSU",
+   "away_id": "204",
+   "away": "ORST",
+   "venue": "Canvas Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "26",
+   "away_score": "56",
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401860923",
+   "week": 7,
+   "date_utc": "2026-10-16T00:00Z",
+   "name": "Colorado State Rams at Texas State Bobcats",
+   "home_id": "326",
+   "home": "TXST",
+   "away_id": "36",
+   "away": "CSU",
+   "venue": "UFCU Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "66",
+   "away_score": "27",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401860905",
+   "week": 8,
+   "date_utc": "2026-10-24T22:30Z",
+   "name": "San Diego State Aztecs at Colorado State Rams",
+   "home_id": "36",
+   "home": "CSU",
+   "away_id": "21",
+   "away": "SDSU",
+   "venue": "Canvas Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "56",
+   "away_score": "49",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401860910",
+   "week": 9,
+   "date_utc": "2026-10-31T19:30Z",
+   "name": "Colorado State Rams at Utah State Aggies",
+   "home_id": "328",
+   "home": "USU",
+   "away_id": "36",
+   "away": "CSU",
+   "venue": "Maverik Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401860911",
+   "week": 10,
+   "date_utc": "2026-11-07T23:00Z",
+   "name": "Boise State Broncos at Colorado State Rams",
+   "home_id": "36",
+   "home": "CSU",
+   "away_id": "68",
+   "away": "BOIS",
+   "venue": "Canvas Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "USA Net"
+   ]
+  },
+  {
+   "event_id": "401860917",
+   "week": 11,
+   "date_utc": "2026-11-15T03:30Z",
+   "name": "Colorado State Rams at Washington State Cougars",
+   "home_id": "265",
+   "home": "WSU",
+   "away_id": "36",
+   "away": "CSU",
+   "venue": "Martin Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401860918",
+   "week": 12,
+   "date_utc": "2026-11-22T00:30Z",
+   "name": "Colorado State Rams at Fresno State Bulldogs",
+   "home_id": "278",
+   "home": "FRES",
+   "away_id": "36",
+   "away": "CSU",
+   "venue": "Valley Children's Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401860926",
+   "week": 13,
+   "date_utc": "2026-11-28T05:00Z",
+   "name": "TBD at Colorado State Rams",
+   "home_id": "36",
+   "home": "CSU",
+   "away_id": "-2",
+   "away": "TBD",
+   "venue": "Canvas Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": null,
+   "away_score": null,
+   "broadcast": []
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

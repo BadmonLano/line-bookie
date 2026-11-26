@@ -1,0 +1,123 @@
+{
+  "name": "Collin Sexton",
+  "slug": "collin_sexton",
+  "espn_player_id": null,
+  "nba_player_id": 1629012,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.378623+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.248,
+      "ts_pct": 0.609,
+      "efg_pct": 0.566,
+      "ast_pct": 0.151,
+      "reb_pct": 0.05,
+      "oreb_pct": 0.032,
+      "dreb_pct": 0.068,
+      "pie": 0.103,
+      "off_rating": 108.7,
+      "def_rating": 115.0,
+      "net_rating": -6.4,
+      "pace": 106.35,
+      "tov_pct": 10.7
+    },
+    "averages": {
+      "gp": 26,
+      "min": 26.0,
+      "pts": 17.5,
+      "reb": 2.9,
+      "ast": 2.5,
+      "fga": 12.6,
+      "fgm": 6.1,
+      "tpa": 5.2,
+      "tpm": 2.1,
+      "fta": 3.9,
+      "ftm": 3.2,
+      "tov": 2.0,
+      "stl": 1.5,
+      "blk": 0.1
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 26.0,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with bulls"
+        },
+        "fga": {
+          "mean": 12.6,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with bulls"
+        },
+        "tpa": {
+          "mean": 5.2,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with bulls"
+        },
+        "pts": {
+          "mean": 17.5,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with bulls"
+        },
+        "reb": {
+          "mean": 2.9,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with bulls"
+        },
+        "ast": {
+          "mean": 2.5,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with bulls"
+        },
+        "tpm": {
+          "mean": 2.1,
+          "std": null,
+          "n": 26,
+          "source": "2025-26 stint with bulls"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612741 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.378623+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.378623+00:00",
+  "season_team_abbr": "CHI",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "bulls",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:39.012436+00:00"
+  }
+}

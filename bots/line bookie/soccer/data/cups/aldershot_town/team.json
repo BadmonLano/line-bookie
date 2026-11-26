@@ -1,0 +1,734 @@
+{
+ "team_key": "aldershot_town",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Aldershot Town",
+ "abbrev": "ALD",
+ "espn_team_id": "632",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Nicholas Hayes",
+   "slug": "nicholas_hayes",
+   "espn_player_id": "227790",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Charlie Patmore",
+   "slug": "charlie_patmore",
+   "espn_player_id": "3100925",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Michee Efete",
+   "slug": "michee_efete",
+   "espn_player_id": "243376",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Oliver Harfield",
+   "slug": "oliver_harfield",
+   "espn_player_id": "246306",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tyrese Dyce",
+   "slug": "tyrese_dyce",
+   "espn_player_id": "307154",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Michael Stickland",
+   "slug": "michael_stickland",
+   "espn_player_id": "324654",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Sashiel Adom-Malaki",
+   "slug": "sashiel_adom_malaki",
+   "espn_player_id": "368350",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Mohammed-Idris Oshilaja",
+   "slug": "mohammed_idris_oshilaja",
+   "espn_player_id": "375650",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jack Matton",
+   "slug": "jack_matton",
+   "espn_player_id": "388228",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "John Gilbert",
+   "slug": "john_gilbert",
+   "espn_player_id": "34849",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 39,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Conor Lawless",
+   "slug": "conor_lawless",
+   "espn_player_id": "312529",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Kwaku Frimpong",
+   "slug": "kwaku_frimpong",
+   "espn_player_id": "324679",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Dominic Odusanya",
+   "slug": "dominic_odusanya",
+   "espn_player_id": "344815",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Hakeem Sandah",
+   "slug": "hakeem_sandah",
+   "espn_player_id": "395772",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jacob Borgnis",
+   "slug": "jacob_borgnis",
+   "espn_player_id": "395864",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Joe Lewis-Evans",
+   "slug": "joe_lewis_evans",
+   "espn_player_id": "401429",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Toby Nelson",
+   "slug": "toby_nelson",
+   "espn_player_id": "411879",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tristan Abrahams",
+   "slug": "tristan_abrahams",
+   "espn_player_id": "253928",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Marcus Dinanga",
+   "slug": "marcus_dinanga",
+   "espn_player_id": "259285",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Basil Tuma",
+   "slug": "basil_tuma",
+   "espn_player_id": "346939",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Annisuis Lewis",
+   "slug": "annisuis_lewis",
+   "espn_player_id": "352903",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Brody Peart",
+   "slug": "brody_peart",
+   "espn_player_id": "367002",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Alfonso Tenconi",
+   "slug": "alfonso_tenconi",
+   "espn_player_id": "374684",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Marcus Wyllie",
+   "slug": "marcus_wyllie",
+   "espn_player_id": "387935",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Riley Hadley",
+   "slug": "riley_hadley",
+   "espn_player_id": "3140218",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Jacob Chrismas",
+   "slug": "jacob_chrismas",
+   "espn_player_id": "3146085",
+   "current_team": "aldershot_town",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Nicholas Hayes",
+   "position": "G"
+  },
+  {
+   "name": "Charlie Patmore",
+   "position": "G"
+  },
+  {
+   "name": "Michee Efete",
+   "position": "D"
+  },
+  {
+   "name": "Oliver Harfield",
+   "position": "D"
+  },
+  {
+   "name": "Tyrese Dyce",
+   "position": "D"
+  },
+  {
+   "name": "Michael Stickland",
+   "position": "D"
+  },
+  {
+   "name": "Sashiel Adom-Malaki",
+   "position": "D"
+  },
+  {
+   "name": "Mohammed-Idris Oshilaja",
+   "position": "D"
+  },
+  {
+   "name": "Jack Matton",
+   "position": "D"
+  },
+  {
+   "name": "John Gilbert",
+   "position": "M"
+  },
+  {
+   "name": "Conor Lawless",
+   "position": "M"
+  },
+  {
+   "name": "Kwaku Frimpong",
+   "position": "M"
+  },
+  {
+   "name": "Dominic Odusanya",
+   "position": "M"
+  },
+  {
+   "name": "Hakeem Sandah",
+   "position": "M"
+  },
+  {
+   "name": "Jacob Borgnis",
+   "position": "M"
+  },
+  {
+   "name": "Joe Lewis-Evans",
+   "position": "M"
+  },
+  {
+   "name": "Toby Nelson",
+   "position": "M"
+  },
+  {
+   "name": "Tristan Abrahams",
+   "position": "F"
+  },
+  {
+   "name": "Marcus Dinanga",
+   "position": "F"
+  },
+  {
+   "name": "Basil Tuma",
+   "position": "F"
+  },
+  {
+   "name": "Annisuis Lewis",
+   "position": "F"
+  },
+  {
+   "name": "Brody Peart",
+   "position": "F"
+  },
+  {
+   "name": "Alfonso Tenconi",
+   "position": "F"
+  },
+  {
+   "name": "Marcus Wyllie",
+   "position": "F"
+  },
+  {
+   "name": "Riley Hadley",
+   "position": "F"
+  },
+  {
+   "name": "Jacob Chrismas",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4803,
+  "def": 2.0819,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Aldershot Town",
+  "built": "2026-10-26T17:19:37.921704-04:00"
+ },
+ "key_players": [
+  "Michee Efete",
+  "Oliver Harfield",
+  "Tyrese Dyce"
+ ],
+ "keeper": "Nicholas Hayes",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:19:40.102555-04:00"
+}

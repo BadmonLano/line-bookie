@@ -1,0 +1,577 @@
+{
+ "team_key": "arizona_wildcats",
+ "display_name": "Arizona Wildcats",
+ "abbrev": "ARIZ",
+ "espn_team_id": "12",
+ "conference": "Big 12 Conference",
+ "conference_key": "big_12_conference",
+ "location": "Arizona",
+ "roster_size": 16,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401909738",
+   "week": null,
+   "date_utc": "2026-11-03T03:00Z",
+   "name": "Arizona Wildcats at UCLA Bruins",
+   "home_id": "26",
+   "home": "UCLA",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "T-Mobile Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401909739",
+   "week": null,
+   "date_utc": "2026-11-06T03:30Z",
+   "name": "Cal Poly Mustangs at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "13",
+   "away": "CP",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401909740",
+   "week": null,
+   "date_utc": "2026-11-11T02:00Z",
+   "name": "Northern Arizona Lumberjacks at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "2464",
+   "away": "NAU",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909741",
+   "week": null,
+   "date_utc": "2026-11-14T02:00Z",
+   "name": "Arizona Wildcats at Auburn Tigers",
+   "home_id": "2",
+   "home": "AUB",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Neville Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401909742",
+   "week": null,
+   "date_utc": "2026-11-19T02:00Z",
+   "name": "UConn Huskies at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401909743",
+   "week": null,
+   "date_utc": "2026-11-24T04:30Z",
+   "name": "Colorado State Rams at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "36",
+   "away": "CSU",
+   "venue": "Lahaina Civic Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401909744",
+   "week": null,
+   "date_utc": "2026-12-02T02:00Z",
+   "name": "LSU New Orleans Privateers at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "2443",
+   "away": "NOLA",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401909745",
+   "week": null,
+   "date_utc": "2026-12-05T17:00Z",
+   "name": "Arizona Wildcats at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401909746",
+   "week": null,
+   "date_utc": "2026-12-12T19:30Z",
+   "name": "Tennessee Tech Golden Eagles at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "2635",
+   "away": "TNTC",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401909747",
+   "week": null,
+   "date_utc": "2026-12-19T23:30Z",
+   "name": "Arkansas Razorbacks at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "8",
+   "away": "ARK",
+   "venue": "Mortgage Matchup Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401909748",
+   "week": null,
+   "date_utc": "2026-12-22T02:00Z",
+   "name": "Northern Illinois Huskies at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "2459",
+   "away": "NIU",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBSSN"
+   ]
+  },
+  {
+   "event_id": "401909749",
+   "week": null,
+   "date_utc": "2026-12-29T02:00Z",
+   "name": "Incarnate Word Cardinals at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "2916",
+   "away": "UIW",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401922769",
+   "week": null,
+   "date_utc": "2027-01-03T01:00Z",
+   "name": "Arizona Wildcats at Iowa State Cyclones",
+   "home_id": "66",
+   "home": "ISU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Hilton Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401922782",
+   "week": null,
+   "date_utc": "2027-01-07T02:00Z",
+   "name": "UCF Knights at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "2116",
+   "away": "UCF",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401922785",
+   "week": null,
+   "date_utc": "2027-01-09T17:00Z",
+   "name": "Arizona Wildcats at Kansas State Wildcats",
+   "home_id": "2306",
+   "home": "KSU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Bramlage Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401922794",
+   "week": null,
+   "date_utc": "2027-01-13T04:00Z",
+   "name": "BYU Cougars at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "252",
+   "away": "BYU",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401922801",
+   "week": null,
+   "date_utc": "2027-01-16T23:00Z",
+   "name": "Arizona State Sun Devils at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "9",
+   "away": "ASU",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401922816",
+   "week": null,
+   "date_utc": "2027-01-23T01:00Z",
+   "name": "Arizona Wildcats at Texas Tech Red Raiders",
+   "home_id": "2641",
+   "home": "TTU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "United Supermarkets Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401922823",
+   "week": null,
+   "date_utc": "2027-01-27T03:00Z",
+   "name": "Utah Utes at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "254",
+   "away": "UTAH",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401922692",
+   "week": null,
+   "date_utc": "2027-01-31T01:00Z",
+   "name": "Arizona Wildcats at West Virginia Mountaineers",
+   "home_id": "277",
+   "home": "WVU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Hope Coliseum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401922700",
+   "week": null,
+   "date_utc": "2027-02-03T00:00Z",
+   "name": "Arizona Wildcats at Cincinnati Bearcats",
+   "home_id": "2132",
+   "home": "CIN",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Fifth Third Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401922710",
+   "week": null,
+   "date_utc": "2027-02-06T05:00Z",
+   "name": "Houston Cougars at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "248",
+   "away": "HOU",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401920524",
+   "week": null,
+   "date_utc": "2027-02-09T02:00Z",
+   "name": "TCU Horned Frogs at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "2628",
+   "away": "TCU",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401922719",
+   "week": null,
+   "date_utc": "2027-02-14T01:00Z",
+   "name": "Arizona Wildcats at Arizona State Sun Devils",
+   "home_id": "9",
+   "home": "ASU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Desert Financial Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401922727",
+   "week": null,
+   "date_utc": "2027-02-17T02:00Z",
+   "name": "Arizona Wildcats at Oklahoma State Cowboys",
+   "home_id": "197",
+   "home": "OKST",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Gallagher-Iba Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401922736",
+   "week": null,
+   "date_utc": "2027-02-20T05:00Z",
+   "name": "Kansas Jayhawks at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "2305",
+   "away": "KU",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401920526",
+   "week": null,
+   "date_utc": "2027-02-23T02:00Z",
+   "name": "Arizona Wildcats at BYU Cougars",
+   "home_id": "252",
+   "home": "BYU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Marriott Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401922750",
+   "week": null,
+   "date_utc": "2027-02-27T19:00Z",
+   "name": "Baylor Bears at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "239",
+   "away": "BAY",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401922759",
+   "week": null,
+   "date_utc": "2027-03-04T02:00Z",
+   "name": "Colorado Buffaloes at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "38",
+   "away": "COLO",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401922762",
+   "week": null,
+   "date_utc": "2027-03-07T01:30Z",
+   "name": "Arizona Wildcats at Houston Cougars",
+   "home_id": "248",
+   "home": "HOU",
+   "away_id": "12",
+   "away": "ARIZ",
+   "venue": "Fertitta Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

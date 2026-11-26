@@ -1,0 +1,680 @@
+{
+ "team_key": "manresa",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Manresa",
+ "abbrev": "MNR",
+ "espn_team_id": "21722",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Óscar Pulido",
+   "slug": "oscar_pulido",
+   "espn_player_id": "28045",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Quim Borras Gracia",
+   "slug": "quim_borras_gracia",
+   "espn_player_id": "3118808",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jordi Barrera Cojocaru",
+   "slug": "jordi_barrera_cojocaru",
+   "espn_player_id": "5324227",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Matheus Teixeira",
+   "slug": "matheus_teixeira",
+   "espn_player_id": "275424",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álex Iglesias",
+   "slug": "alex_iglesias",
+   "espn_player_id": "353679",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daouda Koné",
+   "slug": "daouda_kone",
+   "espn_player_id": "356300",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nico Olmedo",
+   "slug": "nico_olmedo",
+   "espn_player_id": "361874",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Roger Munells Carrera",
+   "slug": "roger_munells_carrera",
+   "espn_player_id": "3118809",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ángel Vera Crespo",
+   "slug": "angel_vera_crespo",
+   "espn_player_id": "3118810",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Oussama Boukir El Jeraby",
+   "slug": "oussama_boukir_el_jeraby",
+   "espn_player_id": "3127910",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marc Castro Cáceres",
+   "slug": "marc_castro_caceres",
+   "espn_player_id": "3139001",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Èric Montes",
+   "slug": "eric_montes",
+   "espn_player_id": "277056",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aleix Díaz Fàbregas",
+   "slug": "aleix_diaz_fabregas",
+   "espn_player_id": "3118807",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Portero Villota",
+   "slug": "carlos_portero_villota",
+   "espn_player_id": "3118820",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Badr El Amerani El Alami",
+   "slug": "badr_el_amerani_el_alami",
+   "espn_player_id": "3118824",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mohamed Ezzarfani",
+   "slug": "mohamed_ezzarfani",
+   "espn_player_id": "259909",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Santi Guzmán",
+   "slug": "santi_guzman",
+   "espn_player_id": "393804",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bilal Achhiba",
+   "slug": "bilal_achhiba",
+   "espn_player_id": "394304",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Ferrer",
+   "slug": "daniel_ferrer",
+   "espn_player_id": "403593",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Tébar Zorrilla",
+   "slug": "ivan_tebar_zorrilla",
+   "espn_player_id": "3100036",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Momoh Domínguez",
+   "slug": "david_momoh_dominguez",
+   "espn_player_id": "3118823",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Josep Lluís Díaz Ventayols",
+   "slug": "josep_lluis_diaz_ventayols",
+   "espn_player_id": "3118828",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Óscar Gómez Marcos",
+   "slug": "oscar_gomez_marcos",
+   "espn_player_id": "3122346",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Richard Adrian Martínez Elvir",
+   "slug": "richard_adrian_martinez_elvir",
+   "espn_player_id": "3139000",
+   "current_team": "manresa",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Óscar Pulido",
+   "position": "G"
+  },
+  {
+   "name": "Quim Borras Gracia",
+   "position": "G"
+  },
+  {
+   "name": "Jordi Barrera Cojocaru",
+   "position": "G"
+  },
+  {
+   "name": "Matheus Teixeira",
+   "position": "D"
+  },
+  {
+   "name": "Álex Iglesias",
+   "position": "D"
+  },
+  {
+   "name": "Daouda Koné",
+   "position": "D"
+  },
+  {
+   "name": "Nico Olmedo",
+   "position": "D"
+  },
+  {
+   "name": "Roger Munells Carrera",
+   "position": "D"
+  },
+  {
+   "name": "Ángel Vera Crespo",
+   "position": "D"
+  },
+  {
+   "name": "Oussama Boukir El Jeraby",
+   "position": "D"
+  },
+  {
+   "name": "Marc Castro Cáceres",
+   "position": "D"
+  },
+  {
+   "name": "Èric Montes",
+   "position": "M"
+  },
+  {
+   "name": "Aleix Díaz Fàbregas",
+   "position": "M"
+  },
+  {
+   "name": "Carlos Portero Villota",
+   "position": "M"
+  },
+  {
+   "name": "Badr El Amerani El Alami",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Ezzarfani",
+   "position": "F"
+  },
+  {
+   "name": "Santi Guzmán",
+   "position": "F"
+  },
+  {
+   "name": "Bilal Achhiba",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Ferrer",
+   "position": "F"
+  },
+  {
+   "name": "Iván Tébar Zorrilla",
+   "position": "F"
+  },
+  {
+   "name": "David Momoh Domínguez",
+   "position": "F"
+  },
+  {
+   "name": "Josep Lluís Díaz Ventayols",
+   "position": "F"
+  },
+  {
+   "name": "Óscar Gómez Marcos",
+   "position": "F"
+  },
+  {
+   "name": "Richard Adrian Martínez Elvir",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Manresa",
+  "built": "2026-10-26T17:16:46.724200-04:00"
+ },
+ "key_players": [
+  "Matheus Teixeira",
+  "Álex Iglesias",
+  "Daouda Koné"
+ ],
+ "keeper": "Óscar Pulido",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:47.710815-04:00"
+}

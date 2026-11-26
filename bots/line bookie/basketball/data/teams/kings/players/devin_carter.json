@@ -1,0 +1,123 @@
+{
+  "name": "Devin Carter",
+  "slug": "devin_carter",
+  "espn_player_id": null,
+  "nba_player_id": 1642269,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.491147+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.226,
+      "ts_pct": 0.508,
+      "efg_pct": 0.466,
+      "ast_pct": 0.209,
+      "reb_pct": 0.088,
+      "oreb_pct": 0.048,
+      "dreb_pct": 0.13,
+      "pie": 0.094,
+      "off_rating": 111.0,
+      "def_rating": 118.3,
+      "net_rating": -7.3,
+      "pace": 100.78,
+      "tov_pct": 11.1
+    },
+    "averages": {
+      "gp": 38,
+      "min": 18.4,
+      "pts": 8.9,
+      "reb": 3.3,
+      "ast": 2.7,
+      "fga": 7.7,
+      "fgm": 3.2,
+      "tpa": 3.0,
+      "tpm": 0.8,
+      "fta": 2.5,
+      "ftm": 1.8,
+      "tov": 1.4,
+      "stl": 0.9,
+      "blk": 0.2
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 18.4,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with kings"
+        },
+        "fga": {
+          "mean": 7.7,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with kings"
+        },
+        "tpa": {
+          "mean": 3.0,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with kings"
+        },
+        "pts": {
+          "mean": 8.9,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with kings"
+        },
+        "reb": {
+          "mean": 3.3,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with kings"
+        },
+        "ast": {
+          "mean": 2.7,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with kings"
+        },
+        "tpm": {
+          "mean": 0.8,
+          "std": null,
+          "n": 38,
+          "source": "2025-26 stint with kings"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612758 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.491147+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.491147+00:00",
+  "season_team_abbr": "SAC",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "kings",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:48.341676+00:00"
+  }
+}

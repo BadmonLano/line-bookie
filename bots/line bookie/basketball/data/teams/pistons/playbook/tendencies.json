@@ -1,0 +1,31 @@
+{
+  "team": "pistons",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +1.7 (off 109.1, def 107.5), pace 101.4"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -41.7 over 4 games, off 133.3, TOV% 0.0"
+  ],
+  "situational": [
+    "transition 19% of possessions (+1 vs lg)",
+    "shot diet: rim 25%, mid 10%, 3PA 43% (corner 13%)",
+    "pull-up 20 / catch-and-shoot 30 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

@@ -1,0 +1,345 @@
+{
+ "game": {
+  "event_id": "401909279",
+  "home": "nets",
+  "away": "pistons",
+  "tip_et": "2026-10-30T19:30-04:00",
+  "hours_to_tip": 0.26
+ },
+ "generated_at": "2026-10-30T19:17:34-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "814c43aa712d",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Egor Demin"
+   ],
+   "teams": [
+    "nets"
+   ],
+   "claim": "Egor Demin Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T17:09:00+00:00",
+   "games": [
+    "401909279"
+   ],
+   "player_teams": {
+    "Egor Demin": "nets"
+   },
+   "verify": {
+    "age_h": 30.1,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b760c5a9d693",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Isaiah Joe"
+   ],
+   "teams": [
+    "pistons"
+   ],
+   "claim": "Isaiah Joe Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:35:00+00:00",
+   "games": [
+    "401909279"
+   ],
+   "player_teams": {
+    "Isaiah Joe": "pistons"
+   },
+   "verify": {
+    "age_h": 2.7,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "13c1b7bab870",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dillon Brooks",
+    "Ja'Kobe Walter",
+    "Paul Reed",
+    "Terrence Shannon Jr"
+   ],
+   "teams": [
+    "pistons",
+    "raptors",
+    "suns",
+    "timberwolves"
+   ],
+   "claim": "Friday's fantasy basketball adds and bets to make in the NBA",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:03:01+00:00",
+   "games": [
+    "401909279",
+    "401909281",
+    "401909284",
+    "401909286",
+    "401909901"
+   ],
+   "player_teams": {
+    "Paul Reed": "pistons",
+    "Terrence Shannon Jr": "timberwolves",
+    "Dillon Brooks": "suns",
+    "Ja'Kobe Walter": "raptors"
+   },
+   "verify": {
+    "age_h": 6.2,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50324957/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:55:06+00:00",
+   "games": [
+    "401909278",
+    "401909279",
+    "401909280",
+    "401909281",
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 12.3,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "3a6d1f51156a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "nets",
+    "pistons"
+   ],
+   "claim": "Nets vs. Pistons: Brooklyn looks for first win as NBA Cup Play begins",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:02:18+00:00",
+   "games": [
+    "401909279"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 2.2,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/nets-vs-pistons-brooklyn-looks-210218183.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "cebb2415cf7f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "nets",
+    "pistons"
+   ],
+   "claim": "Pistons vs. Nets preview: NBA Cup Group Play begins",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:00:00+00:00",
+   "games": [
+    "401909279"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.2,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/pistons-vs-nets-preview-nba-160000628.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "5ebd839cf195",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Grant Nelson",
+    "Tyler Bilodeau"
+   ],
+   "teams": [
+    "nets"
+   ],
+   "claim": "Grant Nelson, Tyler Bilodeau highlight Nets’ next wave on Long Island",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T13:31:09+00:00",
+   "games": [
+    "401909279"
+   ],
+   "player_teams": {
+    "Grant Nelson": "nets",
+    "Tyler Bilodeau": "nets"
+   },
+   "verify": {
+    "age_h": 9.7,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/grant-nelson-tyler-bilodeau-highlight-133109759.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 5,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

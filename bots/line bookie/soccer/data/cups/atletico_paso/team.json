@@ -1,0 +1,734 @@
+{
+ "team_key": "atletico_paso",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Atlético Paso",
+ "abbrev": "PASO",
+ "espn_team_id": "21717",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Eduardo Loscos",
+   "slug": "eduardo_loscos",
+   "espn_player_id": "186331",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Biel Escribano Gómez",
+   "slug": "biel_escribano_gomez",
+   "espn_player_id": "3132935",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ángel López",
+   "slug": "angel_lopez",
+   "espn_player_id": "28860",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aridane Hernández",
+   "slug": "aridane_hernandez",
+   "espn_player_id": "222423",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Omar Jaiteh",
+   "slug": "omar_jaiteh",
+   "espn_player_id": "307536",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Marc Vilaplana",
+   "slug": "marc_vilaplana",
+   "espn_player_id": "312919",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guillermo Roque Remedios",
+   "slug": "guillermo_roque_remedios",
+   "espn_player_id": "5326289",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Matías Oscar Pezzolesi",
+   "slug": "matias_oscar_pezzolesi",
+   "espn_player_id": "5326290",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Izan Caleb Hernández Herrera",
+   "slug": "izan_caleb_hernandez_herrera",
+   "espn_player_id": "5326292",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Izan Muñoz Álvarez",
+   "slug": "izan_munoz_alvarez",
+   "espn_player_id": "5326296",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Barreda Castellá",
+   "slug": "carlos_barreda_castella",
+   "espn_player_id": "5326298",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Luis Borao Parra",
+   "slug": "jorge_luis_borao_parra",
+   "espn_player_id": "5326300",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Francisco Rivera",
+   "slug": "francisco_rivera",
+   "espn_player_id": "208681",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nili",
+   "slug": "nili",
+   "espn_player_id": "220119",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Francisco Gómez",
+   "slug": "francisco_gomez",
+   "espn_player_id": "380075",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Ortolà Vázquez",
+   "slug": "alejandro_ortola_vazquez",
+   "espn_player_id": "5326288",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samuel Casais Ojeda",
+   "slug": "samuel_casais_ojeda",
+   "espn_player_id": "5326294",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Enrique Castaño Cervera",
+   "slug": "enrique_castano_cervera",
+   "espn_player_id": "5326299",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aythami Perera",
+   "slug": "aythami_perera",
+   "espn_player_id": "279844",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Villoslada",
+   "slug": "ivan_villoslada",
+   "espn_player_id": "375704",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Carlos León Amate",
+   "slug": "jose_carlos_leon_amate",
+   "espn_player_id": "3121769",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jesús Javier Ogando Noboa",
+   "slug": "jesus_javier_ogando_noboa",
+   "espn_player_id": "3134203",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Amai Felipe Felipe Hernández",
+   "slug": "amai_felipe_felipe_hernandez",
+   "espn_player_id": "5326291",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Martínez González",
+   "slug": "alejandro_martinez_gonzalez",
+   "espn_player_id": "5326293",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Matías Cedrés Batista",
+   "slug": "matias_cedres_batista",
+   "espn_player_id": "5326295",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Samuel Corral Valero",
+   "slug": "samuel_corral_valero",
+   "espn_player_id": "5326297",
+   "current_team": "atletico_paso",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Eduardo Loscos",
+   "position": "G"
+  },
+  {
+   "name": "Biel Escribano Gómez",
+   "position": "G"
+  },
+  {
+   "name": "Ángel López",
+   "position": "D"
+  },
+  {
+   "name": "Aridane Hernández",
+   "position": "D"
+  },
+  {
+   "name": "Omar Jaiteh",
+   "position": "D"
+  },
+  {
+   "name": "Marc Vilaplana",
+   "position": "D"
+  },
+  {
+   "name": "Guillermo Roque Remedios",
+   "position": "D"
+  },
+  {
+   "name": "Matías Oscar Pezzolesi",
+   "position": "D"
+  },
+  {
+   "name": "Izan Caleb Hernández Herrera",
+   "position": "D"
+  },
+  {
+   "name": "Izan Muñoz Álvarez",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Barreda Castellá",
+   "position": "D"
+  },
+  {
+   "name": "Jorge Luis Borao Parra",
+   "position": "D"
+  },
+  {
+   "name": "Francisco Rivera",
+   "position": "M"
+  },
+  {
+   "name": "Nili",
+   "position": "M"
+  },
+  {
+   "name": "Francisco Gómez",
+   "position": "M"
+  },
+  {
+   "name": "Alejandro Ortolà Vázquez",
+   "position": "M"
+  },
+  {
+   "name": "Samuel Casais Ojeda",
+   "position": "M"
+  },
+  {
+   "name": "Enrique Castaño Cervera",
+   "position": "M"
+  },
+  {
+   "name": "Aythami Perera",
+   "position": "F"
+  },
+  {
+   "name": "Iván Villoslada",
+   "position": "F"
+  },
+  {
+   "name": "José Carlos León Amate",
+   "position": "F"
+  },
+  {
+   "name": "Jesús Javier Ogando Noboa",
+   "position": "F"
+  },
+  {
+   "name": "Amai Felipe Felipe Hernández",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Martínez González",
+   "position": "F"
+  },
+  {
+   "name": "Matías Cedrés Batista",
+   "position": "F"
+  },
+  {
+   "name": "Samuel Corral Valero",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Atlético Paso",
+  "built": "2026-10-26T17:16:55.957802-04:00"
+ },
+ "key_players": [
+  "Ángel López",
+  "Aridane Hernández",
+  "Omar Jaiteh"
+ ],
+ "keeper": "Eduardo Loscos",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:56.995362-04:00"
+}

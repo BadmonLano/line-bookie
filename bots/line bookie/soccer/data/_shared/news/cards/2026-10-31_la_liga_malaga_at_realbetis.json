@@ -1,0 +1,342 @@
+{
+ "fixture": {
+  "event_id": "401882825",
+  "league": "la_liga",
+  "code": "esp.1",
+  "tip": "2026-10-31T17:30:00+00:00",
+  "hours_to_tip": 5.78,
+  "et_date": "2026-10-31",
+  "home": "Real Betis",
+  "away": "Málaga",
+  "home_id": "244",
+  "away_id": "99"
+ },
+ "generated_at": "2026-10-31T07:47:39-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Cucho Hernández is out of Real Betis's matchday squad against Málaga with a soleus injury and is not expected back before the international break.",
+   "players": [
+    "Cucho Hernández"
+   ],
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-30T13:08:00+00:00",
+   "verify": {
+    "age_h": 22.6,
+    "window_h": 35.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/betis/betis-recibe-malaga-con-tres-bajas-regreso-importante-descarte-esperado-lista-pellegrini-20261030-549655.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.laopiniondemalaga.es/malagacf/2026/10/31/real-betis-malaga-cf-ganas-derbi-sorpresa-135940229.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Junior Firpo was left out of the squad on medical advice and will miss a sixth straight match while recovering from an adductor injury.",
+   "players": [
+    "Junior Firpo"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T13:08:00+00:00",
+   "verify": {
+    "age_h": 22.6,
+    "window_h": 35.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/betis/betis-recibe-malaga-con-tres-bajas-regreso-importante-descarte-esperado-lista-pellegrini-20261030-549655.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.elpespunte.es/deportes/real-betis/betis-quiere-reencontrarse-victoria-malaga/20261031102447159520.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "Facundo Bernal is suspended and will serve the second of a four-match ban against Málaga after his red card versus Barcelona.",
+   "players": [
+    "Facundo Bernal"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T13:08:00+00:00",
+   "verify": {
+    "age_h": 22.6,
+    "window_h": 35.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/betis/betis-recibe-malaga-con-tres-bajas-regreso-importante-descarte-esperado-lista-pellegrini-20261030-549655.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.betfair.es/blog/futbol/futbol-espanol/laliga/real-betis---malaga-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-301026-1210.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "status",
+   "status": "verified",
+   "claim": "Antony has recovered from the viral illness that kept him off the Copa trip, trained normally, and is available for the Málaga match.",
+   "players": [
+    "Antony"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T13:08:00+00:00",
+   "verify": {
+    "age_h": 22.6,
+    "window_h": 35.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/betis/betis-recibe-malaga-con-tres-bajas-regreso-importante-descarte-esperado-lista-pellegrini-20261030-549655.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.elpespunte.es/deportes/real-betis/betis-quiere-reencontrarse-victoria-malaga/20261031102447159520.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "role",
+   "status": "verified",
+   "claim": "Troy Parrott is expected to start as the centre-forward after Nelson Deossa led the line against Celta and with Cucho Hernández unavailable.",
+   "players": [
+    "Troy Parrott"
+   ],
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-10-30T19:49:00+00:00",
+   "verify": {
+    "age_h": 15.9,
+    "window_h": 77.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/primera-division/alineaciones-real-betis-malaga-jornada-laliga-20261030-549683.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.elpespunte.es/deportes/real-betis/betis-quiere-reencontrarse-victoria-malaga/20261031102447159520.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Málaga will travel without five injured players: Pablo Martínez, Aarón Ochoa, Joaquín Muñoz, Julen Lobete and Juan Cruz.",
+   "players": [
+    "Pablo Martínez",
+    "Aarón Ochoa",
+    "Joaquín Muñoz",
+    "Julen Lobete",
+    "Juan Cruz"
+   ],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T19:49:00+00:00",
+   "verify": {
+    "age_h": 15.9,
+    "window_h": 35.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/primera-division/alineaciones-real-betis-malaga-jornada-laliga-20261030-549683.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.laopiniondemalaga.es/malagacf/2026/10/31/real-betis-malaga-cf-ganas-derbi-sorpresa-135940229.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Ángel Recio missed Friday training with a viral process and is a serious doubt, with coach Juan Francisco Funes saying they will see if he recovers in time.",
+   "players": [
+    "Ángel Recio"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T12:22:00+00:00",
+   "verify": {
+    "age_h": 23.4,
+    "window_h": 35.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.merchanendirecto.es/funes-reforzados-copa-partido-aire-fresco/",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.laopiniondemalaga.es/malagacf/2026/10/31/real-betis-malaga-cf-ganas-derbi-sorpresa-135940229.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "coach_comment",
+   "status": "verified",
+   "claim": "Juan Francisco Funes called Real Betis one of the best and most dangerous teams in Spain and said Málaga must compete at La Cartuja without complexes.",
+   "players": [
+    "Juan Francisco Funes"
+   ],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:22:00+00:00",
+   "verify": {
+    "age_h": 23.4,
+    "window_h": 53.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.merchanendirecto.es/funes-reforzados-copa-partido-aire-fresco/",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.diariodesevilla.es/realbetis/funes-betis-mejores-equipos-espana-laliga_0_2008386493.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "rest",
+   "status": "verified",
+   "claim": "Real Betis had an unexpected free midweek after their Copa del Rey tie against Navalcarnero was postponed following the Urda rail tragedy.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-30T19:49:00+00:00",
+   "verify": {
+    "age_h": 15.9,
+    "window_h": 35.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/primera-division/alineaciones-real-betis-malaga-jornada-laliga-20261030-549683.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.elmira.es/articulo/futbol/posible-alineacion-real-betis-malaga-cf-descanso-copa-rey-simplifica-plan-pellegrini/20261030193810625836.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "congestion",
+   "status": "verified",
+   "claim": "Pellegrini must manage minutes with a Champions League trip to Borussia Dortmund scheduled for Wednesday after this match.",
+   "players": [],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T19:49:00+00:00",
+   "verify": {
+    "age_h": 15.9,
+    "window_h": 173.8,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/primera-division/alineaciones-real-betis-malaga-jornada-laliga-20261030-549683.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.elpespunte.es/deportes/real-betis/betis-quiere-reencontrarse-victoria-malaga/20261031102447159520.html",
+     "tier": "reported"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "kind": "status",
+   "status": "unverified",
+   "claim": "Iker Losada was dropped from Pellegrini's squad by technical decision after being called up for the postponed Copa del Rey tie.",
+   "players": [
+    "Iker Losada"
+   ],
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T13:08:00+00:00",
+   "verify": {
+    "age_h": 22.6,
+    "window_h": 35.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.estadiodeportivo.com/futbol/primera-division/alineaciones-real-betis-malaga-jornada-laliga-20261030-549683.html",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  },
+  {
+   "kind": "coach_comment",
+   "status": "unverified",
+   "claim": "Manuel Pellegrini said feelings toward Málaga must be set aside and that Betis, including former Málaga players Isco, Fornals and Diego Llorente, will try to win from the first minute.",
+   "players": [
+    "Manuel Pellegrini",
+    "Isco Alarcón",
+    "Pablo Fornals",
+    "Diego Llorente"
+   ],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:56:00+00:00",
+   "verify": {
+    "age_h": 22.8,
+    "window_h": 53.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.laopiniondemalaga.es/malagacf/2026/10/31/real-betis-malaga-cf-ganas-derbi-sorpresa-135940229.html",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  }
+ ],
+ "stale_count": 2
+}

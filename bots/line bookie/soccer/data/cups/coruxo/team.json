@@ -1,0 +1,626 @@
+{
+ "team_key": "coruxo",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Coruxo",
+ "abbrev": "COR",
+ "espn_team_id": "8961",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Pablo Cacharrón Blanco",
+   "slug": "pablo_cacharron_blanco",
+   "espn_player_id": "235497",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Asier Troncoso Garrido",
+   "slug": "asier_troncoso_garrido",
+   "espn_player_id": "3137221",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrian Gomez",
+   "slug": "adrian_gomez",
+   "espn_player_id": "170160",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Naveira",
+   "slug": "alvaro_naveira",
+   "espn_player_id": "279839",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Juan Rodríguez",
+   "slug": "juan_rodriguez",
+   "espn_player_id": "303827",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Fernandez",
+   "slug": "david_fernandez",
+   "espn_player_id": "333225",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guido Fernández",
+   "slug": "guido_fernandez",
+   "espn_player_id": "354415",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Raimúndez Da Silva",
+   "slug": "miguel_raimundez_da_silva",
+   "espn_player_id": "3130650",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Xavier Cidre Fernández",
+   "slug": "xavier_cidre_fernandez",
+   "espn_player_id": "3130658",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gustavo Figueiredo António",
+   "slug": "gustavo_figueiredo_antonio",
+   "espn_player_id": "3137222",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Añón",
+   "slug": "david_anon",
+   "espn_player_id": "144298",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Barba",
+   "slug": "alejandro_barba",
+   "espn_player_id": "154728",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ignacio Fariña",
+   "slug": "ignacio_farina",
+   "espn_player_id": "299221",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guram Khvedelidze",
+   "slug": "guram_khvedelidze",
+   "espn_player_id": "375515",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rares Mezdrea",
+   "slug": "rares_mezdrea",
+   "espn_player_id": "394746",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Guillermo Sánchez Pinín",
+   "slug": "guillermo_sanchez_pinin",
+   "espn_player_id": "3130661",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iker Rodriguez Iglesias",
+   "slug": "iker_rodriguez_iglesias",
+   "espn_player_id": "3137203",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ivan Breñé",
+   "slug": "ivan_brene",
+   "espn_player_id": "354338",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jon Arruabarrena",
+   "slug": "jon_arruabarrena",
+   "espn_player_id": "375779",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Daniel Rosas Otero",
+   "slug": "daniel_rosas_otero",
+   "espn_player_id": "3130649",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Santos Fonterigo González",
+   "slug": "santos_fonterigo_gonzalez",
+   "espn_player_id": "3130660",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gael Martínez Pérez",
+   "slug": "gael_martinez_perez",
+   "espn_player_id": "3138823",
+   "current_team": "coruxo",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Pablo Cacharrón Blanco",
+   "position": "G"
+  },
+  {
+   "name": "Asier Troncoso Garrido",
+   "position": "G"
+  },
+  {
+   "name": "Adrian Gomez",
+   "position": "D"
+  },
+  {
+   "name": "Álvaro Naveira",
+   "position": "D"
+  },
+  {
+   "name": "Juan Rodríguez",
+   "position": "D"
+  },
+  {
+   "name": "David Fernandez",
+   "position": "D"
+  },
+  {
+   "name": "Guido Fernández",
+   "position": "D"
+  },
+  {
+   "name": "Miguel Raimúndez Da Silva",
+   "position": "D"
+  },
+  {
+   "name": "Xavier Cidre Fernández",
+   "position": "D"
+  },
+  {
+   "name": "Gustavo Figueiredo António",
+   "position": "D"
+  },
+  {
+   "name": "David Añón",
+   "position": "M"
+  },
+  {
+   "name": "Alejandro Barba",
+   "position": "M"
+  },
+  {
+   "name": "Ignacio Fariña",
+   "position": "M"
+  },
+  {
+   "name": "Guram Khvedelidze",
+   "position": "M"
+  },
+  {
+   "name": "Rares Mezdrea",
+   "position": "M"
+  },
+  {
+   "name": "Guillermo Sánchez Pinín",
+   "position": "M"
+  },
+  {
+   "name": "Iker Rodriguez Iglesias",
+   "position": "M"
+  },
+  {
+   "name": "Ivan Breñé",
+   "position": "F"
+  },
+  {
+   "name": "Jon Arruabarrena",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Rosas Otero",
+   "position": "F"
+  },
+  {
+   "name": "Santos Fonterigo González",
+   "position": "F"
+  },
+  {
+   "name": "Gael Martínez Pérez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 22,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Coruxo",
+  "built": "2026-10-26T17:17:17.142199-04:00"
+ },
+ "key_players": [
+  "Adrian Gomez",
+  "Álvaro Naveira",
+  "Juan Rodríguez"
+ ],
+ "keeper": "Pablo Cacharrón Blanco",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:18.187823-04:00"
+}

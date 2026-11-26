@@ -1,0 +1,242 @@
+{
+ "team_key": "duke_blue_devils",
+ "display_name": "Duke Blue Devils",
+ "abbrev": "DUKE",
+ "espn_team_id": "150",
+ "conference": "Atlantic Coast Conference",
+ "conference_key": "atlantic_coast_conference",
+ "location": "Duke",
+ "roster_size": 100,
+ "roster_last_synced": "2026-10-27T18:05:52+00:00",
+ "schedule": [
+  {
+   "event_id": "401858209",
+   "week": 1,
+   "date_utc": "2026-09-05T19:30Z",
+   "name": "Tulane Green Wave at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "2655",
+   "away": "TULN",
+   "venue": "Wallace Wade Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "17",
+   "away_score": "3",
+   "broadcast": [
+    "ACC Network",
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401858217",
+   "week": 2,
+   "date_utc": "2026-09-12T19:30Z",
+   "name": "Duke Blue Devils at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "150",
+   "away": "DUKE",
+   "venue": "Gies Memorial Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "27",
+   "away_score": "31",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401858231",
+   "week": 3,
+   "date_utc": "2026-09-19T20:00Z",
+   "name": "Stanford Cardinal at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "24",
+   "away": "STAN",
+   "venue": "Wallace Wade Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "35",
+   "away_score": "7",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401858244",
+   "week": 4,
+   "date_utc": "2026-09-26T19:30Z",
+   "name": "William & Mary Tribe at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "2729",
+   "away": "W&M",
+   "venue": "Wallace Wade Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "62",
+   "away_score": "7",
+   "broadcast": [
+    "ACCNX"
+   ]
+  },
+  {
+   "event_id": "401858255",
+   "week": 6,
+   "date_utc": "2026-10-10T19:30Z",
+   "name": "Duke Blue Devils at Georgia Tech Yellow Jackets",
+   "home_id": "59",
+   "home": "GT",
+   "away_id": "150",
+   "away": "DUKE",
+   "venue": "Bobby Dodd Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "28",
+   "away_score": "25",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401858266",
+   "week": 7,
+   "date_utc": "2026-10-17T19:30Z",
+   "name": "North Carolina Tar Heels at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "153",
+   "away": "UNC",
+   "venue": "Wallace Wade Stadium",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "20",
+   "away_score": "24",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401858271",
+   "week": 8,
+   "date_utc": "2026-10-23T23:00Z",
+   "name": "Duke Blue Devils at Virginia Cavaliers",
+   "home_id": "258",
+   "home": "UVA",
+   "away_id": "150",
+   "away": "DUKE",
+   "venue": "Scott Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_FINAL",
+   "home_score": "16",
+   "away_score": "19",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401858279",
+   "week": 9,
+   "date_utc": "2026-10-31T16:00Z",
+   "name": "Boston College Eagles at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "103",
+   "away": "BC",
+   "venue": "Wallace Wade Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401858286",
+   "week": 10,
+   "date_utc": "2026-11-07T17:30Z",
+   "name": "Duke Blue Devils at NC State Wolfpack",
+   "home_id": "152",
+   "home": "NCSU",
+   "away_id": "150",
+   "away": "DUKE",
+   "venue": "Carter-Finley Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CW"
+   ]
+  },
+  {
+   "event_id": "401858296",
+   "week": 11,
+   "date_utc": "2026-11-14T05:00Z",
+   "name": "Duke Blue Devils at Miami Hurricanes",
+   "home_id": "2390",
+   "home": "MIA",
+   "away_id": "150",
+   "away": "DUKE",
+   "venue": "Hard Rock Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401858303",
+   "week": 12,
+   "date_utc": "2026-11-21T00:30Z",
+   "name": "Clemson Tigers at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "228",
+   "away": "CLEM",
+   "venue": "Wallace Wade Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401858312",
+   "week": 13,
+   "date_utc": "2026-11-28T05:00Z",
+   "name": "Duke Blue Devils at Wake Forest Demon Deacons",
+   "home_id": "154",
+   "home": "WAKE",
+   "away_id": "150",
+   "away": "DUKE",
+   "venue": "Allegacy Federal Credit Union Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:05:52+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

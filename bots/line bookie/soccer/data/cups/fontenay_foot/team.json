@@ -1,0 +1,734 @@
+{
+ "team_key": "fontenay_foot",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Fontenay Foot",
+ "abbrev": "FON",
+ "espn_team_id": "11313",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Noah Renou",
+   "slug": "noah_renou",
+   "espn_player_id": "416250",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Brian Picart",
+   "slug": "brian_picart",
+   "espn_player_id": "5330504",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Melvin Blanalt Massé",
+   "slug": "melvin_blanalt_masse",
+   "espn_player_id": "5330505",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yanis Leriche",
+   "slug": "yanis_leriche",
+   "espn_player_id": "378351",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Antonin Moisdon",
+   "slug": "antonin_moisdon",
+   "espn_player_id": "416233",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Herman Ouvrard",
+   "slug": "herman_ouvrard",
+   "espn_player_id": "416240",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kérian Ernault",
+   "slug": "kerian_ernault",
+   "espn_player_id": "416243",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Nathan Fromaget",
+   "slug": "nathan_fromaget",
+   "espn_player_id": "416246",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Arnold Temanfo",
+   "slug": "arnold_temanfo",
+   "espn_player_id": "5330502",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Émilien Pouplin",
+   "slug": "emilien_pouplin",
+   "espn_player_id": "5330506",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Imrel Soyhati",
+   "slug": "imrel_soyhati",
+   "espn_player_id": "5330508",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thibaud Calavia",
+   "slug": "thibaud_calavia",
+   "espn_player_id": "5330510",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Heavenbridge Bassala",
+   "slug": "heavenbridge_bassala",
+   "espn_player_id": "5332516",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "David Vinet",
+   "slug": "david_vinet",
+   "espn_player_id": "197792",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mehdi Belbachir",
+   "slug": "mehdi_belbachir",
+   "espn_player_id": "284345",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kéo Balliau",
+   "slug": "keo_balliau",
+   "espn_player_id": "416242",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Brémond",
+   "slug": "thomas_bremond",
+   "espn_player_id": "416251",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Luca Halbert",
+   "slug": "luca_halbert",
+   "espn_player_id": "5330507",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ahmed Chaibi Moussaoui",
+   "slug": "ahmed_chaibi_moussaoui",
+   "espn_player_id": "5332515",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Joey Millimono",
+   "slug": "joey_millimono",
+   "espn_player_id": "416191",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Fode Diawara",
+   "slug": "fode_diawara",
+   "espn_player_id": "416194",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Renou",
+   "slug": "enzo_renou",
+   "espn_player_id": "416238",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Florian Gibaud",
+   "slug": "florian_gibaud",
+   "espn_player_id": "416239",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lenny Girard",
+   "slug": "lenny_girard",
+   "espn_player_id": "416244",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Stany Merveille Epagna",
+   "slug": "stany_merveille_epagna",
+   "espn_player_id": "3121843",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Silly Sangharé",
+   "slug": "silly_sanghare",
+   "espn_player_id": "5330503",
+   "current_team": "fontenay_foot",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Noah Renou",
+   "position": "G"
+  },
+  {
+   "name": "Brian Picart",
+   "position": "G"
+  },
+  {
+   "name": "Melvin Blanalt Massé",
+   "position": "G"
+  },
+  {
+   "name": "Yanis Leriche",
+   "position": "D"
+  },
+  {
+   "name": "Antonin Moisdon",
+   "position": "D"
+  },
+  {
+   "name": "Herman Ouvrard",
+   "position": "D"
+  },
+  {
+   "name": "Kérian Ernault",
+   "position": "D"
+  },
+  {
+   "name": "Nathan Fromaget",
+   "position": "D"
+  },
+  {
+   "name": "Arnold Temanfo",
+   "position": "D"
+  },
+  {
+   "name": "Émilien Pouplin",
+   "position": "D"
+  },
+  {
+   "name": "Imrel Soyhati",
+   "position": "D"
+  },
+  {
+   "name": "Thibaud Calavia",
+   "position": "D"
+  },
+  {
+   "name": "Heavenbridge Bassala",
+   "position": "D"
+  },
+  {
+   "name": "David Vinet",
+   "position": "M"
+  },
+  {
+   "name": "Mehdi Belbachir",
+   "position": "M"
+  },
+  {
+   "name": "Kéo Balliau",
+   "position": "M"
+  },
+  {
+   "name": "Thomas Brémond",
+   "position": "M"
+  },
+  {
+   "name": "Luca Halbert",
+   "position": "M"
+  },
+  {
+   "name": "Ahmed Chaibi Moussaoui",
+   "position": "M"
+  },
+  {
+   "name": "Joey Millimono",
+   "position": "F"
+  },
+  {
+   "name": "Fode Diawara",
+   "position": "F"
+  },
+  {
+   "name": "Enzo Renou",
+   "position": "F"
+  },
+  {
+   "name": "Florian Gibaud",
+   "position": "F"
+  },
+  {
+   "name": "Lenny Girard",
+   "position": "F"
+  },
+  {
+   "name": "Stany Merveille Epagna",
+   "position": "F"
+  },
+  {
+   "name": "Silly Sangharé",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4818,
+  "def": 2.0757,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "L",
+  "name": "Fontenay Foot",
+  "built": "2026-11-12T19:01:25.563007-05:00"
+ },
+ "key_players": [
+  "Yanis Leriche",
+  "Antonin Moisdon",
+  "Herman Ouvrard"
+ ],
+ "keeper": "Noah Renou",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:26.637687-05:00"
+}

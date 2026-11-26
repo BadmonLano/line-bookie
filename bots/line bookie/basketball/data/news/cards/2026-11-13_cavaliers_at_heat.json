@@ -1,0 +1,535 @@
+{
+ "game": {
+  "event_id": "401909298",
+  "home": "heat",
+  "away": "cavaliers",
+  "tip_et": "2026-11-13T20:00-05:00",
+  "hours_to_tip": 18.02
+ },
+ "generated_at": "2026-11-13T01:58:47-05:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "ddc265f61ed9",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Evan Mobley"
+   ],
+   "teams": [
+    "cavaliers"
+   ],
+   "claim": "Evan Mobley Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T22:08:00+00:00",
+   "games": [
+    "401909298"
+   ],
+   "player_teams": {
+    "Evan Mobley": "cavaliers"
+   },
+   "verify": {
+    "age_h": 8.8,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "27bb561d0a23",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Klay Thompson"
+   ],
+   "teams": [
+    "heat"
+   ],
+   "claim": "Klay Thompson Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T21:23:00+00:00",
+   "games": [
+    "401909298"
+   ],
+   "player_teams": {
+    "Klay Thompson": "heat"
+   },
+   "verify": {
+    "age_h": 9.6,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "05176feae4b4",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Giannis Antetokounmpo"
+   ],
+   "teams": [
+    "heat"
+   ],
+   "claim": "Giannis Antetokounmpo Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T21:22:00+00:00",
+   "games": [
+    "401909298"
+   ],
+   "player_teams": {
+    "Giannis Antetokounmpo": "heat"
+   },
+   "verify": {
+    "age_h": 9.6,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "8846a5324859",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Pelle Larsson"
+   ],
+   "teams": [
+    "heat"
+   ],
+   "claim": "Pelle Larsson Day-To-Day",
+   "also": [],
+   "status_word": "day-to-day",
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T21:20:00+00:00",
+   "games": [
+    "401909298"
+   ],
+   "player_teams": {
+    "Pelle Larsson": "heat"
+   },
+   "verify": {
+    "age_h": 9.6,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "863630005a0b",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "James Harden"
+   ],
+   "teams": [
+    "cavaliers",
+    "knicks"
+   ],
+   "claim": "James Harden ends slow start with season-high 32 points to lead Cavs past Knicks",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T05:06:09+00:00",
+   "games": [
+    "401909296",
+    "401909298"
+   ],
+   "player_teams": {
+    "James Harden": "cavaliers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 37.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50458667/cavaliers-james-harden-ends-slow-start-season-high-32-points-beat-knicks",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "116a61e2465e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Amen Thompson",
+    "Andrew Nembhard",
+    "Anthony Black",
+    "Ayo Dosunmu",
+    "Darius Acuff Jr",
+    "Davion Mitchell",
+    "Evan Mobley",
+    "Franz Wagner",
+    "Jalen Green",
+    "Kel'el Ware",
+    "Kyshawn George",
+    "Matas Buzelis",
+    "Norman Powell",
+    "Paul George",
+    "Precious Achiuwa",
+    "Rudy Gobert",
+    "Ty Jerome",
+    "Victor Wembanyama",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "grizzlies",
+    "heat",
+    "kings",
+    "magic",
+    "pacers",
+    "rockets",
+    "spurs",
+    "suns",
+    "timberwolves",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "Expert fantasy hoops roundtable: Is Wemby No. 1? Plus early surprises and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T13:38:46+00:00",
+   "games": [
+    "401909296",
+    "401909297",
+    "401909298",
+    "401909299",
+    "401909300",
+    "401909301",
+    "401909302",
+    "401909303"
+   ],
+   "player_teams": {
+    "Ayo Dosunmu": "timberwolves",
+    "Victor Wembanyama": "spurs",
+    "Kyshawn George": "wizards",
+    "Franz Wagner": "magic",
+    "Precious Achiuwa": "kings",
+    "Andrew Nembhard": "pacers",
+    "Paul George": "celtics",
+    "Yaxel Lendeborg": "warriors",
+    "Kel'el Ware": "bucks",
+    "Matas Buzelis": "bulls",
+    "Ty Jerome": "grizzlies",
+    "Rudy Gobert": "timberwolves",
+    "Davion Mitchell": "heat",
+    "Amen Thompson": "rockets",
+    "Norman Powell": "bulls",
+    "Darius Acuff Jr": "kings",
+    "Anthony Black": "magic",
+    "Jalen Green": "suns",
+    "Evan Mobley": "cavaliers"
+   },
+   "verify": {
+    "age_h": 17.3,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50456190/fantasy-basketball-early-season-takeaways-nba",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "98fdc5a5e982",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "cavaliers",
+    "heat"
+   ],
+   "claim": "Heat host Cavaliers Friday for NBA Cup group stage matchup",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T07:04:38+00:00",
+   "games": [
+    "401909298"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 23.9,
+    "window_h": 54.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909298",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "69a2be625967",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jalen Brunson"
+   ],
+   "teams": [
+    "cavaliers",
+    "knicks"
+   ],
+   "claim": "Knicks' Mike Brown questions FT disparity, Jalen Brunson's zero attempts in loss",
+   "also": [
+    "No FT attempts for Brunson in loss 'pretty alarming,' says Brown"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T03:44:44+00:00",
+   "games": [
+    "401909296",
+    "401909298"
+   ],
+   "player_teams": {
+    "Jalen Brunson": "knicks"
+   },
+   "verify": {
+    "age_h": 3.2,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50459253/knicks-mike-brown-questions-jalen-brunson-zero-ft-tries",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "0125170aa5aa",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "James Harden"
+   ],
+   "teams": [
+    "cavaliers",
+    "knicks"
+   ],
+   "claim": "Harden brushes off early-season criticism as throwback 32-point effort leads Cavs",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-13T03:44:44+00:00",
+   "games": [
+    "401909296",
+    "401909298"
+   ],
+   "player_teams": {
+    "James Harden": "cavaliers"
+   },
+   "verify": {
+    "age_h": 3.2,
+    "window_h": 53.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50458667/cavaliers-james-harden-ends-slow-start-season-high-32-points-beat-knicks",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "517a865f4c69",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Giannis Antetokounmpo"
+   ],
+   "teams": [
+    "heat"
+   ],
+   "claim": "Giannis Antetokounmpo stunned by Doc Rivers' 'bitterness and pettiness' after former coach's criticism",
+   "also": [
+    "Cavs former All-Star to miss matchup with Giannis Antetokounmpo and Heat"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T23:14:03+00:00",
+   "games": [
+    "401909298"
+   ],
+   "player_teams": {
+    "Giannis Antetokounmpo": "heat"
+   },
+   "verify": {
+    "age_h": 7.7,
+    "window_h": 54.0,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/giannis-antetokounmpo-doc-rivers-bitterness-pettiness/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/articles/evan-mobley-friday-toe-injury-231403361.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "9586226459ad",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "cavaliers",
+    "celtics",
+    "knicks",
+    "lakers",
+    "pistons",
+    "rockets",
+    "sixers",
+    "spurs",
+    "thunder",
+    "timberwolves"
+   ],
+   "claim": "NBA trade deadline: Big questions for Knicks, Thunder and other top teams",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-11-12T16:08:05+00:00",
+   "games": [
+    "401909296",
+    "401909298",
+    "401909301",
+    "401909302",
+    "401909304"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 14.8,
+    "window_h": 521.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50434044/early-nba-trade-deadline-questions-top-contenders",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 4,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

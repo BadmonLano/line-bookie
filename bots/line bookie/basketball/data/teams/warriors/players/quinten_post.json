@@ -1,0 +1,123 @@
+{
+  "name": "Quinten Post",
+  "slug": "quinten_post",
+  "espn_player_id": null,
+  "nba_player_id": 1642366,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.691328+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.183,
+      "ts_pct": 0.56,
+      "efg_pct": 0.546,
+      "ast_pct": 0.116,
+      "reb_pct": 0.111,
+      "oreb_pct": 0.057,
+      "dreb_pct": 0.165,
+      "pie": 0.089,
+      "off_rating": 112.4,
+      "def_rating": 110.2,
+      "net_rating": 2.3,
+      "pace": 101.7,
+      "tov_pct": 9.2
+    },
+    "averages": {
+      "gp": 67,
+      "min": 17.3,
+      "pts": 7.7,
+      "reb": 4.0,
+      "ast": 1.4,
+      "fga": 6.6,
+      "fgm": 2.9,
+      "tpa": 4.1,
+      "tpm": 1.4,
+      "fta": 0.6,
+      "ftm": 0.5,
+      "tov": 0.8,
+      "stl": 0.4,
+      "blk": 0.5
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 17.3,
+          "std": null,
+          "n": 67,
+          "source": "2025-26 stint with warriors"
+        },
+        "fga": {
+          "mean": 6.6,
+          "std": null,
+          "n": 67,
+          "source": "2025-26 stint with warriors"
+        },
+        "tpa": {
+          "mean": 4.1,
+          "std": null,
+          "n": 67,
+          "source": "2025-26 stint with warriors"
+        },
+        "pts": {
+          "mean": 7.7,
+          "std": null,
+          "n": 67,
+          "source": "2025-26 stint with warriors"
+        },
+        "reb": {
+          "mean": 4.0,
+          "std": null,
+          "n": 67,
+          "source": "2025-26 stint with warriors"
+        },
+        "ast": {
+          "mean": 1.4,
+          "std": null,
+          "n": 67,
+          "source": "2025-26 stint with warriors"
+        },
+        "tpm": {
+          "mean": 1.4,
+          "std": null,
+          "n": 67,
+          "source": "2025-26 stint with warriors"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612744 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.691328+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.691328+00:00",
+  "season_team_abbr": "GSW",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "warriors",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:41.329505+00:00"
+  }
+}

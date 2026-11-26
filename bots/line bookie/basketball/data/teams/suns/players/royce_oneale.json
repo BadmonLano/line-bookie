@@ -1,0 +1,123 @@
+{
+  "name": "Royce O'Neale",
+  "slug": "royce_oneale",
+  "espn_player_id": null,
+  "nba_player_id": 1626220,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.640662+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.139,
+      "ts_pct": 0.596,
+      "efg_pct": 0.59,
+      "ast_pct": 0.129,
+      "reb_pct": 0.081,
+      "oreb_pct": 0.025,
+      "dreb_pct": 0.139,
+      "pie": 0.082,
+      "off_rating": 111.4,
+      "def_rating": 115.1,
+      "net_rating": -3.6,
+      "pace": 100.64,
+      "tov_pct": 10.8
+    },
+    "averages": {
+      "gp": 78,
+      "min": 28.4,
+      "pts": 9.8,
+      "reb": 4.8,
+      "ast": 2.7,
+      "fga": 8.0,
+      "fgm": 3.4,
+      "tpa": 6.7,
+      "tpm": 2.7,
+      "fta": 0.5,
+      "ftm": 0.3,
+      "tov": 1.3,
+      "stl": 1.1,
+      "blk": 0.4
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 28.4,
+          "std": null,
+          "n": 78,
+          "source": "2025-26 stint with suns"
+        },
+        "fga": {
+          "mean": 8.0,
+          "std": null,
+          "n": 78,
+          "source": "2025-26 stint with suns"
+        },
+        "tpa": {
+          "mean": 6.7,
+          "std": null,
+          "n": 78,
+          "source": "2025-26 stint with suns"
+        },
+        "pts": {
+          "mean": 9.8,
+          "std": null,
+          "n": 78,
+          "source": "2025-26 stint with suns"
+        },
+        "reb": {
+          "mean": 4.8,
+          "std": null,
+          "n": 78,
+          "source": "2025-26 stint with suns"
+        },
+        "ast": {
+          "mean": 2.7,
+          "std": null,
+          "n": 78,
+          "source": "2025-26 stint with suns"
+        },
+        "tpm": {
+          "mean": 2.7,
+          "std": null,
+          "n": 78,
+          "source": "2025-26 stint with suns"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612756 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.640662+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.640662+00:00",
+  "season_team_abbr": "PHX",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "suns",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:47.638668+00:00"
+  }
+}

@@ -1,0 +1,815 @@
+{
+ "team_key": "vesoul",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Vesoul",
+ "abbrev": "VES",
+ "espn_team_id": "7296",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Peterson Camille",
+   "slug": "peterson_camille",
+   "espn_player_id": "5328544",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gabin Droit",
+   "slug": "gabin_droit",
+   "espn_player_id": "5328545",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Corentin Zobenbuhler",
+   "slug": "corentin_zobenbuhler",
+   "espn_player_id": "5328552",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Arthur Vichet",
+   "slug": "arthur_vichet",
+   "espn_player_id": "5328554",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aboubakar Sangaré",
+   "slug": "aboubakar_sangare",
+   "espn_player_id": "5328543",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Voirol",
+   "slug": "hugo_voirol",
+   "espn_player_id": "5328547",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aboubacar Sangaré",
+   "slug": "aboubacar_sangare",
+   "espn_player_id": "5328556",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Elias Rigault",
+   "slug": "elias_rigault",
+   "espn_player_id": "5328558",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mahamadou Saburu",
+   "slug": "mahamadou_saburu",
+   "espn_player_id": "5328561",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Emmanuel Adams",
+   "slug": "emmanuel_adams",
+   "espn_player_id": "5328564",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Domingos",
+   "slug": "thomas_domingos",
+   "espn_player_id": "5328566",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Titus Owona",
+   "slug": "titus_owona",
+   "espn_player_id": "5328569",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Naiya Laouane Abakar Mahamat",
+   "slug": "naiya_laouane_abakar_mahamat",
+   "espn_player_id": "5328549",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Sofiane Khadda",
+   "slug": "sofiane_khadda",
+   "espn_player_id": "5328551",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Léo Berthoz",
+   "slug": "leo_berthoz",
+   "espn_player_id": "5328555",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Gérome",
+   "slug": "tom_gerome",
+   "espn_player_id": "5328557",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Matias Pereira",
+   "slug": "matias_pereira",
+   "espn_player_id": "5328560",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Giany Di Capua",
+   "slug": "giany_di_capua",
+   "espn_player_id": "5328565",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Arthur Pinelle",
+   "slug": "arthur_pinelle",
+   "espn_player_id": "5331227",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ange Bergson Toumaleu",
+   "slug": "ange_bergson_toumaleu",
+   "espn_player_id": "5328542",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Matis Yerbe",
+   "slug": "matis_yerbe",
+   "espn_player_id": "5328546",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lucien Matrisciano",
+   "slug": "lucien_matrisciano",
+   "espn_player_id": "5328548",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Wesley Yohan Ngakoutou-Yapende",
+   "slug": "wesley_yohan_ngakoutou_yapende",
+   "espn_player_id": "5328550",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxence Aristidini",
+   "slug": "maxence_aristidini",
+   "espn_player_id": "5328553",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Haris El Mouttaqi",
+   "slug": "haris_el_mouttaqi",
+   "espn_player_id": "5328559",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jérémy Dorard",
+   "slug": "jeremy_dorard",
+   "espn_player_id": "5328562",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Philippe Etoughe",
+   "slug": "philippe_etoughe",
+   "espn_player_id": "5328563",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ilan Vuillaume",
+   "slug": "ilan_vuillaume",
+   "espn_player_id": "5328567",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gautier Véjux",
+   "slug": "gautier_vejux",
+   "espn_player_id": "5328568",
+   "current_team": "vesoul",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Peterson Camille",
+   "position": ""
+  },
+  {
+   "name": "Gabin Droit",
+   "position": "G"
+  },
+  {
+   "name": "Corentin Zobenbuhler",
+   "position": "G"
+  },
+  {
+   "name": "Arthur Vichet",
+   "position": "G"
+  },
+  {
+   "name": "Aboubakar Sangaré",
+   "position": "D"
+  },
+  {
+   "name": "Hugo Voirol",
+   "position": "D"
+  },
+  {
+   "name": "Aboubacar Sangaré",
+   "position": "D"
+  },
+  {
+   "name": "Elias Rigault",
+   "position": "D"
+  },
+  {
+   "name": "Mahamadou Saburu",
+   "position": "D"
+  },
+  {
+   "name": "Emmanuel Adams",
+   "position": "D"
+  },
+  {
+   "name": "Thomas Domingos",
+   "position": "D"
+  },
+  {
+   "name": "Titus Owona",
+   "position": "D"
+  },
+  {
+   "name": "Naiya Laouane Abakar Mahamat",
+   "position": "M"
+  },
+  {
+   "name": "Sofiane Khadda",
+   "position": "M"
+  },
+  {
+   "name": "Léo Berthoz",
+   "position": "M"
+  },
+  {
+   "name": "Tom Gérome",
+   "position": "M"
+  },
+  {
+   "name": "Matias Pereira",
+   "position": "M"
+  },
+  {
+   "name": "Giany Di Capua",
+   "position": "M"
+  },
+  {
+   "name": "Arthur Pinelle",
+   "position": "M"
+  },
+  {
+   "name": "Ange Bergson Toumaleu",
+   "position": "F"
+  },
+  {
+   "name": "Matis Yerbe",
+   "position": "F"
+  },
+  {
+   "name": "Lucien Matrisciano",
+   "position": "F"
+  },
+  {
+   "name": "Wesley Yohan Ngakoutou-Yapende",
+   "position": "F"
+  },
+  {
+   "name": "Maxence Aristidini",
+   "position": "F"
+  },
+  {
+   "name": "Haris El Mouttaqi",
+   "position": "F"
+  },
+  {
+   "name": "Jérémy Dorard",
+   "position": "F"
+  },
+  {
+   "name": "Philippe Etoughe",
+   "position": "F"
+  },
+  {
+   "name": "Ilan Vuillaume",
+   "position": "F"
+  },
+  {
+   "name": "Gautier Véjux",
+   "position": "F"
+  }
+ ],
+ "roster_size": 29,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Vesoul",
+  "built": "2026-11-12T19:02:57.664512-05:00"
+ },
+ "key_players": [
+  "Peterson Camille",
+  "Aboubakar Sangaré",
+  "Hugo Voirol"
+ ],
+ "keeper": "Gabin Droit",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:02:58.761287-05:00"
+}

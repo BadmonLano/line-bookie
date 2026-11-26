@@ -1,0 +1,1450 @@
+{
+ "game": {
+  "event_id": "401909285",
+  "home": "warriors",
+  "away": "lakers",
+  "tip_et": "2026-10-30T22:00-04:00",
+  "hours_to_tip": 0.06
+ },
+ "generated_at": "2026-10-30T21:57:03-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "37f4d3fdd713",
+   "kind": "feud",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Dončić",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Yaxel Lendeborg said he lost all respect for Luka Dončić after their opening-night confrontation, setting up a heated rematch.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T20:38:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Luka Dončić": "lakers",
+    "Yaxel Lendeborg": "warriors"
+   },
+   "verify": {
+    "age_h": 29.3,
+    "window_h": 336.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://nypost.com/2026/10/29/sports/luka-doncic-yaxel-lendeborg-fireworks-lakers-warriors/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nypost.com"
+    },
+    {
+     "url": "https://www.reuters.com/sports/basketball/rookie-vs-superstar-rematch-spotlight-warriors-host-lakers--flm-2026-10-30/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "reuters.com"
+    }
+   ]
+  },
+  {
+   "id": "88033c71d451",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ziaire Williams"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Ziaire Williams Out",
+   "also": [
+    "Ziaire Williams has been ruled out against the Warriors with left foot and heel injury management."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T20:05:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Ziaire Williams": "lakers"
+   },
+   "verify": {
+    "age_h": 5.9,
+    "window_h": 30.1,
+    "sources": 4,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-30/ziaire-williams-foot-downgraded-to-out-friday",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nbcsports.com"
+    },
+    {
+     "url": "https://nypost.com/2026/10/30/sports/lakers-ziaire-williams-warriors-status/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nypost.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "4622b2097df5",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Adou Thiero"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Adou Thiero Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T00:05:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Adou Thiero": "lakers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "0b64c8c1a2c4",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Gui Santos"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Warriors vs. Lakers injury report: Luka Dončić will play, Gui Santos doubtful",
+   "also": [],
+   "status_word": "doubtful",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:21:47+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Gui Santos": "warriors"
+   },
+   "verify": {
+    "age_h": 5.6,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-vs-lakers-injury-report-202147952.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "089144af1cfb",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Warriors&#39; Yaxel Lendeborg refuses media training, vows to ‘stay true to myself&#39;",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:03:27+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors"
+   },
+   "verify": {
+    "age_h": 10.9,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/warriors-yaxel-lendeborg-refuses-media-150327478.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "9070828aa8f4",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Adou Thiero"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Adou Thiero is out against the Warriors due to left knee injury management.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:30:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Adou Thiero": "lakers"
+   },
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "f9333926399e",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cameron Carr"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Cameron Carr is out against the Warriors with a right oblique strain.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T21:30:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Cameron Carr": "lakers"
+   },
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "6adf6c5c74ca",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jimmy Butler III"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Jimmy Butler III is out against the Lakers following right ACL repair surgery.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-30T21:30:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Jimmy Butler III": "warriors"
+   },
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "96470d4eac58",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Moses Moody"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Moses Moody is out against the Lakers following left patellar tendon repair surgery.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-30T21:30:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Moses Moody": "warriors"
+   },
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "356b1b4c6fd1",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kristaps Porzingis"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Kristaps Porzingis is out and not with the team for the game against the Lakers.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-30T21:30:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Kristaps Porzingis": "warriors"
+   },
+   "verify": {
+    "age_h": 4.4,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-30_05_30PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "221ec825f10d",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Lakers starter missing second straight game, out vs Warriors",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T21:25:22+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 4.5,
+    "window_h": 20.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lakers-starter-missing-second-straight-212522161.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "fb0c4f99c086",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ziaire Williams"
+   ],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Is Ziaire Williams playing vs. Warriors tonight? Injury update on Lakers wing",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:48:57+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Ziaire Williams": "lakers"
+   },
+   "verify": {
+    "age_h": 5.1,
+    "window_h": 20.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/ziaire-williams-playing-vs-warriors-204857122.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "18cf44d33230",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jarred Vanderbilt"
+   ],
+   "teams": [
+    "clippers",
+    "lakers"
+   ],
+   "claim": "Jarred Vanderbilt showed why he should get more playing time",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:49:36+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Jarred Vanderbilt": "lakers"
+   },
+   "verify": {
+    "age_h": 8.1,
+    "window_h": 20.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jarred-vanderbilt-showed-why-more-174936074.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:53:38+00:00",
+   "games": [
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 0.1,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "d08b089d4a13",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Sources: Mark Walter, Josh Kushner finalize all terms of $12.5B Lakers sale",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:54:46+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.0,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50331319/sources-mark-walter-josh-kushner-finalize-lakers-sale",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "9f9d41c15539",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Austin Reaves",
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Inside the stunning 72-hour Lakers sale -- and the uncertainty that still looms",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:33:34+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers",
+    "Austin Reaves": "lakers"
+   },
+   "verify": {
+    "age_h": 3.4,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50287529/los-angeles-lakers-sale-mark-walter-iger-kushner-luka",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1f808c83657e",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Cason Wallace",
+    "Giannis Antetokounmpo",
+    "Jalen Williams",
+    "Jimmy Butler III",
+    "Walker Kessler"
+   ],
+   "teams": [
+    "bucks",
+    "bulls",
+    "grizzlies",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "spurs",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season NBA overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T20:10:00+00:00",
+   "games": [
+    "401909285",
+    "401909896",
+    "401909897",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {
+    "Jalen Williams": "thunder",
+    "Walker Kessler": "lakers",
+    "Cason Wallace": "thunder",
+    "Giannis Antetokounmpo": "heat",
+    "Jimmy Butler III": "warriors"
+   },
+   "verify": {
+    "age_h": 29.8,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "cc63743fff73",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Sources: Walter, Kushner finalize terms of Lakers sale at $12.5B valuation",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:00:02+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": -0.1,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50331319/sources-mark-walter-josh-kushner-finalize-lakers-sale",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "9065bef8e240",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "🏀 Inside the stunning 72-hour Lakers sale and the uncertainty that still looms",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:00:03+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": -0.1,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50287529/los-angeles-lakers-sale-mark-walter-iger-kushner-luka",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a1d58d8506f4",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "thunder",
+    "warriors"
+   ],
+   "claim": "Debunk or double down? Judging 10 early-season overreactions",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:49:02+00:00",
+   "games": [
+    "401909285",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.1,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50301628/giannis-heat-ty-jerome-warriors-overreactions",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "60df5a36ebd3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "lakers",
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Knicks at 76ers, Lakers at Warriors, UCF vs. Baylor and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:42:50+00:00",
+   "games": [
+    "401909285",
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.2,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-knicks-at-76ers-lakers-at-warriors-ucf-vs-baylor-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "d92bf503b1bd",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Stephen Curry",
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Why Yaxel Lendeborg could be the key to saving what's left of the Warriors' Stephen Curry era",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:21:07+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors",
+    "Stephen Curry": "warriors"
+   },
+   "verify": {
+    "age_h": 7.6,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/yaxel-lendeborg-saving-warriors-stephen-curry-era/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "c4e4e9f61c09",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Rui Hachimura"
+   ],
+   "teams": [
+    "clippers",
+    "lakers"
+   ],
+   "claim": "Rui Hachimura reflects on ‘tough’ free agency, wanted to stay with Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:26:56+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Rui Hachimura": "clippers"
+   },
+   "verify": {
+    "age_h": 3.5,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/rui-hachimura-reflects-tough-free-222656447.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "9a8dc2bfee9f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "Preview: Warriors welcome Lakers in rematch of opening night",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:21:15+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.6,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/preview-warriors-welcome-lakers-rematch-222115123.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "457ede6dd797",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers",
+    "warriors"
+   ],
+   "claim": "How to watch Warriors vs. Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:00:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 3.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/watch-warriors-vs-lakers-220000566.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "df52e402014a",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "celtics",
+    "lakers"
+   ],
+   "claim": "Bill Simmons’ Lakers sale bombshell begins to unravel amid new report",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:54:47+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 5.0,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/bill-simmons-lakers-sale-bombshell-205447461.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "d6e1c49e1efd",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "No, Josh Kushner is not struggling to find money to buy the Lakers",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T19:00:17+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 6.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/no-josh-kushner-not-struggling-190017621.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "aad864176890",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Doncic"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Max Kellerman exposes ‘lazy’ Luka Doncic’s alleged trick to avoid playing defense",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:21:46+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Luka Doncic": "lakers"
+   },
+   "verify": {
+    "age_h": 7.6,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/max-kellerman-exposes-lazy-luka-182146076.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "71ad32c993cd",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Lakers legend Ron Harper has unfortunate response to AI UCLA volleyball sex position clip",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:31:43+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 8.4,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/lakers-legend-ron-harper-unfortunate-173143611.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "70a6970be42f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid"
+   ],
+   "teams": [
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Yahoo Perfect 5: Building around Luka Dončić, Joel Embiid and two Warriors&#39; value plays for Friday&#39;s slate",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:22:33+00:00",
+   "games": [
+    "401909285",
+    "401909897"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 8.6,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/fantasy/article/yahoo-perfect-5-building-around-luka-doncic-joel-embiid-and-two-warriors-value-plays-for-fridays-slate-172233225.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "0433c0e470ed",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Yaxel Lendeborg"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Yaxel Lendeborg gets the Bay Area download",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:00:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Yaxel Lendeborg": "warriors"
+   },
+   "verify": {
+    "age_h": 10.9,
+    "window_h": 36.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/yaxel-lendeborg-gets-bay-area-150000327.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "2012e715f7a5",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Luka Dončić"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Luka Dončić is off the injury report and available against the Warriors after sitting out Wednesday with back tightness.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-10-30T04:27:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Luka Dončić": "lakers"
+   },
+   "verify": {
+    "age_h": 21.5,
+    "window_h": 30.1,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://lakerswire.usatoday.com/story/sports/nba/lakers/2026/10/29/lakers-injury-update-on-luka-doncic-for-fridays-game-vs-warriors/92509597007/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "lakerswire.usatoday.com"
+    }
+   ]
+  },
+  {
+   "id": "ea84b567cd73",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Gui Santos"
+   ],
+   "teams": [
+    "warriors"
+   ],
+   "claim": "Gui Santos was upgraded to available against the Lakers after being listed doubtful then questionable with left knee tendinitis.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T00:46:05+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Gui Santos": "warriors"
+   },
+   "verify": {
+    "age_h": 1.2,
+    "window_h": 30.1,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/NBAInjuryAlert/status/2116330837008355388",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/NBAInjuryAlert"
+    },
+    {
+     "url": "https://x.com/DaltonJ_Johnson/status/2116331483912876373",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/DaltonJ_Johnson"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "d5b18da1f8ea",
+   "kind": "lineup",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Jake LaRavia"
+   ],
+   "teams": [
+    "lakers"
+   ],
+   "claim": "Jake LaRavia is expected to start in place of ruled-out Ziaire Williams against the Warriors.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T20:05:00+00:00",
+   "games": [
+    "401909285"
+   ],
+   "player_teams": {
+    "Jake LaRavia": "lakers"
+   },
+   "verify": {
+    "age_h": 5.9,
+    "window_h": 20.1,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-30/ziaire-williams-foot-downgraded-to-out-friday",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nbcsports.com"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 10,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

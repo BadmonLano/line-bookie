@@ -1,0 +1,62 @@
+{
+ "fixture": {
+  "event_id": "761919",
+  "league": "mls",
+  "code": "usa.1",
+  "tip": "2026-10-31T18:00:00+00:00",
+  "hours_to_tip": 6.28,
+  "et_date": "2026-10-31",
+  "home": "FC Cincinnati",
+  "away": "Philadelphia Union",
+  "home_id": "18267",
+  "away_id": "10739"
+ },
+ "generated_at": "2026-10-31T07:47:39-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "signing",
+   "status": "verified",
+   "claim": "Transfer rumors, news: Barcelona to end up signing Sullivan?",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-23T18:39:43+00:00",
+   "verify": {
+    "age_h": 185.1,
+    "window_h": 510.3,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50255747/transfer-rumors-news-comos-paz-destroyed-man-united-now-want-sign-him",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "U.S. prodigy Cavan Sullivan sets MLS record, laments 'terrible' performance",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-16T17:44:18+00:00",
+   "verify": {
+    "age_h": 354.0,
+    "window_h": 726.3,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50189867/usa-cavan-sullivan-mls-record-goal-contributions",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 11
+}

@@ -1,0 +1,680 @@
+{
+ "team_key": "covadonga",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Covadonga",
+ "abbrev": "COV",
+ "espn_team_id": "22084",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Raul Rodriguez",
+   "slug": "raul_rodriguez",
+   "espn_player_id": "374867",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Buru",
+   "slug": "buru",
+   "espn_player_id": "375170",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Trabanco",
+   "slug": "adrian_trabanco",
+   "espn_player_id": "300146",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Emilio Morilla",
+   "slug": "emilio_morilla",
+   "espn_player_id": "300150",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Madrigal Gómez",
+   "slug": "sergio_madrigal_gomez",
+   "espn_player_id": "3118801",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Diego Jamart Cao",
+   "slug": "diego_jamart_cao",
+   "espn_player_id": "3138724",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Izan Díaz Suárez",
+   "slug": "izan_diaz_suarez",
+   "espn_player_id": "3144696",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rodrigo Diaz Alvarez",
+   "slug": "rodrigo_diaz_alvarez",
+   "espn_player_id": "5325784",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Miguel Arias de Haro",
+   "slug": "alejandro_miguel_arias_de_haro",
+   "espn_player_id": "206233",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Tineo",
+   "slug": "pablo_tineo",
+   "espn_player_id": "279608",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iván Fernández",
+   "slug": "ivan_fernandez",
+   "espn_player_id": "300148",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aitor Elena",
+   "slug": "aitor_elena",
+   "espn_player_id": "331429",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Alvarez",
+   "slug": "carlos_alvarez",
+   "espn_player_id": "387179",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Miguel Secades Rodríguez",
+   "slug": "miguel_secades_rodriguez",
+   "espn_player_id": "3118797",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Bautista Germanier",
+   "slug": "bautista_germanier",
+   "espn_player_id": "3118803",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Nicolás Fernández Martín",
+   "slug": "nicolas_fernandez_martin",
+   "espn_player_id": "3123527",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "César Gómez Curvelo",
+   "slug": "cesar_gomez_curvelo",
+   "espn_player_id": "5325782",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Ruiz",
+   "slug": "david_ruiz",
+   "espn_player_id": "229289",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "German Fassani",
+   "slug": "german_fassani",
+   "espn_player_id": "273587",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Vicente Álvarez",
+   "slug": "vicente_alvarez",
+   "espn_player_id": "375323",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jorge Méndez García",
+   "slug": "jorge_mendez_garcia",
+   "espn_player_id": "3118796",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alejandro Montes Doamo",
+   "slug": "alejandro_montes_doamo",
+   "espn_player_id": "3118805",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Hugo González Salinas",
+   "slug": "hugo_gonzalez_salinas",
+   "espn_player_id": "3123528",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Rodrigo López Martínez",
+   "slug": "rodrigo_lopez_martinez",
+   "espn_player_id": "3129565",
+   "current_team": "covadonga",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Raul Rodriguez",
+   "position": "G"
+  },
+  {
+   "name": "Buru",
+   "position": "G"
+  },
+  {
+   "name": "Adrián Trabanco",
+   "position": "D"
+  },
+  {
+   "name": "Emilio Morilla",
+   "position": "D"
+  },
+  {
+   "name": "Sergio Madrigal Gómez",
+   "position": "D"
+  },
+  {
+   "name": "Diego Jamart Cao",
+   "position": "D"
+  },
+  {
+   "name": "Izan Díaz Suárez",
+   "position": "D"
+  },
+  {
+   "name": "Rodrigo Diaz Alvarez",
+   "position": "D"
+  },
+  {
+   "name": "Alejandro Miguel Arias de Haro",
+   "position": "M"
+  },
+  {
+   "name": "Pablo Tineo",
+   "position": "M"
+  },
+  {
+   "name": "Iván Fernández",
+   "position": "M"
+  },
+  {
+   "name": "Aitor Elena",
+   "position": "M"
+  },
+  {
+   "name": "Carlos Alvarez",
+   "position": "M"
+  },
+  {
+   "name": "Miguel Secades Rodríguez",
+   "position": "M"
+  },
+  {
+   "name": "Bautista Germanier",
+   "position": "M"
+  },
+  {
+   "name": "Nicolás Fernández Martín",
+   "position": "M"
+  },
+  {
+   "name": "César Gómez Curvelo",
+   "position": "M"
+  },
+  {
+   "name": "David Ruiz",
+   "position": "F"
+  },
+  {
+   "name": "German Fassani",
+   "position": "F"
+  },
+  {
+   "name": "Vicente Álvarez",
+   "position": "F"
+  },
+  {
+   "name": "Jorge Méndez García",
+   "position": "F"
+  },
+  {
+   "name": "Alejandro Montes Doamo",
+   "position": "F"
+  },
+  {
+   "name": "Hugo González Salinas",
+   "position": "F"
+  },
+  {
+   "name": "Rodrigo López Martínez",
+   "position": "F"
+  }
+ ],
+ "roster_size": 24,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Covadonga",
+  "built": "2026-10-26T17:17:45.421812-04:00"
+ },
+ "key_players": [
+  "Adrián Trabanco",
+  "Emilio Morilla",
+  "Sergio Madrigal Gómez"
+ ],
+ "keeper": "Raul Rodriguez",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:17:46.464717-04:00"
+}

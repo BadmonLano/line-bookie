@@ -1,0 +1,277 @@
+{
+  "name": "Hayden Gray",
+  "slug": "hayden_gray",
+  "espn_player_id": "5176420",
+  "current_team": null,
+  "position": "G",
+  "jersey": "44",
+  "height": "6' 4\"",
+  "weight": "190 lbs",
+  "age": 23,
+  "reach": null,
+  "first_tracked": "2026-09-30T17:18:31.417160+00:00",
+  "last_roster_confirm": "2026-10-17T22:17:59.697794+00:00",
+  "injury_status": "Active",
+  "role": "rotation",
+  "season_stats": {
+    "source": "computed_from_gamelog",
+    "season_year": 2026,
+    "season_display": "2025-26",
+    "gp": 1,
+    "teams_last_season": [
+      "UTAH"
+    ],
+    "multi_team": false,
+    "averages": {
+      "gp": 1,
+      "min": 25.0,
+      "pts": 6.0,
+      "reb": 0.0,
+      "ast": 1.0,
+      "stl": 1.0,
+      "blk": 1.0,
+      "tov": 1.0,
+      "pf": 0.0,
+      "fgm": 2.0,
+      "fga": 3.0,
+      "fg_pct": 66.7,
+      "tpm": 0.0,
+      "tpa": 1.0,
+      "tp_pct": 0.0,
+      "ftm": 2.0,
+      "fta": 2.0,
+      "ft_pct": 100.0
+    },
+    "derived": {
+      "distributions": {
+        "pts": {
+          "mean": 6,
+          "n": 1,
+          "min": 6,
+          "max": 6
+        },
+        "reb": {
+          "mean": 0,
+          "n": 1,
+          "min": 0,
+          "max": 0
+        },
+        "ast": {
+          "mean": 1,
+          "n": 1,
+          "min": 1,
+          "max": 1
+        },
+        "tpm": {
+          "mean": 0,
+          "n": 1,
+          "min": 0,
+          "max": 0
+        },
+        "stl": {
+          "mean": 1,
+          "n": 1,
+          "min": 1,
+          "max": 1
+        },
+        "blk": {
+          "mean": 1,
+          "n": 1,
+          "min": 1,
+          "max": 1
+        },
+        "min": {
+          "mean": 25,
+          "n": 1,
+          "min": 25,
+          "max": 25
+        },
+        "fga": {
+          "mean": 3,
+          "n": 1,
+          "min": 3,
+          "max": 3
+        },
+        "tpa": {
+          "mean": 1,
+          "n": 1,
+          "min": 1,
+          "max": 1
+        }
+      },
+      "ft_rate": 0.667,
+      "ast_to_ratio": 1.0,
+      "home_split": null,
+      "road_split": {
+        "pts": 6.0,
+        "reb": 0.0,
+        "ast": 1.0,
+        "tpm": 0.0,
+        "min": 25.0,
+        "gp": 1
+      }
+    },
+    "espn_reported": {
+      "gp": 1,
+      "gs": 0,
+      "min": 25,
+      "fgm": 2,
+      "fga": 3,
+      "fg_pct": 66.7,
+      "tpm": 0,
+      "tpa": 1,
+      "tp_pct": 0,
+      "ftm": 2,
+      "fta": 2,
+      "ft_pct": 100,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1,
+      "pf": 0,
+      "tov": 1,
+      "pts": 6
+    },
+    "history": [
+      {
+        "season_year": 2026,
+        "season_display": "2025-26",
+        "gp": 1,
+        "min": 25,
+        "pts": 6,
+        "reb": 0,
+        "ast": 1
+      }
+    ],
+    "advanced": {
+      "usg_pct": 0.079,
+      "ts_pct": 0.773,
+      "efg_pct": 0.667,
+      "ast_pct": 0.05,
+      "reb_pct": 0.0,
+      "oreb_pct": 0.0,
+      "dreb_pct": 0.0,
+      "tov_pct": 16.7,
+      "pie": 0.05,
+      "off_rating": 103.8,
+      "def_rating": 132.7,
+      "net_rating": -29.0,
+      "pace": 104.73
+    },
+    "shooting": {
+      "zones": {
+        "Restricted Area": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "In The Paint (Non-RA)": {
+          "fgm": 1.0,
+          "fga": 1.0,
+          "fg_pct": 1.0
+        },
+        "Mid-Range": {
+          "fgm": 1.0,
+          "fga": 1.0,
+          "fg_pct": 1.0
+        },
+        "Left Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Right Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Above the Break 3": {
+          "fgm": 0.0,
+          "fga": 1.0,
+          "fg_pct": 0.0
+        },
+        "Backcourt": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        },
+        "Corner 3": {
+          "fgm": 0.0,
+          "fga": 0.0,
+          "fg_pct": 0.0
+        }
+      },
+      "catch_shoot": {
+        "fgm": 0.0,
+        "fga": 0.0,
+        "fg_pct": null,
+        "fg3m": 0.0,
+        "fg3a": 0.0,
+        "efg_pct": null,
+        "pts": 0.0
+      },
+      "pull_up": {
+        "fgm": 1.0,
+        "fga": 2.0,
+        "fg_pct": 0.5,
+        "fg3m": 0.0,
+        "fg3a": 1.0,
+        "efg_pct": 0.5,
+        "pts": 2.0
+      },
+      "season": "2025-26"
+    }
+  },
+  "game_logs": [
+    {
+      "event_id": "401811053",
+      "date": "2026-04-13",
+      "team": "UTAH",
+      "opponent": "LAL",
+      "opponent_name": "Los Angeles Lakers",
+      "home_away": "away",
+      "result": "L",
+      "score": "131-107",
+      "min": 25,
+      "fgm": 2,
+      "fga": 3,
+      "fg_pct": 66.7,
+      "tpm": 0,
+      "tpa": 1,
+      "tp_pct": 0,
+      "ftm": 2,
+      "fta": 2,
+      "ft_pct": 100,
+      "reb": 0,
+      "ast": 1,
+      "blk": 1,
+      "stl": 1,
+      "pf": 0,
+      "tov": 1,
+      "pts": 6
+    }
+  ],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "stats_last_backfilled": "2026-10-17T22:18:15.975972+00:00",
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "celtics",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-10-20T12:30:32.929850+00:00"
+  },
+  "injury_detail": null,
+  "nba_player_id": 1643060,
+  "advanced_last_updated": "2026-10-17T17:51:49.170346+00:00",
+  "shooting_last_updated": "2026-10-17T17:51:49.170346+00:00",
+  "roster_status": "off_roster",
+  "roster_status_fixed_at": "2026-10-17T21:17:33.278769+00:00"
+}

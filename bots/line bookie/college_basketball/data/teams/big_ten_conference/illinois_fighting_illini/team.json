@@ -1,0 +1,623 @@
+{
+ "team_key": "illinois_fighting_illini",
+ "display_name": "Illinois Fighting Illini",
+ "abbrev": "ILL",
+ "espn_team_id": "356",
+ "conference": "Big Ten Conference",
+ "conference_key": "big_ten_conference",
+ "location": "Illinois",
+ "roster_size": 14,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401913525",
+   "week": null,
+   "date_utc": "2026-11-03T01:00Z",
+   "name": "Fairleigh Dickinson Knights at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "161",
+   "away": "FDU",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401913526",
+   "week": null,
+   "date_utc": "2026-11-06T01:30Z",
+   "name": "Pennsylvania Quakers at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "219",
+   "away": "PENN",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401913527",
+   "week": null,
+   "date_utc": "2026-11-11T01:00Z",
+   "name": "Illinois Fighting Illini at Texas Tech Red Raiders",
+   "home_id": "2641",
+   "home": "TTU",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "United Supermarkets Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401913528",
+   "week": null,
+   "date_utc": "2026-11-14T00:00Z",
+   "name": "Sam Houston Bearkats at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "2534",
+   "away": "SHSU",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401909566",
+   "week": null,
+   "date_utc": "2026-11-18T00:00Z",
+   "name": "Illinois Fighting Illini at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Cameron Indoor Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401913529",
+   "week": null,
+   "date_utc": "2026-11-21T02:00Z",
+   "name": "Eastern Illinois Panthers at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "2197",
+   "away": "EIU",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401913530",
+   "week": null,
+   "date_utc": "2026-11-24T01:00Z",
+   "name": "Winthrop Eagles at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "2737",
+   "away": "WIN",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401913531",
+   "week": null,
+   "date_utc": "2026-11-27T23:00Z",
+   "name": "Western Kentucky Hilltoppers at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "98",
+   "away": "WKU",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401913532",
+   "week": null,
+   "date_utc": "2026-12-05T00:00Z",
+   "name": "UConn Huskies at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "United Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921883",
+   "week": null,
+   "date_utc": "2026-12-09T00:00Z",
+   "name": "Illinois Fighting Illini at Minnesota Golden Gophers",
+   "home_id": "135",
+   "home": "MINN",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "The Barn by Blue Cross and Blue Shield of Minnesota",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921888",
+   "week": null,
+   "date_utc": "2026-12-12T19:00Z",
+   "name": "Penn State Nittany Lions at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "213",
+   "away": "PSU",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401913533",
+   "week": null,
+   "date_utc": "2026-12-21T00:30Z",
+   "name": "Illinois Fighting Illini at Missouri Tigers",
+   "home_id": "142",
+   "home": "MIZ",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Enterprise Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN2"
+   ]
+  },
+  {
+   "event_id": "401913534",
+   "week": null,
+   "date_utc": "2026-12-30T00:00Z",
+   "name": "Seattle U Redhawks at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "2547",
+   "away": "SEA",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "B1G+"
+   ]
+  },
+  {
+   "event_id": "401921836",
+   "week": null,
+   "date_utc": "2027-01-03T01:00Z",
+   "name": "Illinois Fighting Illini at Wisconsin Badgers",
+   "home_id": "275",
+   "home": "WIS",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Kohl Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921900",
+   "week": null,
+   "date_utc": "2027-01-06T02:00Z",
+   "name": "Purdue Boilermakers at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "2509",
+   "away": "PUR",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921909",
+   "week": null,
+   "date_utc": "2027-01-09T21:00Z",
+   "name": "Ohio State Buckeyes at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "194",
+   "away": "OSU",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921918",
+   "week": null,
+   "date_utc": "2027-01-14T02:00Z",
+   "name": "Illinois Fighting Illini at Northwestern Wildcats",
+   "home_id": "77",
+   "home": "NU",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Welsh-Ryan Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921920",
+   "week": null,
+   "date_utc": "2027-01-16T19:00Z",
+   "name": "Illinois Fighting Illini at Maryland Terrapins",
+   "home_id": "120",
+   "home": "MD",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "XFINITY Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921927",
+   "week": null,
+   "date_utc": "2027-01-20T02:00Z",
+   "name": "Nebraska Cornhuskers at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "158",
+   "away": "NEB",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921788",
+   "week": null,
+   "date_utc": "2027-01-24T17:00Z",
+   "name": "Illinois Fighting Illini at Indiana Hoosiers",
+   "home_id": "84",
+   "home": "IU",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Simon Skjodt Assembly Hall",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401921944",
+   "week": null,
+   "date_utc": "2027-01-28T02:00Z",
+   "name": "USC Trojans at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "30",
+   "away": "USC",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401912715",
+   "week": null,
+   "date_utc": "2027-01-30T05:00Z",
+   "name": "Illinois Fighting Illini at North Carolina Tar Heels",
+   "home_id": "153",
+   "home": "UNC",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Bridgestone Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401921952",
+   "week": null,
+   "date_utc": "2027-02-03T02:00Z",
+   "name": "UCLA Bruins at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "26",
+   "away": "UCLA",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921956",
+   "week": null,
+   "date_utc": "2027-02-06T01:00Z",
+   "name": "Illinois Fighting Illini at Michigan State Spartans",
+   "home_id": "127",
+   "home": "MSU",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "State Farm Center",
+   "neutral": true,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921963",
+   "week": null,
+   "date_utc": "2027-02-10T00:00Z",
+   "name": "Illinois Fighting Illini at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Crisler Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401921969",
+   "week": null,
+   "date_utc": "2027-02-13T01:00Z",
+   "name": "Illinois Fighting Illini at Purdue Boilermakers",
+   "home_id": "2509",
+   "home": "PUR",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Mackey Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921975",
+   "week": null,
+   "date_utc": "2027-02-17T02:00Z",
+   "name": "Northwestern Wildcats at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "77",
+   "away": "NU",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401921984",
+   "week": null,
+   "date_utc": "2027-02-20T22:00Z",
+   "name": "Illinois Fighting Illini at Oregon Ducks",
+   "home_id": "2483",
+   "home": "ORE",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Matthew Knight Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401921992",
+   "week": null,
+   "date_utc": "2027-02-24T03:00Z",
+   "name": "Illinois Fighting Illini at Washington Huskies",
+   "home_id": "264",
+   "home": "WASH",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Alaska Airlines Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401921870",
+   "week": null,
+   "date_utc": "2027-02-28T18:30Z",
+   "name": "Wisconsin Badgers at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "275",
+   "away": "WIS",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBS"
+   ]
+  },
+  {
+   "event_id": "401922008",
+   "week": null,
+   "date_utc": "2027-03-03T23:30Z",
+   "name": "Illinois Fighting Illini at Rutgers Scarlet Knights",
+   "home_id": "164",
+   "home": "RUTG",
+   "away_id": "356",
+   "away": "ILL",
+   "venue": "Jersey Mike\u2019s Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "BTN"
+   ]
+  },
+  {
+   "event_id": "401922011",
+   "week": null,
+   "date_utc": "2027-03-07T01:00Z",
+   "name": "Iowa Hawkeyes at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "2294",
+   "away": "IOWA",
+   "venue": "State Farm Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

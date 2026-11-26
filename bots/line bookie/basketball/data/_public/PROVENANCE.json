@@ -1,0 +1,97 @@
+{
+  "fetched_at": "2026-11-07T01:14:35.540820+00:00",
+  "zone_note": "timestamps above are UTC; local desk is America/New_York",
+  "not_live_current_feed": true,
+  "attempts": [
+    {
+      "kind": "shotchartdetail_stats_nba",
+      "ok": true,
+      "url": "https://stats.nba.com/stats/shotchartdetail?AheadBehind=&ClutchTime=&ContextFilter=&ContextMeasure=FGA&DateFrom=&DateTo=&EndPeriod=&EndRange=&GameID=&GameSegment=&LastNGames=0&LeagueID=00&Location=&Month=0&OpponentTeamID=0&Outcome=&Period=0&PlayerID=1628369&PlayerPosition=&PointDiff=&Position=&RangeType=&RookieYear=&Season=2023-24&SeasonSegment=&SeasonType=Regular+Season&StartPeriod=&StartRange=&TeamID=0&VsConference=&VsDivision=",
+      "status": 200,
+      "bytes": 333879,
+      "elapsed_sec": 0.226,
+      "error": null,
+      "final_url": "https://stats.nba.com/stats/shotchartdetail?AheadBehind=&ClutchTime=&ContextFilter=&ContextMeasure=FGA&DateFrom=&DateTo=&EndPeriod=&EndRange=&GameID=&GameSegment=&LastNGames=0&LeagueID=00&Location=&Month=0&OpponentTeamID=0&Outcome=&Period=0&PlayerID=1628369&PlayerPosition=&PointDiff=&Position=&RangeType=&RookieYear=&Season=2023-24&SeasonSegment=&SeasonType=Regular+Season&StartPeriod=&StartRange=&TeamID=0&VsConference=&VsDivision=",
+      "content_type": "application/json; charset=utf-8",
+      "saved": "basketball/data/_public/shotchartdetail_tatum_2023-24.json",
+      "result_sets": [
+        "Shot_Chart_Detail",
+        "LeagueAverages"
+      ],
+      "n_shots": 1426,
+      "headers": [
+        "GRID_TYPE",
+        "GAME_ID",
+        "GAME_EVENT_ID",
+        "PLAYER_ID",
+        "PLAYER_NAME",
+        "TEAM_ID",
+        "TEAM_NAME",
+        "PERIOD",
+        "MINUTES_REMAINING",
+        "SECONDS_REMAINING",
+        "EVENT_TYPE",
+        "ACTION_TYPE",
+        "SHOT_TYPE",
+        "SHOT_ZONE_BASIC",
+        "SHOT_ZONE_AREA",
+        "SHOT_ZONE_RANGE",
+        "SHOT_DISTANCE",
+        "LOC_X",
+        "LOC_Y",
+        "SHOT_ATTEMPTED_FLAG",
+        "SHOT_MADE_FLAG",
+        "GAME_DATE",
+        "HTM",
+        "VTM"
+      ]
+    },
+    {
+      "kind": "shufinskiy_open_archive",
+      "ok": true,
+      "url": "https://github.com/shufinskiy/nba_data/raw/main/datasets/pbpstats_2023.tar.xz",
+      "status": 200,
+      "bytes": 15029304,
+      "elapsed_sec": 0.908,
+      "error": null,
+      "final_url": "https://raw.githubusercontent.com/shufinskiy/nba_data/main/datasets/pbpstats_2023.tar.xz",
+      "content_type": "application/octet-stream",
+      "name": "pbpstats_2023.tar.xz",
+      "saved_bytes": 15029304,
+      "tar_members": [
+        "pbpstats_2023.csv"
+      ],
+      "csv": "pbpstats_2023.csv",
+      "csv_bytes": 136623556,
+      "csv_header": "ENDTIME,EVENTS,FG2A,FG2M,FG3A,FG3M,GAMEDATE,GAMEID,NONSHOOTINGFOULSTHATRESULTEDINFTS,OFFENSIVEREBOUNDS,OPPONENT,PERIOD,SHOOTINGFOULSDRAWN,STARTSCOREDIFFERENTIAL,STARTTIME,STARTTYPE,TURNOVERS,DESCRIPTION,URL",
+      "csv_rows_incl_header": 1776323
+    },
+    {
+      "kind": "shufinskiy_open_archive",
+      "ok": true,
+      "url": "https://github.com/shufinskiy/nba_data/raw/main/datasets/shotdetail_2023.tar.xz",
+      "status": 200,
+      "bytes": 2812692,
+      "elapsed_sec": 0.636,
+      "error": null,
+      "final_url": "https://raw.githubusercontent.com/shufinskiy/nba_data/main/datasets/shotdetail_2023.tar.xz",
+      "content_type": "application/octet-stream",
+      "name": "shotdetail_2023.tar.xz",
+      "saved_bytes": 2812692,
+      "tar_members": [
+        "shotdetail_2023.csv"
+      ],
+      "csv": "shotdetail_2023.csv",
+      "csv_bytes": 44466109,
+      "csv_header": "GRID_TYPE,GAME_ID,GAME_EVENT_ID,PLAYER_ID,PLAYER_NAME,TEAM_ID,TEAM_NAME,PERIOD,MINUTES_REMAINING,SECONDS_REMAINING,EVENT_TYPE,ACTION_TYPE,SHOT_TYPE,SHOT_ZONE_BASIC,SHOT_ZONE_AREA,SHOT_ZONE_RANGE,SHOT_DISTANCE,LOC_X,LOC_Y,SHOT_ATTEMPTED_FLAG,SHOT_MADE_FLAG,GAME_DATE,HTM,VTM",
+      "csv_rows_incl_header": 218702
+    }
+  ],
+  "sources": [
+    "https://stats.nba.com/stats/shotchartdetail",
+    "https://github.com/swar/nba_api/blob/master/docs/nba_api/stats/endpoints/shotchartdetail.md",
+    "https://github.com/shufinskiy/nba_data",
+    "https://raw.githubusercontent.com/shufinskiy/nba_data/main/list_data.txt",
+    "https://github.com/dblackrun/pbpstats"
+  ]
+}

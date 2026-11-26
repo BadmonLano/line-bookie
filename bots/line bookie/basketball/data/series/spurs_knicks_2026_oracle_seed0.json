@@ -1,0 +1,2818 @@
+{
+ "a": "spurs",
+ "b": "knicks",
+ "season": 2026,
+ "mode": "oracle",
+ "coaches": {
+  "spurs": "xai:grok",
+  "knicks": "xai:gork"
+ },
+ "wins": {
+  "spurs": 3,
+  "knicks": 4
+ },
+ "games": [
+  {
+   "home": "spurs",
+   "away": "knicks",
+   "score": {
+    "home": 87,
+    "away": 92
+   },
+   "margin": -5,
+   "total": 179,
+   "winner": "knicks",
+   "quarters": [
+    {
+     "home": 19,
+     "away": 21
+    },
+    {
+     "home": 29,
+     "away": 18
+    },
+    {
+     "home": 17,
+     "away": 23
+    },
+    {
+     "home": 22,
+     "away": 30
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 3,
+    "away": 2
+   },
+   "timeout_log": [
+    {
+     "q": 2,
+     "clock": "11:28",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: attack the rim; more PRRollman; lock in defensively  |  We are 1-11 from three and Wemby is 0-3 from deep, so stop settling for jumpers and get him downhill as the roll man; they just outscored us by 8 on 50% threes and need to be tightened up."
+    },
+    {
+     "q": 2,
+     "clock": "6:15",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; get back on defense; hunt threes  |  They just outscored us by 8 on efficient interior looks and 19% transition while we are 7-13 from three; get back to cut their runouts, tighten the defense, and keep living on the shot that is actually falling."
+    },
+    {
+     "q": 3,
+     "clock": "5:13",
+     "side": "home",
+     "outscored_by": 10,
+     "note": "CALLED: lock in defensively; attack the rim; feature Victor Wembanyama  |  They just outscored us by 10 while shooting 45% from three, so defense has to tighten; we are 5-21 from deep on a 30% spot-up diet while Wemby is 6-10, so get off the arc and feed him inside."
+    },
+    {
+     "q": 3,
+     "clock": "0:31",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "CALLED: feature OG Anunoby; lock in defensively; get back on defense  |  OG is 6-7 and 4-4 from three so he is the look to hunt; they just outscored us by 9 at 49% FG so the defense has to tighten, and their 15% transition share is the leak to close by getting back."
+    },
+    {
+     "q": 4,
+     "clock": "7:49",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: less Spotup; feature Victor Wembanyama; lock in defensively  |  Spotup is 34% of our offense while we are 7-27 (26%) from three, so get off those shots and feed Wemby at 9-15. They have outscored us by 8 since the last timeout and are 14-28 from three \u2014 tighten the perimeter."
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 24.0,
+     "reb": 7.0,
+     "ast": 1.0,
+     "fgm": 11.0,
+     "fga": 18.0,
+     "fg_pct": 61,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 20.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 8.0,
+     "fga": 12.0,
+     "fg_pct": 67,
+     "tpm": 4.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 15.0,
+     "reb": 5.0,
+     "ast": 6.0,
+     "fgm": 7.0,
+     "fga": 18.0,
+     "fg_pct": 39,
+     "tpm": 1.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 13.0,
+     "reb": 4.0,
+     "ast": 2.0,
+     "fgm": 6.0,
+     "fga": 14.0,
+     "fg_pct": 43,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 5.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 4.0,
+     "reb": 3.0,
+     "ast": 0.0,
+     "fgm": 2.0,
+     "fga": 4.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 0.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 4.0,
+     "reb": 8.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 2.0,
+     "reb": 8.0,
+     "ast": 1.0,
+     "fgm": 1.0,
+     "fga": 3.0,
+     "fg_pct": 33,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 0.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 0.0,
+     "fga": 2.0,
+     "fg_pct": 0,
+     "tpm": 0.0,
+     "tpa": 1.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 22.0,
+     "reb": 2.0,
+     "ast": 7.0,
+     "fgm": 9.0,
+     "fga": 22.0,
+     "fg_pct": 41,
+     "tpm": 4.0,
+     "tpa": 10.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 17.0,
+     "reb": 8.0,
+     "ast": 2.0,
+     "fgm": 8.0,
+     "fga": 12.0,
+     "fg_pct": 67,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 16.0,
+     "reb": 5.0,
+     "ast": 1.0,
+     "fgm": 6.0,
+     "fga": 8.0,
+     "fg_pct": 75,
+     "tpm": 4.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 12.0,
+     "reb": 3.0,
+     "ast": 5.0,
+     "fgm": 5.0,
+     "fga": 12.0,
+     "fg_pct": 42,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 9.0,
+     "reb": 4.0,
+     "ast": 0.0,
+     "fgm": 3.0,
+     "fga": 6.0,
+     "fg_pct": 50,
+     "tpm": 3.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 6.0,
+     "reb": 3.0,
+     "ast": 3.0,
+     "fgm": 3.0,
+     "fga": 6.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 5.0,
+     "reb": 2.0,
+     "ast": 3.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 3.0,
+     "reb": 7.0,
+     "ast": 0.0,
+     "fgm": 1.0,
+     "fga": 3.0,
+     "fg_pct": 33,
+     "tpm": 1.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 2.0,
+     "reb": 2.0,
+     "ast": 2.0,
+     "fgm": 1.0,
+     "fga": 6.0,
+     "fg_pct": 17,
+     "tpm": 0.0,
+     "tpa": 3.0
+    }
+   ],
+   "n_poss": 92,
+   "dials": {
+    "game": {
+     "pace_mult": 0.955
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "Spotup": 0.7
+     },
+     "usage_mult": {
+      "victorwembanyama": 1.2
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 0.9,
+     "play_mix": {},
+     "usage_mult": {
+      "oganunoby": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Transition": 10,
+     "Spotup": 28,
+     "PRBallHandler": 9,
+     "Cut": 3,
+     "Misc": 6,
+     "Isolation": 9,
+     "Postup": 2,
+     "PRRollman": 5,
+     "Handoff": 2,
+     "OffRebound": 1,
+     "OffScreen": 4
+    },
+    "away": {
+     "Cut": 9,
+     "OffRebound": 6,
+     "Spotup": 30,
+     "PRRollman": 5,
+     "OffScreen": 2,
+     "PRBallHandler": 10,
+     "Transition": 7,
+     "Misc": 5,
+     "Handoff": 1,
+     "Postup": 1,
+     "Isolation": 4
+    }
+   },
+   "game_no": 1,
+   "pregame_dials": {
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.455
+     },
+     "usage_mult": {
+      "victorwembanyama": 1.2
+     },
+     "min_mult": {}
+    },
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.052,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {
+      "mitchellrobinson": 1.2
+     }
+    }
+   },
+   "pregame_notes": {
+    "spurs": "CALLED: more PRRollman; feature Victor Wembanyama; slow it down  |  Knicks allow 1.10 PPP to the roll and 1.025 in the post, so we dump it to Wemby there instead of our negative-edge isos/PnR-handler looks. Oracle (NY 105-95, total 200) plus the seven-game OKC hangover is why we slow it down rather than live in transition.",
+    "knicks": "CALLED: lock in defensively; slow it down; more minutes for Mitchell Robinson  |  ORACLE's 105-95 grind (total 200) replaced a neutral plan with lock_in and slow_it_down so San Antonio's 118.7 offense dies in the halfcourt; Robinson's units posted 94-range defensive ratings and we own the +0.022 oreb edge, so his 18.9 minutes go up against Wembanyama."
+   },
+   "series_score_before": "spurs 0 - 0 knicks"
+  },
+  {
+   "home": "spurs",
+   "away": "knicks",
+   "score": {
+    "home": 107,
+    "away": 97
+   },
+   "margin": 10,
+   "total": 204,
+   "winner": "spurs",
+   "quarters": [
+    {
+     "home": 22,
+     "away": 29
+    },
+    {
+     "home": 29,
+     "away": 16
+    },
+    {
+     "home": 31,
+     "away": 29
+    },
+    {
+     "home": 25,
+     "away": 23
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 4,
+    "away": 5
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "8:30",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: less Spotup; more PRBallHandler; get back on defense  |  60% spot-up diet produced one missed three and no rhythm while 40% OffRebound share left the floor open for their 29% transition diet; get back to kill the run and put the ball in Fox's hands in ball screens."
+    },
+    {
+     "q": 1,
+     "clock": "3:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; feature Karl-Anthony Towns; more PRBallHandler  |  They just outscored us by 8 on 50% threes from a 33% Spotup diet; lock in while feeding Towns (2-3) and Brunson's 4 assists through more PNR."
+    },
+    {
+     "q": 2,
+     "clock": "10:00",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: get back on defense; lock in defensively; feature Victor Wembanyama  |  They are generating 24% of their offense in transition and shooting 56%; get back to kill the easy looks, lock in, and get more shots for Wembanyama who is 3-5 but under-involved."
+    },
+    {
+     "q": 2,
+     "clock": "6:00",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "CALLED: feature Karl-Anthony Towns; lock in defensively; de-emphasise Josh Hart  |  Towns is 4-5 (2-2 from three) so feed the hot hand; they outscored us by 9 since the last timeout so lock in, and Hart is 2-7 so get him out of the shot diet."
+    },
+    {
+     "q": 2,
+     "clock": "1:00",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "CALLED: feature Karl-Anthony Towns; more PRRollman; lock in defensively  |  Towns is 6-of-8 and 3-of-3 while Brunson/Hart/OG are ice-cold, so feed the hot big as the roll/pop option; Spurs just went on a 9-point burst at 53% FG so we have to tighten the defense for the rest of the night."
+    },
+    {
+     "q": 3,
+     "clock": "10:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: feature Karl-Anthony Towns; lock in defensively; cleaner execution  |  Towns is 6-8 and 3-3 from three while everyone else is cold, so he needs the volume; they are at 58 percent FG with Wemby at 9-11 so we have to lock in on defense; execute to clean up our 45 percent half-court offense."
+    },
+    {
+     "q": 3,
+     "clock": "3:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: feature Victor Wembanyama; more PRRollman; lock in defensively  |  They just outscored us by 8, so lock in; Wemby is 11-15 for 24 and PRRollman is only 7% of our offense, so feed him as the roll man to stop the slide."
+    },
+    {
+     "q": 4,
+     "clock": "11:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; feature Karl-Anthony Towns; more PRRollman  |  They are at 60% FG and just went on an 8-point burst, so defense has to tighten; Towns is 7-13 and 3-4 from three while Brunson is 0-5 from deep, so feed Towns as the roll/pop man instead of more empty spot-ups."
+    },
+    {
+     "q": 4,
+     "clock": "7:00",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: lock in defensively; feature Victor Wembanyama; cleaner execution  |  A 9-point swing forced the timeout, so tighten the defense immediately and go through Wemby (12-18, 26 pts) with cleaner half-court sets."
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 29.0,
+     "reb": 9.0,
+     "ast": 2.0,
+     "fgm": 13.0,
+     "fga": 20.0,
+     "fg_pct": 65,
+     "tpm": 3.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 20.0,
+     "reb": 3.0,
+     "ast": 5.0,
+     "fgm": 9.0,
+     "fga": 12.0,
+     "fg_pct": 75,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 14.0,
+     "reb": 3.0,
+     "ast": 3.0,
+     "fgm": 6.0,
+     "fga": 11.0,
+     "fg_pct": 55,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 14.0,
+     "reb": 4.0,
+     "ast": 0.0,
+     "fgm": 5.0,
+     "fga": 8.0,
+     "fg_pct": 62,
+     "tpm": 4.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 13.0,
+     "reb": 8.0,
+     "ast": 2.0,
+     "fgm": 5.0,
+     "fga": 10.0,
+     "fg_pct": 50,
+     "tpm": 3.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 8.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 3.0,
+     "fga": 8.0,
+     "fg_pct": 38,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 5.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 2.0,
+     "fga": 7.0,
+     "fg_pct": 29,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 4.0,
+     "reb": 6.0,
+     "ast": 3.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 0.0,
+     "tpa": 0.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 0.0,
+     "reb": 5.0,
+     "ast": 0.0,
+     "fgm": 0.0,
+     "fga": 3.0,
+     "fg_pct": 0,
+     "tpm": 0.0,
+     "tpa": 3.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 21.0,
+     "reb": 5.0,
+     "ast": 1.0,
+     "fgm": 9.0,
+     "fga": 15.0,
+     "fg_pct": 60,
+     "tpm": 3.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 20.0,
+     "reb": 0.0,
+     "ast": 9.0,
+     "fgm": 10.0,
+     "fga": 23.0,
+     "fg_pct": 43,
+     "tpm": 0.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 14.0,
+     "reb": 4.0,
+     "ast": 2.0,
+     "fgm": 5.0,
+     "fga": 10.0,
+     "fg_pct": 50,
+     "tpm": 4.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 12.0,
+     "reb": 5.0,
+     "ast": 4.0,
+     "fgm": 5.0,
+     "fga": 11.0,
+     "fg_pct": 45,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 11.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 5.0,
+     "fga": 9.0,
+     "fg_pct": 56,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 9.0,
+     "reb": 7.0,
+     "ast": 2.0,
+     "fgm": 4.0,
+     "fga": 8.0,
+     "fg_pct": 50,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 5.0,
+     "reb": 5.0,
+     "ast": 2.0,
+     "fgm": 2.0,
+     "fga": 8.0,
+     "fg_pct": 25,
+     "tpm": 1.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 5.0,
+     "reb": 10.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 0.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 0.0,
+     "fga": 2.0,
+     "fg_pct": 0,
+     "tpm": 0.0,
+     "tpa": 1.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.025,
+     "def_mult": 1.052,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "victorwembanyama": 1.2
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.4200000000000002
+     },
+     "usage_mult": {
+      "karlanthonytowns": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Spotup": 23,
+     "OffRebound": 5,
+     "Transition": 14,
+     "Isolation": 5,
+     "PRBallHandler": 9,
+     "Postup": 2,
+     "Misc": 5,
+     "Handoff": 5,
+     "PRRollman": 6,
+     "OffScreen": 3,
+     "Cut": 5
+    },
+    "away": {
+     "Misc": 4,
+     "PRBallHandler": 16,
+     "Transition": 15,
+     "OffRebound": 3,
+     "Spotup": 21,
+     "Cut": 5,
+     "OffScreen": 3,
+     "PRRollman": 12,
+     "Isolation": 7,
+     "Handoff": 1,
+     "Postup": 2
+    }
+   },
+   "game_no": 2,
+   "pregame_dials": {
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.4200000000000002
+     },
+     "usage_mult": {},
+     "min_mult": {
+      "victorwembanyama": 1.2
+     }
+    },
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 0.9,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {
+      "mitchellrobinson": 1.2
+     }
+    }
+   },
+   "pregame_notes": {
+    "spurs": "CALLED: more minutes for Victor Wembanyama; more PRRollman; lock in defensively  |  G1's Wemby-usage/roll spike still left him at 29 minutes despite a +16.4 net swing and produced only 87 points, while they lived on a 37.5% spot-up diet; Knicks still allow 1.10 on the roll so keep attacking there without G1's 1.455 starve-the-spacing extreme. Oracle is a 104-105 one-possession game, so the extra Wemby minute and a tighter cover on their threes are the actual levers.",
+    "knicks": "CALLED: lock in defensively; more minutes for Mitchell Robinson; get back on defense  |  Game 1's lock-in plus extra Robinson minutes and getting back produced a 92-87 road win against Wemby/Vassell; the oracle's 105-104 Knicks win confirms repeating that same grind instead of opening the offense."
+   },
+   "series_score_before": "spurs 0 - 1 knicks"
+  },
+  {
+   "home": "knicks",
+   "away": "spurs",
+   "score": {
+    "home": 105,
+    "away": 113
+   },
+   "margin": -8,
+   "total": 218,
+   "winner": "spurs",
+   "quarters": [
+    {
+     "home": 24,
+     "away": 32
+    },
+    {
+     "home": 27,
+     "away": 24
+    },
+    {
+     "home": 34,
+     "away": 24
+    },
+    {
+     "home": 20,
+     "away": 33
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 3,
+    "away": 4
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "10:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: less Spotup; feature Victor Wembanyama; get back on defense  |  Every possession has been an empty spot-up while they scored in transition and on putbacks; put the ball in Wemby's hands and get back to take away the easy ones."
+    },
+    {
+     "q": 1,
+     "clock": "8:00",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: lock in defensively; get back on defense; feature Karl-Anthony Towns  |  They are 5-8 and 2-2 from three on 50% spot-up volume and just outscored us by 9; get back to take away those looks and feature Towns who is already 1-1."
+    },
+    {
+     "q": 2,
+     "clock": "11:30",
+     "side": "home",
+     "outscored_by": 10,
+     "note": "CALLED: get back on defense; lock in defensively; feature Jalen Brunson  |  They are at 71/71 shooting with 29% transition and 29% spot-up; get back to kill the runouts, lock in so they stop converting, and get Brunson going after 2 points."
+    },
+    {
+     "q": 2,
+     "clock": "5:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; get back on defense; slow it down  |  They just outscored us by 8; lock in and get back to kill their transition (16% of their plays) while slowing a 192-poss pace to protect the +11."
+    },
+    {
+     "q": 3,
+     "clock": "4:30",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "CALLED: lock in defensively; get back on defense; cleaner execution  |  They just outscored us by 9 on 60% shooting with heavy Transition and OffRebound; get back and lock in to stop the run while our 59/50 shooting stays clean."
+    },
+    {
+     "q": 4,
+     "clock": "11:30",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "CALLED: lock in defensively; feature Victor Wembanyama; more PRRollman  |  They just outscored us by 9 and are at 60% FG, so lock in; Wemby is 10-15 and we have barely used the roll, so feature him there."
+    },
+    {
+     "q": 4,
+     "clock": "3:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; feature Jalen Brunson; get back on defense  |  They just outscored us by 8 and are at 60/50 with Wemby at 34, so lock in and get back to kill their 21% transition diet; Brunson is 12-16 and needs the ball to close a 3-point gap."
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 26.0,
+     "reb": 2.0,
+     "ast": 4.0,
+     "fgm": 13.0,
+     "fga": 18.0,
+     "fg_pct": 72,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 21.0,
+     "reb": 11.0,
+     "ast": 4.0,
+     "fgm": 9.0,
+     "fga": 12.0,
+     "fg_pct": 75,
+     "tpm": 3.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 17.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 7.0,
+     "fga": 9.0,
+     "fg_pct": 78,
+     "tpm": 3.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 14.0,
+     "reb": 1.0,
+     "ast": 1.0,
+     "fgm": 5.0,
+     "fga": 8.0,
+     "fg_pct": 62,
+     "tpm": 4.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 10.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 11.0,
+     "fg_pct": 36,
+     "tpm": 2.0,
+     "tpa": 9.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 8.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 3.0,
+     "fga": 6.0,
+     "fg_pct": 50,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 5.0,
+     "reb": 7.0,
+     "ast": 4.0,
+     "fgm": 2.0,
+     "fga": 11.0,
+     "fg_pct": 18,
+     "tpm": 1.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 4.0,
+     "reb": 2.0,
+     "ast": 2.0,
+     "fgm": 2.0,
+     "fga": 6.0,
+     "fg_pct": 33,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 0.0,
+     "reb": 7.0,
+     "ast": 1.0,
+     "fgm": 0.0,
+     "fga": 2.0,
+     "fg_pct": 0,
+     "tpm": 0.0,
+     "tpa": 0.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 37.0,
+     "reb": 7.0,
+     "ast": 4.0,
+     "fgm": 16.0,
+     "fga": 24.0,
+     "fg_pct": 67,
+     "tpm": 5.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 22.0,
+     "reb": 5.0,
+     "ast": 3.0,
+     "fgm": 10.0,
+     "fga": 12.0,
+     "fg_pct": 83,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 16.0,
+     "reb": 3.0,
+     "ast": 7.0,
+     "fgm": 6.0,
+     "fga": 14.0,
+     "fg_pct": 43,
+     "tpm": 4.0,
+     "tpa": 9.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 9.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 3.0,
+     "fga": 5.0,
+     "fg_pct": 60,
+     "tpm": 3.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 8.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 4.0,
+     "fga": 7.0,
+     "fg_pct": 57,
+     "tpm": 0.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 8.0,
+     "reb": 6.0,
+     "ast": 4.0,
+     "fgm": 4.0,
+     "fga": 8.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 7.0,
+     "reb": 4.0,
+     "ast": 0.0,
+     "fgm": 3.0,
+     "fga": 3.0,
+     "fg_pct": 100,
+     "tpm": 1.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 6.0,
+     "reb": 2.0,
+     "ast": 2.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 0.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 0.0,
+     "fga": 5.0,
+     "fg_pct": 0,
+     "tpm": 0.0,
+     "tpa": 2.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.052,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 0.9,
+     "play_mix": {},
+     "usage_mult": {
+      "jalenbrunson": 1.2
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.052,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.35
+     },
+     "usage_mult": {
+      "victorwembanyama": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Isolation": 6,
+     "Transition": 16,
+     "OffRebound": 9,
+     "Cut": 3,
+     "Misc": 5,
+     "PRBallHandler": 11,
+     "Spotup": 20,
+     "Handoff": 6,
+     "PRRollman": 3,
+     "Postup": 2,
+     "OffScreen": 2
+    },
+    "away": {
+     "Spotup": 21,
+     "OffScreen": 6,
+     "Transition": 18,
+     "Postup": 1,
+     "PRBallHandler": 15,
+     "Misc": 6,
+     "Isolation": 3,
+     "Cut": 2,
+     "OffRebound": 4,
+     "Handoff": 1,
+     "PRRollman": 4
+    }
+   },
+   "game_no": 3,
+   "pregame_dials": {
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRBallHandler": 0.7
+     },
+     "usage_mult": {},
+     "min_mult": {
+      "mitchellrobinson": 1.26
+     }
+    },
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 0.87,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.455
+     },
+     "usage_mult": {},
+     "min_mult": {
+      "victorwembanyama": 1.2
+     }
+    }
+   },
+   "pregame_notes": {
+    "knicks": "CALLED: more minutes for Mitchell Robinson; lock in defensively; less PRBallHandler  |  Oracle 115-111 (226 total) shows the G1 slog will not repeat, so I still ride Robinson's rim-protection units (top nets all include him) and lock in against Wemby's 26.5/63% and the 1.1 PPP we allow on rolls; I get off PRBallHandler because the -0.046 edge vs their 0.834 BH defense is a proven empty possession in a game that was already going to be high-event.",
+    "spurs": "CALLED: more PRRollman; more minutes for Victor Wembanyama; attack the rim  |  Knicks allow 1.1 PPP on the roll and 1.025 on postups while our cuts are 1.391, so feed Wemby downhill rather than the G1 spot-up diet that produced 87; extra minutes (not usage) was the G2 win and his +16.4 on/off is the series. Oracle 115-111 told me to skip lock_in \u2014 G2's defensive squeeze held them to 97, but this one played at a higher offensive level, so the calls go to generating our 115."
+   },
+   "series_score_before": "spurs 1 - 1 knicks"
+  },
+  {
+   "home": "knicks",
+   "away": "spurs",
+   "score": {
+    "home": 93,
+    "away": 98
+   },
+   "margin": -5,
+   "total": 191,
+   "winner": "spurs",
+   "quarters": [
+    {
+     "home": 31,
+     "away": 30
+    },
+    {
+     "home": 13,
+     "away": 28
+    },
+    {
+     "home": 27,
+     "away": 19
+    },
+    {
+     "home": 22,
+     "away": 21
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 3,
+    "away": 4
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "7:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: more PRRollman; feature Victor Wembanyama; lock in defensively  |  We have barely used the pick-and-roll while Wemby is 2-2; get him the ball as the roller. They are 6-9 and have outscored us 8 since the last stop, so tighten the defense for the rest of the night."
+    },
+    {
+     "q": 2,
+     "clock": "9:30",
+     "side": "home",
+     "outscored_by": 10,
+     "note": "CALLED: get back on defense; lock in defensively; feature OG Anunoby  |  They are running 32% transition and shooting 72% overall after outscoring us by 10, so we have to stop leaking out and tighten the defense; OG is 5-6 and the only consistent scorer so we feed him."
+    },
+    {
+     "q": 2,
+     "clock": "1:00",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: get back on defense; lock in defensively; feature OG Anunoby  |  They are generating 31% of their offense in transition and shooting 64%; get back and lock in to stop the leak. OG is 5-6 and the only reliable bucket while our 3s are 4-16."
+    },
+    {
+     "q": 3,
+     "clock": "7:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; get back on defense  |  They just outscored us by 8 on a 36% spot-up diet; lock in and get back to contest those looks instead of chasing extra possessions while we are already shooting 63%."
+    },
+    {
+     "q": 3,
+     "clock": "0:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; feature Dylan Harper  |  They outscored us by 8 since the last timeout, so the rest-of-game priority is tightening the defense. Harper is 5-5 with 6 assists, so we keep the offense in the hot hand rather than forcing a scheme change on 60% shooting."
+    },
+    {
+     "q": 4,
+     "clock": "8:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; feature Victor Wembanyama; more PRRollman  |  They just outscored us by 8, so defense has to tighten first. Wemby has only 8 points on 4-10; put him in the roll game to get our best player touching the ball in the half court instead of living in transition and spot-ups."
+    },
+    {
+     "q": 4,
+     "clock": "0:30",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: hunt threes; feature Jalen Brunson; value the ball  |  Down 5 with 30 seconds and two possessions, a two does not change the math so the shot mix has to go to the line; Brunson is 26 on 57 percent and the only creator who can get a clean look without a turnover."
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 26.0,
+     "reb": 4.0,
+     "ast": 6.0,
+     "fgm": 12.0,
+     "fga": 21.0,
+     "fg_pct": 57,
+     "tpm": 2.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 18.0,
+     "reb": 5.0,
+     "ast": 4.0,
+     "fgm": 8.0,
+     "fga": 11.0,
+     "fg_pct": 73,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 14.0,
+     "reb": 11.0,
+     "ast": 0.0,
+     "fgm": 6.0,
+     "fga": 13.0,
+     "fg_pct": 46,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 13.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 6.0,
+     "fga": 11.0,
+     "fg_pct": 55,
+     "tpm": 1.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 8.0,
+     "reb": 9.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 10.0,
+     "fg_pct": 40,
+     "tpm": 0.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 5.0,
+     "reb": 5.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 4.0,
+     "reb": 2.0,
+     "ast": 0.0,
+     "fgm": 2.0,
+     "fga": 6.0,
+     "fg_pct": 33,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 3.0,
+     "reb": 0.0,
+     "ast": 2.0,
+     "fgm": 1.0,
+     "fga": 4.0,
+     "fg_pct": 25,
+     "tpm": 1.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 2.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 1.0,
+     "fga": 7.0,
+     "fg_pct": 14,
+     "tpm": 0.0,
+     "tpa": 2.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 14.0,
+     "reb": 8.0,
+     "ast": 3.0,
+     "fgm": 7.0,
+     "fga": 14.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 13.0,
+     "reb": 1.0,
+     "ast": 0.0,
+     "fgm": 6.0,
+     "fga": 13.0,
+     "fg_pct": 46,
+     "tpm": 1.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 13.0,
+     "reb": 6.0,
+     "ast": 1.0,
+     "fgm": 6.0,
+     "fga": 10.0,
+     "fg_pct": 60,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 12.0,
+     "reb": 5.0,
+     "ast": 6.0,
+     "fgm": 5.0,
+     "fga": 8.0,
+     "fg_pct": 62,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 12.0,
+     "reb": 1.0,
+     "ast": 4.0,
+     "fgm": 6.0,
+     "fga": 12.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 10.0,
+     "reb": 3.0,
+     "ast": 6.0,
+     "fgm": 5.0,
+     "fga": 7.0,
+     "fg_pct": 71,
+     "tpm": 0.0,
+     "tpa": 0.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 9.0,
+     "reb": 5.0,
+     "ast": 3.0,
+     "fgm": 4.0,
+     "fga": 5.0,
+     "fg_pct": 80,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 8.0,
+     "reb": 8.0,
+     "ast": 0.0,
+     "fgm": 3.0,
+     "fga": 9.0,
+     "fg_pct": 33,
+     "tpm": 2.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 7.0,
+     "reb": 5.0,
+     "ast": 0.0,
+     "fgm": 3.0,
+     "fga": 3.0,
+     "fg_pct": 100,
+     "tpm": 1.0,
+     "tpa": 1.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 1.2249999999999999,
+     "tov_mult": 0.9,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "jalenbrunson": 1.26
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.4200000000000002
+     },
+     "usage_mult": {
+      "victorwembanyama": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Handoff": 9,
+     "Spotup": 29,
+     "Transition": 12,
+     "PRBallHandler": 6,
+     "OffRebound": 7,
+     "Postup": 1,
+     "Isolation": 10,
+     "Misc": 2,
+     "PRRollman": 6,
+     "Cut": 5,
+     "OffScreen": 1
+    },
+    "away": {
+     "Transition": 23,
+     "OffRebound": 3,
+     "Spotup": 19,
+     "Misc": 7,
+     "Handoff": 3,
+     "PRRollman": 2,
+     "Isolation": 1,
+     "OffScreen": 9,
+     "Cut": 5,
+     "PRBallHandler": 8,
+     "Postup": 1
+    }
+   },
+   "game_no": 4,
+   "pregame_dials": {
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.12,
+     "play_mix": {},
+     "usage_mult": {
+      "oganunoby": 1.26
+     },
+     "min_mult": {}
+    },
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.455
+     },
+     "usage_mult": {},
+     "min_mult": {
+      "victorwembanyama": 1.2
+     }
+    }
+   },
+   "pregame_notes": {
+    "knicks": "CALLED: lock in defensively; feature OG Anunoby; crash the glass  |  Last two lock-in-and-Robinson sheets still leaked 107 and 113 to Wemby (30 on 65%) and Castle (66%), so the real change is OG volume (+6.2 net, 62% TS) instead of Brunson PnRs this defense smothers (PRBH edge -0.046) plus our only four-factor edge (+2.2% OREB). Oracle 107-106 kept me from slowing it down or selling out \u2014 clamp them near 106 and take the extra possessions/efficiency to steal one at 213.",
+    "spurs": "CALLED: more PRRollman; more minutes for Victor Wembanyama; lock in defensively  |  Knicks allow 1.10 PPP on the roll and Wembanyama's +16.4 net in only 29 minutes is the series, so dump it to him as the roller and keep him on the floor. The oracle 106-107 one-possession loss is why lock_in is on the card \u2014 their scoring has climbed 92-97-105-107 and one extra stop flips it."
+   },
+   "series_score_before": "spurs 2 - 1 knicks"
+  },
+  {
+   "home": "spurs",
+   "away": "knicks",
+   "score": {
+    "home": 86,
+    "away": 109
+   },
+   "margin": -23,
+   "total": 195,
+   "winner": "knicks",
+   "quarters": [
+    {
+     "home": 23,
+     "away": 20
+    },
+    {
+     "home": 28,
+     "away": 35
+    },
+    {
+     "home": 19,
+     "away": 32
+    },
+    {
+     "home": 16,
+     "away": 22
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 5,
+    "away": 2
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "9:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; cleaner execution; less Transition  |  Brunson is 2-2 from three and they are 3-5 overall while our 50% transition share has produced only 2 points on 1-4; tighten coverages and get into half-court sets instead of living in the open floor."
+    },
+    {
+     "q": 1,
+     "clock": "5:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; get back on defense; feature Jalen Brunson  |  They have outscored us by 8 since the last timeout on second-chance and transition looks; get back to take those away, lock in defensively, and keep feeding Brunson who is 2-for-2 from three."
+    },
+    {
+     "q": 2,
+     "clock": "10:30",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "CALLED: feature Jalen Brunson; attack the rim; lock in defensively  |  Brunson is 3-3 from three and the only efficient scorer while the rest of the team is 1-13 from deep on a 4-16 night; they just outscored us by 9 behind Champagnie's 5-5 so we have to get stops."
+    },
+    {
+     "q": 2,
+     "clock": "5:30",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: more PRRollman; feature Victor Wembanyama; lock in defensively  |  Wemby is 4-4 and we have not been running any PnR; feed the roll instead of more Spotup at 3-13 from three, and lock in after they just outscored us by 9."
+    },
+    {
+     "q": 3,
+     "clock": "11:00",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; get back on defense; feature Victor Wembanyama  |  They just outscored us by 8 on Brunson's 8-11 and 14-28 threes, with 22% of their offense in transition; get back to kill the runouts, lock in, and go through Wemby (5-7) as the half-court answer."
+    },
+    {
+     "q": 3,
+     "clock": "7:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; feature De'Aaron Fox; hunt threes  |  Knicks are 16-30 from three with Brunson 6-7 and just outscored us by 8; lock in to stop the bleeding while featuring Fox (6-10, 3-5) and hunting threes to erase 17 with 78 possessions left."
+    },
+    {
+     "q": 4,
+     "clock": "8:30",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: feature Victor Wembanyama; de-emphasise Devin Vassell; lock in defensively  |  Wemby is 8-10 and the only reliable bucket; Vassell is 2-10 so stop feeding him; NY just went on a 9-point run and is 19-37 from three so the defense has to tighten."
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 20.0,
+     "reb": 10.0,
+     "ast": 3.0,
+     "fgm": 9.0,
+     "fga": 13.0,
+     "fg_pct": 69,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 18.0,
+     "reb": 5.0,
+     "ast": 0.0,
+     "fgm": 7.0,
+     "fga": 8.0,
+     "fg_pct": 88,
+     "tpm": 4.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 17.0,
+     "reb": 8.0,
+     "ast": 5.0,
+     "fgm": 7.0,
+     "fga": 16.0,
+     "fg_pct": 44,
+     "tpm": 3.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 7.0,
+     "reb": 5.0,
+     "ast": 4.0,
+     "fgm": 3.0,
+     "fga": 11.0,
+     "fg_pct": 27,
+     "tpm": 1.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 6.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 2.0,
+     "fga": 10.0,
+     "fg_pct": 20,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 6.0,
+     "reb": 1.0,
+     "ast": 1.0,
+     "fgm": 3.0,
+     "fga": 5.0,
+     "fg_pct": 60,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 5.0,
+     "reb": 4.0,
+     "ast": 2.0,
+     "fgm": 2.0,
+     "fga": 3.0,
+     "fg_pct": 67,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 4.0,
+     "reb": 6.0,
+     "ast": 0.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 3.0,
+     "reb": 7.0,
+     "ast": 0.0,
+     "fgm": 1.0,
+     "fga": 6.0,
+     "fg_pct": 17,
+     "tpm": 1.0,
+     "tpa": 6.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 35.0,
+     "reb": 3.0,
+     "ast": 6.0,
+     "fgm": 14.0,
+     "fga": 24.0,
+     "fg_pct": 58,
+     "tpm": 7.0,
+     "tpa": 9.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 21.0,
+     "reb": 10.0,
+     "ast": 2.0,
+     "fgm": 9.0,
+     "fga": 14.0,
+     "fg_pct": 64,
+     "tpm": 3.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 16.0,
+     "reb": 2.0,
+     "ast": 0.0,
+     "fgm": 6.0,
+     "fga": 9.0,
+     "fg_pct": 67,
+     "tpm": 4.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 14.0,
+     "reb": 2.0,
+     "ast": 2.0,
+     "fgm": 6.0,
+     "fga": 12.0,
+     "fg_pct": 50,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 8.0,
+     "reb": 2.0,
+     "ast": 4.0,
+     "fgm": 3.0,
+     "fga": 8.0,
+     "fg_pct": 38,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 6.0,
+     "reb": 3.0,
+     "ast": 0.0,
+     "fgm": 2.0,
+     "fga": 8.0,
+     "fg_pct": 25,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 5.0,
+     "reb": 5.0,
+     "ast": 3.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 4.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 4.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 0.0,
+     "reb": 6.0,
+     "ast": 1.0,
+     "fgm": 0.0,
+     "fga": 3.0,
+     "fg_pct": 0,
+     "tpm": 0.0,
+     "tpa": 2.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "victorwembanyama": 1.2,
+      "devinvassell": 0.78
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 0.87,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {
+      "jalenbrunson": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "OffRebound": 11,
+     "Transition": 15,
+     "Spotup": 22,
+     "Handoff": 5,
+     "Isolation": 3,
+     "Misc": 3,
+     "OffScreen": 2,
+     "Cut": 5,
+     "PRRollman": 2,
+     "PRBallHandler": 8,
+     "Postup": 1
+    },
+    "away": {
+     "Spotup": 22,
+     "Isolation": 6,
+     "PRBallHandler": 18,
+     "Transition": 21,
+     "Misc": 4,
+     "Postup": 4,
+     "Cut": 5,
+     "PRRollman": 3,
+     "OffRebound": 2,
+     "OffScreen": 1,
+     "Handoff": 1
+    }
+   },
+   "game_no": 5,
+   "pregame_dials": {
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.0,
+     "three_rate_mult": 0.87,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.455
+     },
+     "usage_mult": {
+      "victorwembanyama": 1.2
+     },
+     "min_mult": {}
+    },
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 0.9,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {
+      "mitchellrobinson": 1.2799999999999998
+     }
+    }
+   },
+   "pregame_notes": {
+    "spurs": "CALLED: more PRRollman; feature Victor Wembanyama; attack the rim  |  Oracle is a 90-94 loss, so the failure was scoring 90, not holding them to 94; Knicks allow 1.10 PPP to roll men and 1.025 in the post, so we hunt Wemby as the roller and shift the shot mix inside instead of another lock-in.",
+    "knicks": "CALLED: lock in defensively; more minutes for Mitchell Robinson; get back on defense  |  Oracle is NY 94-90 in a slog, so lock_in plus get_back to kill their 20.1% transition diet and hold them near 90; Robinson units are +18 to +28 net and we did not boost him in G4, which is the real change from the last two losses."
+   },
+   "series_score_before": "spurs 3 - 1 knicks"
+  },
+  {
+   "home": "knicks",
+   "away": "spurs",
+   "score": {
+    "home": 118,
+    "away": 117
+   },
+   "margin": 1,
+   "total": 235,
+   "winner": "knicks",
+   "quarters": [
+    {
+     "home": 28,
+     "away": 35
+    },
+    {
+     "home": 23,
+     "away": 30
+    },
+    {
+     "home": 37,
+     "away": 20
+    },
+    {
+     "home": 30,
+     "away": 32
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 3,
+    "away": 5
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "2:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: feature Stephon Castle; get back on defense; lock in defensively  |  Castle is 4-4 and 3-3 from three so keep feeding the hot hand; Knicks are running 31% transition and just went on an 8-point burst so get back and tighten the defense."
+    },
+    {
+     "q": 2,
+     "clock": "10:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: get back on defense; lock in defensively; feature Stephon Castle  |  They just ran us by 8 on 71/60 shooting with 29% transition; get back to kill the leak and lock in, while Castle is already 4-5/3-4 so keep feeding the hot hand."
+    },
+    {
+     "q": 2,
+     "clock": "7:00",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: get back on defense; lock in defensively; feature Jalen Brunson  |  They just outscored us by 8 on 23% transition and cuts; get back to kill the easy scores, lock in so they stop shooting 63%, and put the ball in Brunson to organize against the run."
+    },
+    {
+     "q": 2,
+     "clock": "0:30",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: lock in defensively; feature Jalen Brunson; more PRBallHandler  |  They are at 63/62 and just outscored us by 9; tighten the defense while getting Brunson (only 7 points, 8% PRBallHandler share) more on-ball creation instead of living on spot-ups."
+    },
+    {
+     "q": 3,
+     "clock": "5:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; get back on defense; feature Stephon Castle  |  They just outscored us by 8 so we have to stop the easy buckets first by tightening the defense and getting back instead of crashing; Castle is 6-8 with 4 assists and is the hot connector we should keep feeding."
+    },
+    {
+     "q": 3,
+     "clock": "2:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; get back on defense; feature Stephon Castle  |  They outscored us by 8 since the last timeout while running 21% transition, so lock in and get back to take away easy buckets; Castle is 7-10 for 17 and should keep getting shots."
+    },
+    {
+     "q": 4,
+     "clock": "7:00",
+     "side": "home",
+     "outscored_by": 10,
+     "note": "CALLED: lock in defensively; get back on defense; feature Karl-Anthony Towns  |  They just outscored us by 10 on 62% threes and 24% transition; get back and lock in to kill the runouts and closeouts, then ride Towns who is 5-6 from deep."
+    },
+    {
+     "q": 4,
+     "clock": "2:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; feature Stephon Castle; get back on defense  |  They have outscored us by 8 since the last timeout on 61% shooting with 19% transition, so get back and tighten the defense; Castle is 10-14 and 4-5 from three, so put the last possessions in his hands."
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 21.0,
+     "reb": 5.0,
+     "ast": 3.0,
+     "fgm": 8.0,
+     "fga": 11.0,
+     "fg_pct": 73,
+     "tpm": 5.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 20.0,
+     "reb": 1.0,
+     "ast": 3.0,
+     "fgm": 9.0,
+     "fga": 12.0,
+     "fg_pct": 75,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 18.0,
+     "reb": 4.0,
+     "ast": 5.0,
+     "fgm": 8.0,
+     "fga": 19.0,
+     "fg_pct": 42,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 15.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 6.0,
+     "fga": 6.0,
+     "fg_pct": 100,
+     "tpm": 3.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 13.0,
+     "reb": 2.0,
+     "ast": 3.0,
+     "fgm": 5.0,
+     "fga": 9.0,
+     "fg_pct": 56,
+     "tpm": 3.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 12.0,
+     "reb": 8.0,
+     "ast": 3.0,
+     "fgm": 5.0,
+     "fga": 7.0,
+     "fg_pct": 71,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 8.0,
+     "reb": 3.0,
+     "ast": 9.0,
+     "fgm": 4.0,
+     "fga": 6.0,
+     "fg_pct": 67,
+     "tpm": 0.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 8.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 3.0,
+     "fga": 6.0,
+     "fg_pct": 50,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 3.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 1.0,
+     "fga": 5.0,
+     "fg_pct": 20,
+     "tpm": 1.0,
+     "tpa": 5.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 26.0,
+     "reb": 3.0,
+     "ast": 5.0,
+     "fgm": 11.0,
+     "fga": 15.0,
+     "fg_pct": 73,
+     "tpm": 4.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 20.0,
+     "reb": 5.0,
+     "ast": 7.0,
+     "fgm": 9.0,
+     "fga": 13.0,
+     "fg_pct": 69,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 17.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 7.0,
+     "fga": 10.0,
+     "fg_pct": 70,
+     "tpm": 3.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 15.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 6.0,
+     "fga": 12.0,
+     "fg_pct": 50,
+     "tpm": 3.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 13.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 5.0,
+     "fga": 12.0,
+     "fg_pct": 42,
+     "tpm": 3.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 8.0,
+     "reb": 3.0,
+     "ast": 0.0,
+     "fgm": 3.0,
+     "fga": 6.0,
+     "fg_pct": 50,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 8.0,
+     "reb": 4.0,
+     "ast": 0.0,
+     "fgm": 3.0,
+     "fga": 7.0,
+     "fg_pct": 43,
+     "tpm": 2.0,
+     "tpa": 6.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 6.0,
+     "reb": 1.0,
+     "ast": 1.0,
+     "fgm": 2.0,
+     "fga": 4.0,
+     "fg_pct": 50,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 4.0,
+     "reb": 11.0,
+     "ast": 3.0,
+     "fgm": 2.0,
+     "fga": 4.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 1.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.052,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 0.9,
+     "play_mix": {},
+     "usage_mult": {
+      "karlanthonytowns": 1.2
+     },
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.052,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 0.9,
+     "play_mix": {},
+     "usage_mult": {
+      "stephoncastle": 1.2
+     },
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Spotup": 22,
+     "Handoff": 4,
+     "Isolation": 7,
+     "Transition": 16,
+     "PRRollman": 4,
+     "OffRebound": 3,
+     "Postup": 5,
+     "Misc": 2,
+     "Cut": 2,
+     "OffScreen": 1,
+     "PRBallHandler": 15
+    },
+    "away": {
+     "Cut": 5,
+     "PRRollman": 7,
+     "Spotup": 21,
+     "Transition": 19,
+     "PRBallHandler": 8,
+     "Handoff": 5,
+     "OffRebound": 5,
+     "Postup": 1,
+     "OffScreen": 3,
+     "Isolation": 5,
+     "Misc": 4
+    }
+   },
+   "game_no": 6,
+   "pregame_dials": {
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 0.9,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {
+      "mitchellrobinson": 1.2
+     }
+    },
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRRollman": 1.455
+     },
+     "usage_mult": {},
+     "min_mult": {
+      "victorwembanyama": 1.2
+     }
+    }
+   },
+   "pregame_notes": {
+    "knicks": "CALLED: more minutes for Mitchell Robinson; get back on defense; lock in defensively  |  Spurs generate 20% of possessions in transition and Wembanyama is at 24.8 ppg on 63% while we allow 1.1 PPP on the roll; get back to kill the leak, lock in, and give Robinson the extra minutes behind our +18 to +28 net five-man units.",
+    "spurs": "CALLED: more minutes for Victor Wembanyama; more PRRollman; lock in defensively  |  Wembanyama's +16.4 on/off at only 47% share and 29 minutes is the series swing, and the three wins all came with his minutes boosted; Knicks allow 1.10 PPP to the roll man so attack that action, and lock in after they just scored 109 with Brunson at 35."
+   },
+   "series_score_before": "spurs 3 - 2 knicks"
+  },
+  {
+   "home": "spurs",
+   "away": "knicks",
+   "score": {
+    "home": 94,
+    "away": 113
+   },
+   "margin": -19,
+   "total": 207,
+   "winner": "knicks",
+   "quarters": [
+    {
+     "home": 30,
+     "away": 29
+    },
+    {
+     "home": 11,
+     "away": 26
+    },
+    {
+     "home": 29,
+     "away": 26
+    },
+    {
+     "home": 24,
+     "away": 32
+    }
+   ],
+   "overtimes": 0,
+   "timeouts_used": {
+    "home": 5,
+    "away": 3
+   },
+   "timeout_log": [
+    {
+     "q": 1,
+     "clock": "10:30",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: less Transition; lock in defensively; cleaner execution  |  We've lived in transition for six possessions and have one missed shot to show for it while they are 3-3 from the field; get into halfcourt sets, tighten the defense, and stop feeding their runouts."
+    },
+    {
+     "q": 1,
+     "clock": "7:30",
+     "side": "away",
+     "outscored_by": 9,
+     "note": "CALLED: less Spotup; more PRBallHandler; feature Jalen Brunson; attack the rim; lock in defensively  |  Heavy Spotup diet produced 0-4 threes and a 1-6 start while Brunson has one shot; get him in pick-and-rolls attacking the paint and tighten a defense that has allowed 7-8 shooting."
+    },
+    {
+     "q": 1,
+     "clock": "3:30",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: lock in defensively; get back on defense  |  They have outscored us by 9 since the last timeout and Transition is 31% of their offense; get back to kill the runouts and lock in to stop the burst."
+    },
+    {
+     "q": 2,
+     "clock": "9:00",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: lock in defensively; get back on defense; feature Victor Wembanyama  |  They just ran us by 9 on 15-24 (62%) with 29% of their offense in transition; get back to kill the leak, lock in, and get Wemby (7 pts, 1 reb) more of the offense."
+    },
+    {
+     "q": 2,
+     "clock": "5:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: get back on defense; lock in defensively; feature Victor Wembanyama  |  They are at 68% FG with 29% of their offense in transition and just outscored us by 8; get back and lock in. Wemby has 7 points and 1 rebound \u2014 put the ball in his hands."
+    },
+    {
+     "q": 2,
+     "clock": "0:30",
+     "side": "home",
+     "outscored_by": 8,
+     "note": "CALLED: lock in defensively; get back on defense; feature Victor Wembanyama  |  They are at 69% FG with a 26% transition share and just outscored us by 8, so we get back and lock in; Wemby has 7 points on 8 shots so the offense runs through him the rest of the way."
+    },
+    {
+     "q": 3,
+     "clock": "7:00",
+     "side": "away",
+     "outscored_by": 8,
+     "note": "CALLED: get back on defense; lock in defensively  |  They are at 27% transition and just outscored us by 8; get back to take away those breaks and lock in so the 10-point lead holds."
+    },
+    {
+     "q": 4,
+     "clock": "5:30",
+     "side": "home",
+     "outscored_by": 9,
+     "note": "CALLED: push the pace; hunt threes; lock in defensively  |  Down 18 with ~11 possessions each left, extra pace and threes are the only path to close the gap while their 60/51 shooting has to be slowed."
+    }
+   ],
+   "lines_home": [
+    {
+     "name": "Dylan Harper",
+     "min": 22.5,
+     "pts": 18.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "fgm": 8.0,
+     "fga": 13.0,
+     "fg_pct": 62,
+     "tpm": 2.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Devin Vassell",
+     "min": 30.4,
+     "pts": 13.0,
+     "reb": 3.0,
+     "ast": 4.0,
+     "fgm": 5.0,
+     "fga": 9.0,
+     "fg_pct": 56,
+     "tpm": 3.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Stephon Castle",
+     "min": 29.9,
+     "pts": 13.0,
+     "reb": 6.0,
+     "ast": 7.0,
+     "fgm": 6.0,
+     "fga": 10.0,
+     "fg_pct": 60,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Victor Wembanyama",
+     "min": 29.1,
+     "pts": 12.0,
+     "reb": 6.0,
+     "ast": 0.0,
+     "fgm": 5.0,
+     "fga": 11.0,
+     "fg_pct": 45,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Luke Kornet",
+     "min": 20.9,
+     "pts": 12.0,
+     "reb": 5.0,
+     "ast": 2.0,
+     "fgm": 5.0,
+     "fga": 7.0,
+     "fg_pct": 71,
+     "tpm": 2.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "Keldon Johnson",
+     "min": 23.2,
+     "pts": 11.0,
+     "reb": 3.0,
+     "ast": 1.0,
+     "fgm": 5.0,
+     "fga": 9.0,
+     "fg_pct": 56,
+     "tpm": 1.0,
+     "tpa": 2.0
+    },
+    {
+     "name": "De'Aaron Fox",
+     "min": 30.9,
+     "pts": 10.0,
+     "reb": 7.0,
+     "ast": 3.0,
+     "fgm": 4.0,
+     "fga": 10.0,
+     "fg_pct": 40,
+     "tpm": 2.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Julian Champagnie",
+     "min": 27.5,
+     "pts": 3.0,
+     "reb": 3.0,
+     "ast": 0.0,
+     "fgm": 1.0,
+     "fga": 4.0,
+     "fg_pct": 25,
+     "tpm": 1.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Harrison Barnes",
+     "min": 25.7,
+     "pts": 2.0,
+     "reb": 2.0,
+     "ast": 1.0,
+     "fgm": 1.0,
+     "fga": 2.0,
+     "fg_pct": 50,
+     "tpm": 0.0,
+     "tpa": 0.0
+    }
+   ],
+   "lines_away": [
+    {
+     "name": "Jalen Brunson",
+     "min": 33.7,
+     "pts": 29.0,
+     "reb": 4.0,
+     "ast": 6.0,
+     "fgm": 12.0,
+     "fga": 18.0,
+     "fg_pct": 67,
+     "tpm": 5.0,
+     "tpa": 8.0
+    },
+    {
+     "name": "Karl-Anthony Towns",
+     "min": 29.9,
+     "pts": 20.0,
+     "reb": 4.0,
+     "ast": 3.0,
+     "fgm": 9.0,
+     "fga": 12.0,
+     "fg_pct": 75,
+     "tpm": 2.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "OG Anunoby",
+     "min": 32.0,
+     "pts": 15.0,
+     "reb": 4.0,
+     "ast": 3.0,
+     "fgm": 6.0,
+     "fga": 10.0,
+     "fg_pct": 60,
+     "tpm": 3.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Miles McBride",
+     "min": 25.4,
+     "pts": 11.0,
+     "reb": 1.0,
+     "ast": 2.0,
+     "fgm": 4.0,
+     "fga": 6.0,
+     "fg_pct": 67,
+     "tpm": 3.0,
+     "tpa": 5.0
+    },
+    {
+     "name": "Jordan Clarkson",
+     "min": 17.2,
+     "pts": 11.0,
+     "reb": 1.0,
+     "ast": 1.0,
+     "fgm": 4.0,
+     "fga": 7.0,
+     "fg_pct": 57,
+     "tpm": 3.0,
+     "tpa": 4.0
+    },
+    {
+     "name": "Mikal Bridges",
+     "min": 31.6,
+     "pts": 7.0,
+     "reb": 3.0,
+     "ast": 2.0,
+     "fgm": 3.0,
+     "fga": 6.0,
+     "fg_pct": 50,
+     "tpm": 1.0,
+     "tpa": 3.0
+    },
+    {
+     "name": "Josh Hart",
+     "min": 29.1,
+     "pts": 7.0,
+     "reb": 8.0,
+     "ast": 6.0,
+     "fgm": 3.0,
+     "fga": 11.0,
+     "fg_pct": 27,
+     "tpm": 1.0,
+     "tpa": 7.0
+    },
+    {
+     "name": "Landry Shamet",
+     "min": 22.2,
+     "pts": 7.0,
+     "reb": 1.0,
+     "ast": 1.0,
+     "fgm": 3.0,
+     "fga": 3.0,
+     "fg_pct": 100,
+     "tpm": 1.0,
+     "tpa": 1.0
+    },
+    {
+     "name": "Mitchell Robinson",
+     "min": 18.9,
+     "pts": 6.0,
+     "reb": 2.0,
+     "ast": 4.0,
+     "fgm": 2.0,
+     "fga": 5.0,
+     "fg_pct": 40,
+     "tpm": 2.0,
+     "tpa": 4.0
+    }
+   ],
+   "n_poss": 96,
+   "dials": {
+    "game": {
+     "pace_mult": 1.0
+    },
+    "home": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.15,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    },
+    "away": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 0.9,
+     "play_mix": {},
+     "usage_mult": {},
+     "min_mult": {}
+    }
+   },
+   "play_counts": {
+    "home": {
+     "Transition": 21,
+     "Spotup": 16,
+     "PRBallHandler": 9,
+     "OffScreen": 6,
+     "Isolation": 6,
+     "Cut": 4,
+     "Misc": 4,
+     "PRRollman": 1,
+     "Handoff": 5,
+     "Postup": 1,
+     "OffRebound": 2
+    },
+    "away": {
+     "Transition": 13,
+     "Spotup": 17,
+     "Misc": 8,
+     "PRRollman": 5,
+     "PRBallHandler": 16,
+     "Isolation": 4,
+     "Handoff": 4,
+     "OffRebound": 3,
+     "Cut": 5,
+     "OffScreen": 1,
+     "Postup": 2
+    }
+   },
+   "game_no": 7,
+   "pregame_dials": {
+    "spurs": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "Cut": 1.455
+     },
+     "usage_mult": {},
+     "min_mult": {
+      "victorwembanyama": 1.2
+     }
+    },
+    "knicks": {
+     "eff_mult": 1.0,
+     "def_mult": 1.04,
+     "three_rate_mult": 1.0,
+     "tov_mult": 1.0,
+     "oreb_mult": 1.0,
+     "play_mix": {
+      "PRBallHandler": 0.7
+     },
+     "usage_mult": {},
+     "min_mult": {
+      "mitchellrobinson": 1.26
+     }
+    }
+   },
+   "pregame_notes": {
+    "spurs": "CALLED: more Cut; more minutes for Victor Wembanyama; lock in defensively  |  Robinson's extra minutes in G5-G6 ate the roll we forced for six games, so leave PRRollman and live on Cuts (1.391 PPP) that punish the drop; Wemby's +16.4 net at 47% on-share is the Game 7 minutes lever, and their 109/118 last two require a tighter defense.",
+    "knicks": "CALLED: more minutes for Mitchell Robinson; less PRBallHandler; lock in defensively  |  Robinson five-man units are +18 to +28 net and he is the rim answer to Wembanyama's 24 ppg on 64%; we sit 0.046 below league edge on PRBallHandler against a 0.834 defense so we stop running Brunson into that look, and lock in because Wemby and Castle have shot 59-64% against us all series."
+   },
+   "series_score_before": "spurs 3 - 3 knicks"
+  }
+ ]
+}

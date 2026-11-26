@@ -1,0 +1,31 @@
+{
+  "team": "timberwolves",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +14.2 (off 115.7, def 101.4), pace 102.73"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net +4.5 over 4 games, off 116.2, TOV% 0.135"
+  ],
+  "situational": [
+    "transition 19% of possessions (+0 vs lg)",
+    "shot diet: rim 30%, mid 7%, 3PA 43% (corner 12%)",
+    "pull-up 25 / catch-and-shoot 24 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "team": "suns",
+  "source": "derived: stats.nba.com",
+  "first_quarter_openers": [
+    "1Q net +3.8 (off 115.9, def 112.0), pace 99.0"
+  ],
+  "ato_plays": [],
+  "late_game": [
+    "clutch (last 5 min, +-5) net -12.3 over 3 games, off 72.7, TOV% 0.227"
+  ],
+  "situational": [
+    "transition 16% of possessions (-3 vs lg)",
+    "shot diet: rim 24%, mid 13%, 3PA 41% (corner 12%)",
+    "pull-up 27 / catch-and-shoot 27 FGA per game"
+  ],
+  "notes": [
+    "ato_plays: no free public source; left empty"
+  ],
+  "_derived": {
+    "fields": [
+      "first_quarter_openers",
+      "late_game",
+      "notes",
+      "situational"
+    ],
+    "source": "stats.nba.com (shot zones, tracking, clutch, 1Q, synergy) + derived coverage proxies",
+    "season": "2026-27",
+    "updated": "2026-11-12T23:50:09+00:00",
+    "by": "playbooks.py"
+  }
+}

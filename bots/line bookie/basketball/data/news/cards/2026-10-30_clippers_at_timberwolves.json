@@ -1,0 +1,978 @@
+{
+ "game": {
+  "event_id": "401909284",
+  "home": "timberwolves",
+  "away": "clippers",
+  "tip_et": "2026-10-30T20:00-04:00",
+  "hours_to_tip": 0.03
+ },
+ "generated_at": "2026-10-30T19:58:31-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "1701e1351560",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Minnesota plays at San Antonio on Saturday, so Friday against the Clippers is the first night of a back-to-back.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T00:00:00+00:00",
+   "games": [
+    "401909284",
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 24.0,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.nba.com/timberwolves/schedule",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    }
+   ]
+  },
+  {
+   "id": "ca90635d86f8",
+   "kind": "coach_comment",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Edwards"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Chris Finch said after the Warriors loss that players pressed too hard to replace Anthony Edwards’ scoring and told them to relax and make the right play.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T01:27:00+00:00",
+   "games": [
+    "401909284",
+    "401909901"
+   ],
+   "player_teams": {
+    "Anthony Edwards": "timberwolves"
+   },
+   "verify": {
+    "age_h": 22.5,
+    "window_h": 48.0,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.reuters.com/sports/basketball/timberwolves-try-stop-jitters-clippers-visit--flm-2026-10-30/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "reuters.com"
+    },
+    {
+     "url": "https://www.nba.com/game/lac-vs-min-0022600022",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    }
+   ]
+  },
+  {
+   "id": "58b150df337f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Yanic Konan Niederhauser"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Yanic Konan Niederhauser Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T22:03:53+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Yanic Konan Niederhauser": "clippers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "166d782639cc",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Max Strus"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Max Strus Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T22:03:53+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Max Strus": "clippers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "1dce92655297",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Brandon Ingram"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Brandon Ingram Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T22:03:53+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Brandon Ingram": "clippers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "a6ba4e35aec4",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Bradley Beal"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Bradley Beal Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T22:03:53+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Bradley Beal": "clippers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "ba7cca838653",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jordan Miller"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Jordan Miller Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T22:03:53+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Jordan Miller": "clippers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e8bd2b19ba9f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Edwards"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Anthony Edwards Out",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T18:33:00+00:00",
+   "games": [
+    "401909284",
+    "401909901"
+   ],
+   "player_teams": {
+    "Anthony Edwards": "timberwolves"
+   },
+   "verify": {
+    "age_h": 29.4,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "5707157d8b2f",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Bradley Beal",
+    "Brandon Ingram",
+    "Jordan Miller",
+    "Max Strus",
+    "Yanic Konan Niederhäuser"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Bradley Beal (right knee), Brandon Ingram (right heel surgery), Jordan Miller (left rotator cuff surgery), Yanic Konan Niederhäuser (right Lisfranc surgery) and Max Strus (right plantar fascia tear) are all out.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-29T22:03:53+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Jordan Miller": "clippers",
+    "Bradley Beal": "clippers",
+    "Yanic Konan Niederhäuser": "clippers",
+    "Brandon Ingram": "clippers",
+    "Max Strus": "clippers"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.0,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/ClippersPR/status/2116227459376898149",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/ClippersPR"
+    },
+    {
+     "url": "https://athlonsports.com/nba/los-angeles-clippers/final-injury-report-for-clippers-timberwolves-will-brandon-ingram-rui-hachimura-play",
+     "via": "grok",
+     "tier": "reported",
+     "key": "athlonsports.com"
+    }
+   ]
+  },
+  {
+   "id": "18cf44d33230",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jarred Vanderbilt"
+   ],
+   "teams": [
+    "clippers",
+    "lakers"
+   ],
+   "claim": "Jarred Vanderbilt showed why he should get more playing time",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:49:36+00:00",
+   "games": [
+    "401909284",
+    "401909285"
+   ],
+   "player_teams": {
+    "Jarred Vanderbilt": "lakers"
+   },
+   "verify": {
+    "age_h": 6.1,
+    "window_h": 20.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jarred-vanderbilt-showed-why-more-174936074.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "13c1b7bab870",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dillon Brooks",
+    "Ja'Kobe Walter",
+    "Paul Reed",
+    "Terrence Shannon Jr"
+   ],
+   "teams": [
+    "pistons",
+    "raptors",
+    "suns",
+    "timberwolves"
+   ],
+   "claim": "Friday's fantasy basketball adds and bets to make in the NBA",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:03:01+00:00",
+   "games": [
+    "401909284",
+    "401909286",
+    "401909901"
+   ],
+   "player_teams": {
+    "Dillon Brooks": "suns",
+    "Paul Reed": "pistons",
+    "Ja'Kobe Walter": "raptors",
+    "Terrence Shannon Jr": "timberwolves"
+   },
+   "verify": {
+    "age_h": 6.9,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/fantasy/basketball/story/_/id/50324957/fantasy-basketball-tips-nba-betting-picks-today",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85cce38d7749",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "bucks",
+    "bulls",
+    "cavaliers",
+    "celtics",
+    "clippers",
+    "grizzlies",
+    "hawks",
+    "heat",
+    "hornets",
+    "jazz",
+    "kings",
+    "knicks",
+    "lakers",
+    "magic",
+    "mavericks",
+    "nets",
+    "nuggets",
+    "pacers",
+    "pelicans",
+    "pistons",
+    "raptors",
+    "rockets",
+    "sixers",
+    "spurs",
+    "suns",
+    "thunder",
+    "timberwolves",
+    "trailblazers",
+    "warriors",
+    "wizards"
+   ],
+   "claim": "2026 NBA Cup: Schedule, format, groups, updates and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T10:55:06+00:00",
+   "games": [
+    "401909282",
+    "401909283",
+    "401909284",
+    "401909285",
+    "401909286",
+    "401909896",
+    "401909897",
+    "401909898",
+    "401909899",
+    "401909900",
+    "401909901",
+    "401909902"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 13.1,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/49577473/2026-nba-season-tournament-cup-format-highlights-updates",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "49be713cdb26",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Edwards"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Timberwolves' Anthony Edwards undergoes successful knee scope",
+   "also": [
+    "Timberwolves' Edwards undergoes successful knee scope",
+    "This is Minnesota’s second game without Anthony Edwards after a 119-114 home loss to Golden State."
+   ],
+   "status_word": null,
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-31T00:02:08+00:00",
+   "games": [
+    "401909284",
+    "401909901"
+   ],
+   "player_teams": {
+    "Anthony Edwards": "timberwolves"
+   },
+   "verify": {
+    "age_h": -0.1,
+    "window_h": 36.0,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50320717/timberwolves-anthony-edwards-undergoes-successful-knee-scope",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.reuters.com/sports/basketball/timberwolves-try-stop-jitters-clippers-visit--flm-2026-10-30/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "reuters.com"
+    },
+    {
+     "url": "https://www.nba.com/game/lac-vs-min-0022600022",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "nba.com"
+    }
+   ]
+  },
+  {
+   "id": "6bf9554428d7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "sixers",
+    "timberwolves"
+   ],
+   "claim": "NBA's five biggest X-Factors for 2026-27 season: Hopes hinge on Joel Embiid, LaMelo Ball and others",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:25:51+00:00",
+   "games": [
+    "401909284",
+    "401909897",
+    "401909901"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 7.5,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/nba-five-biggest-x-factors-2026-27-season-joel-embiid-lamelo-ball/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "52f74875f462",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "clippers",
+    "timberwolves"
+   ],
+   "claim": "Game Preview #6: Wolves vs. Clippers Game Thread",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T17:00:00+00:00",
+   "games": [
+    "401909284",
+    "401909901"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.0,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/game-preview-6-wolves-vs-170000155.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "a40c3ca9db95",
+   "kind": "role",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ayo Dosunmu",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "With Anthony Edwards out, the Timberwolves are starting and relying on Ayo Dosunmu while LaMelo Ball carries a larger offensive load.",
+   "also": [],
+   "status_word": null,
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-10-30T22:21:00+00:00",
+   "games": [
+    "401909284",
+    "401909901"
+   ],
+   "player_teams": {
+    "LaMelo Ball": "timberwolves",
+    "Ayo Dosunmu": "timberwolves"
+   },
+   "verify": {
+    "age_h": 1.6,
+    "window_h": 72.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.si.com/nba/clippers/onsi/clippers-injury-report-timberwolves-still-dealing-key-absences-01m67dg4cr56",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    }
+   ]
+  },
+  {
+   "id": "5523f1a76538",
+   "kind": "role",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Gradey Dick",
+    "Kobe Sanders",
+    "Rui Hachimura"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "With Rui Hachimura expected back, Kobe Sanders is likely to return to the bench and Gradey Dick’s minutes should shrink.",
+   "also": [],
+   "status_word": null,
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-30T19:54:00+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Gradey Dick": "clippers",
+    "Kobe Sanders": "clippers",
+    "Rui Hachimura": "clippers"
+   },
+   "verify": {
+    "age_h": 4.1,
+    "window_h": 72.0,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.foxsports.com/nba/los-angeles-clippers-team",
+     "via": "grok",
+     "tier": "reported",
+     "key": "foxsports.com"
+    },
+    {
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-10-30/rui-hachimura-quad-upgraded-to-probable-friday",
+     "via": "grok",
+     "tier": "reported",
+     "key": "nbcsports.com"
+    }
+   ]
+  },
+  {
+   "id": "7ea37106b58c",
+   "kind": "signing",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Blake Wesley"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "The Clippers signed Blake Wesley to a 10-day hardship contract that runs through November 7.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-29T16:07:00+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Blake Wesley": "clippers"
+   },
+   "verify": {
+    "age_h": 31.9,
+    "window_h": 504.0,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.hoopsrumors.com/2026/10/clippers-to-sign-blake-wesley-to-10-day-hardship-deal.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "hoopsrumors.com"
+    },
+    {
+     "url": "https://www.reuters.com/sports/report-clippers-sign-blake-wesley-10-day-hardship-contract--flm-2026-10-29/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "reuters.com"
+    }
+   ]
+  },
+  {
+   "id": "783485ff9f45",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Rui Hachimura"
+   ],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Rui Hachimura was upgraded from probable to available for left quad soreness and is expected to play.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T22:41:31+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {
+    "Rui Hachimura": "clippers"
+   },
+   "verify": {
+    "age_h": 1.3,
+    "window_h": 30.0,
+    "sources": 3,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/ClippersPR/status/2116227459376898149",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/ClippersPR"
+    },
+    {
+     "url": "https://x.com/RotoBallerNBA/status/2116299488486699428",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/RotoBallerNBA"
+    },
+    {
+     "url": "https://x.com/NBAInjuryAlert/status/2116300672547111219",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/NBAInjuryAlert"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "d45d0e5d96f2",
+   "kind": "coach_comment",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [],
+   "teams": [
+    "clippers"
+   ],
+   "claim": "Tyronn Lue said the Clippers are giving good effort but holding the ball too long and getting caught in bad situations.",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T01:27:00+00:00",
+   "games": [
+    "401909284"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 22.5,
+    "window_h": 48.0,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.reuters.com/sports/basketball/timberwolves-try-stop-jitters-clippers-visit--flm-2026-10-30/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "reuters.com"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  },
+  {
+   "id": "61f69d685646",
+   "kind": "injury",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Donte DiVincenzo"
+   ],
+   "teams": [
+    "timberwolves"
+   ],
+   "claim": "Donte DiVincenzo is out while recovering from right Achilles tendon repair.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-29T22:02:07+00:00",
+   "games": [
+    "401909284",
+    "401909901"
+   ],
+   "player_teams": {
+    "Donte DiVincenzo": "timberwolves"
+   },
+   "verify": {
+    "age_h": 25.9,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/Twolves_PR/status/2115927184296604051",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/Twolves_PR"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 8,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

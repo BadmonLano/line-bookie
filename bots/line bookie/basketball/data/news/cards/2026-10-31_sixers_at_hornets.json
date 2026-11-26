@@ -1,0 +1,1331 @@
+{
+ "game": {
+  "event_id": "401909897",
+  "home": "hornets",
+  "away": "sixers",
+  "tip_et": "2026-10-31T18:00-04:00",
+  "hours_to_tip": 0.03
+ },
+ "generated_at": "2026-10-31T17:58:32-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "a0ecd8f009e8",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown",
+    "Joel Embiid",
+    "LeBron James"
+   ],
+   "teams": [
+    "hornets",
+    "sixers"
+   ],
+   "claim": "76ers' LeBron James, Joel Embiid sit against Hornets",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T21:52:33+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers",
+    "LeBron James": "sixers",
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 0.1,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50337638/lebron-james-joel-embiid-76ers-vs-hornets",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "fe1384e22d01",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid",
+    "LeBron James"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Sixers sit LeBron, Embiid for second game of back-to-back",
+   "also": [
+    "The 76ers are playing the second night of a back-to-back after their Friday win over the Knicks, with Embiid and James resting."
+   ],
+   "status_word": null,
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-31T22:20:30+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers",
+    "LeBron James": "sixers"
+   },
+   "verify": {
+    "age_h": -0.4,
+    "window_h": 30.0,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50337638/lebron-james-joel-embiid-76ers-vs-hornets",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://www.libertyballers.com/76ers-injury-report/100398/jaylen-brown-tacko-fall-questionable-joel-embiid-lebron-james-ruled-out-for-sixers-hornets",
+     "via": "grok",
+     "tier": "reported",
+     "key": "libertyballers.com"
+    },
+    {
+     "url": "https://www.inquirer.com/sixers/sixers-injury-report-updates-joel-embiid-lebron-james-hurt-20261031.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "inquirer.com"
+    }
+   ]
+  },
+  {
+   "id": "b61a406299b0",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Sixers down Embiid and James to end back-to-back in Charlotte",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T13:31:39+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 8.4,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/sixers-down-embiid-james-end-133139864.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "3a59462c495d",
+   "kind": "b2b",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "The Hornets are playing the second night of a back-to-back after their Friday loss at the Wizards.",
+   "also": [],
+   "status_word": null,
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-31T17:18:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 4.7,
+    "window_h": 30.0,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.libertyballers.com/76ers-injury-report/100398/jaylen-brown-tacko-fall-questionable-joel-embiid-lebron-james-ruled-out-for-sixers-hornets",
+     "via": "grok",
+     "tier": "reported",
+     "key": "libertyballers.com"
+    },
+    {
+     "url": "https://www.si.com/nba/scoreboard/76ers-vs-hornets-10-31-2026-1573",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "si.com"
+    }
+   ]
+  },
+  {
+   "id": "2dc8a85d1ded",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Without injured Brown, 76ers outlast Knicks in NBA Cup Group Play",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:48:07+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 19.2,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50331446/76ers-jaylen-brown-friday-nba-cup-game",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "73098a9722e8",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "LeBron James"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "LeBron James Out",
+   "also": [
+    "LeBron James is out for the 76ers against the Hornets with low back/sciatica management after playing Friday."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-31T17:16:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers"
+   },
+   "verify": {
+    "age_h": 4.7,
+    "window_h": 30.0,
+    "sources": 4,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/SixersAdam/status/2116576087727636820",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/SixersAdam"
+    },
+    {
+     "url": "https://www.inquirer.com/sixers/sixers-injury-report-updates-joel-embiid-lebron-james-hurt-20261031.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "inquirer.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_04_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "1acf43058ad1",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Joel Embiid Out",
+   "also": [
+    "Joel Embiid is out for the 76ers against the Hornets with right foot plantar fasciitis management after playing Friday."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-31T17:12:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers"
+   },
+   "verify": {
+    "age_h": 4.8,
+    "window_h": 30.0,
+    "sources": 4,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://x.com/SixersAdam/status/2116576087727636820",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/SixersAdam"
+    },
+    {
+     "url": "https://www.inquirer.com/sixers/sixers-injury-report-updates-joel-embiid-lebron-james-hurt-20261031.html",
+     "via": "grok",
+     "tier": "reported",
+     "key": "inquirer.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_04_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "797251f07a57",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown",
+    "Joel Embiid",
+    "LeBron James",
+    "Tacko Fall"
+   ],
+   "teams": [
+    "hornets",
+    "sixers"
+   ],
+   "claim": "Jaylen Brown, Tacko Fall questionable, Joel Embiid, LeBron James ruled OUT for Sixers-Hornets",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:18:28+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers",
+    "LeBron James": "sixers",
+    "Tacko Fall": "sixers",
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 4.7,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/jaylen-brown-tacko-fall-questionable-171828834.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "e6acc4fbef96",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Knicks Bulletin: ‘Josh said he feels the fatigue?’",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T14:00:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 8.0,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/knicks-bulletin-josh-said-feels-140000392.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "c46448950e5c",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jabari Walker"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Jabari Walker remains questionable for the 76ers against the Hornets with left patellar tendinopathy.",
+   "also": [],
+   "status_word": "questionable",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:00:38+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jabari Walker": "sixers"
+   },
+   "verify": {
+    "age_h": 5.0,
+    "window_h": 30.0,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/SixersAdam/status/2116576087727636820",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/SixersAdam"
+    },
+    {
+     "url": "https://x.com/NBAKrell/status/2116641083107287205",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/NBAKrell"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_04_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "8acaaa801f6a",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Tacko Fall"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Tacko Fall remains questionable for the 76ers against the Hornets with a left quadriceps strain.",
+   "also": [],
+   "status_word": "questionable",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T17:00:38+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Tacko Fall": "sixers"
+   },
+   "verify": {
+    "age_h": 5.0,
+    "window_h": 30.0,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/SixersAdam/status/2116576087727636820",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/SixersAdam"
+    },
+    {
+     "url": "https://x.com/NBAKrell/status/2116641083107287205",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/NBAKrell"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_04_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "c0de704f2227",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Dominick Barlow"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Dominick Barlow is out for the 76ers against the Hornets with a low back stress reaction.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "min",
+   "published": "2026-10-31T17:00:38+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Dominick Barlow": "sixers"
+   },
+   "verify": {
+    "age_h": 5.0,
+    "window_h": 30.0,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/SixersAdam/status/2116576087727636820",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/SixersAdam"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_04_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "2515a83557ff",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Kon Knueppel"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Kon Knueppel is out for the Hornets against the 76ers with a left hamstring strain and has not played this season.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-31T17:02:43+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Kon Knueppel": "hornets"
+   },
+   "verify": {
+    "age_h": 4.9,
+    "window_h": 30.0,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/HornetsPR/status/2116576614545039825",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://heavy.com/sports/nba/charlotte-hornets/kon-knueppel-injury-sixers/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "heavy.com"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_04_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "bcdbf27bc4e6",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Coby White"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Coby White is out for the Hornets against the 76ers with a left calf strain and has not played this season.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-31T17:02:43+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Coby White": "hornets"
+   },
+   "verify": {
+    "age_h": 4.9,
+    "window_h": 30.0,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/HornetsPR/status/2116576614545039825",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_04_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "15efe75d40c3",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Grant Williams"
+   ],
+   "teams": [
+    "hornets"
+   ],
+   "claim": "Grant Williams is out for the Hornets against the 76ers with a right hamstring strain and has not played this season.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-31T17:02:43+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Grant Williams": "hornets"
+   },
+   "verify": {
+    "age_h": 4.9,
+    "window_h": 30.0,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/HornetsPR/status/2116576614545039825",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/HornetsPR"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_04_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "9ab738e5d70d",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "hornets",
+    "sixers"
+   ],
+   "claim": "Charlotte plays conference foe Philadelphia",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T06:02:59+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 15.9,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/preview?gameId=401909897",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e89dbb591ab7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "LeBron James"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "LeBron James shines vs. Knicks in 'his best game' with 76ers",
+   "also": [
+    "LeBron James on 5-1 76ers: &#39;I&#39;m more than happy I made the decision to come here&#39;",
+    "LeBron James is happy to be a Sixer — and they’re sure happy to have him",
+    "James plays best game yet as Sixer, provides ‘calming presence&#39; and clutch plays"
+   ],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:44:33+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers"
+   },
+   "verify": {
+    "age_h": 6.2,
+    "window_h": 36.0,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50333418/lebron-james-shines-vs-knicks-best-game-76ers",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/articles/lebron-james-5-1-76ers-154433959.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "afbaec3e35c7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Karl-Anthony Towns",
+    "LeBron James",
+    "Tyrese Maxey",
+    "VJ Edgecombe"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "Maxey, LeBron propel 76ers over Knicks in NBA Cup thriller",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:26:07+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Karl-Anthony Towns": "knicks",
+    "VJ Edgecombe": "sixers",
+    "LeBron James": "sixers",
+    "Tyrese Maxey": "sixers"
+   },
+   "verify": {
+    "age_h": 19.5,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50332718/maxey-lebron-propel-76ers-knicks-nba-cup-thriller",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "e67e0876acaa",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "LeBron James",
+    "Tyrese Maxey"
+   ],
+   "teams": [
+    "knicks",
+    "sixers"
+   ],
+   "claim": "LeBron James scores 20 points to help 76ers beat champion Knicks for 2nd time this season, 98-93",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:15:48+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "LeBron James": "sixers",
+    "Tyrese Maxey": "sixers"
+   },
+   "verify": {
+    "age_h": 19.7,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909280",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "75ccf7825887",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Anthony Davis",
+    "Brandon Miller"
+   ],
+   "teams": [
+    "hornets",
+    "wizards"
+   ],
+   "claim": "Charlotte Hornets vs. Washington Wizards: Game Highlights",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T02:47:36+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Brandon Miller": "hornets",
+    "Anthony Davis": "wizards"
+   },
+   "verify": {
+    "age_h": 19.2,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50332492/game-highlights",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "b132c431015f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "AJ Dybantsa",
+    "Trae Young"
+   ],
+   "teams": [
+    "hornets",
+    "wizards"
+   ],
+   "claim": "AJ Dybantsa sharp in his home debut as the Wizards smother Charlotte 95-79",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:40:47+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Trae Young": "wizards",
+    "AJ Dybantsa": "wizards"
+   },
+   "verify": {
+    "age_h": 20.3,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "http://www.espn.com/nba/recap?gameId=401909277",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "60df5a36ebd3",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "knicks",
+    "lakers",
+    "sixers",
+    "warriors"
+   ],
+   "claim": "Today's top games to watch, best bets, odds: Knicks at 76ers, Lakers at Warriors, UCF vs. Baylor and more",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T22:42:50+00:00",
+   "games": [
+    "401909897",
+    "401909905",
+    "401909906"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 23.3,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-knicks-at-76ers-lakers-at-warriors-ucf-vs-baylor-and-more/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "6bf9554428d7",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Joel Embiid",
+    "LaMelo Ball"
+   ],
+   "teams": [
+    "sixers",
+    "timberwolves"
+   ],
+   "claim": "NBA's five biggest X-Factors for 2026-27 season: Hopes hinge on Joel Embiid, LaMelo Ball and others",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T16:25:51+00:00",
+   "games": [
+    "401909897",
+    "401909901"
+   ],
+   "player_teams": {
+    "Joel Embiid": "sixers",
+    "LaMelo Ball": "timberwolves"
+   },
+   "verify": {
+    "age_h": 29.5,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/nba-five-biggest-x-factors-2026-27-season-joel-embiid-lamelo-ball/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  },
+  {
+   "id": "239005162fd9",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "AJ Dybantsa"
+   ],
+   "teams": [
+    "cavaliers",
+    "hornets",
+    "wizards"
+   ],
+   "claim": "Watch AJ Dybantsa’s home debut highlights with the Wizards",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:23:16+00:00",
+   "games": [
+    "401909897",
+    "401909900"
+   ],
+   "player_teams": {
+    "AJ Dybantsa": "wizards"
+   },
+   "verify": {
+    "age_h": 3.6,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/watch-aj-dybantsa-home-debut-182316568.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "23605b3f7047",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "VJ Edgecombe"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "VJ Edgecombe was ready for the moment yet again",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T16:45:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "VJ Edgecombe": "sixers"
+   },
+   "verify": {
+    "age_h": 5.2,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/vj-edgecombe-ready-moment-yet-164500232.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "5705ab0b3376",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Jaylen Brown: Available to play",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T06:21:00+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 15.6,
+    "window_h": 36.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "896cecd3004f",
+   "kind": "rest",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "hornets",
+    "knicks"
+   ],
+   "claim": "Sixers try to keep it rolling in Charlotte with both teams on short rest",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T14:53:02+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 7.1,
+    "window_h": 30.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/sixers-try-keep-rolling-charlotte-145302948.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "e123d195704c",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "sixers"
+   ],
+   "claim": "Jaylen Brown has been upgraded to available for the 76ers against the Hornets despite left patellar tendinopathy after missing Friday.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-10-31T21:16:05+00:00",
+   "games": [
+    "401909897"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 0.7,
+    "window_h": 30.0,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/NBAInjuryAlert/status/2116640374286438765",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/NBAInjuryAlert"
+    },
+    {
+     "url": "https://x.com/NBAKrell/status/2116641083107287205",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/NBAKrell"
+    }
+   ]
+  },
+  {
+   "id": "2544cd4143d6",
+   "kind": "trade",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Jaylen Brown"
+   ],
+   "teams": [
+    "celtics",
+    "sixers"
+   ],
+   "claim": "Jaylen Brown insists he never demanded Celtics trade, pushes back on 'false allegations' from Brian Scalabrine",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T14:01:59+00:00",
+   "games": [
+    "401909897",
+    "401909903"
+   ],
+   "player_teams": {
+    "Jaylen Brown": "sixers"
+   },
+   "verify": {
+    "age_h": 55.9,
+    "window_h": 504.0,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/jaylen-brown-never-demanded-celtics-trade-false-allegations-brian-scalabrine/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 11,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

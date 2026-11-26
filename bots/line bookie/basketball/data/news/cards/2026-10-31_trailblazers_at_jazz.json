@@ -1,0 +1,515 @@
+{
+ "game": {
+  "event_id": "401909896",
+  "home": "jazz",
+  "away": "trailblazers",
+  "tip_et": "2026-10-31T15:00-04:00",
+  "hours_to_tip": 0.29
+ },
+ "generated_at": "2026-10-31T14:46:08-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "id": "ba65d02f6249",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ja Morant"
+   ],
+   "teams": [
+    "grizzlies",
+    "trailblazers"
+   ],
+   "claim": "Ja Morant out at least 4 weeks with hamstring strain suffered against Grizzlies",
+   "also": [],
+   "status_word": "out",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T01:54:53+00:00",
+   "games": [
+    "401909896",
+    "401909899"
+   ],
+   "player_teams": {
+    "Ja Morant": "trailblazers"
+   },
+   "verify": {
+    "age_h": 16.8,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/story/_/id/50329588/ja-morant-least-four-weeks-injury-vs-grizzlies",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "85d40d3e779b",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Ja Morant"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Ja Morant Out",
+   "also": [
+    "Ja Morant injury: Trail Blazers star expected to miss at least four weeks with hamstring strain",
+    "Ja Morant is out for Saturday’s game at Utah with a Grade 2 left hamstring strain suffered Thursday against Memphis and is expected to be re-evaluated in four weeks."
+   ],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-30T20:05:18+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Ja Morant": "trailblazers"
+   },
+   "verify": {
+    "age_h": 22.6,
+    "window_h": 30.3,
+    "sources": 5,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/nba/injuries",
+     "via": "espn_injuries",
+     "tier": "trusted",
+     "key": "espn.com"
+    },
+    {
+     "url": "\n                                                https://www.cbssports.com/nba/news/ja-morant-injury-trail-blazers-star-miss-at-least-four-weeks-hamstring-strain/\n                    ",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "cbssports.com"
+    },
+    {
+     "url": "https://clutchpoints.com/nba/portland-trail-blazers/injuries",
+     "via": "grok",
+     "tier": "reported",
+     "key": "clutchpoints.com"
+    },
+    {
+     "url": "https://www.usatoday.com/story/sports/nba/blazers/2026/10/30/portland-trail-blazers-ja-morant-hamstring-injury/92519197007/",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "usatoday.com"
+    },
+    {
+     "url": "https://x.com/TrailBlazersPR/status/2116305555501490188",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/TrailBlazersPR"
+    }
+   ]
+  },
+  {
+   "id": "fb6e2c54e922",
+   "kind": "injury",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Shaedon Sharpe"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Shaedon Sharpe remains out while recovering from right meniscus surgery and is listed out for the game at Utah.",
+   "also": [],
+   "status_word": "out",
+   "direction": "down",
+   "stat": "pts",
+   "published": "2026-10-30T23:05:38+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Shaedon Sharpe": "trailblazers"
+   },
+   "verify": {
+    "age_h": 19.6,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/TrailBlazersPR/status/2116305555501490188",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/TrailBlazersPR"
+    },
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_02_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    }
+   ]
+  },
+  {
+   "id": "a08d9de0662d",
+   "kind": "lineup",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Scoot Henderson"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Scoot Henderson: Starting Saturday",
+   "also": [
+    "Scoot Henderson will start Saturday at Utah in place of injured Ja Morant, according to coach Micah Nori and reporter Sean Highkin."
+   ],
+   "status_word": "null",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T17:35:19+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Scoot Henderson": "trailblazers"
+   },
+   "verify": {
+    "age_h": 1.1,
+    "window_h": 20.3,
+    "sources": 3,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/scoot-henderson-5377",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    },
+    {
+     "url": "https://x.com/BlazersLead/status/2116584818930839565",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/BlazersLead"
+    },
+    {
+     "url": "https://x.com/LeagueAlerts/status/2116585607086657925",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/LeagueAlerts"
+    }
+   ]
+  },
+  {
+   "id": "8c999eb78c78",
+   "kind": "manager",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Source: Fever hires Blazers' Sheri Sam as assistant GM",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T20:02:38+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 22.7,
+    "window_h": 336.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/wnba/story/_/id/50329901/source-fever-hires-blazers-sheri-sam-assistant-gm",
+     "via": "espn_news",
+     "tier": "trusted",
+     "key": "espn.com"
+    }
+   ]
+  },
+  {
+   "id": "4f6e666586a5",
+   "kind": "motivation",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "jazz"
+   ],
+   "claim": "Utah enters the game on a three-game losing streak, all at home, after losses to the Lakers, Grizzlies and Spurs.",
+   "also": [],
+   "status_word": "null",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:37:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 24.1,
+    "window_h": 720.3,
+    "sources": 2,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.reuters.com/sports/basketball/trail-blazers-look-stay-perfect-road-visit-jazz--flm-2026-10-30/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "reuters.com"
+    },
+    {
+     "url": "https://www.thespread.com/nba-articles/trail-blazers-vs-jazz-prediction-october-31-2026/",
+     "via": "grok",
+     "tier": "reported",
+     "key": "thespread.com"
+    }
+   ]
+  },
+  {
+   "id": "9125482e66e5",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [],
+   "teams": [
+    "jazz"
+   ],
+   "claim": "A good and bad stat for the Jazz so far this season",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T05:07:32+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {},
+   "verify": {
+    "age_h": 13.6,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://sports.yahoo.com/articles/good-bad-stat-jazz-far-050732743.html",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "yahoo.com"
+    }
+   ]
+  },
+  {
+   "id": "1e69eaedb62f",
+   "kind": "pregame",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Lauri Markkanen"
+   ],
+   "teams": [
+    "jazz"
+   ],
+   "claim": "Lauri Markkanen: Will play Saturday",
+   "also": [],
+   "status_word": null,
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T15:10:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Lauri Markkanen": "jazz"
+   },
+   "verify": {
+    "age_h": 3.5,
+    "window_h": 36.3,
+    "sources": 1,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
+     "via": "rss",
+     "tier": "trusted",
+     "key": "rotowire.com"
+    }
+   ]
+  },
+  {
+   "id": "fdb5a8abb995",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Robert Williams III"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Robert Williams III, previously questionable with left knee injury management, has been upgraded to available for today’s game at Utah.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-31T18:00:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Robert Williams III": "trailblazers"
+   },
+   "verify": {
+    "age_h": 0.7,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_02_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://x.com/TrailBlazersPR/status/2116595822473482616",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/TrailBlazersPR"
+    }
+   ]
+  },
+  {
+   "id": "7125f73c759b",
+   "kind": "status",
+   "status": "verified",
+   "why_not": [],
+   "players": [
+    "Chris Youngblood"
+   ],
+   "teams": [
+    "trailblazers"
+   ],
+   "claim": "Chris Youngblood, previously questionable with left ankle soreness, has been upgraded to available for today’s game at Utah.",
+   "also": [],
+   "status_word": "available",
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-31T18:00:00+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Chris Youngblood": "trailblazers"
+   },
+   "verify": {
+    "age_h": 0.7,
+    "window_h": 30.3,
+    "sources": 2,
+    "trusted": true,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-10-31_02_00PM.pdf",
+     "via": "grok",
+     "tier": "trusted",
+     "key": "ak-static.cms.nba.com"
+    },
+    {
+     "url": "https://x.com/TrailBlazersPR/status/2116595822473482616",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/TrailBlazersPR"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "id": "a829d1298d78",
+   "kind": "status",
+   "status": "unverified",
+   "why_not": [
+    "single non-trusted source"
+   ],
+   "players": [
+    "Lauri Markkanen"
+   ],
+   "teams": [
+    "jazz"
+   ],
+   "claim": "Lauri Markkanen, previously questionable with a right wrist sprain, is available for Saturday’s game against Portland.",
+   "also": [],
+   "status_word": "available",
+   "direction": "up",
+   "stat": "pts",
+   "published": "2026-10-31T18:05:45+00:00",
+   "games": [
+    "401909896"
+   ],
+   "player_teams": {
+    "Lauri Markkanen": "jazz"
+   },
+   "verify": {
+    "age_h": 0.6,
+    "window_h": 30.3,
+    "sources": 1,
+    "trusted": false,
+    "roster_ok": true,
+    "unknown_players": []
+   },
+   "sources": [
+    {
+     "url": "https://x.com/utahjazz/status/2116592477851537599",
+     "via": "grok",
+     "tier": "reported",
+     "key": "x.com/utahjazz"
+    }
+   ],
+   "label": "UNVERIFIED - context only, not used by sim/coach/packets"
+  }
+ ],
+ "stale_count": 10,
+ "rule": "Only 'verified' items flow to sim inputs, coaches and packets. Narrative is context + graded; no intensity change here."
+}

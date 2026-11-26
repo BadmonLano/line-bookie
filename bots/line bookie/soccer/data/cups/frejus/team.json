@@ -1,0 +1,815 @@
+{
+ "team_key": "frejus",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Frejus",
+ "abbrev": "FRE",
+ "espn_team_id": "9021",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Mathis Dijoux",
+   "slug": "mathis_dijoux",
+   "espn_player_id": "5330542",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thomas Navaux",
+   "slug": "thomas_navaux",
+   "espn_player_id": "5330547",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Henrique António Sanches Tavares",
+   "slug": "henrique_antonio_sanches_tavares",
+   "espn_player_id": "5330548",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Julien Mouillon",
+   "slug": "julien_mouillon",
+   "espn_player_id": "232197",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Baptiste Ferrand",
+   "slug": "baptiste_ferrand",
+   "espn_player_id": "5330536",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kémil Abdallah",
+   "slug": "kemil_abdallah",
+   "espn_player_id": "5330539",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Simon Chaveriat",
+   "slug": "simon_chaveriat",
+   "espn_player_id": "5330540",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Karl De Souza",
+   "slug": "karl_de_souza",
+   "espn_player_id": "5330541",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Kévin Châtelain",
+   "slug": "kevin_chatelain",
+   "espn_player_id": "5330543",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yasser Ossama Baldé",
+   "slug": "yasser_ossama_balde",
+   "espn_player_id": "5330544",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tobias Woum Woum",
+   "slug": "tobias_woum_woum",
+   "espn_player_id": "5330545",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Erwin Gnahoré",
+   "slug": "erwin_gnahore",
+   "espn_player_id": "5330546",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ilyasse Maamar Ben Hadjar",
+   "slug": "ilyasse_maamar_ben_hadjar",
+   "espn_player_id": "5330559",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Gabin Drouet",
+   "slug": "gabin_drouet",
+   "espn_player_id": "5332315",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cédrick Courtois",
+   "slug": "cedrick_courtois",
+   "espn_player_id": "5332366",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mahamadou Konté",
+   "slug": "mahamadou_konte",
+   "espn_player_id": "5330533",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Fadhloun",
+   "slug": "mohamed_fadhloun",
+   "espn_player_id": "5330534",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Herman Ako",
+   "slug": "herman_ako",
+   "espn_player_id": "5330535",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cantyn Chastang",
+   "slug": "cantyn_chastang",
+   "espn_player_id": "5330538",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Naël Jaby",
+   "slug": "nael_jaby",
+   "espn_player_id": "5330549",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdou Rahmane Thior",
+   "slug": "abdou_rahmane_thior",
+   "espn_player_id": "5330551",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexandre Gameiro Da Conceicao",
+   "slug": "alexandre_gameiro_da_conceicao",
+   "espn_player_id": "5330558",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yaya Bamba",
+   "slug": "yaya_bamba",
+   "espn_player_id": "5332365",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Aymeric Kissy",
+   "slug": "aymeric_kissy",
+   "espn_player_id": "378438",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Oussama Abdeldjelil",
+   "slug": "oussama_abdeldjelil",
+   "espn_player_id": "5330537",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yapo Kader N'Chobi",
+   "slug": "yapo_kader_n_chobi",
+   "espn_player_id": "5330553",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yassine Kich",
+   "slug": "yassine_kich",
+   "espn_player_id": "5330554",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marcio Teixeira Barbosa",
+   "slug": "marcio_teixeira_barbosa",
+   "espn_player_id": "5330555",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Yanis El Khemiri",
+   "slug": "yanis_el_khemiri",
+   "espn_player_id": "5330557",
+   "current_team": "frejus",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Mathis Dijoux",
+   "position": "G"
+  },
+  {
+   "name": "Thomas Navaux",
+   "position": "G"
+  },
+  {
+   "name": "Henrique António Sanches Tavares",
+   "position": "G"
+  },
+  {
+   "name": "Julien Mouillon",
+   "position": "D"
+  },
+  {
+   "name": "Baptiste Ferrand",
+   "position": "D"
+  },
+  {
+   "name": "Kémil Abdallah",
+   "position": "D"
+  },
+  {
+   "name": "Simon Chaveriat",
+   "position": "D"
+  },
+  {
+   "name": "Karl De Souza",
+   "position": "D"
+  },
+  {
+   "name": "Kévin Châtelain",
+   "position": "D"
+  },
+  {
+   "name": "Yasser Ossama Baldé",
+   "position": "D"
+  },
+  {
+   "name": "Tobias Woum Woum",
+   "position": "D"
+  },
+  {
+   "name": "Erwin Gnahoré",
+   "position": "D"
+  },
+  {
+   "name": "Ilyasse Maamar Ben Hadjar",
+   "position": "D"
+  },
+  {
+   "name": "Gabin Drouet",
+   "position": "D"
+  },
+  {
+   "name": "Cédrick Courtois",
+   "position": "D"
+  },
+  {
+   "name": "Mahamadou Konté",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Fadhloun",
+   "position": "M"
+  },
+  {
+   "name": "Herman Ako",
+   "position": "M"
+  },
+  {
+   "name": "Cantyn Chastang",
+   "position": "M"
+  },
+  {
+   "name": "Naël Jaby",
+   "position": "M"
+  },
+  {
+   "name": "Abdou Rahmane Thior",
+   "position": "M"
+  },
+  {
+   "name": "Alexandre Gameiro Da Conceicao",
+   "position": "M"
+  },
+  {
+   "name": "Yaya Bamba",
+   "position": "M"
+  },
+  {
+   "name": "Aymeric Kissy",
+   "position": "F"
+  },
+  {
+   "name": "Oussama Abdeldjelil",
+   "position": "F"
+  },
+  {
+   "name": "Yapo Kader N'Chobi",
+   "position": "F"
+  },
+  {
+   "name": "Yassine Kich",
+   "position": "F"
+  },
+  {
+   "name": "Marcio Teixeira Barbosa",
+   "position": "F"
+  },
+  {
+   "name": "Yanis El Khemiri",
+   "position": "F"
+  }
+ ],
+ "roster_size": 29,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Frejus",
+  "built": "2026-11-12T19:01:16.965777-05:00"
+ },
+ "key_players": [
+  "Julien Mouillon",
+  "Baptiste Ferrand",
+  "Kémil Abdallah"
+ ],
+ "keeper": "Mathis Dijoux",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:17.989582-05:00"
+}

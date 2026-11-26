@@ -1,0 +1,1235 @@
+{
+ "team_key": "stade_de_reims",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Stade de Reims",
+ "abbrev": "REIM",
+ "espn_team_id": "3243",
+ "domestic_league": "fra.2",
+ "squad": [
+  {
+   "name": "Alexis Sauvage",
+   "slug": "alexis_sauvage",
+   "espn_player_id": "164138",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Edin Omeragic",
+   "slug": "edin_omeragic",
+   "espn_player_id": "306334",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "12",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Tom Hülsmann",
+   "slug": "tom_hulsmann",
+   "espn_player_id": "346756",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 15.0,
+    "saves": 35.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Chouaib Bellaarouch",
+   "slug": "chouaib_bellaarouch",
+   "espn_player_id": "404236",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Sergio Akieme",
+   "slug": "sergio_akieme",
+   "espn_player_id": "231918",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Joseph Okumu",
+   "slug": "joseph_okumu",
+   "espn_player_id": "236945",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Armel Junior Zohouri",
+   "slug": "armel_junior_zohouri",
+   "espn_player_id": "308598",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "63",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 2.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Jean-Philippe Celestin",
+   "slug": "jean_philippe_celestin",
+   "espn_player_id": "317491",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "76",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Daouda Guindo",
+   "slug": "daouda_guindo",
+   "espn_player_id": "321099",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 4.0,
+    "shots": 7.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Samuel Junior Kotto",
+   "slug": "samuel_junior_kotto",
+   "espn_player_id": "337021",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 7.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "N'Tamon Elie Ahouonon",
+   "slug": "n_tamon_elie_ahouonon",
+   "espn_player_id": "373593",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 9.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 15.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Manzur Okwaro",
+   "slug": "manzur_okwaro",
+   "espn_player_id": "401998",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Jean Mambuku",
+   "slug": "jean_mambuku",
+   "espn_player_id": "404548",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Maël Debondt",
+   "slug": "mael_debondt",
+   "espn_player_id": "416406",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "John Otomewo",
+   "slug": "john_otomewo",
+   "espn_player_id": "3103587",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Théo Dylan Amorim",
+   "slug": "theo_dylan_amorim",
+   "espn_player_id": "3132794",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "65",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Theo Leoni",
+   "slug": "theo_leoni",
+   "espn_player_id": "308154",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 14.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "John Finn",
+   "slug": "john_finn",
+   "espn_player_id": "313053",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Yaya Fofana",
+   "slug": "yaya_fofana",
+   "espn_player_id": "329454",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 11.0,
+    "assists": 2.0,
+    "shots": 36.0,
+    "shots_on_target": 18.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Mory Gbane",
+   "slug": "mory_gbane",
+   "espn_player_id": "345470",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Ange Tia",
+   "slug": "ange_tia",
+   "espn_player_id": "372081",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "87",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 12.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Seydou Dembélé",
+   "slug": "seydou_dembele",
+   "espn_player_id": "404391",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "46",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Théo Deflorenne",
+   "slug": "theo_deflorenne",
+   "espn_player_id": "3124721",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "53",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Chamsedin Kouranfal",
+   "slug": "chamsedin_kouranfal",
+   "espn_player_id": "3127976",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "61",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Mohamed Daramy",
+   "slug": "mohamed_daramy",
+   "espn_player_id": "281462",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 8.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Youssef El Kachati",
+   "slug": "youssef_el_kachati",
+   "espn_player_id": "281525",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 11.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 10.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Sambou Soumano",
+   "slug": "sambou_soumano",
+   "espn_player_id": "314409",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "99",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 12.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 14.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Salama",
+   "slug": "salama",
+   "espn_player_id": "334795",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Hafiz Ibrahim",
+   "slug": "hafiz_ibrahim",
+   "espn_player_id": "359275",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "85",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Quentin Paris",
+   "slug": "quentin_paris",
+   "espn_player_id": "390611",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Tidiane Diarrassouba",
+   "slug": "tidiane_diarrassouba",
+   "espn_player_id": "413856",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Arone Gadou",
+   "slug": "arone_gadou",
+   "espn_player_id": "415930",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Lenny Sylla",
+   "slug": "lenny_sylla",
+   "espn_player_id": "418590",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "76",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Amine Kashi",
+   "slug": "amine_kashi",
+   "espn_player_id": "3121042",
+   "current_team": "stade_de_reims",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "62",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Alexis Sauvage",
+   "position": "G"
+  },
+  {
+   "name": "Edin Omeragic",
+   "position": "G"
+  },
+  {
+   "name": "Tom Hülsmann",
+   "position": "G"
+  },
+  {
+   "name": "Chouaib Bellaarouch",
+   "position": "G"
+  },
+  {
+   "name": "Sergio Akieme",
+   "position": "D"
+  },
+  {
+   "name": "Joseph Okumu",
+   "position": "D"
+  },
+  {
+   "name": "Armel Junior Zohouri",
+   "position": "D"
+  },
+  {
+   "name": "Jean-Philippe Celestin",
+   "position": "D"
+  },
+  {
+   "name": "Daouda Guindo",
+   "position": "D"
+  },
+  {
+   "name": "Samuel Junior Kotto",
+   "position": "D"
+  },
+  {
+   "name": "N'Tamon Elie Ahouonon",
+   "position": "D"
+  },
+  {
+   "name": "Manzur Okwaro",
+   "position": "D"
+  },
+  {
+   "name": "Jean Mambuku",
+   "position": "D"
+  },
+  {
+   "name": "Maël Debondt",
+   "position": "D"
+  },
+  {
+   "name": "John Otomewo",
+   "position": "D"
+  },
+  {
+   "name": "Théo Dylan Amorim",
+   "position": "D"
+  },
+  {
+   "name": "Theo Leoni",
+   "position": "M"
+  },
+  {
+   "name": "John Finn",
+   "position": "M"
+  },
+  {
+   "name": "Yaya Fofana",
+   "position": "M"
+  },
+  {
+   "name": "Mory Gbane",
+   "position": "M"
+  },
+  {
+   "name": "Ange Tia",
+   "position": "M"
+  },
+  {
+   "name": "Seydou Dembélé",
+   "position": "M"
+  },
+  {
+   "name": "Théo Deflorenne",
+   "position": "M"
+  },
+  {
+   "name": "Chamsedin Kouranfal",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Daramy",
+   "position": "F"
+  },
+  {
+   "name": "Youssef El Kachati",
+   "position": "F"
+  },
+  {
+   "name": "Sambou Soumano",
+   "position": "F"
+  },
+  {
+   "name": "Salama",
+   "position": "F"
+  },
+  {
+   "name": "Hafiz Ibrahim",
+   "position": "F"
+  },
+  {
+   "name": "Quentin Paris",
+   "position": "F"
+  },
+  {
+   "name": "Tidiane Diarrassouba",
+   "position": "F"
+  },
+  {
+   "name": "Arone Gadou",
+   "position": "F"
+  },
+  {
+   "name": "Lenny Sylla",
+   "position": "F"
+  },
+  {
+   "name": "Amine Kashi",
+   "position": "F"
+  }
+ ],
+ "roster_size": 34,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.638,
+  "def": 1.6108,
+  "source": "strength model (55 ESPN results, fra.2)",
+  "form": "DWDWL",
+  "name": "Stade de Reims",
+  "built": "2026-11-12T19:01:06.748825-05:00"
+ },
+ "key_players": [
+  "Yaya Fofana",
+  "Daouda Guindo",
+  "Sambou Soumano"
+ ],
+ "keeper": "Tom Hülsmann",
+ "venue": {
+  "stadium": "Stade Auguste Delaune",
+  "city": "Reims",
+  "country": "France",
+  "lat": 49.265,
+  "lon": 4.029,
+  "tz": "Europe/Paris",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)",
+  "venue_source": "espn schedule fra.2"
+ },
+ "schedule": [],
+ "built": "2026-11-12T19:01:07.885028-05:00"
+}

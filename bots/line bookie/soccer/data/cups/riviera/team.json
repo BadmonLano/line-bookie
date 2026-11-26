@@ -1,0 +1,734 @@
+{
+ "team_key": "riviera",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Riviera",
+ "abbrev": "RIV",
+ "espn_team_id": "134135",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Yacine Atarsia",
+   "slug": "yacine_atarsia",
+   "espn_player_id": "5331371",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "",
+   "position_name": null,
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathis Poleri Alunno",
+   "slug": "mathis_poleri_alunno",
+   "espn_player_id": "5329768",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Antoine Maiffret",
+   "slug": "antoine_maiffret",
+   "espn_player_id": "5331359",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Iheb Lahouel",
+   "slug": "iheb_lahouel",
+   "espn_player_id": "332746",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ludovic Ouedraogo",
+   "slug": "ludovic_ouedraogo",
+   "espn_player_id": "5329754",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Julian Planet",
+   "slug": "julian_planet",
+   "espn_player_id": "5329765",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Davidson Guéguen",
+   "slug": "davidson_gueguen",
+   "espn_player_id": "5329774",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Rafael Chanez",
+   "slug": "rafael_chanez",
+   "espn_player_id": "5329775",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Younes Trabelsi",
+   "slug": "younes_trabelsi",
+   "espn_player_id": "5329785",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ernest N'Sengo",
+   "slug": "ernest_n_sengo",
+   "espn_player_id": "5329798",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Youssef Ajroud",
+   "slug": "youssef_ajroud",
+   "espn_player_id": "5329762",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Peirano",
+   "slug": "enzo_peirano",
+   "espn_player_id": "5329769",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Rocco Carracoi",
+   "slug": "rocco_carracoi",
+   "espn_player_id": "5329771",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mathis Jules",
+   "slug": "mathis_jules",
+   "espn_player_id": "5329776",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hatmen Reibec",
+   "slug": "hatmen_reibec",
+   "espn_player_id": "5329796",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Florian Baranik",
+   "slug": "florian_baranik",
+   "espn_player_id": "5329803",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Maxime Bertin",
+   "slug": "maxime_bertin",
+   "espn_player_id": "5330654",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ilan Tabet",
+   "slug": "ilan_tabet",
+   "espn_player_id": "5331357",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Amin Ibrahim Brahmi",
+   "slug": "amin_ibrahim_brahmi",
+   "espn_player_id": "5331358",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Zakaria Grich",
+   "slug": "zakaria_grich",
+   "espn_player_id": "5329763",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Akram El Mardi",
+   "slug": "akram_el_mardi",
+   "espn_player_id": "5329764",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loïc Guilvic Gagnon",
+   "slug": "loic_guilvic_gagnon",
+   "espn_player_id": "5329773",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Cédric Backoula Nkouta",
+   "slug": "cedric_backoula_nkouta",
+   "espn_player_id": "5329790",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Enzo Baglieri",
+   "slug": "enzo_baglieri",
+   "espn_player_id": "5329791",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Flavio Dorr",
+   "slug": "flavio_dorr",
+   "espn_player_id": "5329797",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noa Olivon",
+   "slug": "noa_olivon",
+   "espn_player_id": "5329802",
+   "current_team": "riviera",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Yacine Atarsia",
+   "position": ""
+  },
+  {
+   "name": "Mathis Poleri Alunno",
+   "position": "G"
+  },
+  {
+   "name": "Antoine Maiffret",
+   "position": "G"
+  },
+  {
+   "name": "Iheb Lahouel",
+   "position": "D"
+  },
+  {
+   "name": "Ludovic Ouedraogo",
+   "position": "D"
+  },
+  {
+   "name": "Julian Planet",
+   "position": "D"
+  },
+  {
+   "name": "Davidson Guéguen",
+   "position": "D"
+  },
+  {
+   "name": "Rafael Chanez",
+   "position": "D"
+  },
+  {
+   "name": "Younes Trabelsi",
+   "position": "D"
+  },
+  {
+   "name": "Ernest N'Sengo",
+   "position": "D"
+  },
+  {
+   "name": "Youssef Ajroud",
+   "position": "M"
+  },
+  {
+   "name": "Enzo Peirano",
+   "position": "M"
+  },
+  {
+   "name": "Rocco Carracoi",
+   "position": "M"
+  },
+  {
+   "name": "Mathis Jules",
+   "position": "M"
+  },
+  {
+   "name": "Hatmen Reibec",
+   "position": "M"
+  },
+  {
+   "name": "Florian Baranik",
+   "position": "M"
+  },
+  {
+   "name": "Maxime Bertin",
+   "position": "M"
+  },
+  {
+   "name": "Ilan Tabet",
+   "position": "M"
+  },
+  {
+   "name": "Amin Ibrahim Brahmi",
+   "position": "M"
+  },
+  {
+   "name": "Zakaria Grich",
+   "position": "F"
+  },
+  {
+   "name": "Akram El Mardi",
+   "position": "F"
+  },
+  {
+   "name": "Loïc Guilvic Gagnon",
+   "position": "F"
+  },
+  {
+   "name": "Cédric Backoula Nkouta",
+   "position": "F"
+  },
+  {
+   "name": "Enzo Baglieri",
+   "position": "F"
+  },
+  {
+   "name": "Flavio Dorr",
+   "position": "F"
+  },
+  {
+   "name": "Noa Olivon",
+   "position": "F"
+  }
+ ],
+ "roster_size": 26,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Riviera",
+  "built": "2026-11-12T19:02:17.173247-05:00"
+ },
+ "key_players": [
+  "Yacine Atarsia",
+  "Iheb Lahouel",
+  "Ludovic Ouedraogo"
+ ],
+ "keeper": "Mathis Poleri Alunno",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:02:18.732834-05:00"
+}

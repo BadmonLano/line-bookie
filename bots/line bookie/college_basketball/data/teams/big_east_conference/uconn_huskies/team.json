@@ -1,0 +1,621 @@
+{
+ "team_key": "uconn_huskies",
+ "display_name": "UConn Huskies",
+ "abbrev": "CONN",
+ "espn_team_id": "41",
+ "conference": "Big East Conference",
+ "conference_key": "big_east_conference",
+ "location": "UConn",
+ "roster_size": 15,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401911390",
+   "week": null,
+   "date_utc": "2026-11-03T02:00Z",
+   "name": "Gardner-Webb Runnin' Bulldogs at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2241",
+   "away": "GWEB",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920685",
+   "week": null,
+   "date_utc": "2026-11-07T01:00Z",
+   "name": "UConn Huskies at Michigan Wolverines",
+   "home_id": "130",
+   "home": "MICH",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "TD Garden",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920686",
+   "week": null,
+   "date_utc": "2026-11-10T00:00Z",
+   "name": "Wagner Seahawks at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2681",
+   "away": "WAG",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401916316",
+   "week": null,
+   "date_utc": "2026-11-14T00:30Z",
+   "name": "Ohio State Buckeyes at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "194",
+   "away": "OSU",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401909742",
+   "week": null,
+   "date_utc": "2026-11-19T02:00Z",
+   "name": "UConn Huskies at Arizona Wildcats",
+   "home_id": "12",
+   "home": "ARIZ",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "McKale Center at ALKEME Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401909568",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "UConn Huskies at Duke Blue Devils",
+   "home_id": "150",
+   "home": "DUKE",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "T-Mobile Arena",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920687",
+   "week": null,
+   "date_utc": "2026-11-30T23:30Z",
+   "name": "Rider Broncs at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2520",
+   "away": "RID",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401913532",
+   "week": null,
+   "date_utc": "2026-12-05T00:00Z",
+   "name": "UConn Huskies at Illinois Fighting Illini",
+   "home_id": "356",
+   "home": "ILL",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "United Center",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920688",
+   "week": null,
+   "date_utc": "2026-12-09T00:00Z",
+   "name": "Mississippi Valley State Delta Devils at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2400",
+   "away": "MVSU",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401909792",
+   "week": null,
+   "date_utc": "2026-12-13T01:00Z",
+   "name": "Kansas Jayhawks at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2305",
+   "away": "KU",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920689",
+   "week": null,
+   "date_utc": "2026-12-16T00:00Z",
+   "name": "Delaware State Hornets at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2169",
+   "away": "DSU",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401920433",
+   "week": null,
+   "date_utc": "2026-12-20T20:00Z",
+   "name": "UConn Huskies at Virginia Cavaliers",
+   "home_id": "258",
+   "home": "UVA",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Madison Square Garden",
+   "neutral": true,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401920578",
+   "week": null,
+   "date_utc": "2026-12-23T20:00Z",
+   "name": "Georgetown Hoyas at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "46",
+   "away": "GTWN",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920583",
+   "week": null,
+   "date_utc": "2027-01-01T00:00Z",
+   "name": "UConn Huskies at Butler Bulldogs",
+   "home_id": "2086",
+   "home": "BTLR",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Hinkle Fieldhouse",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920586",
+   "week": null,
+   "date_utc": "2027-01-03T19:00Z",
+   "name": "UConn Huskies at Creighton Bluejays",
+   "home_id": "156",
+   "home": "CREI",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "CHI Health Center Omaha",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC"
+   ]
+  },
+  {
+   "event_id": "401920591",
+   "week": null,
+   "date_utc": "2027-01-06T23:30Z",
+   "name": "DePaul Blue Demons at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "305",
+   "away": "DEP",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920595",
+   "week": null,
+   "date_utc": "2027-01-10T00:00Z",
+   "name": "UConn Huskies at Seton Hall Pirates",
+   "home_id": "2550",
+   "home": "HALL",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920600",
+   "week": null,
+   "date_utc": "2027-01-13T00:00Z",
+   "name": "Marquette Golden Eagles at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "269",
+   "away": "MARQ",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920608",
+   "week": null,
+   "date_utc": "2027-01-16T17:00Z",
+   "name": "Xavier Musketeers at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2752",
+   "away": "XAV",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": null
+  },
+  {
+   "event_id": "401920613",
+   "week": null,
+   "date_utc": "2027-01-21T00:00Z",
+   "name": "UConn Huskies at Providence Friars",
+   "home_id": "2507",
+   "home": "PROV",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Amica Mutual Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920615",
+   "week": null,
+   "date_utc": "2027-01-23T17:00Z",
+   "name": "Butler Bulldogs at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2086",
+   "away": "BTLR",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920619",
+   "week": null,
+   "date_utc": "2027-01-27T01:00Z",
+   "name": "UConn Huskies at Georgetown Hoyas",
+   "home_id": "46",
+   "home": "GTWN",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920624",
+   "week": null,
+   "date_utc": "2027-01-30T01:00Z",
+   "name": "UConn Huskies at St. John's Red Storm",
+   "home_id": "2599",
+   "home": "SJU",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920631",
+   "week": null,
+   "date_utc": "2027-02-04T00:00Z",
+   "name": "Villanova Wildcats at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "222",
+   "away": "VILL",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920637",
+   "week": null,
+   "date_utc": "2027-02-07T21:30Z",
+   "name": "Creighton Bluejays at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "156",
+   "away": "CREI",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920640",
+   "week": null,
+   "date_utc": "2027-02-11T01:30Z",
+   "name": "UConn Huskies at DePaul Blue Demons",
+   "home_id": "305",
+   "home": "DEP",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Wintrust Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "FS1"
+   ]
+  },
+  {
+   "event_id": "401920647",
+   "week": null,
+   "date_utc": "2027-02-14T17:00Z",
+   "name": "UConn Huskies at Villanova Wildcats",
+   "home_id": "222",
+   "home": "VILL",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920652",
+   "week": null,
+   "date_utc": "2027-02-18T01:00Z",
+   "name": "Seton Hall Pirates at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2550",
+   "away": "HALL",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Peacock"
+   ]
+  },
+  {
+   "event_id": "401920655",
+   "week": null,
+   "date_utc": "2027-02-20T19:30Z",
+   "name": "UConn Huskies at Marquette Golden Eagles",
+   "home_id": "269",
+   "home": "MARQ",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Fiserv Forum",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920667",
+   "week": null,
+   "date_utc": "2027-02-28T01:00Z",
+   "name": "Providence Friars at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2507",
+   "away": "PROV",
+   "venue": "M&T Bank Center at Gampel Pavilion",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Fox"
+   ]
+  },
+  {
+   "event_id": "401920670",
+   "week": null,
+   "date_utc": "2027-03-03T00:30Z",
+   "name": "St. John's Red Storm at UConn Huskies",
+   "home_id": "41",
+   "home": "CONN",
+   "away_id": "2599",
+   "away": "SJU",
+   "venue": "PeoplesBank Arena",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401920674",
+   "week": null,
+   "date_utc": "2027-03-06T19:30Z",
+   "name": "UConn Huskies at Xavier Musketeers",
+   "home_id": "2752",
+   "home": "XAV",
+   "away_id": "41",
+   "away": "CONN",
+   "venue": "Cintas Center",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

@@ -1,0 +1,235 @@
+{
+ "team": "cavaliers",
+ "abbrev": "CLE",
+ "source": "espn_site_api_depthcharts",
+ "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/5/depthcharts",
+ "fetched_at": "2026-11-12T18:45:12-05:00",
+ "espn_timestamp": "2026-11-12T23:40:56Z",
+ "slots": {
+  "PG": [
+   {
+    "rank": 1,
+    "name": "James Harden",
+    "espn_id": "3992",
+    "slug": "james_harden",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Tyrese Proctor",
+    "espn_id": "5023693",
+    "slug": "tyrese_proctor",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Craig Porter Jr.",
+    "espn_id": "4701233",
+    "slug": "craig_porter_jr",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "SG": [
+   {
+    "rank": 1,
+    "name": "Donovan Mitchell",
+    "espn_id": "3908809",
+    "slug": "donovan_mitchell",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Sam Merrill",
+    "espn_id": "4066757",
+    "slug": "sam_merrill",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   },
+   {
+    "rank": 3,
+    "name": "Jaylon Tyson",
+    "espn_id": "4683747",
+    "slug": "jaylon_tyson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Meleek Thomas",
+    "espn_id": "5041951",
+    "slug": "meleek_thomas",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Tyrese Proctor",
+    "espn_id": "5023693",
+    "slug": "tyrese_proctor",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ],
+  "SF": [
+   {
+    "rank": 1,
+    "name": "Peyton Watson",
+    "espn_id": "4576087",
+    "slug": "peyton_watson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Jaylon Tyson",
+    "espn_id": "4683747",
+    "slug": "jaylon_tyson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Meleek Thomas",
+    "espn_id": "5041951",
+    "slug": "meleek_thomas",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Mario Hezonja",
+    "espn_id": "2995706",
+    "slug": "mario_hezonja",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Nae'Qwan Tomlin",
+    "espn_id": "5106268",
+    "slug": "naeqwan_tomlin",
+    "matched": true,
+    "on_current_roster": false,
+    "injury": "Out"
+   }
+  ],
+  "PF": [
+   {
+    "rank": 1,
+    "name": "Evan Mobley",
+    "espn_id": "4432158",
+    "slug": "evan_mobley",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   },
+   {
+    "rank": 2,
+    "name": "Mario Hezonja",
+    "espn_id": "2995706",
+    "slug": "mario_hezonja",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Jaylon Tyson",
+    "espn_id": "4683747",
+    "slug": "jaylon_tyson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 4,
+    "name": "Peyton Watson",
+    "espn_id": "4576087",
+    "slug": "peyton_watson",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Nae'Qwan Tomlin",
+    "espn_id": "5106268",
+    "slug": "naeqwan_tomlin",
+    "matched": true,
+    "on_current_roster": false,
+    "injury": "Out"
+   }
+  ],
+  "C": [
+   {
+    "rank": 1,
+    "name": "Jarrett Allen",
+    "espn_id": "4066328",
+    "slug": "jarrett_allen",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 2,
+    "name": "Thomas Bryant",
+    "espn_id": "3934723",
+    "slug": "thomas_bryant",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   },
+   {
+    "rank": 3,
+    "name": "Evan Mobley",
+    "espn_id": "4432158",
+    "slug": "evan_mobley",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": "Out"
+   },
+   {
+    "rank": 4,
+    "name": "Khalifa Diop",
+    "espn_id": "4997530",
+    "slug": "khalifa_diop",
+    "matched": true,
+    "on_current_roster": false,
+    "injury": null
+   },
+   {
+    "rank": 5,
+    "name": "Ernest Udeh Jr.",
+    "espn_id": "5106261",
+    "slug": "ernest_udeh_jr",
+    "matched": true,
+    "on_current_roster": true,
+    "injury": null
+   }
+  ]
+ },
+ "starters": {
+  "PG": "James Harden",
+  "SG": "Donovan Mitchell",
+  "SF": "Peyton Watson",
+  "PF": "Evan Mobley",
+  "C": "Jarrett Allen"
+ },
+ "unmatched": []
+}

@@ -1,0 +1,1051 @@
+{
+ "built": "2026-10-23T18:13:35.860501-04:00",
+ "source": "team.json squad (gre.1) - layout parity 2026-10-23",
+ "club_matches": null,
+ "squad": [
+  {
+   "name": "Konstantinos Kotsaris",
+   "slug": "konstantinos_kotsaris",
+   "espn_player_id": "214534",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "70",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Lucas Cháves",
+   "slug": "lucas_chaves",
+   "espn_player_id": "215870",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "12",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Iñaki Peña",
+   "slug": "inaki_pena",
+   "espn_player_id": "282680",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 8.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Christos Geitonas",
+   "slug": "christos_geitonas",
+   "espn_player_id": "415170",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "71",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Stefan de Vrij",
+   "slug": "stefan_de_vrij",
+   "espn_player_id": "141443",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Sverrir Ingason",
+   "slug": "sverrir_ingason",
+   "espn_player_id": "191124",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Erik Palmer-Brown",
+   "slug": "erik_palmer_brown",
+   "espn_player_id": "191847",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Davide Calabria",
+   "slug": "davide_calabria",
+   "espn_player_id": "194747",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Georgios Kyriakopoulos",
+   "slug": "georgios_kyriakopoulos",
+   "espn_player_id": "213207",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Rick Van Drongelen",
+   "slug": "rick_van_drongelen",
+   "espn_player_id": "229562",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "55",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Anass Salah-Eddine",
+   "slug": "anass_salah_eddine",
+   "espn_player_id": "297296",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Victor Kristiansen",
+   "slug": "victor_kristiansen",
+   "espn_player_id": "310991",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Georgios Katris",
+   "slug": "georgios_katris",
+   "espn_player_id": "366064",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Vasilios Lavdas",
+   "slug": "vasilios_lavdas",
+   "espn_player_id": "411856",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "56",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Moussa Sissoko",
+   "slug": "moussa_sissoko",
+   "espn_player_id": "104658",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 37,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Pedro Chirivella",
+   "slug": "pedro_chirivella",
+   "espn_player_id": "222212",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Imran Louza",
+   "slug": "imran_louza",
+   "espn_player_id": "283699",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Kings Kangwa",
+   "slug": "kings_kangwa",
+   "espn_player_id": "289073",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "42",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 7.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Facundo Pellistri",
+   "slug": "facundo_pellistri",
+   "espn_player_id": "290538",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "28",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Azzedine Ounahi",
+   "slug": "azzedine_ounahi",
+   "espn_player_id": "291552",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Etienne Camara",
+   "slug": "etienne_camara",
+   "espn_player_id": "312550",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Triantafyllos Tsapras",
+   "slug": "triantafyllos_tsapras",
+   "espn_player_id": "346306",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Sotiris Kontouris",
+   "slug": "sotiris_kontouris",
+   "espn_player_id": "368536",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Adriano Jagusic",
+   "slug": "adriano_jagusic",
+   "espn_player_id": "402292",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Panagiotis Biniaris",
+   "slug": "panagiotis_biniaris",
+   "espn_player_id": "3098500",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Cyriel Dessers",
+   "slug": "cyriel_dessers",
+   "espn_player_id": "212250",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 1.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Levi García",
+   "slug": "levi_garcia",
+   "espn_player_id": "224632",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "99",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Elmin Rastoder",
+   "slug": "elmin_rastoder",
+   "espn_player_id": "320850",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "74",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Vicente Taborda",
+   "slug": "vicente_taborda",
+   "espn_player_id": "324043",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 8.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Andrews Tetteh",
+   "slug": "andrews_tetteh",
+   "espn_player_id": "365703",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 4.0,
+    "assists": 0.0,
+    "shots": 18.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Pavlos Pantelidis",
+   "slug": "pavlos_pantelidis",
+   "espn_player_id": "368085",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Santino Andino",
+   "slug": "santino_andino",
+   "espn_player_id": "392253",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 6.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Giannis Bokos",
+   "slug": "giannis_bokos",
+   "espn_player_id": "409603",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "39",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  },
+  {
+   "name": "Iason Nempis",
+   "slug": "iason_nempis",
+   "espn_player_id": "416234",
+   "current_team": "panathinaikos",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "53",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_gre.1",
+    "season_display": "2026-27 Greek Super League"
+   }
+  }
+ ],
+ "dropped": [],
+ "added": []
+}

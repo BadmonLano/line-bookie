@@ -1,0 +1,119 @@
+{
+ "fixture": {
+  "event_id": "401879247",
+  "league": "epl",
+  "code": "eng.1",
+  "tip": "2026-10-31T15:00:00+00:00",
+  "hours_to_tip": 4.38,
+  "et_date": "2026-10-31",
+  "home": "Coventry City",
+  "away": "Sunderland",
+  "home_id": "388",
+  "away_id": "366"
+ },
+ "generated_at": "2026-10-31T06:40:59-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "role",
+   "status": "verified",
+   "claim": "Frank Lampard said a Bobby Thomas absence would be an opportunity for Manchester City loanee Stephen Mfuni to start in central defence against Sunderland.",
+   "players": [
+    "Stephen Mfuni"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-29T15:03:00+00:00",
+   "verify": {
+    "age_h": 43.6,
+    "window_h": 76.4,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.bbc.com/sport/football/articles/ckly06j9wnv4o",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-team-injury-news-coventry-team-injury-news-9319681",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "congestion",
+   "status": "verified",
+   "claim": "Sunderland made 11 changes in Wednesday's Carabao Cup win over Brentford, and Regis Le Bris said the club is managing a demanding schedule across the Premier League, Europe and the cups.",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-29T14:46:00+00:00",
+   "verify": {
+    "age_h": 43.9,
+    "window_h": 172.4,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.bbc.com/sport/football/articles/cmq8nwjqj7qzo",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "Coventry host Sunderland in a bottom-of-the-table Premier League meeting, with Frank Lampard saying his side must be at their maximum and less passive than in the Fulham defeat.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-29T15:03:00+00:00",
+   "verify": {
+    "age_h": 43.6,
+    "window_h": 724.4,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.bbc.com/sport/football/articles/ckly06j9wnv4o",
+     "tier": "trusted"
+    },
+    {
+     "url": "https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-sunderland-prediction-team-news-lineups_607956.html",
+     "tier": "reported"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "kind": "status",
+   "status": "unverified",
+   "claim": "Thomas Meunier returned from a hamstring injury and Kevin Danso returned from a one-game suspension in Wednesday's Carabao Cup win, and both are available for Coventry.",
+   "players": [
+    "Thomas Meunier",
+    "Kevin Danso"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-30T09:03:00+00:00",
+   "verify": {
+    "age_h": 25.6,
+    "window_h": 34.4,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sunderlandecho.com/sport/football/sunderland-afc/sunderland-news-regis-le-bris-coventry-city-9318354",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  }
+ ],
+ "stale_count": 9
+}

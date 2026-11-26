@@ -1,0 +1,201 @@
+{
+ "fixture": {
+  "event_id": "401882818",
+  "league": "la_liga",
+  "code": "esp.1",
+  "tip": "2026-10-31T15:15:00+00:00",
+  "hours_to_tip": 3.53,
+  "et_date": "2026-10-31",
+  "home": "Rayo Vallecano",
+  "away": "Celta Vigo",
+  "home_id": "101",
+  "away_id": "85"
+ },
+ "generated_at": "2026-10-31T07:46:19-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "injury",
+   "status": "verified",
+   "claim": "Celta's official squad for Rayo Vallecano lists Carl Starfelt, Borja Iglesias, Miguel Román, Álvaro Núñez and Jones El-Abdellaoui as unavailable through injury.",
+   "players": [
+    "Carl Starfelt",
+    "Borja Iglesias",
+    "Miguel Román",
+    "Álvaro Núñez",
+    "Jones El-Abdellaoui"
+   ],
+   "direction": "down",
+   "stat": "team_pts",
+   "published": "2026-10-30T17:24:00+00:00",
+   "verify": {
+    "age_h": 18.3,
+    "window_h": 33.5,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://rccelta.es/en/equipo/actualidad/celta-squad-for-the-match-against-rayo-vallecano/",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.marca.com/futbol/celta/2026/10/30/giraldez-repite-convocatoria-rayo.html",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "rest",
+   "status": "verified",
+   "claim": "Celta's Copa del Rey match at Salamanca was postponed, and Claudio Giráldez said the extra recovery time should leave his squad physically fresher for Vallecas after a congested run.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-31T00:47:00+00:00",
+   "verify": {
+    "age_h": 10.9,
+    "window_h": 33.5,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://as.com/futbol/primera/alineacion-posible-del-celta-ante-el-rayo-en-laliga-ea-sports-f202610-n/",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.lavozdegalicia.es/noticia/gradario/2026/10/31/aplazamiento-beneficios/0003_202610V31P42996.htm",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "coach_comment",
+   "status": "verified",
+   "claim": "Claudio Giráldez said Celta are eager to end a long winless run at Vallecas, a ground he called super complicated, and that they will start determined without speculating.",
+   "players": [],
+   "direction": null,
+   "stat": "team_pts",
+   "published": "2026-10-30T13:59:00+00:00",
+   "verify": {
+    "age_h": 21.7,
+    "window_h": 51.5,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.farodevigo.es/celta-de-vigo/2026/10/30/giraldez-saldremos-determinacion-partido-especular-celta-rayo-135926836.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.lavozdegalicia.es/noticia/gradario/2026/10/30/giraldez-tenemos-ganas-romper-dinamica-vallecas/00031793368990755506691.htm",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "coach_comment",
+   "status": "verified",
+   "claim": "Beñat San José called the Celta match a magnificent opportunity to win and said Rayo must keep pressing high while improving when that press is broken.",
+   "players": [],
+   "direction": null,
+   "stat": "team_pts",
+   "published": "2026-10-29T12:05:00+00:00",
+   "verify": {
+    "age_h": 47.6,
+    "window_h": 51.5,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.marca.com/futbol/rayo/2026/10/29/benat-san-jose-toda-familia-rayista-siente-orgullosa-hicieron-aficionados.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.lavozdegalicia.es/noticia/gradario/2026/10/29/benat-san-jose-giraldez-haciendo-trabajo-extraordinario-celta/00031793283718147923519.htm",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "role",
+   "status": "verified",
+   "claim": "With Pathé Ciss suspended, previews expect Óscar Valentín to start in midfield alongside Unai López against Celta.",
+   "players": [
+    "Óscar Valentín"
+   ],
+   "direction": "up",
+   "stat": "min",
+   "published": "2026-10-29T09:09:00+00:00",
+   "verify": {
+    "age_h": 50.6,
+    "window_h": 75.5,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-celta-vigo-prediction-team-news-lineups_607895.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://www.comuniate.com/noticias/38766/rayo-vallecano-celta-onces-probables-segun-la-prensa-deportiva",
+     "tier": "reported"
+    }
+   ]
+  },
+  {
+   "kind": "manager",
+   "status": "verified",
+   "claim": "Claudio Giráldez said Rayo's difficulties this season are not football-related and that results should come once the club has greater stability amid the rift between supporters and the board.",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T13:59:00+00:00",
+   "verify": {
+    "age_h": 21.7,
+    "window_h": 339.5,
+    "sources": 2,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.farodevigo.es/celta-de-vigo/2026/10/30/giraldez-saldremos-determinacion-partido-especular-celta-rayo-135926836.html",
+     "tier": "reported"
+    },
+    {
+     "url": "https://x.com/UnionRayo/status/2116175918066508123",
+     "tier": "reported"
+    }
+   ]
+  }
+ ],
+ "unverified": [
+  {
+   "kind": "motivation",
+   "status": "unverified",
+   "claim": "Rayo will host Celta with the Vallecas animation stand reopened after a partial closure imposed following the suspended Athletic match.",
+   "players": [],
+   "direction": "up",
+   "stat": "team_pts",
+   "published": "2026-10-30T18:26:00+00:00",
+   "verify": {
+    "age_h": 17.3,
+    "window_h": 723.5,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.marca.com/futbol/rayo/2026/10/30/vallecas-recupera-fondo-via-libre-regreso-bukaneros.html",
+     "tier": "reported"
+    }
+   ],
+   "label": "UNVERIFIED - context only"
+  }
+ ],
+ "stale_count": 9
+}

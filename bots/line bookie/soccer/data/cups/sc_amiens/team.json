@@ -1,0 +1,1388 @@
+{
+ "team_key": "sc_amiens",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "SC Amiens",
+ "abbrev": "AMI",
+ "espn_team_id": "3335",
+ "domestic_league": "fra.2",
+ "squad": [
+  {
+   "name": "Alexis Sauvage",
+   "slug": "alexis_sauvage",
+   "espn_player_id": "164138",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "16",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 6.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 15.0,
+    "saves": 29.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Paul Bernardoni",
+   "slug": "paul_bernardoni",
+   "espn_player_id": "214201",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "40",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 28.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 50.0,
+    "saves": 90.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Lou Alexandre",
+   "slug": "lou_alexandre",
+   "espn_player_id": "416254",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Jérôme Roussillon",
+   "slug": "jerome_roussillon",
+   "espn_player_id": "155600",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 7.0,
+    "yellow_cards": 1.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Kylian Kaïboué",
+   "slug": "kylian_kaiboue",
+   "espn_player_id": "275655",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 31.0,
+    "yellow_cards": 11.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 2.0,
+    "shots": 25.0,
+    "shots_on_target": 12.0,
+    "goals_conceded": 41.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Yoan Koré",
+   "slug": "yoan_kore",
+   "espn_player_id": "324325",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "88",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 4.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 17.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Siaka Bakayoko",
+   "slug": "siaka_bakayoko",
+   "espn_player_id": "373422",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "34",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 32.0,
+    "yellow_cards": 1.0,
+    "red_cards": 1.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 10.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 58.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Coleen Louis",
+   "slug": "coleen_louis",
+   "espn_player_id": "379035",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 25.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 9.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 24.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Amine Chabane",
+   "slug": "amine_chabane",
+   "espn_player_id": "384480",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "39",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 25.0,
+    "yellow_cards": 8.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 39.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Foly Amegatse",
+   "slug": "foly_amegatse",
+   "espn_player_id": "401272",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "36",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Nathan Talbot",
+   "slug": "nathan_talbot",
+   "espn_player_id": "403409",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "59",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Alfoussen Dramé",
+   "slug": "alfoussen_drame",
+   "espn_player_id": "415419",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "47",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Corneille Diarrassouba",
+   "slug": "corneille_diarrassouba",
+   "espn_player_id": "416275",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Thomas Monconduit",
+   "slug": "thomas_monconduit",
+   "espn_player_id": "152350",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 24.0,
+    "yellow_cards": 8.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 2.0,
+    "shots": 20.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 40.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Victor Lobry",
+   "slug": "victor_lobry",
+   "espn_player_id": "277515",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 14.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 2.0,
+    "shots": 20.0,
+    "shots_on_target": 3.0,
+    "goals_conceded": 20.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Ibrahima Fofana",
+   "slug": "ibrahima_fofana",
+   "espn_player_id": "313464",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "45",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 28.0,
+    "yellow_cards": 7.0,
+    "red_cards": 2.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 24.0,
+    "shots_on_target": 4.0,
+    "goals_conceded": 52.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Skelly Alvero",
+   "slug": "skelly_alvero",
+   "espn_player_id": "330964",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "80",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 8.0,
+    "yellow_cards": 2.0,
+    "red_cards": 1.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 8.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Joseph N'Duquidi",
+   "slug": "joseph_n_duquidi",
+   "espn_player_id": "346579",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 22.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 17.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Rayan Lutin",
+   "slug": "rayan_lutin",
+   "espn_player_id": "356967",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 27.0,
+    "yellow_cards": 3.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 2.0,
+    "shots": 6.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 26.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Mactar Tine",
+   "slug": "mactar_tine",
+   "espn_player_id": "379055",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "58",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Messy Manitu",
+   "slug": "messy_manitu",
+   "espn_player_id": "389273",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Louis Moussier",
+   "slug": "louis_moussier",
+   "espn_player_id": "392475",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "35",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Ilies Abdelkrim",
+   "slug": "ilies_abdelkrim",
+   "espn_player_id": "397850",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "75",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Oscar Aïssat",
+   "slug": "oscar_aissat",
+   "espn_player_id": "397851",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "46",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Patrick Carraro Injai",
+   "slug": "patrick_carraro_injai",
+   "espn_player_id": "397852",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "42",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Ilan Daf",
+   "slug": "ilan_daf",
+   "espn_player_id": "403408",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "77",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Enzo Somon",
+   "slug": "enzo_somon",
+   "espn_player_id": "417408",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "87",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Jan Mlakar",
+   "slug": "jan_mlakar",
+   "espn_player_id": "252452",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 14.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 9.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 11.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Antoine Leautey",
+   "slug": "antoine_leautey",
+   "espn_player_id": "258943",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 28.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 3.0,
+    "shots": 39.0,
+    "shots_on_target": 16.0,
+    "goals_conceded": 50.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Arvin Appiah",
+   "slug": "arvin_appiah",
+   "espn_player_id": "279183",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 14.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 20.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Ilyes Hamache",
+   "slug": "ilyes_hamache",
+   "espn_player_id": "323989",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 28.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 1.0,
+    "shots": 18.0,
+    "shots_on_target": 9.0,
+    "goals_conceded": 29.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Nordine Kandil",
+   "slug": "nordine_kandil",
+   "espn_player_id": "325990",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 17.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 3.0,
+    "assists": 2.0,
+    "shots": 22.0,
+    "shots_on_target": 6.0,
+    "goals_conceded": 26.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Samuel Ntamack Ndimba",
+   "slug": "samuel_ntamack_ndimba",
+   "espn_player_id": "357409",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 13.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 1.0,
+    "shots": 21.0,
+    "shots_on_target": 7.0,
+    "goals_conceded": 22.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Ibou Sané",
+   "slug": "ibou_sane",
+   "espn_player_id": "362281",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 2.0,
+    "assists": 0.0,
+    "shots": 11.0,
+    "shots_on_target": 5.0,
+    "goals_conceded": 13.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Yanis Rafii",
+   "slug": "yanis_rafii",
+   "espn_player_id": "400232",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 9.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 5.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Aly Traore",
+   "slug": "aly_traore",
+   "espn_player_id": "414337",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 5.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Peterson Paul",
+   "slug": "peterson_paul",
+   "espn_player_id": "415420",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "74",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  },
+  {
+   "name": "Daniel Akinleye",
+   "slug": "daniel_akinleye",
+   "espn_player_id": "417607",
+   "current_team": "sc_amiens",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.2",
+    "season_display": "2026-27 French Ligue 2"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Alexis Sauvage",
+   "position": "G"
+  },
+  {
+   "name": "Paul Bernardoni",
+   "position": "G"
+  },
+  {
+   "name": "Lou Alexandre",
+   "position": "G"
+  },
+  {
+   "name": "Jérôme Roussillon",
+   "position": "D"
+  },
+  {
+   "name": "Kylian Kaïboué",
+   "position": "D"
+  },
+  {
+   "name": "Yoan Koré",
+   "position": "D"
+  },
+  {
+   "name": "Siaka Bakayoko",
+   "position": "D"
+  },
+  {
+   "name": "Coleen Louis",
+   "position": "D"
+  },
+  {
+   "name": "Amine Chabane",
+   "position": "D"
+  },
+  {
+   "name": "Foly Amegatse",
+   "position": "D"
+  },
+  {
+   "name": "Nathan Talbot",
+   "position": "D"
+  },
+  {
+   "name": "Alfoussen Dramé",
+   "position": "D"
+  },
+  {
+   "name": "Corneille Diarrassouba",
+   "position": "D"
+  },
+  {
+   "name": "Thomas Monconduit",
+   "position": "M"
+  },
+  {
+   "name": "Victor Lobry",
+   "position": "M"
+  },
+  {
+   "name": "Ibrahima Fofana",
+   "position": "D"
+  },
+  {
+   "name": "Skelly Alvero",
+   "position": "M"
+  },
+  {
+   "name": "Joseph N'Duquidi",
+   "position": "M"
+  },
+  {
+   "name": "Rayan Lutin",
+   "position": "M"
+  },
+  {
+   "name": "Mactar Tine",
+   "position": "M"
+  },
+  {
+   "name": "Messy Manitu",
+   "position": "M"
+  },
+  {
+   "name": "Louis Moussier",
+   "position": "M"
+  },
+  {
+   "name": "Ilies Abdelkrim",
+   "position": "M"
+  },
+  {
+   "name": "Oscar Aïssat",
+   "position": "M"
+  },
+  {
+   "name": "Patrick Carraro Injai",
+   "position": "M"
+  },
+  {
+   "name": "Ilan Daf",
+   "position": "M"
+  },
+  {
+   "name": "Enzo Somon",
+   "position": "M"
+  },
+  {
+   "name": "Jan Mlakar",
+   "position": "F"
+  },
+  {
+   "name": "Antoine Leautey",
+   "position": "F"
+  },
+  {
+   "name": "Arvin Appiah",
+   "position": "F"
+  },
+  {
+   "name": "Ilyes Hamache",
+   "position": "F"
+  },
+  {
+   "name": "Nordine Kandil",
+   "position": "F"
+  },
+  {
+   "name": "Samuel Ntamack Ndimba",
+   "position": "F"
+  },
+  {
+   "name": "Ibou Sané",
+   "position": "F"
+  },
+  {
+   "name": "Yanis Rafii",
+   "position": "F"
+  },
+  {
+   "name": "Aly Traore",
+   "position": "F"
+  },
+  {
+   "name": "Peterson Paul",
+   "position": "F"
+  },
+  {
+   "name": "Daniel Akinleye",
+   "position": "F"
+  }
+ ],
+ "roster_size": 38,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4594,
+  "def": 2.4635,
+  "source": "strength model (55 ESPN results, fra.2)",
+  "form": "LLLLL",
+  "name": "SC Amiens",
+  "built": "2026-11-12T19:03:52.046520-05:00"
+ },
+ "key_players": [
+  "Antoine Leautey",
+  "Nordine Kandil",
+  "Kylian Kaïboué"
+ ],
+ "keeper": "Paul Bernardoni",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:03:53.141368-05:00"
+}

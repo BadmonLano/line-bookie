@@ -1,0 +1,146 @@
+{
+ "fixture": {
+  "event_id": "401884754",
+  "league": "bundesliga",
+  "code": "ger.1",
+  "tip": "2026-10-31T17:30:00+00:00",
+  "hours_to_tip": 5.78,
+  "et_date": "2026-10-31",
+  "home": "Bayern Munich",
+  "away": "Borussia Dortmund",
+  "home_id": "132",
+  "away_id": "124"
+ },
+ "generated_at": "2026-10-31T07:47:39-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Global power ranking: The top 20 soccer teams in the world, ranked!",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T12:06:05+00:00",
+   "verify": {
+    "age_h": 23.6,
+    "window_h": 41.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50312487/top-20-soccer-teams-world-ranked",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Bayern Munich not allowing Kompany to be involved in Dortmund clash",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:47:23+00:00",
+   "verify": {
+    "age_h": 16.9,
+    "window_h": 41.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50328630/vincent-kompany-sit-bayern-dortmund-leaving-hospital",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "signing",
+   "status": "verified",
+   "claim": "Dortmund's new app rewards fans who lock phones while at stadium",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-23T14:15:42+00:00",
+   "verify": {
+    "age_h": 189.5,
+    "window_h": 509.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50257787/borussia-dortmund-app-rewards-fans-lock-phones-stadium",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "Harry Kane breaks another record in 100th Bundesliga appearance for Bayern Munich",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-17T22:47:41+00:00",
+   "verify": {
+    "age_h": 324.9,
+    "window_h": 725.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50202815/harry-kane-breaks-record-100th-bundesliga-appearance-bayern-munich",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "motivation",
+   "status": "verified",
+   "claim": "Transfer rumors, news: Liverpool's Wirtz to Bayern Munich?",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-15T20:54:08+00:00",
+   "verify": {
+    "age_h": 374.8,
+    "window_h": 725.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50187435/transfer-rumors-news-lisandro-martinez-future-man-united-doubt-bust-up",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "signing",
+   "status": "verified",
+   "claim": "Borussia Dortmund extend head coach Niko Kovač's contract through to 2029",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-13T10:49:28+00:00",
+   "verify": {
+    "age_h": 432.9,
+    "window_h": 509.8,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50172307/borussia-dortmund-niko-kovac-contract-extension-2029",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 38
+}

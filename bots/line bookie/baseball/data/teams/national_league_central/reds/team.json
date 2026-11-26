@@ -1,0 +1,3096 @@
+{
+ "team_key": "reds",
+ "display_name": "Cincinnati Reds",
+ "abbrev": "CIN",
+ "espn_team_id": "17",
+ "conference": "National League",
+ "division": "National League Central",
+ "division_key": "national_league_central",
+ "location": "Cincinnati",
+ "roster_size": 38,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401893777",
+   "week": null,
+   "date_utc": "2027-03-25T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893797",
+   "week": null,
+   "date_utc": "2027-03-27T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893810",
+   "week": null,
+   "date_utc": "2027-03-28T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893823",
+   "week": null,
+   "date_utc": "2027-03-29T04:00Z",
+   "name": "Pittsburgh Pirates at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893838",
+   "week": null,
+   "date_utc": "2027-03-30T04:00Z",
+   "name": "Pittsburgh Pirates at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893852",
+   "week": null,
+   "date_utc": "2027-03-31T04:00Z",
+   "name": "Pittsburgh Pirates at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893857",
+   "week": null,
+   "date_utc": "2027-04-01T04:00Z",
+   "name": "Cincinnati Reds at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893878",
+   "week": null,
+   "date_utc": "2027-04-03T04:00Z",
+   "name": "Cincinnati Reds at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893893",
+   "week": null,
+   "date_utc": "2027-04-04T04:00Z",
+   "name": "Cincinnati Reds at Boston Red Sox",
+   "home_id": "2",
+   "home": "BOS",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Fenway Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893908",
+   "week": null,
+   "date_utc": "2027-04-05T04:00Z",
+   "name": "Cincinnati Reds at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893921",
+   "week": null,
+   "date_utc": "2027-04-06T04:00Z",
+   "name": "Cincinnati Reds at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893936",
+   "week": null,
+   "date_utc": "2027-04-07T04:00Z",
+   "name": "Cincinnati Reds at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893949",
+   "week": null,
+   "date_utc": "2027-04-08T04:00Z",
+   "name": "Cincinnati Reds at New York Mets",
+   "home_id": "21",
+   "home": "NYM",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Citi Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893962",
+   "week": null,
+   "date_utc": "2027-04-09T04:00Z",
+   "name": "Minnesota Twins at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893977",
+   "week": null,
+   "date_utc": "2027-04-10T04:00Z",
+   "name": "Minnesota Twins at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401893992",
+   "week": null,
+   "date_utc": "2027-04-11T04:00Z",
+   "name": "Minnesota Twins at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "9",
+   "away": "MIN",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894016",
+   "week": null,
+   "date_utc": "2027-04-13T04:00Z",
+   "name": "Texas Rangers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894031",
+   "week": null,
+   "date_utc": "2027-04-14T04:00Z",
+   "name": "Texas Rangers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894046",
+   "week": null,
+   "date_utc": "2027-04-15T04:00Z",
+   "name": "Texas Rangers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "13",
+   "away": "TEX",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894051",
+   "week": null,
+   "date_utc": "2027-04-16T04:00Z",
+   "name": "Cincinnati Reds at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894066",
+   "week": null,
+   "date_utc": "2027-04-17T04:00Z",
+   "name": "Cincinnati Reds at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894081",
+   "week": null,
+   "date_utc": "2027-04-18T04:00Z",
+   "name": "Cincinnati Reds at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894094",
+   "week": null,
+   "date_utc": "2027-04-19T04:00Z",
+   "name": "Cincinnati Reds at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894103",
+   "week": null,
+   "date_utc": "2027-04-20T04:00Z",
+   "name": "Cincinnati Reds at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894118",
+   "week": null,
+   "date_utc": "2027-04-21T04:00Z",
+   "name": "Cincinnati Reds at Miami Marlins",
+   "home_id": "28",
+   "home": "MIA",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "loanDepot park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894153",
+   "week": null,
+   "date_utc": "2027-04-23T04:00Z",
+   "name": "San Francisco Giants at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894168",
+   "week": null,
+   "date_utc": "2027-04-24T04:00Z",
+   "name": "San Francisco Giants at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894183",
+   "week": null,
+   "date_utc": "2027-04-25T04:00Z",
+   "name": "San Francisco Giants at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "26",
+   "away": "SF",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894191",
+   "week": null,
+   "date_utc": "2027-04-26T04:00Z",
+   "name": "Miami Marlins at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894204",
+   "week": null,
+   "date_utc": "2027-04-27T04:00Z",
+   "name": "Miami Marlins at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894219",
+   "week": null,
+   "date_utc": "2027-04-28T04:00Z",
+   "name": "Miami Marlins at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "28",
+   "away": "MIA",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894237",
+   "week": null,
+   "date_utc": "2027-04-30T04:00Z",
+   "name": "Cincinnati Reds at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894252",
+   "week": null,
+   "date_utc": "2027-05-01T04:00Z",
+   "name": "Cincinnati Reds at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894267",
+   "week": null,
+   "date_utc": "2027-05-02T04:00Z",
+   "name": "Cincinnati Reds at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894280",
+   "week": null,
+   "date_utc": "2027-05-03T04:00Z",
+   "name": "Cincinnati Reds at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894293",
+   "week": null,
+   "date_utc": "2027-05-04T04:00Z",
+   "name": "Cincinnati Reds at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894308",
+   "week": null,
+   "date_utc": "2027-05-05T04:00Z",
+   "name": "Cincinnati Reds at Kansas City Royals",
+   "home_id": "7",
+   "home": "KC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Kauffman Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894322",
+   "week": null,
+   "date_utc": "2027-05-06T04:00Z",
+   "name": "Colorado Rockies at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894335",
+   "week": null,
+   "date_utc": "2027-05-07T04:00Z",
+   "name": "Colorado Rockies at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894350",
+   "week": null,
+   "date_utc": "2027-05-08T04:00Z",
+   "name": "Colorado Rockies at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894365",
+   "week": null,
+   "date_utc": "2027-05-09T04:00Z",
+   "name": "Colorado Rockies at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "27",
+   "away": "COL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894381",
+   "week": null,
+   "date_utc": "2027-05-11T04:00Z",
+   "name": "Arizona Diamondbacks at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894396",
+   "week": null,
+   "date_utc": "2027-05-12T04:00Z",
+   "name": "Arizona Diamondbacks at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894411",
+   "week": null,
+   "date_utc": "2027-05-13T04:00Z",
+   "name": "Arizona Diamondbacks at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "29",
+   "away": "ARI",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894427",
+   "week": null,
+   "date_utc": "2027-05-14T04:00Z",
+   "name": "Cincinnati Reds at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894442",
+   "week": null,
+   "date_utc": "2027-05-15T04:00Z",
+   "name": "Cincinnati Reds at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894457",
+   "week": null,
+   "date_utc": "2027-05-16T04:00Z",
+   "name": "Cincinnati Reds at San Diego Padres",
+   "home_id": "25",
+   "home": "SD",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Petco Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894470",
+   "week": null,
+   "date_utc": "2027-05-17T04:00Z",
+   "name": "Cincinnati Reds at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894481",
+   "week": null,
+   "date_utc": "2027-05-18T04:00Z",
+   "name": "Cincinnati Reds at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894496",
+   "week": null,
+   "date_utc": "2027-05-19T04:00Z",
+   "name": "Cincinnati Reds at Los Angeles Dodgers",
+   "home_id": "19",
+   "home": "LAD",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Dodger Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894530",
+   "week": null,
+   "date_utc": "2027-05-21T04:00Z",
+   "name": "Toronto Blue Jays at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894545",
+   "week": null,
+   "date_utc": "2027-05-22T04:00Z",
+   "name": "Toronto Blue Jays at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894560",
+   "week": null,
+   "date_utc": "2027-05-23T04:00Z",
+   "name": "Toronto Blue Jays at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "14",
+   "away": "TOR",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894580",
+   "week": null,
+   "date_utc": "2027-05-25T04:00Z",
+   "name": "Milwaukee Brewers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894595",
+   "week": null,
+   "date_utc": "2027-05-26T04:00Z",
+   "name": "Milwaukee Brewers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894604",
+   "week": null,
+   "date_utc": "2027-05-27T04:00Z",
+   "name": "Milwaukee Brewers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894613",
+   "week": null,
+   "date_utc": "2027-05-28T04:00Z",
+   "name": "Cincinnati Reds at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894628",
+   "week": null,
+   "date_utc": "2027-05-29T04:00Z",
+   "name": "Cincinnati Reds at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894643",
+   "week": null,
+   "date_utc": "2027-05-30T04:00Z",
+   "name": "Cincinnati Reds at San Francisco Giants",
+   "home_id": "26",
+   "home": "SF",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Oracle Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894656",
+   "week": null,
+   "date_utc": "2027-05-31T04:00Z",
+   "name": "Cincinnati Reds at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894671",
+   "week": null,
+   "date_utc": "2027-06-01T04:00Z",
+   "name": "Cincinnati Reds at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894686",
+   "week": null,
+   "date_utc": "2027-06-02T04:00Z",
+   "name": "Cincinnati Reds at Arizona Diamondbacks",
+   "home_id": "29",
+   "home": "ARI",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Chase Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894699",
+   "week": null,
+   "date_utc": "2027-06-03T04:00Z",
+   "name": "Cincinnati Reds at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Las Vegas Ballpark",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894705",
+   "week": null,
+   "date_utc": "2027-06-04T04:00Z",
+   "name": "Cincinnati Reds at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Las Vegas Ballpark",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894720",
+   "week": null,
+   "date_utc": "2027-06-05T04:00Z",
+   "name": "Cincinnati Reds at Athletics Athletics",
+   "home_id": "11",
+   "home": "ATH",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Las Vegas Ballpark",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894749",
+   "week": null,
+   "date_utc": "2027-06-07T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894762",
+   "week": null,
+   "date_utc": "2027-06-08T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894777",
+   "week": null,
+   "date_utc": "2027-06-09T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894807",
+   "week": null,
+   "date_utc": "2027-06-11T04:00Z",
+   "name": "Seattle Mariners at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894822",
+   "week": null,
+   "date_utc": "2027-06-12T04:00Z",
+   "name": "Seattle Mariners at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894837",
+   "week": null,
+   "date_utc": "2027-06-13T04:00Z",
+   "name": "Seattle Mariners at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "12",
+   "away": "SEA",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894842",
+   "week": null,
+   "date_utc": "2027-06-14T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894855",
+   "week": null,
+   "date_utc": "2027-06-15T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894870",
+   "week": null,
+   "date_utc": "2027-06-16T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894893",
+   "week": null,
+   "date_utc": "2027-06-18T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894908",
+   "week": null,
+   "date_utc": "2027-06-19T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894923",
+   "week": null,
+   "date_utc": "2027-06-20T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894937",
+   "week": null,
+   "date_utc": "2027-06-21T04:00Z",
+   "name": "Cincinnati Reds at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894950",
+   "week": null,
+   "date_utc": "2027-06-22T04:00Z",
+   "name": "Cincinnati Reds at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894964",
+   "week": null,
+   "date_utc": "2027-06-23T04:00Z",
+   "name": "Cincinnati Reds at Los Angeles Angels",
+   "home_id": "3",
+   "home": "LAA",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Angel Stadium",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894983",
+   "week": null,
+   "date_utc": "2027-06-25T04:00Z",
+   "name": "Atlanta Braves at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401894998",
+   "week": null,
+   "date_utc": "2027-06-26T04:00Z",
+   "name": "Atlanta Braves at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895013",
+   "week": null,
+   "date_utc": "2027-06-27T04:00Z",
+   "name": "Atlanta Braves at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "15",
+   "away": "ATL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895039",
+   "week": null,
+   "date_utc": "2027-06-29T04:00Z",
+   "name": "Chicago White Sox at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895054",
+   "week": null,
+   "date_utc": "2027-06-30T04:00Z",
+   "name": "Chicago White Sox at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895068",
+   "week": null,
+   "date_utc": "2027-07-01T04:00Z",
+   "name": "Chicago White Sox at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "4",
+   "away": "CHW",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895084",
+   "week": null,
+   "date_utc": "2027-07-02T04:00Z",
+   "name": "Milwaukee Brewers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895099",
+   "week": null,
+   "date_utc": "2027-07-03T04:00Z",
+   "name": "Milwaukee Brewers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895114",
+   "week": null,
+   "date_utc": "2027-07-04T04:00Z",
+   "name": "Milwaukee Brewers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895124",
+   "week": null,
+   "date_utc": "2027-07-05T04:00Z",
+   "name": "Milwaukee Brewers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "8",
+   "away": "MIL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895132",
+   "week": null,
+   "date_utc": "2027-07-06T04:00Z",
+   "name": "Cincinnati Reds at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895147",
+   "week": null,
+   "date_utc": "2027-07-07T04:00Z",
+   "name": "Cincinnati Reds at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895162",
+   "week": null,
+   "date_utc": "2027-07-08T04:00Z",
+   "name": "Cincinnati Reds at Houston Astros",
+   "home_id": "18",
+   "home": "HOU",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Daikin Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895176",
+   "week": null,
+   "date_utc": "2027-07-09T04:00Z",
+   "name": "Cincinnati Reds at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895191",
+   "week": null,
+   "date_utc": "2027-07-10T04:00Z",
+   "name": "Cincinnati Reds at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895207",
+   "week": null,
+   "date_utc": "2027-07-11T04:00Z",
+   "name": "Cincinnati Reds at Atlanta Braves",
+   "home_id": "15",
+   "home": "ATL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Truist Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895222",
+   "week": null,
+   "date_utc": "2027-07-16T04:00Z",
+   "name": "Cleveland Guardians at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895237",
+   "week": null,
+   "date_utc": "2027-07-17T04:00Z",
+   "name": "Cleveland Guardians at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895252",
+   "week": null,
+   "date_utc": "2027-07-18T04:00Z",
+   "name": "Cleveland Guardians at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "5",
+   "away": "CLE",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895276",
+   "week": null,
+   "date_utc": "2027-07-19T04:00Z",
+   "name": "Tampa Bay Rays at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895291",
+   "week": null,
+   "date_utc": "2027-07-20T04:00Z",
+   "name": "Tampa Bay Rays at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895306",
+   "week": null,
+   "date_utc": "2027-07-21T04:00Z",
+   "name": "Tampa Bay Rays at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "30",
+   "away": "TB",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895320",
+   "week": null,
+   "date_utc": "2027-07-23T04:00Z",
+   "name": "Cincinnati Reds at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895335",
+   "week": null,
+   "date_utc": "2027-07-24T04:00Z",
+   "name": "Cincinnati Reds at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895350",
+   "week": null,
+   "date_utc": "2027-07-25T04:00Z",
+   "name": "Cincinnati Reds at Detroit Tigers",
+   "home_id": "6",
+   "home": "DET",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Comerica Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895362",
+   "week": null,
+   "date_utc": "2027-07-26T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895376",
+   "week": null,
+   "date_utc": "2027-07-27T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895391",
+   "week": null,
+   "date_utc": "2027-07-28T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895406",
+   "week": null,
+   "date_utc": "2027-07-29T04:00Z",
+   "name": "Cincinnati Reds at St. Louis Cardinals",
+   "home_id": "24",
+   "home": "STL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Busch Stadium",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895426",
+   "week": null,
+   "date_utc": "2027-07-30T04:00Z",
+   "name": "Washington Nationals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895441",
+   "week": null,
+   "date_utc": "2027-07-31T04:00Z",
+   "name": "Washington Nationals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895456",
+   "week": null,
+   "date_utc": "2027-08-01T04:00Z",
+   "name": "Washington Nationals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "20",
+   "away": "WSH",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895458",
+   "week": null,
+   "date_utc": "2027-08-02T04:00Z",
+   "name": "New York Mets at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895470",
+   "week": null,
+   "date_utc": "2027-08-03T04:00Z",
+   "name": "New York Mets at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895485",
+   "week": null,
+   "date_utc": "2027-08-04T04:00Z",
+   "name": "New York Mets at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "21",
+   "away": "NYM",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895506",
+   "week": null,
+   "date_utc": "2027-08-06T04:00Z",
+   "name": "Cincinnati Reds at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895521",
+   "week": null,
+   "date_utc": "2027-08-07T04:00Z",
+   "name": "Cincinnati Reds at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895536",
+   "week": null,
+   "date_utc": "2027-08-08T04:00Z",
+   "name": "Cincinnati Reds at Milwaukee Brewers",
+   "home_id": "8",
+   "home": "MIL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "American Family Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895552",
+   "week": null,
+   "date_utc": "2027-08-09T04:00Z",
+   "name": "Cincinnati Reds at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895565",
+   "week": null,
+   "date_utc": "2027-08-10T04:00Z",
+   "name": "Cincinnati Reds at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895580",
+   "week": null,
+   "date_utc": "2027-08-11T04:00Z",
+   "name": "Cincinnati Reds at Pittsburgh Pirates",
+   "home_id": "23",
+   "home": "PIT",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "PNC Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895602",
+   "week": null,
+   "date_utc": "2027-08-13T04:00Z",
+   "name": "New York Yankees at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895617",
+   "week": null,
+   "date_utc": "2027-08-14T04:00Z",
+   "name": "New York Yankees at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895632",
+   "week": null,
+   "date_utc": "2027-08-15T04:00Z",
+   "name": "New York Yankees at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "10",
+   "away": "NYY",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895647",
+   "week": null,
+   "date_utc": "2027-08-16T04:00Z",
+   "name": "Pittsburgh Pirates at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895660",
+   "week": null,
+   "date_utc": "2027-08-17T04:00Z",
+   "name": "Pittsburgh Pirates at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895675",
+   "week": null,
+   "date_utc": "2027-08-18T04:00Z",
+   "name": "Pittsburgh Pirates at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895685",
+   "week": null,
+   "date_utc": "2027-08-19T04:00Z",
+   "name": "Pittsburgh Pirates at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "23",
+   "away": "PIT",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895693",
+   "week": null,
+   "date_utc": "2027-08-20T04:00Z",
+   "name": "Cincinnati Reds at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895708",
+   "week": null,
+   "date_utc": "2027-08-21T04:00Z",
+   "name": "Cincinnati Reds at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895723",
+   "week": null,
+   "date_utc": "2027-08-22T04:00Z",
+   "name": "Cincinnati Reds at Philadelphia Phillies",
+   "home_id": "22",
+   "home": "PHI",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Citizens Bank Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895737",
+   "week": null,
+   "date_utc": "2027-08-23T04:00Z",
+   "name": "Los Angeles Dodgers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895750",
+   "week": null,
+   "date_utc": "2027-08-24T04:00Z",
+   "name": "Los Angeles Dodgers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895765",
+   "week": null,
+   "date_utc": "2027-08-25T04:00Z",
+   "name": "Los Angeles Dodgers at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "19",
+   "away": "LAD",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895792",
+   "week": null,
+   "date_utc": "2027-08-27T04:00Z",
+   "name": "San Diego Padres at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895807",
+   "week": null,
+   "date_utc": "2027-08-28T04:00Z",
+   "name": "San Diego Padres at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895822",
+   "week": null,
+   "date_utc": "2027-08-29T04:00Z",
+   "name": "San Diego Padres at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "25",
+   "away": "SD",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895828",
+   "week": null,
+   "date_utc": "2027-08-30T04:00Z",
+   "name": "Cincinnati Reds at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895839",
+   "week": null,
+   "date_utc": "2027-08-31T04:00Z",
+   "name": "Cincinnati Reds at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895854",
+   "week": null,
+   "date_utc": "2027-09-01T04:00Z",
+   "name": "Cincinnati Reds at Washington Nationals",
+   "home_id": "20",
+   "home": "WSH",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Nationals Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895876",
+   "week": null,
+   "date_utc": "2027-09-03T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895891",
+   "week": null,
+   "date_utc": "2027-09-04T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895906",
+   "week": null,
+   "date_utc": "2027-09-05T04:00Z",
+   "name": "Chicago Cubs at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "16",
+   "away": "CHC",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895919",
+   "week": null,
+   "date_utc": "2027-09-06T04:00Z",
+   "name": "Cincinnati Reds at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895934",
+   "week": null,
+   "date_utc": "2027-09-07T04:00Z",
+   "name": "Cincinnati Reds at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895949",
+   "week": null,
+   "date_utc": "2027-09-08T04:00Z",
+   "name": "Cincinnati Reds at Colorado Rockies",
+   "home_id": "27",
+   "home": "COL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Coors Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895962",
+   "week": null,
+   "date_utc": "2027-09-09T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895966",
+   "week": null,
+   "date_utc": "2027-09-10T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895981",
+   "week": null,
+   "date_utc": "2027-09-11T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401895996",
+   "week": null,
+   "date_utc": "2027-09-12T04:00Z",
+   "name": "Cincinnati Reds at Chicago Cubs",
+   "home_id": "16",
+   "home": "CHC",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Wrigley Field",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896027",
+   "week": null,
+   "date_utc": "2027-09-14T04:00Z",
+   "name": "Philadelphia Phillies at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896042",
+   "week": null,
+   "date_utc": "2027-09-15T04:00Z",
+   "name": "Philadelphia Phillies at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896057",
+   "week": null,
+   "date_utc": "2027-09-16T04:00Z",
+   "name": "Philadelphia Phillies at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "22",
+   "away": "PHI",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896072",
+   "week": null,
+   "date_utc": "2027-09-17T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896087",
+   "week": null,
+   "date_utc": "2027-09-18T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896102",
+   "week": null,
+   "date_utc": "2027-09-19T04:00Z",
+   "name": "St. Louis Cardinals at Cincinnati Reds",
+   "home_id": "17",
+   "home": "CIN",
+   "away_id": "24",
+   "away": "STL",
+   "venue": "Great American Ball Park",
+   "neutral": false,
+   "conference_game": true,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896108",
+   "week": null,
+   "date_utc": "2027-09-21T04:00Z",
+   "name": "Cincinnati Reds at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896123",
+   "week": null,
+   "date_utc": "2027-09-22T04:00Z",
+   "name": "Cincinnati Reds at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896138",
+   "week": null,
+   "date_utc": "2027-09-23T04:00Z",
+   "name": "Cincinnati Reds at Baltimore Orioles",
+   "home_id": "1",
+   "home": "BAL",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Oriole Park at Camden Yards",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896151",
+   "week": null,
+   "date_utc": "2027-09-24T04:00Z",
+   "name": "Cincinnati Reds at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896166",
+   "week": null,
+   "date_utc": "2027-09-25T04:00Z",
+   "name": "Cincinnati Reds at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  },
+  {
+   "event_id": "401896181",
+   "week": null,
+   "date_utc": "2027-09-26T04:00Z",
+   "name": "Cincinnati Reds at Cleveland Guardians",
+   "home_id": "5",
+   "home": "CLE",
+   "away_id": "17",
+   "away": "CIN",
+   "venue": "Progressive Field",
+   "neutral": false,
+   "conference_game": false,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MLB.TV"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

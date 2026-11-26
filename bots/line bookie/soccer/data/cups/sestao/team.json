@@ -1,0 +1,653 @@
+{
+ "team_key": "sestao",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Sestao",
+ "abbrev": "SES",
+ "espn_team_id": "6856",
+ "domestic_league": null,
+ "squad": [
+  {
+   "name": "Ander Iru",
+   "slug": "ander_iru",
+   "espn_player_id": "301427",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ibon Urrosolo Elgorriaga",
+   "slug": "ibon_urrosolo_elgorriaga",
+   "espn_player_id": "3133836",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Markel Etxeberria",
+   "slug": "markel_etxeberria",
+   "espn_player_id": "177287",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Andoni Ugarte",
+   "slug": "andoni_ugarte",
+   "espn_player_id": "290409",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Jon Rojo",
+   "slug": "jon_rojo",
+   "espn_player_id": "331886",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Gonzalez",
+   "slug": "carlos_gonzalez",
+   "espn_player_id": "353801",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gaizka Argente",
+   "slug": "gaizka_argente",
+   "espn_player_id": "354269",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Anton Efremov",
+   "slug": "anton_efremov",
+   "espn_player_id": "367327",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Markel Peral",
+   "slug": "markel_peral",
+   "espn_player_id": "401962",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Josemi Castañeda",
+   "slug": "josemi_castaneda",
+   "espn_player_id": "250637",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eneko Delgado",
+   "slug": "eneko_delgado",
+   "espn_player_id": "331754",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Gonzalo Zorrilla",
+   "slug": "gonzalo_zorrilla",
+   "espn_player_id": "354267",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Laka",
+   "slug": "ander_laka",
+   "espn_player_id": "375772",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Iñaki Saenz De Viteri Barrado",
+   "slug": "inaki_saenz_de_viteri_barrado",
+   "espn_player_id": "3127508",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Issa Adama Boiro Balde",
+   "slug": "issa_adama_boiro_balde",
+   "espn_player_id": "3132934",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Mikel Zearreta Calvo",
+   "slug": "mikel_zearreta_calvo",
+   "espn_player_id": "3137679",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Paulino Miguélez",
+   "slug": "paulino_miguelez",
+   "espn_player_id": "307912",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Adrián Carrión",
+   "slug": "adrian_carrion",
+   "espn_player_id": "331695",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Castillo",
+   "slug": "ander_castillo",
+   "espn_player_id": "412987",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Andoni Arzak Idigoras",
+   "slug": "andoni_arzak_idigoras",
+   "espn_player_id": "3133519",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Velado Sierra",
+   "slug": "ander_velado_sierra",
+   "espn_player_id": "3134703",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ieltxu García Terreros",
+   "slug": "ieltxu_garcia_terreros",
+   "espn_player_id": "3134706",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ander Bengoetxea Uriarte",
+   "slug": "ander_bengoetxea_uriarte",
+   "espn_player_id": "3138841",
+   "current_team": "sestao",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Ander Iru",
+   "position": "G"
+  },
+  {
+   "name": "Ibon Urrosolo Elgorriaga",
+   "position": "G"
+  },
+  {
+   "name": "Markel Etxeberria",
+   "position": "D"
+  },
+  {
+   "name": "Andoni Ugarte",
+   "position": "D"
+  },
+  {
+   "name": "Jon Rojo",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Gonzalez",
+   "position": "D"
+  },
+  {
+   "name": "Gaizka Argente",
+   "position": "D"
+  },
+  {
+   "name": "Anton Efremov",
+   "position": "D"
+  },
+  {
+   "name": "Markel Peral",
+   "position": "D"
+  },
+  {
+   "name": "Josemi Castañeda",
+   "position": "M"
+  },
+  {
+   "name": "Eneko Delgado",
+   "position": "M"
+  },
+  {
+   "name": "Gonzalo Zorrilla",
+   "position": "M"
+  },
+  {
+   "name": "Ander Laka",
+   "position": "M"
+  },
+  {
+   "name": "Iñaki Saenz De Viteri Barrado",
+   "position": "M"
+  },
+  {
+   "name": "Issa Adama Boiro Balde",
+   "position": "M"
+  },
+  {
+   "name": "Mikel Zearreta Calvo",
+   "position": "M"
+  },
+  {
+   "name": "Paulino Miguélez",
+   "position": "F"
+  },
+  {
+   "name": "Adrián Carrión",
+   "position": "F"
+  },
+  {
+   "name": "Ander Castillo",
+   "position": "F"
+  },
+  {
+   "name": "Andoni Arzak Idigoras",
+   "position": "F"
+  },
+  {
+   "name": "Ander Velado Sierra",
+   "position": "F"
+  },
+  {
+   "name": "Ieltxu García Terreros",
+   "position": "F"
+  },
+  {
+   "name": "Ander Bengoetxea Uriarte",
+   "position": "F"
+  }
+ ],
+ "roster_size": 23,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.5353,
+  "def": 1.8682,
+  "source": "tier prior (tier 5)",
+  "form": null,
+  "name": "Sestao",
+  "built": "2026-10-26T17:16:23.372606-04:00"
+ },
+ "key_players": [
+  "Markel Etxeberria",
+  "Andoni Ugarte",
+  "Jon Rojo"
+ ],
+ "keeper": "Ander Iru",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:24.404216-04:00"
+}

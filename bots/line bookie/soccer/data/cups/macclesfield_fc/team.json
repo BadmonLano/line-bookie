@@ -1,0 +1,761 @@
+{
+ "team_key": "macclesfield_fc",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Macclesfield FC",
+ "abbrev": "MFC",
+ "espn_team_id": "131494",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Christian Dibble",
+   "slug": "christian_dibble",
+   "espn_player_id": "174379",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Paul Cooper",
+   "slug": "paul_cooper",
+   "espn_player_id": "350653",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Oliver Riva",
+   "slug": "oliver_riva",
+   "espn_player_id": "377153",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Tom Wilson",
+   "slug": "tom_wilson",
+   "espn_player_id": "179098",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Cameron Borthwick-Jackson",
+   "slug": "cameron_borthwick_jackson",
+   "espn_player_id": "194110",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Sam Heathcote",
+   "slug": "sam_heathcote",
+   "espn_player_id": "224663",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke Matheson",
+   "slug": "luke_matheson",
+   "espn_player_id": "279767",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ed Elewa-Ikpakwu",
+   "slug": "ed_elewa_ikpakwu",
+   "espn_player_id": "282273",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Brandon Lee",
+   "slug": "brandon_lee",
+   "espn_player_id": "284256",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Lincoln Mcfayden",
+   "slug": "lincoln_mcfayden",
+   "espn_player_id": "324618",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luis Lacey",
+   "slug": "luis_lacey",
+   "espn_player_id": "394202",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Ammar Dyer",
+   "slug": "ammar_dyer",
+   "espn_player_id": "412536",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Hassan Ayub",
+   "slug": "hassan_ayub",
+   "espn_player_id": "3117238",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "George Wilson",
+   "slug": "george_wilson",
+   "espn_player_id": "153125",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Josh Kay",
+   "slug": "josh_kay",
+   "espn_player_id": "207590",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Elliot Osborne",
+   "slug": "elliot_osborne",
+   "espn_player_id": "239171",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Finley Shrimpton",
+   "slug": "finley_shrimpton",
+   "espn_player_id": "305904",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Theo Chapman",
+   "slug": "theo_chapman",
+   "espn_player_id": "355132",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Matthew Apter",
+   "slug": "matthew_apter",
+   "espn_player_id": "355148",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Luke Duffy",
+   "slug": "luke_duffy",
+   "espn_player_id": "412493",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Paul Dawson",
+   "slug": "paul_dawson",
+   "espn_player_id": "412497",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Carlos Dos Santos",
+   "slug": "carlos_dos_santos",
+   "espn_player_id": "412527",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Daniel Elliott",
+   "slug": "daniel_elliott",
+   "espn_player_id": "256250",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Berat Ustabasi",
+   "slug": "berat_ustabasi",
+   "espn_player_id": "263605",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 32,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Adan George",
+   "slug": "adan_george",
+   "espn_player_id": "306523",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Veron Finidi Parny",
+   "slug": "veron_finidi_parny",
+   "espn_player_id": "3104624",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  },
+  {
+   "name": "Finley William Foote",
+   "slug": "finley_william_foote",
+   "espn_player_id": "3128342",
+   "current_team": "macclesfield_fc",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_eng.fa",
+    "season_display": "2026-27 English FA Cup"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Christian Dibble",
+   "position": "G"
+  },
+  {
+   "name": "Paul Cooper",
+   "position": "G"
+  },
+  {
+   "name": "Oliver Riva",
+   "position": "G"
+  },
+  {
+   "name": "Tom Wilson",
+   "position": "D"
+  },
+  {
+   "name": "Cameron Borthwick-Jackson",
+   "position": "D"
+  },
+  {
+   "name": "Sam Heathcote",
+   "position": "D"
+  },
+  {
+   "name": "Luke Matheson",
+   "position": "D"
+  },
+  {
+   "name": "Ed Elewa-Ikpakwu",
+   "position": "D"
+  },
+  {
+   "name": "Brandon Lee",
+   "position": "D"
+  },
+  {
+   "name": "Lincoln Mcfayden",
+   "position": "D"
+  },
+  {
+   "name": "Luis Lacey",
+   "position": "D"
+  },
+  {
+   "name": "Ammar Dyer",
+   "position": "D"
+  },
+  {
+   "name": "Hassan Ayub",
+   "position": "D"
+  },
+  {
+   "name": "George Wilson",
+   "position": "M"
+  },
+  {
+   "name": "Josh Kay",
+   "position": "M"
+  },
+  {
+   "name": "Elliot Osborne",
+   "position": "M"
+  },
+  {
+   "name": "Finley Shrimpton",
+   "position": "M"
+  },
+  {
+   "name": "Theo Chapman",
+   "position": "M"
+  },
+  {
+   "name": "Matthew Apter",
+   "position": "M"
+  },
+  {
+   "name": "Luke Duffy",
+   "position": "M"
+  },
+  {
+   "name": "Paul Dawson",
+   "position": "M"
+  },
+  {
+   "name": "Carlos Dos Santos",
+   "position": "M"
+  },
+  {
+   "name": "Daniel Elliott",
+   "position": "F"
+  },
+  {
+   "name": "Berat Ustabasi",
+   "position": "F"
+  },
+  {
+   "name": "Adan George",
+   "position": "F"
+  },
+  {
+   "name": "Veron Finidi Parny",
+   "position": "F"
+  },
+  {
+   "name": "Finley William Foote",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4578,
+  "def": 2.1842,
+  "source": "tier prior (tier 5) + 4 results",
+  "form": "WWWL",
+  "name": "Macclesfield FC",
+  "built": "2026-10-26T17:21:05.059094-04:00"
+ },
+ "key_players": [
+  "Tom Wilson",
+  "Cameron Borthwick-Jackson",
+  "Sam Heathcote"
+ ],
+ "keeper": "Christian Dibble",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:21:06.759403-04:00"
+}

@@ -1,0 +1,1266 @@
+{
+ "team_key": "jagiellonia_bialystok",
+ "league": "europe",
+ "tier": "light",
+ "display_name": "Jagiellonia Bialystok",
+ "abbrev": "JAG",
+ "espn_team_id": "11505",
+ "espn_slug": "uefa.jagiellonia_bialystok",
+ "domestic_league": null,
+ "domestic_league_name": "UEFA Europa League",
+ "comps": [
+  "UEL"
+ ],
+ "squad": [
+  {
+   "name": "Slawomir Abramowicz",
+   "slug": "slawomir_abramowicz",
+   "espn_player_id": "364679",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "50",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 7.0,
+    "saves": 16.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Adrian Damasiewicz",
+   "slug": "adrian_damasiewicz",
+   "espn_player_id": "407468",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "66",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Jakub Rabiczko",
+   "slug": "jakub_rabiczko",
+   "espn_player_id": "407692",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "67",
+   "age": 18,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Michał Perchel",
+   "slug": "micha_perchel",
+   "espn_player_id": "3100054",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Apostolos Konstantopoulos",
+   "slug": "apostolos_konstantopoulos",
+   "espn_player_id": "303927",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "44",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Dusan Stojinovic",
+   "slug": "dusan_stojinovic",
+   "espn_player_id": "305431",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Bernardo Vital",
+   "slug": "bernardo_vital",
+   "espn_player_id": "321360",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Rodrigo Conceição",
+   "slug": "rodrigo_conceicao",
+   "espn_player_id": "323813",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 7.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Bartlomiej Wdowik",
+   "slug": "bartlomiej_wdowik",
+   "espn_player_id": "341444",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Yuki Kobayashi",
+   "slug": "yuki_kobayashi",
+   "espn_player_id": "346925",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Cezary Polak",
+   "slug": "cezary_polak",
+   "espn_player_id": "382108",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Guilherme Montoia",
+   "slug": "guilherme_montoia",
+   "espn_player_id": "382780",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 6.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Bartlomiej Krasiewicz",
+   "slug": "bartlomiej_krasiewicz",
+   "espn_player_id": "387768",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "61",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 0.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 0.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Norbert Wojtuszek",
+   "slug": "norbert_wojtuszek",
+   "espn_player_id": "399460",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Szymon Pankiewicz",
+   "slug": "szymon_pankiewicz",
+   "espn_player_id": "422185",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "62",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Olaf Pankiewicz",
+   "slug": "olaf_pankiewicz",
+   "espn_player_id": "3115028",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "63",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Jesus Imaz",
+   "slug": "jesus_imaz",
+   "espn_player_id": "207720",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 1.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Taras Romanczuk",
+   "slug": "taras_romanczuk",
+   "espn_player_id": "220849",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 2.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Kamil Jozwiak",
+   "slug": "kamil_jozwiak",
+   "espn_player_id": "235672",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "72",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Sergio Lozano",
+   "slug": "sergio_lozano",
+   "espn_player_id": "268751",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Hampus Finndell",
+   "slug": "hampus_finndell",
+   "espn_player_id": "272148",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 2.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Anders Klynge",
+   "slug": "anders_klynge",
+   "espn_player_id": "303934",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 2.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Ousmane Sow",
+   "slug": "ousmane_sow",
+   "espn_player_id": "345447",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "30",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Dawid Drachal",
+   "slug": "dawid_drachal",
+   "espn_player_id": "363718",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Kajetan Szmyt",
+   "slug": "kajetan_szmyt",
+   "espn_player_id": "370144",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 1.0,
+    "assists": 0.0,
+    "shots": 4.0,
+    "shots_on_target": 2.0,
+    "goals_conceded": 4.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Eryk Kozlowski",
+   "slug": "eryk_kozlowski",
+   "espn_player_id": "392560",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "85",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 2.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Maciej Kuczynski",
+   "slug": "maciej_kuczynski",
+   "espn_player_id": "415433",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "90",
+   "age": 19,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Zachary Zalewski",
+   "slug": "zachary_zalewski",
+   "espn_player_id": "418400",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "80",
+   "age": 17,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Paweł Pakieła",
+   "slug": "pawe_pakiea",
+   "espn_player_id": "3115026",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "59",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Jakub Kucharski",
+   "slug": "jakub_kucharski",
+   "espn_player_id": "3123705",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Aleksandar Cirkovic",
+   "slug": "aleksandar_cirkovic",
+   "espn_player_id": "296557",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "32",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 1.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 3.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Nik Prelec",
+   "slug": "nik_prelec",
+   "espn_player_id": "307060",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "99",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 3.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 1.0,
+    "shots": 4.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 5.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Youssuf Sylla",
+   "slug": "youssuf_sylla",
+   "espn_player_id": "312714",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 1.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 0.0,
+    "shots_on_target": 0.0,
+    "goals_conceded": 1.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Jeremy Agbonifo",
+   "slug": "jeremy_agbonifo",
+   "espn_player_id": "381082",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "appearances": 4.0,
+    "yellow_cards": 0.0,
+    "red_cards": 0.0,
+    "goals": 0.0,
+    "assists": 0.0,
+    "shots": 3.0,
+    "shots_on_target": 1.0,
+    "goals_conceded": 2.0,
+    "saves": 0.0,
+    "shots_faced": 0.0,
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Dimitris Rallis",
+   "slug": "dimitris_rallis",
+   "espn_player_id": "388725",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  },
+  {
+   "name": "Maksim Kononov",
+   "slug": "maksim_kononov",
+   "espn_player_id": "3115027",
+   "current_team": "jagiellonia_bialystok",
+   "league": "europe",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "65",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_uefa.europa",
+    "season_display": "2026-27 UEFA Europa League"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Slawomir Abramowicz",
+   "position": "G"
+  },
+  {
+   "name": "Adrian Damasiewicz",
+   "position": "G"
+  },
+  {
+   "name": "Jakub Rabiczko",
+   "position": "G"
+  },
+  {
+   "name": "Michał Perchel",
+   "position": "G"
+  },
+  {
+   "name": "Apostolos Konstantopoulos",
+   "position": "D"
+  },
+  {
+   "name": "Dusan Stojinovic",
+   "position": "D"
+  },
+  {
+   "name": "Bernardo Vital",
+   "position": "D"
+  },
+  {
+   "name": "Rodrigo Conceição",
+   "position": "D"
+  },
+  {
+   "name": "Bartlomiej Wdowik",
+   "position": "D"
+  },
+  {
+   "name": "Yuki Kobayashi",
+   "position": "D"
+  },
+  {
+   "name": "Cezary Polak",
+   "position": "D"
+  },
+  {
+   "name": "Guilherme Montoia",
+   "position": "D"
+  },
+  {
+   "name": "Bartlomiej Krasiewicz",
+   "position": "D"
+  },
+  {
+   "name": "Norbert Wojtuszek",
+   "position": "D"
+  },
+  {
+   "name": "Szymon Pankiewicz",
+   "position": "D"
+  },
+  {
+   "name": "Olaf Pankiewicz",
+   "position": "D"
+  },
+  {
+   "name": "Jesus Imaz",
+   "position": "M"
+  },
+  {
+   "name": "Taras Romanczuk",
+   "position": "M"
+  },
+  {
+   "name": "Kamil Jozwiak",
+   "position": "M"
+  },
+  {
+   "name": "Sergio Lozano",
+   "position": "M"
+  },
+  {
+   "name": "Hampus Finndell",
+   "position": "M"
+  },
+  {
+   "name": "Anders Klynge",
+   "position": "M"
+  },
+  {
+   "name": "Ousmane Sow",
+   "position": "M"
+  },
+  {
+   "name": "Dawid Drachal",
+   "position": "M"
+  },
+  {
+   "name": "Kajetan Szmyt",
+   "position": "M"
+  },
+  {
+   "name": "Eryk Kozlowski",
+   "position": "M"
+  },
+  {
+   "name": "Maciej Kuczynski",
+   "position": "M"
+  },
+  {
+   "name": "Zachary Zalewski",
+   "position": "M"
+  },
+  {
+   "name": "Paweł Pakieła",
+   "position": "M"
+  },
+  {
+   "name": "Jakub Kucharski",
+   "position": "M"
+  },
+  {
+   "name": "Aleksandar Cirkovic",
+   "position": "F"
+  },
+  {
+   "name": "Nik Prelec",
+   "position": "F"
+  },
+  {
+   "name": "Youssuf Sylla",
+   "position": "F"
+  },
+  {
+   "name": "Jeremy Agbonifo",
+   "position": "F"
+  },
+  {
+   "name": "Dimitris Rallis",
+   "position": "F"
+  },
+  {
+   "name": "Maksim Kononov",
+   "position": "F"
+  }
+ ],
+ "roster_size": 36,
+ "roster_source": "uefa.europa",
+ "key_players": [
+  "Ousmane Sow",
+  "Kajetan Szmyt",
+  "Rodrigo Conceição"
+ ],
+ "keeper": "Slawomir Abramowicz",
+ "venue": {
+  "stadium": "Stadion Miejski Bialystok",
+  "city": "Bialystok",
+  "country": "Poland",
+  "lat": 53.133,
+  "lon": 23.164,
+  "tz": "Europe/Warsaw",
+  "roof": "open",
+  "surface": "grass",
+  "dims": [
+   105,
+   68
+  ],
+  "coord_source": "open-meteo geocoding (city level)"
+ },
+ "schedule": [],
+ "roster_last_synced": "2026-11-13T00:00:26.146902+00:00",
+ "note": "light tier: ESPN roster + domestic stats; strength from sc_strength (ESPN results, EPL frame)"
+}

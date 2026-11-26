@@ -1,0 +1,761 @@
+{
+ "team_key": "ponferradina",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "Ponferradina",
+ "abbrev": "PON",
+ "espn_team_id": "5463",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Amir Abedzadeh",
+   "slug": "amir_abedzadeh",
+   "espn_player_id": "252262",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "25",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Alexander Domínguez",
+   "slug": "alexander_dominguez",
+   "espn_player_id": "267515",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Álvaro Abajas",
+   "slug": "alvaro_abajas",
+   "espn_player_id": "367963",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "13",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "David Andújar",
+   "slug": "david_andujar",
+   "espn_player_id": "264219",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aleix Roig",
+   "slug": "aleix_roig",
+   "espn_player_id": "306187",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "23",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Emi",
+   "slug": "emi",
+   "espn_player_id": "331976",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "22",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Koke",
+   "slug": "koke",
+   "espn_player_id": "384167",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "24",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Sergio Nieto",
+   "slug": "sergio_nieto",
+   "espn_player_id": "393758",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Aymane Jelbat",
+   "slug": "aymane_jelbat",
+   "espn_player_id": "393764",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Lucas Macazaga",
+   "slug": "lucas_macazaga",
+   "espn_player_id": "402041",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José Luis Aranda",
+   "slug": "jose_luis_aranda",
+   "espn_player_id": "409249",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "14",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Carlos Calderón",
+   "slug": "carlos_calderon",
+   "espn_player_id": "80339",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": 31,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Fede San Emeterio",
+   "slug": "fede_san_emeterio",
+   "espn_player_id": "208010",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Eneko Undabarrena",
+   "slug": "eneko_undabarrena",
+   "espn_player_id": "214705",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": 33,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Arturo Molina",
+   "slug": "arturo_molina",
+   "espn_player_id": "216178",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ntji Tounkara",
+   "slug": "ntji_tounkara",
+   "espn_player_id": "395583",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "16",
+   "age": 21,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Óscar Vacas",
+   "slug": "oscar_vacas",
+   "espn_player_id": "412174",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "15",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Xavier Román Iriarte Álvarez",
+   "slug": "xavier_roman_iriarte_alvarez",
+   "espn_player_id": "3103793",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "César Sánchez Amador",
+   "slug": "cesar_sanchez_amador",
+   "espn_player_id": "3134112",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Borja Valle",
+   "slug": "borja_valle",
+   "espn_player_id": "155700",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 34,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Pablo Muñoz",
+   "slug": "pablo_munoz",
+   "espn_player_id": "282671",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Slavy",
+   "slug": "slavy",
+   "espn_player_id": "329371",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Ange Chibozo",
+   "slug": "ange_chibozo",
+   "espn_player_id": "338469",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Serigne Faye",
+   "slug": "serigne_faye",
+   "espn_player_id": "358357",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "José de León",
+   "slug": "jose_de_leon",
+   "espn_player_id": "359404",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": 22,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Quicala Bari",
+   "slug": "quicala_bari",
+   "espn_player_id": "411958",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  },
+  {
+   "name": "Unai Sabroso Lorenzo",
+   "slug": "unai_sabroso_lorenzo",
+   "espn_player_id": "3100033",
+   "current_team": "ponferradina",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "12",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_esp.copa_del_rey",
+    "season_display": "2026-27 Spanish Copa del Rey"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Amir Abedzadeh",
+   "position": "G"
+  },
+  {
+   "name": "Alexander Domínguez",
+   "position": "G"
+  },
+  {
+   "name": "Álvaro Abajas",
+   "position": "G"
+  },
+  {
+   "name": "David Andújar",
+   "position": "D"
+  },
+  {
+   "name": "Aleix Roig",
+   "position": "D"
+  },
+  {
+   "name": "Emi",
+   "position": "D"
+  },
+  {
+   "name": "Koke",
+   "position": "D"
+  },
+  {
+   "name": "Sergio Nieto",
+   "position": "D"
+  },
+  {
+   "name": "Aymane Jelbat",
+   "position": "D"
+  },
+  {
+   "name": "Lucas Macazaga",
+   "position": "D"
+  },
+  {
+   "name": "José Luis Aranda",
+   "position": "D"
+  },
+  {
+   "name": "Carlos Calderón",
+   "position": "M"
+  },
+  {
+   "name": "Fede San Emeterio",
+   "position": "M"
+  },
+  {
+   "name": "Eneko Undabarrena",
+   "position": "M"
+  },
+  {
+   "name": "Arturo Molina",
+   "position": "M"
+  },
+  {
+   "name": "Ntji Tounkara",
+   "position": "M"
+  },
+  {
+   "name": "Óscar Vacas",
+   "position": "M"
+  },
+  {
+   "name": "Xavier Román Iriarte Álvarez",
+   "position": "M"
+  },
+  {
+   "name": "César Sánchez Amador",
+   "position": "M"
+  },
+  {
+   "name": "Borja Valle",
+   "position": "F"
+  },
+  {
+   "name": "Pablo Muñoz",
+   "position": "F"
+  },
+  {
+   "name": "Slavy",
+   "position": "F"
+  },
+  {
+   "name": "Ange Chibozo",
+   "position": "F"
+  },
+  {
+   "name": "Serigne Faye",
+   "position": "F"
+  },
+  {
+   "name": "José de León",
+   "position": "F"
+  },
+  {
+   "name": "Quicala Bari",
+   "position": "F"
+  },
+  {
+   "name": "Unai Sabroso Lorenzo",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4366,
+  "def": 2.2907,
+  "source": "tier prior (tier 5) + 3 results",
+  "form": "LWL",
+  "name": "Ponferradina",
+  "built": "2026-10-26T17:16:41.481282-04:00"
+ },
+ "key_players": [
+  "David Andújar",
+  "Aleix Roig",
+  "Emi"
+ ],
+ "keeper": "Amir Abedzadeh",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-10-26T17:16:42.639481-04:00"
+}

@@ -1,0 +1,761 @@
+{
+ "team_key": "es_thaon",
+ "league": "cups",
+ "tier": "quick",
+ "display_name": "ES Thaon",
+ "abbrev": "EST",
+ "espn_team_id": "21303",
+ "domestic_league": "cup-only",
+ "squad": [
+  {
+   "name": "Raphael Rodriguez",
+   "slug": "raphael_rodriguez",
+   "espn_player_id": "333008",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "1",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Lou Alexandre",
+   "slug": "lou_alexandre",
+   "espn_player_id": "416254",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "30",
+   "age": 20,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Jibril Filali",
+   "slug": "jibril_filali",
+   "espn_player_id": "5329193",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "G",
+   "position_name": "Goalkeeper",
+   "goalkeeper": true,
+   "jersey": "16",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Diego Alves",
+   "slug": "diego_alves",
+   "espn_player_id": "106154",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "2",
+   "age": 29,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Wilfried Rother",
+   "slug": "wilfried_rother",
+   "espn_player_id": "150331",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "13",
+   "age": 36,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Alexandre Leroy",
+   "slug": "alexandre_leroy",
+   "espn_player_id": "301740",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "27",
+   "age": 27,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Tom Condi",
+   "slug": "tom_condi",
+   "espn_player_id": "333020",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "4",
+   "age": 25,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Antoine Claudot",
+   "slug": "antoine_claudot",
+   "espn_player_id": "5329202",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "5",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Souleymane Moukhtar Sangaré",
+   "slug": "souleymane_moukhtar_sangare",
+   "espn_player_id": "5329206",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "20",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Amine Hafiane",
+   "slug": "amine_hafiane",
+   "espn_player_id": "5329212",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": "17",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Raphaël Casi",
+   "slug": "raphael_casi",
+   "espn_player_id": "5330694",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "D",
+   "position_name": "Defender",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Abdoulaye Niang",
+   "slug": "abdoulaye_niang",
+   "espn_player_id": "270150",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "8",
+   "age": 28,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Loris Petitpain",
+   "slug": "loris_petitpain",
+   "espn_player_id": "333017",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "10",
+   "age": 24,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierrick Benier",
+   "slug": "pierrick_benier",
+   "espn_player_id": "356598",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 30,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Matt Condi",
+   "slug": "matt_condi",
+   "espn_player_id": "356612",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "6",
+   "age": 23,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mattéo Sylvain Enzo Evangelisti",
+   "slug": "matteo_sylvain_enzo_evangelisti",
+   "espn_player_id": "5329195",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "3",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Andräa Parsy-Lucas",
+   "slug": "andraa_parsy_lucas",
+   "espn_player_id": "5329197",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "21",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Théo Florentin",
+   "slug": "theo_florentin",
+   "espn_player_id": "5329199",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "26",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Moctar Tembely",
+   "slug": "moctar_tembely",
+   "espn_player_id": "5329200",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "29",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Ugo Tuaillon",
+   "slug": "ugo_tuaillon",
+   "espn_player_id": "5329205",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "33",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Marouane Fatmi",
+   "slug": "marouane_fatmi",
+   "espn_player_id": "5329208",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "19",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Baptiste Sadak",
+   "slug": "baptiste_sadak",
+   "espn_player_id": "5329213",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "M",
+   "position_name": "Midfielder",
+   "goalkeeper": false,
+   "jersey": "25",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Mohamed Comara",
+   "slug": "mohamed_comara",
+   "espn_player_id": "333011",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": null,
+   "age": 35,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Hugo Crouzier",
+   "slug": "hugo_crouzier",
+   "espn_player_id": "397769",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "9",
+   "age": 26,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Noah Pesin",
+   "slug": "noah_pesin",
+   "espn_player_id": "5329194",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "18",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Pierre-Ange Omombé Epoyo",
+   "slug": "pierre_ange_omombe_epoyo",
+   "espn_player_id": "5329209",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "7",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  },
+  {
+   "name": "Thibaut Barbason",
+   "slug": "thibaut_barbason",
+   "espn_player_id": "5329210",
+   "current_team": "es_thaon",
+   "league": "cups",
+   "position": "F",
+   "position_name": "Forward",
+   "goalkeeper": false,
+   "jersey": "11",
+   "age": null,
+   "status": {
+    "id": "1",
+    "name": "Active",
+    "type": "active"
+   },
+   "injuries": [],
+   "on_current_roster": true,
+   "season_stats": {
+    "source": "espn_roster_fra.coupe_de_france",
+    "season_display": "2026-27 Coupe de France"
+   }
+  }
+ ],
+ "roster": [
+  {
+   "name": "Raphael Rodriguez",
+   "position": "G"
+  },
+  {
+   "name": "Lou Alexandre",
+   "position": "G"
+  },
+  {
+   "name": "Jibril Filali",
+   "position": "G"
+  },
+  {
+   "name": "Diego Alves",
+   "position": "D"
+  },
+  {
+   "name": "Wilfried Rother",
+   "position": "D"
+  },
+  {
+   "name": "Alexandre Leroy",
+   "position": "D"
+  },
+  {
+   "name": "Tom Condi",
+   "position": "D"
+  },
+  {
+   "name": "Antoine Claudot",
+   "position": "D"
+  },
+  {
+   "name": "Souleymane Moukhtar Sangaré",
+   "position": "D"
+  },
+  {
+   "name": "Amine Hafiane",
+   "position": "D"
+  },
+  {
+   "name": "Raphaël Casi",
+   "position": "D"
+  },
+  {
+   "name": "Abdoulaye Niang",
+   "position": "M"
+  },
+  {
+   "name": "Loris Petitpain",
+   "position": "M"
+  },
+  {
+   "name": "Pierrick Benier",
+   "position": "M"
+  },
+  {
+   "name": "Matt Condi",
+   "position": "M"
+  },
+  {
+   "name": "Mattéo Sylvain Enzo Evangelisti",
+   "position": "M"
+  },
+  {
+   "name": "Andräa Parsy-Lucas",
+   "position": "M"
+  },
+  {
+   "name": "Théo Florentin",
+   "position": "M"
+  },
+  {
+   "name": "Moctar Tembely",
+   "position": "M"
+  },
+  {
+   "name": "Ugo Tuaillon",
+   "position": "M"
+  },
+  {
+   "name": "Marouane Fatmi",
+   "position": "M"
+  },
+  {
+   "name": "Baptiste Sadak",
+   "position": "M"
+  },
+  {
+   "name": "Mohamed Comara",
+   "position": "F"
+  },
+  {
+   "name": "Hugo Crouzier",
+   "position": "F"
+  },
+  {
+   "name": "Noah Pesin",
+   "position": "F"
+  },
+  {
+   "name": "Pierre-Ange Omombé Epoyo",
+   "position": "F"
+  },
+  {
+   "name": "Thibaut Barbason",
+   "position": "F"
+  }
+ ],
+ "roster_size": 27,
+ "synthetic_squad": false,
+ "quick_rating": {
+  "att": 0.4826,
+  "def": 2.0722,
+  "source": "tier prior (tier 5) + 1 results",
+  "form": "D",
+  "name": "ES Thaon",
+  "built": "2026-11-12T19:01:34.074254-05:00"
+ },
+ "key_players": [
+  "Diego Alves",
+  "Wilfried Rother",
+  "Alexandre Leroy"
+ ],
+ "keeper": "Raphael Rodriguez",
+ "venue": null,
+ "schedule": [],
+ "built": "2026-11-12T19:01:35.081020-05:00"
+}

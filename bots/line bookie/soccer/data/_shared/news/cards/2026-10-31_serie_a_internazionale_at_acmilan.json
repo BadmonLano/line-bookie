@@ -1,0 +1,125 @@
+{
+ "fixture": {
+  "event_id": "401874795",
+  "league": "serie_a",
+  "code": "ita.1",
+  "tip": "2026-10-31T19:45:00+00:00",
+  "hours_to_tip": 0.98,
+  "et_date": "2026-10-31",
+  "home": "AC Milan",
+  "away": "Internazionale",
+  "home_id": "103",
+  "away_id": "110"
+ },
+ "generated_at": "2026-10-31T14:46:15-04:00",
+ "pass": "regular",
+ "verified": [
+  {
+   "kind": "signing",
+   "status": "verified",
+   "claim": "Pulisic staying in Milan reflects his club career: Good, but not quite great",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T14:09:57+00:00",
+   "verify": {
+    "age_h": 28.6,
+    "window_h": 505.0,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50319610/usmnt-christian-pulisic-new-contract-ac-milan-analysis-club-career",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "signing",
+   "status": "verified",
+   "claim": "USMNT star Christian Pulisic signs new AC Milan contract through 2031",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T18:36:04+00:00",
+   "verify": {
+    "age_h": 24.2,
+    "window_h": 505.0,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50308383/usmnt-star-christian-pulisic-signs-new-ac-milan-contract",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "pregame",
+   "status": "verified",
+   "claim": "Ruben Amorim 'not in danger' - AC Milan chief makes 'Top Gun' vow",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-30T15:31:20+00:00",
+   "verify": {
+    "age_h": 27.2,
+    "window_h": 37.0,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50326721/ruben-amorim-gerry-cardinale-ac-milan-chief-makes-top-gun-vow",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "signing",
+   "status": "verified",
+   "claim": "Sources: USMNT's Christian Pulisic set to sign new AC Milan contract",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-28T17:24:14+00:00",
+   "verify": {
+    "age_h": 73.4,
+    "window_h": 505.0,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50305893/usmnt-christian-pulisic-set-sign-new-ac-milan-contract-sources",
+     "tier": "trusted"
+    }
+   ]
+  },
+  {
+   "kind": "feud",
+   "status": "verified",
+   "claim": "Curtis Jones: Serie A too slow? Inter arrival explains Liverpool similarity",
+   "players": [],
+   "direction": null,
+   "stat": null,
+   "published": "2026-10-24T13:00:33+00:00",
+   "verify": {
+    "age_h": 173.8,
+    "window_h": 337.0,
+    "sources": 1,
+    "roster_check": "soccer: team-level only (gap)"
+   },
+   "sources": [
+    {
+     "url": "https://www.espn.com/soccer/story/_/id/50265302/curtis-jones-serie-slow-inter-liverpool",
+     "tier": "trusted"
+    }
+   ]
+  }
+ ],
+ "unverified": [],
+ "stale_count": 22
+}

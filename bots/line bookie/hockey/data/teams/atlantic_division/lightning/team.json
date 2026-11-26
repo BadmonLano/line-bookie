@@ -1,0 +1,1626 @@
+{
+ "team_key": "lightning",
+ "display_name": "Tampa Bay Lightning",
+ "abbrev": "TB",
+ "espn_team_id": "20",
+ "conference": "Eastern Conference",
+ "division": "Atlantic Division",
+ "division_key": "atlantic_division",
+ "location": "Tampa Bay",
+ "roster_size": 25,
+ "roster_last_synced": "2026-10-27T18:04:06+00:00",
+ "schedule": [
+  {
+   "event_id": "401891819",
+   "week": null,
+   "date_utc": "2026-10-01T23:00Z",
+   "name": "Tampa Bay Lightning at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401891826",
+   "week": null,
+   "date_utc": "2026-10-03T23:00Z",
+   "name": "Washington Capitals at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892445",
+   "week": null,
+   "date_utc": "2026-10-05T23:00Z",
+   "name": "Philadelphia Flyers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892460",
+   "week": null,
+   "date_utc": "2026-10-08T23:00Z",
+   "name": "Minnesota Wild at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "30",
+   "away": "MIN",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892479",
+   "week": null,
+   "date_utc": "2026-10-10T23:30Z",
+   "name": "Tampa Bay Lightning at New York Islanders",
+   "home_id": "12",
+   "home": "NYI",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "UBS Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "3",
+   "away_score": "5",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892493",
+   "week": null,
+   "date_utc": "2026-10-13T23:15Z",
+   "name": "Tampa Bay Lightning at New York Rangers",
+   "home_id": "13",
+   "home": "NYR",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Madison Square Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "1",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892509",
+   "week": null,
+   "date_utc": "2026-10-15T23:00Z",
+   "name": "Seattle Kraken at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "124292",
+   "away": "SEA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892521",
+   "week": null,
+   "date_utc": "2026-10-17T20:00Z",
+   "name": "Vancouver Canucks at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "22",
+   "away": "VAN",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "4",
+   "away_score": "2",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892549",
+   "week": null,
+   "date_utc": "2026-10-21T02:45Z",
+   "name": "Tampa Bay Lightning at Vegas Golden Knights",
+   "home_id": "37",
+   "home": "VGK",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "T-Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "2",
+   "away_score": "6",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401892565",
+   "week": null,
+   "date_utc": "2026-10-24T01:00Z",
+   "name": "Tampa Bay Lightning at Colorado Avalanche",
+   "home_id": "17",
+   "home": "COL",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Ball Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "6",
+   "away_score": "3",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892575",
+   "week": null,
+   "date_utc": "2026-10-25T01:00Z",
+   "name": "Tampa Bay Lightning at Utah Mammoth",
+   "home_id": "129764",
+   "home": "UTA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Delta Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_FINAL",
+   "home_score": "5",
+   "away_score": "4",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892601",
+   "week": null,
+   "date_utc": "2026-10-29T23:00Z",
+   "name": "Winnipeg Jets at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "28",
+   "away": "WPG",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892616",
+   "week": null,
+   "date_utc": "2026-10-31T18:00Z",
+   "name": "Tampa Bay Lightning at Nashville Predators",
+   "home_id": "27",
+   "home": "NSH",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Bridgestone Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892635",
+   "week": null,
+   "date_utc": "2026-11-04T00:00Z",
+   "name": "Detroit Red Wings at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892650",
+   "week": null,
+   "date_utc": "2026-11-06T00:00Z",
+   "name": "Chicago Blackhawks at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "4",
+   "away": "CHI",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892670",
+   "week": null,
+   "date_utc": "2026-11-08T01:00Z",
+   "name": "Tampa Bay Lightning at Minnesota Wild",
+   "home_id": "30",
+   "home": "MIN",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Grand Casino Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892677",
+   "week": null,
+   "date_utc": "2026-11-09T00:00Z",
+   "name": "Tampa Bay Lightning at Winnipeg Jets",
+   "home_id": "28",
+   "home": "WPG",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Canada Life Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892690",
+   "week": null,
+   "date_utc": "2026-11-12T00:00Z",
+   "name": "Tampa Bay Lightning at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892701",
+   "week": null,
+   "date_utc": "2026-11-13T00:00Z",
+   "name": "Tampa Bay Lightning at Columbus Blue Jackets",
+   "home_id": "29",
+   "home": "CBJ",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Nationwide Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892712",
+   "week": null,
+   "date_utc": "2026-11-15T00:00Z",
+   "name": "Detroit Red Wings at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "5",
+   "away": "DET",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892729",
+   "week": null,
+   "date_utc": "2026-11-18T00:30Z",
+   "name": "Washington Capitals at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "23",
+   "away": "WSH",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892744",
+   "week": null,
+   "date_utc": "2026-11-20T00:30Z",
+   "name": "Edmonton Oilers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "6",
+   "away": "EDM",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401892769",
+   "week": null,
+   "date_utc": "2026-11-22T22:00Z",
+   "name": "Buffalo Sabres at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NHL Net"
+   ]
+  },
+  {
+   "event_id": "401892783",
+   "week": null,
+   "date_utc": "2026-11-26T00:00Z",
+   "name": "Carolina Hurricanes at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "7",
+   "away": "CAR",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892799",
+   "week": null,
+   "date_utc": "2026-11-27T20:00Z",
+   "name": "Ottawa Senators at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892811",
+   "week": null,
+   "date_utc": "2026-11-28T23:00Z",
+   "name": "Tampa Bay Lightning at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN+"
+   ]
+  },
+  {
+   "event_id": "401892840",
+   "week": null,
+   "date_utc": "2026-12-03T00:30Z",
+   "name": "Tampa Bay Lightning at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT"
+   ]
+  },
+  {
+   "event_id": "401892864",
+   "week": null,
+   "date_utc": "2026-12-06T00:00Z",
+   "name": "Tampa Bay Lightning at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892878",
+   "week": null,
+   "date_utc": "2026-12-08T00:00Z",
+   "name": "Columbus Blue Jackets at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401892897",
+   "week": null,
+   "date_utc": "2026-12-11T00:00Z",
+   "name": "Boston Bruins at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892911",
+   "week": null,
+   "date_utc": "2026-12-12T20:30Z",
+   "name": "Pittsburgh Penguins at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "16",
+   "away": "PIT",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892925",
+   "week": null,
+   "date_utc": "2026-12-14T01:00Z",
+   "name": "Tampa Bay Lightning at St. Louis Blues",
+   "home_id": "19",
+   "home": "STL",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Enterprise Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892935",
+   "week": null,
+   "date_utc": "2026-12-16T00:00Z",
+   "name": "Tampa Bay Lightning at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892947",
+   "week": null,
+   "date_utc": "2026-12-18T00:00Z",
+   "name": "Calgary Flames at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "3",
+   "away": "CGY",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892964",
+   "week": null,
+   "date_utc": "2026-12-20T00:00Z",
+   "name": "Tampa Bay Lightning at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892971",
+   "week": null,
+   "date_utc": "2026-12-20T22:00Z",
+   "name": "Tampa Bay Lightning at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401892983",
+   "week": null,
+   "date_utc": "2026-12-23T00:00Z",
+   "name": "St. Louis Blues at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "19",
+   "away": "STL",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401892994",
+   "week": null,
+   "date_utc": "2026-12-26T23:00Z",
+   "name": "Tampa Bay Lightning at Florida Panthers",
+   "home_id": "26",
+   "home": "FLA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Amerant Bank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893016",
+   "week": null,
+   "date_utc": "2026-12-29T00:00Z",
+   "name": "Tampa Bay Lightning at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893021",
+   "week": null,
+   "date_utc": "2026-12-30T00:00Z",
+   "name": "Nashville Predators at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "27",
+   "away": "NSH",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893037",
+   "week": null,
+   "date_utc": "2026-12-31T19:00Z",
+   "name": "Montreal Canadiens at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893049",
+   "week": null,
+   "date_utc": "2027-01-03T00:00Z",
+   "name": "Buffalo Sabres at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "2",
+   "away": "BUF",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893080",
+   "week": null,
+   "date_utc": "2027-01-06T02:40Z",
+   "name": "Tampa Bay Lightning at Seattle Kraken",
+   "home_id": "124292",
+   "home": "SEA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Climate Pledge Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893094",
+   "week": null,
+   "date_utc": "2027-01-08T02:00Z",
+   "name": "Tampa Bay Lightning at Vancouver Canucks",
+   "home_id": "22",
+   "home": "VAN",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Rogers Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893102",
+   "week": null,
+   "date_utc": "2027-01-09T20:30Z",
+   "name": "Tampa Bay Lightning at Calgary Flames",
+   "home_id": "3",
+   "home": "CGY",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Scotiabank Saddledome",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893118",
+   "week": null,
+   "date_utc": "2027-01-12T01:30Z",
+   "name": "Tampa Bay Lightning at Edmonton Oilers",
+   "home_id": "6",
+   "home": "EDM",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Rogers Place",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893139",
+   "week": null,
+   "date_utc": "2027-01-15T00:00Z",
+   "name": "Vegas Golden Knights at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "37",
+   "away": "VGK",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Scripps Sports"
+   ]
+  },
+  {
+   "event_id": "401893151",
+   "week": null,
+   "date_utc": "2027-01-16T20:30Z",
+   "name": "Ottawa Senators at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "14",
+   "away": "OTT",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893169",
+   "week": null,
+   "date_utc": "2027-01-18T18:30Z",
+   "name": "Tampa Bay Lightning at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893193",
+   "week": null,
+   "date_utc": "2027-01-22T00:00Z",
+   "name": "Tampa Bay Lightning at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893204",
+   "week": null,
+   "date_utc": "2027-01-23T17:30Z",
+   "name": "Tampa Bay Lightning at Detroit Red Wings",
+   "home_id": "5",
+   "home": "DET",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Little Caesars Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893229",
+   "week": null,
+   "date_utc": "2027-01-27T00:00Z",
+   "name": "Los Angeles Kings at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "8",
+   "away": "LA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893263",
+   "week": null,
+   "date_utc": "2027-01-31T00:00Z",
+   "name": "New York Islanders at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893277",
+   "week": null,
+   "date_utc": "2027-02-03T00:00Z",
+   "name": "Tampa Bay Lightning at Pittsburgh Penguins",
+   "home_id": "16",
+   "home": "PIT",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "PPG Paints Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893282",
+   "week": null,
+   "date_utc": "2027-02-04T00:30Z",
+   "name": "Tampa Bay Lightning at Philadelphia Flyers",
+   "home_id": "15",
+   "home": "PHI",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Xfinity Mobile Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893299",
+   "week": null,
+   "date_utc": "2027-02-13T00:00Z",
+   "name": "Dallas Stars at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "9",
+   "away": "DAL",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893311",
+   "week": null,
+   "date_utc": "2027-02-14T00:00Z",
+   "name": "Colorado Avalanche at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "17",
+   "away": "COL",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893332",
+   "week": null,
+   "date_utc": "2027-02-17T00:30Z",
+   "name": "Florida Panthers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Disney+",
+    "ESPN+",
+    "Hulu"
+   ]
+  },
+  {
+   "event_id": "401893345",
+   "week": null,
+   "date_utc": "2027-02-19T00:00Z",
+   "name": "Anaheim Ducks at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "25",
+   "away": "ANA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893365",
+   "week": null,
+   "date_utc": "2027-02-21T00:00Z",
+   "name": "Toronto Maple Leafs at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893383",
+   "week": null,
+   "date_utc": "2027-02-24T00:00Z",
+   "name": "San Jose Sharks at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "18",
+   "away": "SJ",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893401",
+   "week": null,
+   "date_utc": "2027-02-26T01:00Z",
+   "name": "Tampa Bay Lightning at Dallas Stars",
+   "home_id": "9",
+   "home": "DAL",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "American Airlines Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893415",
+   "week": null,
+   "date_utc": "2027-02-28T00:00Z",
+   "name": "Tampa Bay Lightning at Carolina Hurricanes",
+   "home_id": "7",
+   "home": "CAR",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Lenovo Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893425",
+   "week": null,
+   "date_utc": "2027-03-01T00:00Z",
+   "name": "Utah Mammoth at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "129764",
+   "away": "UTA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "Utah 16"
+   ]
+  },
+  {
+   "event_id": "401893445",
+   "week": null,
+   "date_utc": "2027-03-04T03:00Z",
+   "name": "Tampa Bay Lightning at Los Angeles Kings",
+   "home_id": "8",
+   "home": "LA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "crypto.com Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893459",
+   "week": null,
+   "date_utc": "2027-03-06T03:00Z",
+   "name": "Tampa Bay Lightning at Anaheim Ducks",
+   "home_id": "25",
+   "home": "ANA",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Honda Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893470",
+   "week": null,
+   "date_utc": "2027-03-07T03:00Z",
+   "name": "Tampa Bay Lightning at San Jose Sharks",
+   "home_id": "18",
+   "home": "SJ",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "SAP Center at San Jose",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "NBC Sports BA"
+   ]
+  },
+  {
+   "event_id": "401893482",
+   "week": null,
+   "date_utc": "2027-03-09T01:00Z",
+   "name": "Tampa Bay Lightning at Chicago Blackhawks",
+   "home_id": "4",
+   "home": "CHI",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "United Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CHSN"
+   ]
+  },
+  {
+   "event_id": "401893499",
+   "week": null,
+   "date_utc": "2027-03-12T00:00Z",
+   "name": "New Jersey Devils at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "11",
+   "away": "NJ",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893519",
+   "week": null,
+   "date_utc": "2027-03-14T00:00Z",
+   "name": "New York Islanders at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "12",
+   "away": "NYI",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893529",
+   "week": null,
+   "date_utc": "2027-03-15T19:00Z",
+   "name": "Tampa Bay Lightning at Washington Capitals",
+   "home_id": "23",
+   "home": "WSH",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Capital One Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893546",
+   "week": null,
+   "date_utc": "2027-03-17T23:30Z",
+   "name": "Tampa Bay Lightning at Toronto Maple Leafs",
+   "home_id": "21",
+   "home": "TOR",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Scotiabank Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893552",
+   "week": null,
+   "date_utc": "2027-03-18T23:00Z",
+   "name": "Tampa Bay Lightning at Montreal Canadiens",
+   "home_id": "10",
+   "home": "MTL",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Bell Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893570",
+   "week": null,
+   "date_utc": "2027-03-20T23:00Z",
+   "name": "Tampa Bay Lightning at Ottawa Senators",
+   "home_id": "14",
+   "home": "OTT",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Canadian Tire Centre",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893588",
+   "week": null,
+   "date_utc": "2027-03-23T23:00Z",
+   "name": "Florida Panthers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "26",
+   "away": "FLA",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "TNT",
+    "truTV"
+   ]
+  },
+  {
+   "event_id": "401893604",
+   "week": null,
+   "date_utc": "2027-03-25T22:30Z",
+   "name": "Philadelphia Flyers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "15",
+   "away": "PHI",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ESPN"
+   ]
+  },
+  {
+   "event_id": "401893624",
+   "week": null,
+   "date_utc": "2027-03-27T23:00Z",
+   "name": "New York Rangers at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "13",
+   "away": "NYR",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSG"
+   ]
+  },
+  {
+   "event_id": "401893641",
+   "week": null,
+   "date_utc": "2027-03-30T23:00Z",
+   "name": "Toronto Maple Leafs at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "21",
+   "away": "TOR",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893655",
+   "week": null,
+   "date_utc": "2027-04-01T23:00Z",
+   "name": "Columbus Blue Jackets at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "29",
+   "away": "CBJ",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "CBJNHL"
+   ]
+  },
+  {
+   "event_id": "401893669",
+   "week": null,
+   "date_utc": "2027-04-03T19:00Z",
+   "name": "Tampa Bay Lightning at Boston Bruins",
+   "home_id": "1",
+   "home": "BOS",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "TD Garden",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  },
+  {
+   "event_id": "401893688",
+   "week": null,
+   "date_utc": "2027-04-05T23:00Z",
+   "name": "Tampa Bay Lightning at Buffalo Sabres",
+   "home_id": "2",
+   "home": "BUF",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "KeyBank Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGB"
+   ]
+  },
+  {
+   "event_id": "401893694",
+   "week": null,
+   "date_utc": "2027-04-06T23:30Z",
+   "name": "Tampa Bay Lightning at New Jersey Devils",
+   "home_id": "11",
+   "home": "NJ",
+   "away_id": "20",
+   "away": "TB",
+   "venue": "Prudential Center",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "MSGSN"
+   ]
+  },
+  {
+   "event_id": "401893708",
+   "week": null,
+   "date_utc": "2027-04-08T23:00Z",
+   "name": "Montreal Canadiens at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "10",
+   "away": "MTL",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "The Spot - MTN"
+   ]
+  },
+  {
+   "event_id": "401893732",
+   "week": null,
+   "date_utc": "2027-04-11T00:00Z",
+   "name": "Boston Bruins at Tampa Bay Lightning",
+   "home_id": "20",
+   "home": "TB",
+   "away_id": "1",
+   "away": "BOS",
+   "venue": "Benchmark International Arena",
+   "neutral": false,
+   "conference_game": null,
+   "status": "STATUS_SCHEDULED",
+   "home_score": "0",
+   "away_score": "0",
+   "broadcast": [
+    "ABC"
+   ]
+  }
+ ],
+ "schedule_last_synced": "2026-10-27T18:04:06+00:00",
+ "news": [],
+ "gameplans": [],
+ "matchup_results": []
+}

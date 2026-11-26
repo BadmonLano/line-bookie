@@ -1,0 +1,123 @@
+{
+  "name": "Jonathan Kuminga",
+  "slug": "jonathan_kuminga",
+  "espn_player_id": null,
+  "nba_player_id": 1630228,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.432143+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.209,
+      "ts_pct": 0.576,
+      "efg_pct": 0.538,
+      "ast_pct": 0.131,
+      "reb_pct": 0.113,
+      "oreb_pct": 0.051,
+      "dreb_pct": 0.18,
+      "pie": 0.128,
+      "off_rating": 113.7,
+      "def_rating": 101.6,
+      "net_rating": 12.2,
+      "pace": 104.03,
+      "tov_pct": 9.4
+    },
+    "averages": {
+      "gp": 16,
+      "min": 22.1,
+      "pts": 12.3,
+      "reb": 5.3,
+      "ast": 2.1,
+      "fga": 9.1,
+      "fgm": 4.3,
+      "tpa": 3.3,
+      "tpm": 1.1,
+      "fta": 3.6,
+      "ftm": 2.5,
+      "tov": 1.3,
+      "stl": 0.9,
+      "blk": 0.3
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 22.1,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with hawks"
+        },
+        "fga": {
+          "mean": 9.1,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with hawks"
+        },
+        "tpa": {
+          "mean": 3.3,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with hawks"
+        },
+        "pts": {
+          "mean": 12.3,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with hawks"
+        },
+        "reb": {
+          "mean": 5.3,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with hawks"
+        },
+        "ast": {
+          "mean": 2.1,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with hawks"
+        },
+        "tpm": {
+          "mean": 1.1,
+          "std": null,
+          "n": 16,
+          "source": "2025-26 stint with hawks"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612737 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.432143+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.432143+00:00",
+  "season_team_abbr": "ATL",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "hawks",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:37.374411+00:00"
+  }
+}

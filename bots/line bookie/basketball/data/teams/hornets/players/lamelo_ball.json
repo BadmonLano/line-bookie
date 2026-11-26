@@ -1,0 +1,123 @@
+{
+  "name": "LaMelo Ball",
+  "slug": "lamelo_ball",
+  "espn_player_id": null,
+  "nba_player_id": 1630163,
+  "current_team": null,
+  "position": null,
+  "jersey": null,
+  "height": null,
+  "weight": null,
+  "age": null,
+  "reach": null,
+  "first_tracked": "2026-09-03T13:42:58.459145+00:00",
+  "last_roster_confirm": null,
+  "roster_status": "season_only",
+  "seasons_on_team": [
+    "2025-26"
+  ],
+  "created_by": "roster_repair",
+  "injury_status": null,
+  "role": null,
+  "season_stats": {
+    "advanced": {
+      "usg_pct": 0.306,
+      "ts_pct": 0.546,
+      "efg_pct": 0.516,
+      "ast_pct": 0.384,
+      "reb_pct": 0.084,
+      "oreb_pct": 0.03,
+      "dreb_pct": 0.14,
+      "pie": 0.134,
+      "off_rating": 123.2,
+      "def_rating": 114.1,
+      "net_rating": 9.1,
+      "pace": 99.43,
+      "tov_pct": 9.9
+    },
+    "averages": {
+      "gp": 72,
+      "min": 28.0,
+      "pts": 20.1,
+      "reb": 4.8,
+      "ast": 7.1,
+      "fga": 17.3,
+      "fgm": 7.0,
+      "tpa": 10.3,
+      "tpm": 3.8,
+      "fta": 2.5,
+      "ftm": 2.2,
+      "tov": 2.8,
+      "stl": 1.2,
+      "blk": 0.3
+    },
+    "derived": {
+      "distributions": {
+        "min": {
+          "mean": 28.0,
+          "std": null,
+          "n": 72,
+          "source": "2025-26 stint with hornets"
+        },
+        "fga": {
+          "mean": 17.3,
+          "std": null,
+          "n": 72,
+          "source": "2025-26 stint with hornets"
+        },
+        "tpa": {
+          "mean": 10.3,
+          "std": null,
+          "n": 72,
+          "source": "2025-26 stint with hornets"
+        },
+        "pts": {
+          "mean": 20.1,
+          "std": null,
+          "n": 72,
+          "source": "2025-26 stint with hornets"
+        },
+        "reb": {
+          "mean": 4.8,
+          "std": null,
+          "n": 72,
+          "source": "2025-26 stint with hornets"
+        },
+        "ast": {
+          "mean": 7.1,
+          "std": null,
+          "n": 72,
+          "source": "2025-26 stint with hornets"
+        },
+        "tpm": {
+          "mean": 3.8,
+          "std": null,
+          "n": 72,
+          "source": "2025-26 stint with hornets"
+        }
+      }
+    },
+    "season": "2025-26",
+    "source": "leaguedashplayerstats TeamID=1610612766 2025-26"
+  },
+  "game_logs": [],
+  "prop_results": [],
+  "note_card": {
+    "tendencies": [],
+    "gameplan_notes": [],
+    "matchup_notes": []
+  },
+  "advanced_last_updated": "2026-09-03T13:42:58.459145+00:00",
+  "season_stats_last_updated": "2026-09-03T13:42:58.459145+00:00",
+  "season_team_abbr": "CHA",
+  "on_roster_season": "2025-26",
+  "off_roster_reason": null,
+  "on_current_roster": false,
+  "roster_move": null,
+  "roster_absence": {
+    "team": "hornets",
+    "source": "espn_roster",
+    "detail": "not listed on this team's ESPN roster",
+    "as_of": "2026-09-30T17:53:38.656432+00:00"
+  }
+}
