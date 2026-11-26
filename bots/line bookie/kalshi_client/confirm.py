@@ -1,64 +1,56 @@
-r"""confirm.py - the public build's per-ticket confirmation gate (v1.0.0).
+r"""confirm.py - the public build's per-ticket owner approval gate (v1.0.2).
 
-PUBLIC BUILD RULE: Line Bookie never places, amends, sells, closes or accepts anything on Kalshi unless the user
-confirmed THAT ticket at the keyboard. The agent suggests (box score, legs, combos, stake, prices); the user says yes.
+PUBLIC BUILD RULE: Line Bookie never writes to Kalshi (order, amend, decrease, cancel, sell/close, combo create,
+RFQ, quote accept, cash move) unless the owner approved THAT ticket. The agent suggests (box score, legs, combos,
+stake, prices), shows the ticket to the owner in chat and asks "Place this bet? yes/no". Only after an explicit yes
+does it run `python line_bookie.py confirm <ticket_id> --yes`.
 
 How it works
-  1. human_confirm(ticket) shows the ticket and asks the user to type a short random code printed on screen.
-     It only works on an interactive terminal (sys.stdin.isatty()). A piped / scheduled / agent-run process can
-     never confirm, so the scheduler (cadence), order intake, the chair, retries and boot recovery cannot send.
-  2. A correct code issues a one-shot GRANT bound to this thread and to the ticket's fingerprint
-     (ticker or legs, side, count, max price, ticket id). It expires after GRANT_TTL_S seconds.
-  3. kalshi_client.client._req calls check_write() before every money-moving write (order create / amend /
-     decrease / cancel, combo quote accept, cash transfers). No matching live grant -> ConfirmationRequired is
-     raised BEFORE any network call, so the outcome is never "unknown": nothing was sent.
-  4. The grant is consumed by the first order or accept it covers. A retry, a re-price, or a second ticket needs
-     a new confirmation.
+  1. Tickets wait in comms/pending. Nothing is written to Kalshi while a ticket is parked.
+  2. `confirm <id> --yes` (or a yes at the menu's "Place this bet? yes/no" prompt) calls owner_approve(ticket),
+     which issues a one-shot GRANT bound to this thread and to the ticket's fingerprint (ticker or legs, side,
+     count, max price, ticket id). The grant expires after GRANT_TTL_S seconds.
+  3. kalshi_client.client._req calls check_write() before every Kalshi write. No matching live grant ->
+     ConfirmationRequired is raised BEFORE any network call, so nothing was sent.
+  4. The grant is consumed by the first order or quote accept it covers. A retry, a re-price or a second ticket
+     needs a new approval.
 
-There is no config flag, env var or tunable that turns this off. agent_execution_enabled stays a kill switch on
-top of it (false = refuse even confirmed agent tickets).
+There is no config flag, env var or tunable that turns the gate off. agent_execution_enabled stays a kill switch
+on top of it (false = refuse even approved agent tickets).
 """
-import os
-import secrets
-import sys
 import threading
 import time
 
 PUBLIC_BUILD = True          # hard-coded for the public repo; not read from config or env
 GRANT_TTL_S = 180
 _local = threading.local()
-_CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 
 
 class ConfirmationRequired(Exception):
-    """Raised before any network call when a money-moving write has no matching user confirmation."""
+    """Raised before any network call when a Kalshi write has no matching owner approval."""
 
 
 def fingerprint(t):
-    """Stable, comparable summary of a ticket (single, combo, sell/close, amend, cancel)."""
+    """Stable, comparable summary of a ticket (single, combo, sell/close, amend, cancel, quote)."""
     t = dict(t or {})
     legs = t.get("legs") or []
     lt = tuple(sorted(str((l or {}).get("market_ticker") or (l or {}).get("ticker") or "") for l in legs if isinstance(l, dict)))
     price = t.get("price_cents", t.get("max_price_cents", t.get("limit_price_cents")))
     count = t.get("count", t.get("qty"))
+    tk = str(t.get("ticker") or t.get("combo_ticker") or "")
+    if not tk and len(lt) == 1:
+        tk = lt[0]                                 # a single written as legs:[{ticker}] still binds the ticker
     return {
         "id": str(t.get("packet_id") or t.get("id") or t.get("client_order_id") or ""),
-        "ticker": str(t.get("ticker") or t.get("combo_ticker") or ""),
+        "ticker": tk,
         "legs": lt,
         "side": str(t.get("side") or "").lower(),
         "action": str(t.get("action") or "buy").lower().split(" ")[0],
         "count": int(count) if str(count or "").strip().lstrip("-").isdigit() else None,
         "price_cents": int(price) if str(price or "").strip().lstrip("-").isdigit() else None,
-        "kind": str(t.get("kind") or ("combo" if lt else "single")),
+        "kind": str(t.get("kind") or ("combo" if len(lt) > 1 else "single")),
         "order_id": str(t.get("order_id") or t.get("cancel") or ""),
     }
-
-
-def _interactive():
-    try:
-        return bool(sys.stdin) and sys.stdin.isatty()
-    except (AttributeError, ValueError):
-        return False
 
 
 def _issue(t, source):
@@ -85,7 +77,7 @@ def render(t):
     rows = [("Ticket", fp["id"] or "-"), ("Kind", fp["kind"]), ("Action", fp["action"].upper()), ("Side", fp["side"].upper() or "-")]
     if fp["ticker"]:
         rows.append(("Ticker", fp["ticker"]))
-    for i, l in enumerate(fp["legs"]):
+    for i, l in enumerate(fp["legs"] if len(fp["legs"]) > 1 else ()):
         rows.append((f"Leg {i + 1}", l))
     if fp["price_cents"] is not None:
         rows.append(("Max price" if fp["action"] == "buy" else "Price", f"{fp['price_cents']}c"))
@@ -101,31 +93,34 @@ def render(t):
     return "\n".join(f"  {a:<11} {b}" for a, b in rows)
 
 
-def human_confirm(t, input_fn=None, out=None, code=None):
-    """Ask the user at the keyboard. True only when an interactive user types the code shown. Issues the grant.
-    input_fn/out/code are for tests; input_fn is only honored on an interactive terminal."""
-    out = out or print
-    if not _interactive():
-        out("Line Bookie: this ticket needs your confirmation at an interactive terminal; not sent.")
-        return False
-    code = code or "".join(secrets.choice(_CODE_ALPHABET) for _ in range(4))
-    out("=" * 60)
-    out("  LIVE KALSHI ORDER - YOUR CONFIRMATION IS REQUIRED")
-    out(render(t))
-    out(f"  Type {code} and press Enter to send. Anything else cancels.")
-    out("=" * 60)
-    try:
-        typed = (input_fn or input)("  confirm code: ")
-    except (EOFError, KeyboardInterrupt):
-        return False
-    if str(typed or "").strip().upper() != code:
-        out("  cancelled: not sent.")
-        return False
-    _issue(t, "human_confirm")
+def owner_approve(t, source="owner_yes"):
+    """The owner said yes to THIS ticket (confirm <id> --yes, or yes at the menu prompt). Issues the one-shot grant.
+    Always True; the caller decides when a yes was given. Approval is per ticket and single-use."""
+    _issue(t, source)
     return True
 
 
+def ask_yes_no(t, input_fn=None, out=None):
+    """Menu path: show the ticket and ask "Place this bet? yes/no". Only "y" or "yes" approves."""
+    out = out or print
+    out("=" * 60)
+    out("  LIVE KALSHI WRITE - YOUR APPROVAL IS REQUIRED")
+    out(render(t))
+    out("=" * 60)
+    try:
+        typed = (input_fn or input)("  Place this bet? yes/no: ")
+    except (EOFError, KeyboardInterrupt):
+        return False
+    if str(typed or "").strip().lower() not in ("y", "yes"):
+        out("  not approved: not sent.")
+        return False
+    return owner_approve(t, "menu_yes")
+
+
 _GATED_PREFIXES = ("/portfolio/orders", "/portfolio/events/orders", "/portfolio/intra_exchange_instance_transfer")
+# Combo create, RFQ create and RFQ cancel: writes to the account that move no money on their own. They need an approved
+# ticket too, but they do not use up its grant (the order or quote accept that follows does).
+_SOFT_PREFIXES = ("/multivariate_event_collections/", "/communications/rfqs")
 
 
 def is_gated(method, path):
@@ -135,17 +130,26 @@ def is_gated(method, path):
         return True
     if m == "PUT" and p.endswith("/accept") and p.startswith("/communications/"):
         return True
+    if m in ("POST", "PUT", "DELETE") and p.startswith(_SOFT_PREFIXES):
+        return True
     return False
 
 
+def _is_soft(method, path):
+    p = str(path or "")
+    return p.startswith(_SOFT_PREFIXES) and not p.endswith("/accept")
+
+
 def check_write(method, path, body=None):
-    """Called by client._req before every write. Raises ConfirmationRequired (nothing sent) unless a live grant
-    from human_confirm covers this write. Order / accept writes consume the grant."""
+    """Called by client._req before every write. Raises ConfirmationRequired (nothing sent) unless a live grant from
+    an owner approval covers this write. Order / accept writes consume the grant."""
     if not is_gated(method, path):
         return None
     g = active_grant()
     if not g:
-        raise ConfirmationRequired(f"{method} {path} refused: no user confirmation for this ticket (public build, nothing sent)")
+        raise ConfirmationRequired(f"{method} {path} refused: the owner has not approved this ticket (public build, nothing sent)")
+    if _is_soft(method, path):
+        return g                                   # combo create / RFQ inside an approved ticket; not an order
     fp = g["fp"]
     p = str(path)
     if p.startswith("/portfolio/intra_exchange_instance_transfer"):

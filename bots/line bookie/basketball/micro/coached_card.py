@@ -64,7 +64,12 @@ def font(kind, size):
             p = d / name
             if p.exists():
                 f = ImageFont.truetype(str(p), max(8, int(size * sc))); break
-    _cache[k] = f or ImageFont.load_default()
+    if f is None:
+        try:
+            f = ImageFont.load_default(size)
+        except TypeError:
+            f = ImageFont.load_default()
+    _cache[k] = f
     return _cache[k]
 
 

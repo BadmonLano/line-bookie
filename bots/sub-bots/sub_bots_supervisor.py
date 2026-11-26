@@ -1,7 +1,6 @@
 """sub_bots_supervisor.py - starts and babysits the Line Bookie sub-bots (public build).
 
-Line Bookie calls start_all() when you open the menu or run --headless (the same way the Perps and Meme Sniper
-engines boot their sub-bots): each sub-bot runs as a child process logging to bots/bot_logs/<name>.console.log,
+Line Bookie calls start_all() when you open the menu or run --headless: each sub-bot runs as a child process logging to bots/bot_logs/<name>.console.log,
 is restarted with a 5 s backoff growing to 60 s if it crashes, and all of them stop when Line Bookie exits.
 
 Run it on its own too:  python bots/sub-bots/sub_bots_supervisor.py      (Ctrl+C stops all)

@@ -158,8 +158,8 @@ def check_gate(root=None, baseline_file=None):
         return [("CRITICAL", "gate_missing", f"confirmation gate files unreadable: {type(e).__name__}")]
     if not re.search(r"(?m)^PUBLIC_BUILD\s*=\s*True\b", conf):
         out.append(("CRITICAL", "gate_disabled", "kalshi_client/confirm.py no longer sets PUBLIC_BUILD = True"))
-    if "def check_write" not in conf or "def human_confirm" not in conf or "isatty" not in conf:
-        out.append(("CRITICAL", "gate_weakened", "kalshi_client/confirm.py lost check_write / human_confirm / the terminal check"))
+    if "def check_write" not in conf or "def owner_approve" not in conf or "PUBLIC_BUILD = True" not in conf:
+        out.append(("CRITICAL", "gate_weakened", "kalshi_client/confirm.py lost check_write / owner_approve / PUBLIC_BUILD = True"))
     if "_gate(method, path, body)" not in client:
         out.append(("CRITICAL", "gate_bypassed", "kalshi_client/client.py no longer calls _gate before writes"))
     cur = gate_hashes(root)
@@ -211,8 +211,8 @@ def check_pending(folder=None, remind_min=None, now=None):
         return []
     if not old:
         return []
-    return [("INFO", "tickets_waiting", f"{len(old)} ticket(s) have waited over {remind_min} min for your confirmation: "
-             + ", ".join(sorted(old)[:8]) + ". Run python line_bookie.py confirm (only you can confirm).")]
+    return [("INFO", "tickets_waiting", f"{len(old)} ticket(s) have waited over {remind_min} min for your yes/no: "
+             + ", ".join(sorted(old)[:8]) + ". Place this bet? yes/no: yes = python line_bookie.py confirm <id> --yes, no = confirm <id> --no.")]
 
 
 def check_secrets(root=None, max_files=4000):
@@ -249,8 +249,9 @@ def check_skills():
             continue
         with open(p, encoding="utf-8", errors="ignore") as fh:
             text = fh.read()
-        if "confirm" not in text.lower():
-            out.append(("HIGH", f"skill_rule_{name}", f"skills/{name}/SKILL.md no longer mentions the confirmation rule"))
+        low = text.lower()
+        if "confirm" not in low or "--yes" not in low or "yes/no" not in low:
+            out.append(("HIGH", f"skill_rule_{name}", f"skills/{name}/SKILL.md no longer states the yes/no rule (ask the owner, then confirm <id> --yes)"))
     return out
 
 

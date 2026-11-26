@@ -1,24 +1,27 @@
 # Line Bookie: Agent Interface (v1, 2026-10-26)
 
-> **Flow (2026-11-12):** the one canonical flow is betting-machine SKILL.md "THE FLOW": landed packet -> raw 1000-sim MC (probability) -> one real coached game (timeout calls, coaches named) -> adopted box -> legs on real Kalshi tickers -> aligned-run joint -> RFQ/live price -> risk-limit stake -> live games bettable after a LIVE BOX SCORE re-price (hit legs locked/dropped; only final games or closed markets block) -> file the ticket when execution_readiness allows; it waits for the user's confirmation (public build) -> box-sheet PNG via `python line_bookie.py card submit <json>` (or a `comms\cards\inbox` drop; sim/coached/chair paths call the same pipeline) saved under logs\cards and sent with the result. Live proposal is the agent's read (no coach labels). Cards carry factual headers only, no commentary.
+> **Flow (2026-11-12):** the one canonical flow is betting-machine SKILL.md "THE FLOW": landed packet -> raw 1000-sim MC (probability) -> one real coached game (timeout calls, coaches named) -> adopted box -> legs on real Kalshi tickers -> aligned-run joint -> RFQ/live price -> risk-limit stake -> live games bettable after a LIVE BOX SCORE re-price (hit legs locked/dropped; only final games or closed markets block) -> file the ticket when execution_readiness allows; it waits for the owner's yes (public build) -> box-sheet PNG via `python line_bookie.py card submit <json>` (or a `comms\cards\inbox` drop; sim/coached/chair paths call the same pipeline) saved under logs\cards and sent with the result. Live proposal is the agent's read (no coach labels). Cards carry factual headers only, no commentary.
 
 
-> Agent skill: `skills\betting-machine\SKILL.md` (Line Bookie's only skill, v5.0) + sub-skill `skills\betting-dna\SKILL.md`. In the repo: `skills\betting-machine` and `skills\betting-dna`.
+> Agent skills: `skills\line-bookie\SKILL.md` (quick start), `skills\betting-machine\SKILL.md` (full playbook, v5.4.0) and sub-skill `skills\betting-dna\SKILL.md`.
 
-The bookie does not pick bets. It ships sims with Kalshi prices attached. The agent decides and files tickets. The bookie checks each one, parks it until the user confirms it, then carries it out and replies with a receipt.
+The bookie does not pick bets. It ships sims with Kalshi prices attached. The agent decides and files tickets. The bookie checks each one, parks it until the owner says yes, then carries it out and replies with a receipt.
 
-## 0. Public build: every ticket needs the user's confirmation
-- The agent never sends anything to Kalshi. Every write request (order, sell, close, amend, decrease, cancel, combo accept) that passes the checks is parked in `comms\pending\<id>.json` with receipt status `awaiting_confirmation`.
-- The user runs `python line_bookie.py confirm` (or Menu -> 8 Agent desk -> 4 Confirm) at an interactive terminal. The bookie re-validates the ticket, shows it (legs, side, max price, contracts, max cost, stake, reason) and asks the user to type a short random code. Only a correct code sends it. `confirm --list` lists the queue; `confirm --discard <id>` drops one.
-- The grant from that code is one-shot, bound to that ticket (ticker or legs, side, count, max price, id) and to the confirming thread, and expires after 180 s. `kalshi_client\client.py` checks it again before every money-moving write and refuses before any network call without it (`kalshi_client\confirm.py`). No config flag, env var or tunable turns this off.
-- The scheduler (cadence), order intake, the chair gateway, the meeting lane, retries and boot recovery never hold a grant. Auto-retry is off in the public build: a resend is a new ticket. Boot recovery only reads Kalshi to resolve interrupted sends; it never resends.
+## 0. Public build: every ticket needs the owner's yes
+- The agent never sends anything to Kalshi on its own. Every write request (order, sell, close, amend, decrease, cancel, combo create, quote request, combo accept) that passes the checks is parked in `comms\pending\<id>.json` with receipt status `awaiting_confirmation`.
+- The agent shows the owner the ticket (legs, side, max price, contracts, max cost, stake, reason) and asks **"Place this bet? yes/no"**. Ask about one ticket at a time.
+- On the owner's yes, the agent runs `python line_bookie.py confirm <ticket_id> --yes`. The bookie re-validates the ticket (live prices, stake zone, risk limits, kill switch, expiry) and sends it once. On a no, the agent runs `python line_bookie.py confirm <ticket_id> --no` (same as `python line_bookie.py deny <ticket_id>`): the ticket moves to `comms\done\orders\declined\` with receipt `declined`.
+- `python line_bookie.py confirm` lists the queue. `--yes` takes exactly one id. An unknown or already-handled id sends nothing and exits non-zero.
+- The approval is one-shot, bound to that ticket (ticker or legs, side, count, max price, id) and to the approving thread, and expires after 180 s. `kalshi_client\client.py` checks it again before every Kalshi write and refuses before any network call without it (`kalshi_client\confirm.py`). No config flag, env var or tunable turns this off.
+- A parked ticket expires after `pending_expiry_min` (default 60) and gets receipt `expired`. File a new ticket if it still makes sense.
+- The scheduler (cadence), order intake, the chair gateway, the meeting lane, retries and boot recovery never approve. Auto-retry is off in the public build: a resend is a new ticket. Boot recovery only reads Kalshi to resolve interrupted sends; it never resends.
 
 ## 1. Kill switch
-- `config\bookie_tunables.json` -> `"agent_execution_enabled": true` (public default). When it is false, every write request gets `refused`, even one the user would confirm. When it is true, tickets are parked for the user's confirmation. Reads and dry-runs still work.
+- `config\bookie_tunables.json` -> `"agent_execution_enabled": true` (public default). When it is false, every write request gets `refused`, even one the owner approved. When it is true, tickets are parked for the owner's yes/no. Reads and dry-runs still work.
 - When env `LB_ORDERS_LOCK=1` is set, all writes are locked no matter what the file says.
 - Every agent action is logged to `logs\kalshi\agent_exec.jsonl`. Combo calls also go to `logs\kalshi\combos.jsonl`.
 - Retry idempotency (2026-11-13): one `client_order_id` per request id (uuid5, stable across retries and restarts), attempts in `logs\kalshi\order_attempts.json`. After a network error or 5xx on a send, the bookie reconciles (resting orders, fills, position vs baseline, quote status for combos) before anything else: landed = success with no resend, confirmed nothing = retry with the same id, cannot tell = hard stop `reconcile failed ...: not resending` (never resent).
-- The menu (line_bookie.py) uses the red Y confirm screen plus the typed confirm code. Agent tickets use the same typed code through `confirm`.
+- The menu (line_bookie.py) shows the red ticket screen and asks "Place this bet? (y/n)". Agent tickets get the same question from the agent, then `confirm <id> --yes`.
 
 ## 2. Sports packet (bookie -> `bots\line bookie\comms\inbox\`)
 File: `bots\line bookie\comms\inbox\line_bookie - <lane>_<AWAY>_v_<HOME>_<ts>.json`. It contains the sim summary and the coached box score, plus:
@@ -28,16 +31,16 @@ File: `bots\line bookie\comms\inbox\line_bookie - <lane>_<AWAY>_v_<HOME>_<ts>.js
 - NBA sims also carry `score_pairs`, and soccer sims carry `sim.score_dist`. These are used for joint probability.
 
 ## 3. Weather packet (coachless; ships ON as the labeled example lane)
-Public build: `lane_weather` is on by default. Weather packets carry `example_lane: true` and an `example_note`; tickets from them need the user's confirmation like every other lane.
+Public build: `lane_weather` is on by default. Weather packets carry `example_lane: true` and an `example_note`; tickets from them need the owner's yes like every other lane. The loop runs the weather jobs (`weather\micro\wx_updater.py live|paper|saver|daily`) on any OS.
 Top-level fields: `id, decision (BET|PASS), ticker, side, limit_price_cents, count`. `deliver_inbox` stays false.
 
 ## 4. Order requests (agent -> `bots\line bookie\comms\orders\*.json`)
-Every request has `id` and `type`. It may also have `dry_run: true`, which validates only and never writes.
+Every request has `id` and `type`. It may also have `dry_run: true`, which validates only and never writes. A dry run never uses up the id. Order tickets need `p_model` (your probability for the ticket, 0-1): sports tickets without one are rejected (`model_probability`), and weather/other tickets also face the `min_edge` floor.
 
 | type | fields |
 |---|---|
-| order (single) | `legs:[{ticker, side}]` (1 leg), `limit_price_cents` 1-99, `count`, optional `min_edge_c` (blank = off) |
-| order (combo) | `combo:true`, `legs:[{ticker, side}]` (2+), `side` (yes), `limit_price_cents`, `count`, optional `quote_id` (accept this quote directly), optional `validate_with_kalshi` (creates the combo to test it; uses the weekly cap of 5,000) |
+| order (single) | `legs:[{ticker, side}]` (1 leg), `limit_price_cents` 1-99, `count`, `p_model` (0-1), optional `min_edge_c` (blank = off) |
+| order (combo) | `combo:true`, `legs:[{ticker, side}]` (2+), `side` (yes), `limit_price_cents`, `count`, `p_model` (joint, 0-1), optional `quote_id` (accept this quote directly), optional `validate_with_kalshi` (creates the combo on Kalshi to test it, only after the owner's yes; counts toward `rfq_weekly_cap`, default 200) |
 | cancel | `order_id` |
 | amend | `order_id`, `limit_price_cents` and/or `count` |
 | decrease | `order_id`, `reduce_by` |
@@ -51,13 +54,14 @@ Combo checks: every leg exists and is open; the leg count fits the collection's 
 
 Combo execution: create the combo, send an RFQ, poll quotes for up to `quote_wait_s`, and accept the best quote at or under `limit_price_cents`. If no quote is good enough, cancel the RFQ.
 
-Bounded auto-retry (2026-11-12, OFF in the public build: a resend is a new ticket and needs the user's confirmation again). When enabled in a private build, intake retries a *transient* order failure only — combo ticker 404 (not yet listed), timeouts/network errors, or no quote yet / RFQ expired with no maker. Max 3 tries or ~60s wall clock. Each retry live-reprices first and must not exceed the original `limit_price_cents` or `count` (or the risk caps). Hard refusals are never retried: market closed or settled, dead or already-hit leg, edge gone, genuine funding/limits refusal (not enough cash, risk/exposure cap), `duplicated_legs`. Kill-switch `refused` and duplicate ids are also final.
+Bounded auto-retry (2026-11-12, OFF in the public build: a resend is a new ticket and needs the owner's yes again). When enabled in a private build, intake retries a *transient* order failure only — combo ticker 404 (not yet listed), timeouts/network errors, or no quote yet / RFQ expired with no maker. Max 3 tries or ~60s wall clock. Each retry live-reprices first and must not exceed the original `limit_price_cents` or `count` (or the risk caps). Hard refusals are never retried: market closed or settled, dead or already-hit leg, edge gone, genuine funding/limits refusal (not enough cash, risk/exposure cap), `duplicated_legs`. Kill-switch `refused` and duplicate ids are also final.
 
 ## 5. Receipts (bookie -> `bots\line bookie\comms\relay\receipt_<id>.json`; older files may still carry the `line_bookie - ` prefix)
-`{id, type, status, reason, attempts, attempt_count, ...details}`. Intake writes **one** receipt at the final success or true failure (not one per retry). `attempts` lists each try (`n`, `status`, `reason`, `at`, `limit_price_cents`). Status values:
+`{id, type, status, reason, attempts, attempt_count, history, ...details}`. There is **one** receipt file per ticket and it always holds the latest status: `awaiting_confirmation` when parked, then the final result after the yes/no (earlier statuses move into `history`). Only a re-filed duplicate id gets its own `receipt_<id>_dup<stamp>.json`. `attempts` lists each try (`n`, `status`, `reason`, `at`, `limit_price_cents`). Status values:
 - `validated`: the dry-run passed.
 - `refused`: the kill switch is off or writes are locked.
-- `awaiting_confirmation`: public build. The ticket is valid and parked in `comms\pending\` until the user confirms it (`python line_bookie.py confirm`). Do not resend it.
+- `awaiting_confirmation`: public build. The ticket is valid and parked in `comms\pending\` until the owner says yes (`confirm <id> --yes`) or no (`confirm <id> --no`). Do not resend it.
+- `declined`: the owner said no. `expired`: nobody answered within `pending_expiry_min`.
 - `rejected`: the request failed checks. `reason` holds the exact Kalshi or validation message.
 - `filled` / `resting`: the order was placed (with `order_id` and fill counts).
 - `accepted`: a combo quote was accepted.
@@ -67,7 +71,7 @@ Bounded auto-retry (2026-11-12, OFF in the public build: a resend is a new ticke
 Filled orders are recorded in `logs\parlay_ledger.jsonl`. `python line_bookie.py parlay-ledger grade` grades them after the games into `parlay_graded.jsonl` (hit rate and the Brier score of joint_p).
 
 ## 6. CLI
-`python line_bookie.py order-intake --once` processes the inbox. `python line_bookie.py order-intake --file X --dry-run` validates one file. The bookie menu has 8 Agent desk.
+`python line_bookie.py order-intake --once` processes the inbox. `python line_bookie.py order-intake --file X --dry-run` validates one file (no id used up; without a readable Kalshi account the bankroll/daily/exposure rules are skipped with a note). `python line_bookie.py confirm` lists the yes/no queue; `confirm <id> --yes` / `confirm <id> --no` / `deny <id>` answer it. The bookie menu has 8 Agent desk.
 
 ## 7. v1.1 additions (2026-10-26 loop test)
 - Every Kalshi line, game-level and player row, now carries `sim_p`: the share of sim runs where YES hits. It's a sim summary, not a pick. Lines also carry `strike`, `side_label` and `last`, plus `ticker, event_ticker, yes_bid, yes_ask, no_bid, no_ask, status`. Player rows also have `line, label, series`.
@@ -123,7 +127,7 @@ Filled orders are recorded in `logs\parlay_ledger.jsonl`. `python line_bookie.py
   - one owner note at the same time as the packet
   - learnings stubs at start + 4h (NBA) or + 2.5h (soccer)
 - A missed window is skipped and logged. `logs\cadence_ledger.jsonl` keys every step by (game_key, step), so a restart never double-sends. Every fire is logged to `logs\cadence.jsonl`.
-- **Comms lanes for a listener (2026-10-26):** Line Bookie has its own lanes under `bots\line bookie\comms\`: `inbox\` (packets to the agent), `orders\` (agent requests), `done\` (`packets\`, `orders\`, `failed\`), `relay\` (receipts + `event_<step>_<key>_<stamp>.json`, older ones `line_bookie - event_...`). Nothing goes to `workspace\inbox\` any more. Config: `config\comms.json`; pattern: `workspace\config\COMMS_TEMPLATE.md`. Files are written as `.tmp` and then renamed, so watch `*.json` only.
+- **Comms lanes for a listener (2026-10-26):** Line Bookie has its own lanes under `bots\line bookie\comms\`: `inbox\` (packets to the agent), `orders\` (agent requests), `done\` (`packets\`, `orders\`, `failed\`), `relay\` (receipts + `event_<step>_<key>_<stamp>.json`, older ones `line_bookie - event_...`). Config: `config\comms.json`. Files are written as `.tmp` and then renamed, so watch `*.json` only.
   - NBA: `line_bookie - basketball_<AWAY>_at_<HOME>_<YYYYMMDD_HHMMSS>.json`
   - Soccer: `line_bookie - soccer_<HOME>_v_<AWAY>_<YYYYMMDD_HHMMSS>.json`. Soccer puts HOME first.
   - Weather (the labeled example lane; on by default, packets flow while the scheduler runs): `line_bookie - weather_<ST>_<high|low>_<YYYYMMDD_HHMMSS>.json`
@@ -147,7 +151,7 @@ Filled orders are recorded in `logs\parlay_ledger.jsonl`. `python line_bookie.py
 - learnings_excerpt: each team's Hypotheses + Projection adjustments (last 15 lines). Full file still in team_learnings.
 - Multi-venue: polymarket (gamma public, read-only) and book (ESPN pickcenter, ONE book, no-vig; not a multi-book consensus). lines[] = flat table per Kalshi ticker: kalshi_bid/ask, poly_p, book_p, sim_p, open_ask/open_at, move_c, depth, divergence (any two of kalshi mid / poly / book / sim apart >= 5 pts). venue_coverage = counts.
   Use other venues as a CROSS-CHECK only. Execution stays on Kalshi. A divergence is a question to answer, not an edge by itself.
-- RFQ combo quote: order request {"type":"quote","id":...,"legs":[{ticker,side}],"contracts":1} -> receipt with combo_ticker, combo bid/ask, best maker RFQ price; RFQ is cancelled right after. Never places an order. Counts toward rfq_weekly_cap (Settings, default 200/week; Kalshi hard cap 5000). Use for 1-3 top combos only.
+- RFQ combo quote: order request {"type":"quote","id":...,"legs":[{ticker,side}],"contracts":1} -> receipt with combo_ticker, combo bid/ask, best maker RFQ price; RFQ is cancelled right after. Never places an order. It is a Kalshi write, so it is parked for the owner's yes like an order. Counts toward rfq_weekly_cap (Settings, default 200/week; Kalshi hard cap 5000). Use for 1-3 top combos only.
 
 ## Fresh settings + lineup lock (2026-10-26, lineup lock + cadence in line_bookie.py)
 - Cadence now runs the sim updaters itself (basketball updater.Background, which also drives the soccer updater every 10 min). Before, they ran only while the Line Bookie menu was open.
@@ -228,7 +232,7 @@ Real-game audit: inspect `decision_artifact`, `mechanism_inventory`, `comparison
   4. Loop not running: `python line_bookie.py order-intake --once` drains once through the same gates.
   5. `python line_bookie.py --status` is a read-only check (lock owner, execution switch, heartbeat, meeting lane). It never starts anything.
 - **Meeting / control lane:** the agent writes `bots\json_relay\line_bookie_meeting.json` (template: `line_bookie_meeting.example.json` next to it). Fields: `id`, `from`, `intent` (`status` | `focus` | `clear_focus` | `pause` | `resume` | `note`), plus `reason`, `focus`, `until` (ISO, auto-resume) or `message`. The loop reads it every tick, writes `line_bookie_meeting_response.json` (and `comms\relay\meeting_response_<ts>.json`), acks on the agent ack bus, and archives the request to `comms\done\meeting\`. `pause` stops new sims / packets only; order intake keeps draining through its gates. The lane never places orders: an `order` field is refused with a pointer to `comms\orders`.
-- **Shared envelope:** every Line Bookie packet (game, slate, packet_update, autopsy, day_learning, receipt, cadence event, meeting response) carries `kind`, `severity`, `dedupe_key`, `source_skill` (`betting-machine`), `summary`, `detail`, `auto_resume`, `ts` (skills\owner-ping Shared Envelope).
+- **Shared envelope:** every Line Bookie packet (game, slate, packet_update, autopsy, day_learning, receipt, cadence event, meeting response) carries `kind`, `severity`, `dedupe_key`, `source_skill` (`betting-machine`), `summary`, `detail`, `auto_resume`, `ts`.
 - **Ack bus:** `bots\bot_logs\agent_acks.jsonl` gets one row per receipt (`applied` / `rejected` / `resulting_state`), per meeting request, and a `patch_landed` row after a live reload.
 - **Anomaly bus:** `bots\bot_logs\agent_anomalies.jsonl`: `tick_error_streak` (3, 10, 30 in a row), `stale_feed` (packet built on stale data), `kill_switch_refused`, `funding_move`, `order_outcome_unknown`, `cadence_step_error`. Critical ones also drop an agent inbox item.
 - **Restart report:** after a live reload the new code writes `owner_inbox\line_bookie - bot_restart_<ts>.md` (envelope fields) and refreshes `state\last_good\line_bookie.py`. A reload that dies before the scheduler starts writes `bot_restart_failed` (high) with the last-good path.

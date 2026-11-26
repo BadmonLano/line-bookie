@@ -1,20 +1,20 @@
 r"""orders.py - the ONLY way Line Bookie sends an order.
 
-PUBLIC BUILD (v1.0.0): NOTHING IS SENT WITHOUT YOUR CONFIRMATION FOR THAT TICKET.
-  The agent suggests (box score, legs, combos, stake, prices). You confirm each ticket at the keyboard by typing
-  the short code the confirm screen shows (kalshi_client/confirm.py). Every money-moving write is checked again
+PUBLIC BUILD (v1.0.2): NOTHING IS SENT WITHOUT THE OWNER'S YES FOR THAT TICKET.
+  The agent suggests (box score, legs, combos, stake, prices) and asks the owner "Place this bet? yes/no". A yes
+  is recorded with `python line_bookie.py confirm <id> --yes` (kalshi_client/confirm.py). Every money-moving write is checked again
   at the transport (client._req) and refused before any network call without a matching one-shot grant.
 
 TWO PATHS:
-  place(..., confirm=fn)      MENU orders. fn is the menu's confirm screen, which calls confirm.human_confirm.
+  place(..., confirm=fn)      MENU orders. fn is the menu's confirm screen, which asks "Place this bet?" and calls confirm.owner_approve on a yes.
   place_agent(packet, confirm=None)
                               AGENT tickets. Without a live grant for this ticket it returns
                               {"ok": False, "awaiting_confirmation": True} and sends nothing. The scheduler,
                               order intake, the chair, retries and boot recovery never hold a grant, so they can
-                              only queue tickets for you. `python line_bookie.py confirm` shows each queued ticket
-                              and sends it only after you type its code. agent_execution_enabled
-                              (config\bookie_tunables.json, public default false) is a kill switch on top: false
-                              refuses even a confirmed agent ticket.
+                              only queue tickets for you. `python line_bookie.py confirm <id> --yes` re-checks one
+                              queued ticket and sends it once. agent_execution_enabled
+                              (config\bookie_tunables.json, public default true) is a kill switch on top: false
+                              refuses even an approved agent ticket.
 
 RETRY IDEMPOTENCY: one client_order_id per ticket (uuid5 of the ticket id), kept across retries in
 logs\kalshi\order_attempts.json. A write whose outcome is unknown (client.KalshiOutcomeUnknown: timeout, network
@@ -89,7 +89,7 @@ def place(ticker, side, price_cents, count, action="buy", confirm=None):
         _audit(dict(t, outcome="declined")); return {"ok": False, "reason": "declined"}
     if _confirm.PUBLIC_BUILD and not _confirm.active_grant():
         _audit(dict(t, outcome="refused_no_user_confirmation"))
-        return {"ok": False, "reason": "not confirmed at the keyboard (public build: type the code on the confirm screen)"}
+        return {"ok": False, "reason": "not approved (public build: the owner must say yes to this ticket)"}
     pm = _menu_prior(t)
     if pm is not None:
         pkey, prec = pm
@@ -149,7 +149,7 @@ def cancel(order_id, confirm=None):
     if not callable(confirm) or confirm({"cancel": order_id, "order_id": order_id, "action": "cancel"}) is not True:
         return {"ok": False, "reason": "declined"}
     if _confirm.PUBLIC_BUILD and not _confirm.active_grant():
-        return {"ok": False, "reason": "not confirmed at the keyboard (public build)"}
+        return {"ok": False, "reason": "not approved (public build)"}
     client.delete(f"/portfolio/orders/{order_id}")
     _audit({"cancel": order_id, "outcome": "sent"})
     return {"ok": True}
@@ -437,7 +437,7 @@ def _grant_covers(p):
 
 def place_agent(p, confirm=None):
     """Place an agent ticket. PUBLIC BUILD: only with the user's confirmation for THIS ticket (a live grant from
-    confirm.human_confirm, or confirm(ticket) called here at an interactive terminal). Otherwise nothing is sent
+    confirm.owner_approve after the owner said yes, or confirm(ticket) returning True here). Otherwise nothing is sent
     and the result is {"ok": False, "awaiting_confirmation": True}. Refused when agent_execution_enabled is false.
     Idempotent per packet id: a retry first reconciles any earlier attempt and never double-sends."""
     p = _norm(p)

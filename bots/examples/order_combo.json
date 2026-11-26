@@ -9,5 +9,6 @@
   ],
   "limit_price_cents": 31,
   "count": 1,
-  "reason": "EXAMPLE ONLY. Same-game legs use the sim's joint_p, never multiplied probabilities."
+  "p_model": 0.36,
+  "reason": "EXAMPLE ONLY. p_model is the joint probability from the sim's same-run joint_p, never multiplied leg probabilities."
 }

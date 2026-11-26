@@ -28,7 +28,7 @@ then the rest.
   orders and fills for that client_order_id. Never re-file the ticket.
 - Line Bookie down: `scheduler: stopped` with `stop_reason: user_stopped` is intentional; note it. Otherwise tell {USER}.
   Never start, stop or restart anything from this lane.
-- `tickets_waiting`: remind {USER} once what is waiting and that only they confirm (`python line_bookie.py confirm`).
+- `tickets_waiting`: remind {USER} once what is waiting and ask "Place this bet? yes/no" per ticket; never approve one yourself.
 - Known false positives get an explicit ignore reason.
 
 Record a real actions_taken entry, then move the ORIGINAL filename to `inbox_results/done/` (or `failed/` plus a

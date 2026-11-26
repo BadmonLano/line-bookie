@@ -5,5 +5,6 @@
   "legs": [{"ticker": "KXNBAGAME-EXAMPLE-HOME", "side": "yes"}],
   "limit_price_cents": 54,
   "count": 2,
-  "reason": "EXAMPLE ONLY. Sim 61% vs ask 54c; edge 7c. dry_run validates and never writes."
+  "p_model": 0.61,
+  "reason": "EXAMPLE ONLY. Sim 61% vs ask 54c; edge 7c. dry_run validates and never writes or uses up the id."
 }

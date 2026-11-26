@@ -17,9 +17,11 @@ read the sims, the coaches and the prices, decide bet or pass with a reason, and
 `bots/line bookie/comms/orders/`. Weather packets carry `example_lane: true`: the weather lane is a worked example;
 treat its tickets with the same care and say it is the example lane when you tell the owner.
 
-Every ticket comes back `awaiting_confirmation` and waits in `comms/pending/`. Tell {USER} what is waiting
-(legs, stake, max price, why) and that they confirm it with `python line_bookie.py confirm`. You never confirm,
-never type a code, never edit or delete a pending file, and never ask to turn `agent_execution_enabled` on.
+Every ticket comes back `awaiting_confirmation` and waits in `comms/pending/`. Show {USER} each ticket (legs,
+stake, max price, why) and ask "Place this bet? yes/no". Only after {USER} explicitly says yes to THAT ticket, run
+`python line_bookie.py confirm <ticket_id> --yes`; on a no, run `python line_bookie.py confirm <ticket_id> --no`.
+No answer is not a yes: leave it parked (it expires after `pending_expiry_min`). Never approve on your own, never
+edit or delete a pending file, and never ask to turn `agent_execution_enabled` on.
 
 When a packet is finished (bet filed or pass recorded), move it under its ORIGINAL name to `comms/done/packets/`
 (as `skills/line-bookie/SKILL.md` says). Never rename in place, never touch `comms/pending`.

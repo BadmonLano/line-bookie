@@ -21,14 +21,16 @@ needs them.
     python line_bookie.py autopsy|cadence|chair-gateway|coach|paths|order-intake|...
 
 Importing this module does not start the scheduler, place orders, or open a UI.
-    python line_bookie.py confirm         list agent tickets waiting for you and send each ONLY after you type its code
-    python line_bookie.py confirm --list | --discard [id ...]
+    python line_bookie.py confirm               list the tickets waiting for your yes/no
+    python line_bookie.py confirm <id> --yes    approve ONE ticket (the owner said yes); it is re-checked, then sent once
+    python line_bookie.py confirm <id> --no     deny it (same as: python line_bookie.py deny <id>)
 
-PUBLIC BUILD: nothing is ever sent to Kalshi without your confirmation for that specific ticket. The agent
-suggests (box score, legs, combos, stake, prices); you confirm each ticket at the keyboard by typing the code
-the confirm screen shows (kalshi_client/confirm.py). The scheduler, order intake, the chair, retries and boot
-recovery can only park tickets in comms\\pending. agent_execution_enabled (config\\bookie_tunables.json,
-default true) is a kill switch on top: false refuses even a ticket you confirmed. The scheduler (cadence_enabled) and
+PUBLIC BUILD: nothing is written to Kalshi without the owner's yes for that specific ticket. The agent suggests
+(box score, legs, combos, stake, prices), shows the ticket to the owner in chat and asks "Place this bet? yes/no".
+A yes is recorded with `confirm <id> --yes` (kalshi_client/confirm.py). The scheduler, order intake, the chair,
+retries and boot recovery can only park tickets in comms\\pending, where they expire after pending_expiry_min.
+agent_execution_enabled (config\\bookie_tunables.json,
+default true) is a kill switch on top: false refuses even a ticket you approved. The scheduler (cadence_enabled) and
 the coached game (coach_mode_enabled, coach_provider auto) ship ON; your only manual step is confirm / deny per ticket.
 """
 import argparse
@@ -61,7 +63,7 @@ LAYOUT  (root = the "line bookie" folder; found by line_bookie.py sitting in it)
 
 THE TWO PILES
   LINE-BOOKIE-OWNED  under the root. Safe to move/recreate.
-  SHARED BUS         outside, never relocate: bots\.env, bots\json_relay, workspace\inbox,
+  SHARED BUS         outside, never relocate: bots\.env, bots\json_relay, inbox\ (repo root),
                      inbox_results, bots\bot_logs, bots\tuner, bots\flow_cycle_site\data.
 
 OVERRIDES (env): KALSHI_ROOT, KALSHI_WORKSPACE, KALSHI_BOT_LOGS, KALSHI_JSON_RELAY,
@@ -187,7 +189,7 @@ class _Paths:
         # ── SHARED BUS (outside; do NOT relocate) ────────────────────────────
         self.tuner = _env_dir("KALSHI_TUNER_DIR", self.bots_dir / "tuner")
         self.json_relay = _env_dir("KALSHI_JSON_RELAY", self.bots_dir / "json_relay")
-        # -- Line Bookie's OWN comms lanes (2026-10-26, config\comms.json; pattern: workspace\config\COMMS_TEMPLATE.md)
+        # -- Line Bookie's OWN comms lanes (2026-10-26, config\comms.json)
         self.comms = self.root / "comms"
         self.comms_inbox = self.comms / "inbox"          # bot -> agent packets
         self.comms_orders = self.comms / "orders"        # agent -> bot order requests
@@ -1085,7 +1087,7 @@ def persist_proposal(folder, proposal, *, source='agent', lock_sha=None, note=No
 # =============================================================================
 # SECTION autoreload  (from autoreload.py)
 # =============================================================================
-"""autoreload.py - Line Bookie live-reload (2026-10-28). Same idea as Meme Sniper's Windows supervisor.
+"""autoreload.py - Line Bookie live-reload (2026-10-28).
 
 line_bookie.py --headless now starts a small SUPERVISOR that runs the real loop as a CHILD in the same window
 (env LB_SUPERVISED=1). The child's cadence loop calls Watcher.check() BETWEEN ticks (no tick running, so no order
@@ -4586,7 +4588,7 @@ def greenlit(r):
     g = r.get('greenlit')
     if not g:
         return None
-    if not isinstance(g, dict) or str(g.get('by', '')).strip().lower() != 'owner' or (not (g.get('ref') or g.get('quote'))):
+    if not isinstance(g, dict) or str(g.get('by', '')).strip().lower() not in ('owner', 'the owner') or (not (g.get('ref') or g.get('quote'))):
         raise RiskReject("greenlit: needs {by: 'The owner', ref: <his message id>, quote: <his words>}; relayed or unsourced OKs don't count")
     return {'by': 'The owner', 'ref': g.get('ref'), 'quote': str(g.get('quote') or '')[:200]}
 
@@ -4604,6 +4606,10 @@ def _always_bet_ok(r, p, n, tks, e, c):
     if n > 1 and (n - 1) * p / 100.0 >= mn - 1e-09:
         return None
     return {'edge_pts': e, 'count': n, 'floor_usd': mn}
+
+import threading as _risk_threading
+_RISK_TLS = _risk_threading.local()      # .dry=True while handle() validates a dry run
+
 
 def check(r, p, n, legs, ctx=None):
     info = {'config': str(risk_limits_CFG)}
@@ -4681,6 +4687,10 @@ def _check(r, p, n, legs, ctx, info):
         try:
             ctx = risk_limits_context()
         except Exception as ex:
+            if getattr(_RISK_TLS, 'dry', False):    # a dry run sends nothing: skip the account rules, say so
+                info['skipped_account_rules'] = type(ex).__name__
+                info['note'] = "dry run: account not readable (no/dummy key?); bankroll, daily, exposure rules skipped. A real send re-checks them and fails closed."
+                return info
             if (c.get('fail_closed') or {}).get('value', True):
                 raise RiskReject(f'account read failed ({type(ex).__name__}); fail_closed')
             info['skipped_account_rules'] = type(ex).__name__
@@ -7348,7 +7358,14 @@ def F(sz, bold=False):
             return ImageFont.truetype(os.path.join(WIND, n), sz)
         except OSError:
             pass
-    return ImageFont.load_default()
+    try:                                            # any OS: the bundled font (assets/fonts)
+        return ImageFont.truetype(str(ROOT / 'assets' / 'fonts' / ('BarlowCondensed-Bold.ttf' if bold else 'BarlowCondensed-Medium.ttf')), sz)
+    except OSError:
+        pass
+    try:
+        return ImageFont.load_default(sz)
+    except TypeError:
+        return ImageFont.load_default()
 
 def render(t, out=None):
     legs = t.get('legs') or []
@@ -9009,6 +9026,80 @@ def _soccer_files(g):
         out += list(d.glob('*.json')) if d.exists() else []
     return out
 
+REFRESH_TIMEOUT_S = 300                     # cap on one data-refresh subprocess (was 25 min, inside the tick)
+_REFRESH_RUNNING = {}
+_REFRESH_LOCK = __import__('threading').Lock()
+_REFRESH_LANE_LOCKS = {}
+_REFRESH_HALT = __import__('threading').Event()   # set on stop: queued/background refreshes start nothing new
+_SOCCER_JOB_LAST = {}
+_ATEXIT_DATA_STOP = []
+SOCCER_JOB_REUSE_S = 10 * 60
+_DATA_CHILD_MARKERS = ('updater.py', 'nba_refresh.py', 'team_tracker.py')
+
+
+def _stop_data_children(grace=5.0):
+    """On a stop: end the data-updater processes this loop started (and their own children), so nothing keeps
+    running after 'stopped'. Only updater-type processes are touched; returns how many were stopped."""
+    try:
+        import psutil
+        me = psutil.Process()
+        kids = [c for c in me.children(recursive=True)
+                if any(m in ' '.join(c.cmdline() or []) for m in _DATA_CHILD_MARKERS)]
+    except Exception as ex:
+        lb_warn('stop data children', ex)
+        return 0
+    for c in kids:
+        try:
+            c.terminate()
+        except Exception:
+            pass
+    try:
+        _gone, alive = psutil.wait_procs(kids, timeout=grace)
+        for c in alive:
+            try:
+                c.kill()
+            except Exception:
+                pass
+    except Exception as ex:
+        lb_warn('stop data children wait', ex)
+    return len(kids)
+
+
+def _refresh_timeout_s():
+    try:
+        return max(30, int(os.environ.get('LB_REFRESH_TIMEOUT_S') or REFRESH_TIMEOUT_S))
+    except ValueError:
+        return REFRESH_TIMEOUT_S
+
+
+def refresh_bg(g):
+    """Run refresh(g) on a background thread (one per game at a time) so the scheduler tick and the heartbeat
+    keep going while the data updaters run. Returns at once with what it did."""
+    import threading
+    k = g.get('key')
+    with _REFRESH_LOCK:
+        th = _REFRESH_RUNNING.get(k)
+        if th is not None and th.is_alive():
+            return {'status': 'already_running', 'key': k}
+
+        lane_lock = _REFRESH_LANE_LOCKS.setdefault(g.get('lane') or '?', threading.Lock())
+
+        def _run():
+            try:
+                with lane_lock:            # one refresh per lane at a time: the updaters share the same data files
+                    if not _REFRESH_HALT.is_set():
+                        refresh(g)
+            except Exception as ex:
+                lb_warn(f'background refresh {k}', ex)
+            finally:
+                with _REFRESH_LOCK:
+                    _REFRESH_RUNNING.pop(k, None)
+        th = threading.Thread(target=_run, name=f'lb_refresh_{k}', daemon=True)
+        _REFRESH_RUNNING[k] = th
+        th.start()
+    return {'status': 'started_in_background', 'key': k, 'timeout_s': _refresh_timeout_s()}
+
+
 def refresh(g):
     """Warm-up (T-180): force the sim's own updaters for both teams; log what changed. Never raises."""
     row = {'key': g['key'], 'at': lineup_lock__now().isoformat(timespec='seconds'), 'jobs': {}}
@@ -9018,6 +9109,9 @@ def refresh(g):
             s0, f0 = _nba_snap(g)
             teams = f'{g['home']},{g['away']}'
             for job, kw in (('pretip', {'teams': teams}), ('recent_minutes', {}), ('roles_trigger', {'tries': 1})):
+                if _REFRESH_HALT.is_set():
+                    row['jobs'][job] = {'ok': False, 'msg': 'stopped'}
+                    continue
                 ok, msg = UP.run_job(job, quiet=True, **kw)
                 row['jobs'][job] = {'ok': ok, 'msg': str(msg)[:200]}
             s1, f1 = _nba_snap(g)
@@ -9026,8 +9120,17 @@ def refresh(g):
         else:
             f0 = lineup_lock__fp(_soccer_files(g))
             for job in ('injuries', 'mdsquads'):
-                r = subprocess.run([sys.executable, str(SC / 'sc_updater.py'), '--job', job], cwd=str(SC), capture_output=True, text=True, timeout=25 * 60)
+                if _REFRESH_HALT.is_set():
+                    row['jobs'][job] = {'ok': False, 'msg': 'stopped'}
+                    continue
+                last = _SOCCER_JOB_LAST.get(job)
+                if last and time.time() - last < SOCCER_JOB_REUSE_S:
+                    row['jobs'][job] = {'ok': True, 'msg': 'reused: ran for another game in the last 10 min'}
+                    continue
+                r = subprocess.run([sys.executable, str(SC / 'sc_updater.py'), '--job', job], cwd=str(SC), capture_output=True, text=True, timeout=_refresh_timeout_s())
                 row['jobs'][job] = {'ok': r.returncode == 0, 'msg': (r.stdout or r.stderr or '')[-200:]}
+                if r.returncode == 0:
+                    _SOCCER_JOB_LAST[job] = time.time()
             f1 = lineup_lock__fp(_soccer_files(g))
             row['files_changed'] = sorted((k for k in set(f0) | set(f1) if f0.get(k) != f1.get(k)))
     except Exception as e:
@@ -11063,7 +11166,6 @@ def chair_gateway_cli():
 """order_intake.py - The agent's (The agent's) order desk for Line Bookie. Spec: AGENT_INTERFACE.md.
 
 The agent writes request files to   bots\\line bookie\\comms\\orders\\*.json
-                                 (transition: workspace\\inbox\\bookie_orders\\*.json is still read)
 The bookie validates against Kalshi, acts (if allowed), writes one receipt to
                                  bots\\line bookie\\comms\\relay\\receipt_<id>.json
                                  (attempts + reason included; older files may still use the line_bookie - prefix)
@@ -11389,8 +11491,9 @@ _INTAKE_CONFIRM = _ic_threading.local()
 
 
 def _intake_confirm_fn():
-    """The confirm callback for THIS thread's intake run, or None. Only confirm_pending (an interactive user at the
-    keyboard) sets one; the scheduler, order intake, the chair, retries and boot recovery never do."""
+    """The approval callback for THIS thread's intake run, or None. Only confirm_pending (the owner's yes via
+    `confirm <id> --yes` or the menu prompt) sets one; the scheduler, order intake, the chair, retries and boot
+    recovery never do."""
     return getattr(_INTAKE_CONFIRM, 'fn', None)
 
 
@@ -11428,41 +11531,102 @@ def _surface_pending(rc, r=None):
         r = r or {}
         tid = str(rc.get('id') or r.get('id') or '?')
         n = len(pending_tickets())
-        bookie_log(f'ticket {tid} waiting for your confirmation ({n} pending): python line_bookie.py confirm')
-        lb_write_report('confirm_needed', 'high', f'ticket {tid} is waiting for your confirm/deny ({n} pending)',
+        bookie_log(f'ticket {tid} waiting for your yes/no ({n} pending): python line_bookie.py confirm {tid} --yes | --no')
+        lb_write_report('confirm_needed', 'high', f'ticket {tid} is waiting for your yes/no ({n} pending)',
                         {'to_hash': tid, 'ticket': tid, 'type': r.get('type', 'order'), 'legs': len(r.get('legs') or []) or 1,
                          'limit_price_cents': r.get('limit_price_cents'), 'count': r.get('count'),
-                         'how': 'python line_bookie.py confirm (or menu 8 -> 4); confirm --discard <id> to deny'})
+                         'how': f'yes: python line_bookie.py confirm {tid} --yes   no: python line_bookie.py confirm {tid} --no   (or menu 8 -> 4)'})
     except Exception as ex:
         lb_warn('surface pending ticket', ex)
 
 
-def confirm_pending(ids=None, discard=False, input_fn=None, out=print):
-    """Show each pending agent ticket and send it ONLY after you type its code (kalshi_client/confirm.py).
-    Re-validates first (prices, stake zone, risk, injuries can change). discard=True moves them to done\\declined."""
+PENDING_EXPIRY_MIN_DEFAULT = 60
+
+
+def pending_expiry_min():
+    """Minutes a parked ticket may wait for the owner's yes/no before it expires (tunable pending_expiry_min)."""
+    try:
+        v = json.loads((ROOT / 'config' / 'bookie_tunables.json').read_text(encoding='utf-8-sig')).get('pending_expiry_min')
+        v = v.get('value') if isinstance(v, dict) else v
+        return float(v) if v not in (None, '') else float(PENDING_EXPIRY_MIN_DEFAULT)
+    except (OSError, ValueError, TypeError, AttributeError):
+        return float(PENDING_EXPIRY_MIN_DEFAULT)
+
+
+def _pending_age_min(f):
+    try:
+        return (time.time() - Path(f).stat().st_mtime) / 60.0
+    except OSError:
+        return 0.0
+
+
+def _retire_pending(f, r, status, reason, out=print):
+    """Move a parked ticket out of comms/pending (declined / expired) and write its final receipt."""
+    d = _intake_done_dir() / status
+    d.mkdir(parents=True, exist_ok=True)
+    Path(f).replace(d / f'{datetime.now():%Y%m%d_%H%M%S}_{Path(f).name}')
+    rid = str((r or {}).get('id') or Path(f).stem)
+    _remember(rid, status)
+    rc = {'id': rid, 'type': (r or {}).get('type', 'order'), 'status': status, 'reason': reason, 'received': r, 'at': order_intake_now()}
+    try:
+        _write_receipt(rc)
+    except Exception as ex:
+        lb_warn(f'receipt {rid} ({status})', ex)
+    out(f'{rid}: {status} ({reason})')
+    return rc
+
+
+def expire_pending(out=print):
+    """Expire parked tickets older than pending_expiry_min. Runs on every confirm call and on the loop's orders lane."""
+    lim = pending_expiry_min()
+    gone = []
+    for f, r in pending_tickets():
+        if lim > 0 and _pending_age_min(f) > lim:
+            gone.append(_retire_pending(f, r, 'expired', f'waited more than {lim:g} min for a yes/no; file a new ticket', out=out))
+    return gone
+
+
+def confirm_pending(ids=None, discard=False, approve=False, input_fn=None, out=print):
+    """Public build: the owner approves (yes) or denies (no) one parked ticket at a time.
+
+    approve=True  (confirm <id> --yes): the owner said yes to THIS ticket in chat. Re-validates it (prices, stake zone,
+                  risk limits, injuries, kill switch) and sends it once. A ticket that fails a check stays parked.
+    discard=True  (confirm <id> --no / deny <id>): moves it to done/declined with a 'declined' receipt.
+    neither       interactive menu path: shows each ticket and asks "Place this bet? yes/no" at the keyboard.
+    Expired tickets (older than pending_expiry_min) are never sent."""
+    expire_pending(out=out)
     rows = [(f, r) for f, r in pending_tickets() if not ids or str(r.get('id')) in ids]
+    if ids:
+        known = {str(r.get('id')) for _, r in rows}
+        for i in ids:
+            if i not in known:
+                out(f'{i}: unknown id (not waiting in comms/pending; it may be sent, declined or expired). Nothing sent.')
     if not rows:
-        out('no tickets waiting for confirmation')
+        if not ids:
+            out('no tickets waiting for your yes/no')
         return []
     if discard:
-        d = _intake_done_dir() / 'declined'
-        d.mkdir(parents=True, exist_ok=True)
-        for f, r in rows:
-            Path(f).replace(d / f'{datetime.now():%Y%m%d_%H%M%S}_{f.name}')
-            out(f"discarded {r.get('id')}")
-        return [{'id': r.get('id'), 'status': 'discarded'} for _, r in rows]
-    if not _kc_confirm._interactive():
-        out('confirm needs an interactive terminal: run `python line_bookie.py confirm` yourself (nothing sent)')
+        return [_retire_pending(f, r, 'declined', 'the owner said no') for f, r in rows]
+    if approve and (not ids or len(ids) != 1):
+        out('approve one ticket at a time: python line_bookie.py confirm <ticket_id> --yes (nothing sent)')
         return []
     res = []
     for f, r in rows:
         pre = _intake_attempt(r, Path(f), True) or {}     # validate only; does not burn the id
-        out(f"\n{r.get('id')}: {pre.get('status')} {pre.get('reason') or ''}".rstrip())
+        out(f"{r.get('id')}: {pre.get('status')} {pre.get('reason') or ''}".rstrip())
         if pre.get('status') != 'validated':
-            out('  not sendable right now; left in pending (fix it, or `confirm --discard <id>`)')
+            out('  not sendable right now; left in pending (fix it, or `confirm <id> --no`)')
             res.append(pre)
             continue
-        _INTAKE_CONFIRM.fn = lambda t: _kc_confirm.human_confirm(dict(t, stake_usd=pre.get('stake_usd'), reason=r.get('reason')), input_fn=input_fn, out=out)
+        t_show = dict(r, stake_usd=pre.get('stake_usd'), reason=r.get('reason'))
+        if approve:
+            _INTAKE_CONFIRM.fn = lambda t: _kc_confirm.owner_approve(t, 'confirm_yes')
+        else:
+            if not _kc_confirm.ask_yes_no(t_show, input_fn=input_fn, out=out):
+                res.append({'id': r.get('id'), 'status': 'awaiting_confirmation', 'reason': 'not approved at the prompt'})
+                continue
+            _kc_confirm.revoke()
+            _INTAKE_CONFIRM.fn = lambda t: _kc_confirm.owner_approve(t, 'menu_yes')
         try:
             rc = process(f, dry=False, write=True) or {}
         finally:
@@ -11474,18 +11638,33 @@ def confirm_pending(ids=None, discard=False, input_fn=None, out=print):
 
 
 def confirm_cli(argv=None):
-    """python line_bookie.py confirm [--list] [--discard] [id ...]   (public build: you approve each agent ticket)"""
+    """python line_bookie.py confirm [--list] | confirm <id> --yes | confirm <id> --no   (deny <id> = confirm <id> --no)"""
     a = list(sys.argv[1:] if argv is None else argv)
     ids = [x for x in a if not x.startswith('--')]
-    if '--list' in a:
+    yes, no = ('--yes' in a or '-y' in a), ('--no' in a or '--discard' in a or '--deny' in a)
+    if yes and no:
+        print('pick one: --yes or --no (nothing sent)')
+        return 2
+    if '--list' in a or not (yes or no):
+        expire_pending()
         rows = pending_tickets()
         for f, r in rows:
-            print(f"{r.get('id')}  {r.get('type', 'order')}  legs={len(r.get('legs') or [])}  {r.get('limit_price_cents')}c x{r.get('count')}  {f.name}")
+            print(f"{r.get('id')}  {r.get('type', 'order')}  legs={len(r.get('legs') or [])}  {r.get('limit_price_cents')}c x{r.get('count')}  waiting {_pending_age_min(f):.0f} min")
         if not rows:
-            print('no tickets waiting for confirmation')
+            print('no tickets waiting for your yes/no')
+        elif not ('--list' in a):
+            print('approve: python line_bookie.py confirm <ticket_id> --yes   deny: python line_bookie.py confirm <ticket_id> --no')
         return 0
-    confirm_pending(ids or None, discard='--discard' in a)
-    return 0
+    if not ids:
+        print('name the ticket: python line_bookie.py confirm <ticket_id> --yes|--no (nothing sent)')
+        return 2
+    out = confirm_pending(ids, discard=no, approve=yes)
+    return 0 if out else 1
+
+
+def deny_cli(argv=None):
+    a = list(sys.argv[1:] if argv is None else argv)
+    return confirm_cli([x for x in a if not x.startswith('--')] + ['--no'])
 
 
 def handle(r, dry, resume=False):
@@ -11558,6 +11737,16 @@ def handle(r, dry, resume=False):
             rc['status'] = 'refused'
             rc['reason'] = 'agent_execution_enabled is false'
             return rc
+        if _kc_confirm.PUBLIC_BUILD:                # public build: a combo create + RFQ is a Kalshi write; it waits for your yes too
+            _qt = {'id': rid, 'kind': 'quote', 'action': 'quote', 'legs': vl, 'count': int(r.get('contracts', 1)), 'side': order_intake__side(r.get('side', 'yes'))}
+            _fn = _intake_confirm_fn()
+            if not (callable(_fn) and _fn(_qt) is True and _kc_confirm.active_grant()):
+                _kc_confirm.revoke()
+                rc['status'] = 'awaiting_confirmation'
+                rc['reason'] = 'awaiting your yes/no (public build: python line_bookie.py confirm <id> --yes)'
+                rc['ticket'] = _qt
+                orders._agent_log({'packet_id': rid, 'kind': 'quote', 'outcome': 'awaiting_confirmation', 'request': r})
+                return rc
         try:
             c = combos.create(vl, col_t)
             cnt[wk] = cnt.get(wk, 0) + 1
@@ -11599,6 +11788,7 @@ def handle(r, dry, resume=False):
         rc['stake_usd'] = cost
         rc['stake_zone'] = zone
         pass
+        _RISK_TLS.dry = bool(dry)
         try:
             rc['risk'] = check(r, p, n, legs, ctx=_RISK_CTX)
         except RiskReject as e:
@@ -11624,6 +11814,7 @@ def handle(r, dry, resume=False):
             if _live.get('joint_p') is None:
                 raise Reject('live leg: could not price the live game(s)')
             r = dict(r, p_model=min(float(r.get('p_model') or 1), round(_live['joint_p'] * 0.85, 4)))
+            _RISK_TLS.dry = bool(dry)
             try:
                 rc['risk'] = check(r, p, n, legs, ctx=_RISK_CTX)
             except RiskReject as e:
@@ -11638,7 +11829,9 @@ def handle(r, dry, resume=False):
             col_t, vl = validate_combo(legs)
             pkt = {'id': rid, 'decision': 'BET', 'quote_id': r.get('quote_id'), 'legs': vl, 'joint_p': _joint_p(vl), 'side': order_intake__side(r.get('side', 'yes')), 'limit_price_cents': p, 'count': n, 'collection': col_t}
             rc.update(pkt)
-            if r.get('validate_with_kalshi'):
+            if r.get('validate_with_kalshi') and _kc_confirm.PUBLIC_BUILD and not _kc_confirm.active_grant():
+                rc['validate_with_kalshi'] = 'deferred: creating the combo on Kalshi is a write, so it runs only after your yes'
+            elif r.get('validate_with_kalshi'):
                 try:
                     c = combos.create(vl, col_t)
                     rc['combo_ticker'] = c.get('market_ticker')
@@ -11879,6 +12072,29 @@ def process(path, dry=False, write=True):
     finally:
         _CLAIM_KEYS = False
 
+def _write_receipt(rc):
+    """One receipt per ticket: comms/relay/receipt_<id>.json always holds the LATEST status (awaiting_confirmation,
+    then filled / resting / accepted / rejected / error / declined / expired). Earlier statuses are kept in
+    'history'. Only a re-filed duplicate id gets its own receipt_<id>_dup<stamp>.json, so it never overwrites."""
+    _intake_receipts_dir().mkdir(parents=True, exist_ok=True)
+    out = _intake_receipts_dir() / f"receipt_{rc['id']}.json"
+    dup = rc.get('status') == 'rejected' and str(rc.get('reason', '')).startswith('duplicate id')
+    if out.exists():
+        if dup:
+            out = _intake_receipts_dir() / f"receipt_{rc['id']}_dup{datetime.now():%H%M%S%f}.json"
+        else:
+            try:
+                old = json.loads(out.read_text(encoding='utf-8'))
+                rc['history'] = list(old.get('history') or []) + [{k: old.get(k) for k in ('status', 'reason', 'at')}]
+            except (OSError, ValueError):
+                pass
+    tmp = out.with_suffix('.tmp')
+    lb_envelope(rc, kind='receipt', severity='high' if rc.get('status') in ('error', 'refused') else 'medium' if rc.get('status') == 'rejected' else 'low', summary=f"order {rc.get('id')}: {rc.get('status')}" + (f" ({str(rc.get('reason'))[:120]})" if rc.get('reason') else ''), dedupe_key=f"line_bookie:receipt:{rc.get('id')}")
+    tmp.write_text(json.dumps(rc, indent=1, default=str), encoding='utf-8')
+    tmp.replace(out)
+    return out
+
+
 def _process(path, orig, dry=False, write=True):
     try:
         r = json.loads(Path(path).read_text(encoding='utf-8-sig'))
@@ -11943,25 +12159,22 @@ def _process(path, orig, dry=False, write=True):
     _awaiting = rc.get('status') == 'awaiting_confirmation'
     if _awaiting and write:
         _claim_release(idem_key(r) if isinstance(r, dict) else None)
-    if not _awaiting and not (rc.get('status') == 'rejected' and str(rc.get('reason', '')).startswith('duplicate id')):
-        _remember(rc['id'], rc['status'])
+    if not dry and not _awaiting and not (rc.get('status') == 'rejected' and str(rc.get('reason', '')).startswith('duplicate id')):
+        _remember(rc['id'], rc['status'])          # a dry run never burns the id
     if write:
         try:
             log_ticket(rc, r if isinstance(r, dict) else None)
         except Exception as ex:
             lb_warn(f"intake {rc.get('id')}: log_ticket", ex)
     if write:
-        _intake_receipts_dir().mkdir(parents=True, exist_ok=True)
-        out = _intake_receipts_dir() / f'receipt_{rc['id']}.json'
-        if out.exists() or (_intake_receipts_dir() / f'line_bookie - receipt_{rc['id']}.json').exists():
-            out = _intake_receipts_dir() / f'receipt_{rc['id']}_dup{datetime.now():%H%M%S%f}.json'
-        tmp = out.with_suffix('.tmp')
-        lb_envelope(rc, kind='receipt', severity='high' if rc.get('status') in ('error', 'refused') else 'medium' if rc.get('status') == 'rejected' else 'low', summary=f"order {rc.get('id')}: {rc.get('status')}" + (f" ({str(rc.get('reason'))[:120]})" if rc.get('reason') else ''), dedupe_key=f"line_bookie:receipt:{rc.get('id')}")
-        tmp.write_text(json.dumps(rc, indent=1, default=str), encoding='utf-8')
-        tmp.replace(out)
+        out = _write_receipt(rc)
         if _awaiting:                               # public build: parked until you confirm it (python line_bookie.py confirm)
             pending_dir().mkdir(parents=True, exist_ok=True)
             Path(path).replace(pending_dir() / orig.name)
+            try:
+                os.utime(pending_dir() / orig.name)       # the expiry clock starts when the ticket is parked
+            except OSError:
+                pass
             _surface_pending(rc, r if isinstance(r, dict) else {})
         else:
             _intake_done_dir().mkdir(parents=True, exist_ok=True)
@@ -11984,8 +12197,6 @@ def once(dry=False):
         except OSError as ex:
             lb_warn(f'intake: restore stale claim {c.name}', ex)
     fs = sorted(_intake_req_dir().glob('*.json'))
-    if _intake_legacy_dir() is not None and _intake_legacy_dir().is_dir():
-        fs += sorted(_intake_legacy_dir().glob('*.json'))
     return [rc for rc in (process(f, dry) for f in fs) if rc is not None]
 
 def order_intake_cli():
@@ -12168,8 +12379,9 @@ def coachless(path, coach_on=None):
         pass
 
 def _coach_live_configured():
-    """True when a live coach can run: an xAI/Grok key or OLLAMA_URL in the environment or bots\\.env (names only)."""
-    names = ('XAI_API_KEY', 'GROK_API_KEY', 'THEXAIAPI_KEY', 'OLLAMA_URL')
+    """True when a live coach can run: an xAI/Grok key or OLLAMA_BASE_URL (old names OLLAMA_URL / OLLAMA_LOCAL_URL
+    still accepted) in the environment or bots\\.env (names only)."""
+    names = ('XAI_API_KEY', 'GROK_API_KEY', 'THEXAIAPI_KEY', 'OLLAMA_BASE_URL', 'OLLAMA_URL', 'OLLAMA_LOCAL_URL')
     if any((os.environ.get(n) or '').strip() for n in names):
         return True
     try:
@@ -12523,7 +12735,7 @@ class Runner:
         if step == 'warmup':
             r = slate_build(g, steps=('recheck',), log=lambda m: None, ctx=ctx)
             pass
-            r['refresh'] = refresh(g)
+            r['refresh'] = refresh_bg(g)          # 2026-11-26: never block the tick (first boot hung here for 12+ min)
             return r
         if step == 'sims':
             ctx['sims_n'] = catchup_sims(g)
@@ -12645,6 +12857,7 @@ class Runner:
             return f"paused by the agent meeting lane ({meeting_state().get('pause_reason') or 'no reason'}): order intake still drains, no new sims/packets"
         self.rescan()
         _orders()
+        _weather_lane_step()
         led = ledger()
         t = cadence_now()
         fired = 0
@@ -12919,7 +13132,105 @@ def _hb_atomic(d):
     tmp.write_text(json.dumps(d), encoding='utf-8')
     os.replace(tmp, p)
 
-def _hb(stop=False, reason=None, stage='cadence_run'):
+# --- weather lane driven by the loop (2026-11-26; any OS, replaces the Windows Task Scheduler entries) -------------
+WX_JOBS = (('live', 'every', 15), ('paper', 'every', 15), ('saver', 'at', ((1, 30), (7, 30), (13, 30), (19, 30))), ('daily', 'at', ((9, 45),)))
+WX_JOB_CAP_S = 20 * 60
+_WX_PROCS = {}
+
+
+def _wx_state_path():
+    return ROOT / 'logs' / 'weather_lane_state.json'
+
+
+def _wx_slot(job, kind, spec, now):
+    """The current slot id for a job, or None when nothing is due."""
+    if kind == 'every':
+        return now.strftime('%Y%m%d') + f'-{(now.hour * 60 + now.minute) // spec}'
+    due = [(h, m) for h, m in spec if (now.hour, now.minute) >= (h, m) and (now.hour * 60 + now.minute) - (h * 60 + m) < 120]
+    return f"{now:%Y%m%d}-{due[-1][0]:02d}{due[-1][1]:02d}" if due else None
+
+
+def _weather_lane_step(now=None):
+    """Runs weather/micro/wx_updater.py live|paper|saver|daily on schedule as background processes, so the weather
+    lane works on any OS with only the loop running. Off when lane_weather is false or LB_WEATHER_LANE=off.
+    Never blocks the tick: a job still running is left alone, one past WX_JOB_CAP_S is stopped."""
+    import subprocess
+    try:
+        env_v = (os.environ.get('LB_WEATHER_LANE') or '').strip().lower()
+        if env_v in ('off', '0', 'false') or (os.environ.get('LB_TEST_SANDBOX') == '1' and env_v not in ('on', '1', 'true')):
+            return 0
+        if slate_tunables().get('lane_weather', True) is not True:
+            return 0
+        now = now or datetime.now()
+        micro = ROOT / 'weather' / 'micro'
+        if not (micro / 'wx_updater.py').exists():
+            return 0
+        try:
+            st = json.loads(_wx_state_path().read_text(encoding='utf-8'))
+        except (OSError, ValueError):
+            st = {}
+        started = 0
+        for job, kind, spec in WX_JOBS:
+            pr = _WX_PROCS.get(job)
+            if pr is not None:
+                if pr[0].poll() is None:
+                    if time.time() - pr[1] > WX_JOB_CAP_S:
+                        pr[0].kill()
+                        lb_warn(f'weather lane {job}: over {WX_JOB_CAP_S // 60} min, stopped')
+                    continue
+                _WX_PROCS.pop(job, None)
+            slot = _wx_slot(job, kind, spec, now)
+            if not slot or st.get(job) == slot:
+                continue
+            (ROOT / 'logs').mkdir(parents=True, exist_ok=True)
+            fh = open(ROOT / 'logs' / 'weather_lane.log', 'a', encoding='utf-8')
+            fh.write(f'{now:%Y-%m-%d %H:%M:%S} start wx_updater.py {job}\n')
+            fh.flush()
+            p = subprocess.Popen([sys.executable, 'wx_updater.py', job], cwd=str(micro), stdout=fh, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL)
+            fh.close()
+            _WX_PROCS[job] = (p, time.time())
+            st[job] = slot
+            started += 1
+        if started:
+            tmp = _wx_state_path().with_suffix('.tmp')
+            tmp.write_text(json.dumps(st), encoding='utf-8')
+            tmp.replace(_wx_state_path())
+        return started
+    except Exception as ex:
+        lb_warn('weather lane step', ex)
+        return 0
+
+
+def _weather_lane_stop():
+    for job, (p, _t) in list(_WX_PROCS.items()):
+        try:
+            if p.poll() is None:
+                p.terminate()
+        except Exception:
+            pass
+    _WX_PROCS.clear()
+
+
+_HB_LOCK = _th.RLock()             # the background beat and the final 'stopped' write never interleave
+
+
+def stale_data_warning(max_age_h=36):
+    """First-boot check: the repo ships a snapshot of injuries/rosters. If it is older than max_age_h, say so
+    plainly (the updaters refresh it in the background once the loop runs). Returns the warning text or None."""
+    try:
+        d = json.loads((ROOT / 'basketball' / 'data' / 'injury_live.json').read_text(encoding='utf-8'))
+        at = datetime.fromisoformat(str(d.get('fetched_at')).replace('Z', '+00:00'))
+        age_h = (datetime.now(at.tzinfo) - at).total_seconds() / 3600
+    except (OSError, ValueError, TypeError, AttributeError):
+        return 'DATA WARNING: could not read when the bundled NBA injury data was fetched; treat the first sims as stale until the updaters run'
+    if age_h <= max_age_h:
+        return None
+    return (f'DATA WARNING: the bundled injury/roster data is {age_h / 24:.0f} days old (fetched {at:%Y-%m-%d}). '
+            'The loop refreshes it in the background; until then sims and packets use stale injuries. '
+            'Do not bet off a packet until the refresh has run (see logs/warmup_refresh.jsonl).')
+
+
+def _hb(stop=False, reason=None, stage='cadence_run', guard=None):
     """watchdog liveness (logs\\line_bookie_heartbeat.json); the bookie menu beats the same file.
     2026-11-13: atomic, written AFTER each tick with the tick-error streak; a stop writes scheduler=stopped plus an
     explicit warning (also in bookie.log)."""
@@ -12936,9 +13247,17 @@ def _hb(stop=False, reason=None, stage='cadence_run'):
         if stop:
             d['stop_reason'] = reason or 'user_stopped'
             d['warning'] = f"SCHEDULER STOPPED ({d['stop_reason']}): no sims, packets or order intake until Line Bookie is started again"
-        _hb_atomic(d)
+        elif _DATA_WARNING.get('text'):
+            d['data_warning'] = _DATA_WARNING['text']
+        with _HB_LOCK:
+            if guard is not None and (guard.is_set() or _SIGNAL_STOP.get('reason')):
+                return                       # a late background beat never flips 'stopped' back to 'running'
+            _hb_atomic(d)
     except Exception as ex:
         lb_warn('heartbeat write', ex)
+
+
+_DATA_WARNING = {}
 
 def _scheduler_stopped_warning(reason):
     """One explicit line in bookie.log when the cadence loop stops, whatever the cause."""
@@ -13032,7 +13351,21 @@ def _serve(stop, echo=False, watch=False, menu=False):
     except Exception as e:
         cadence__jl(_cadence_fires_path(), {'status': 'updater_start_error', 'error': f'{type(e).__name__}: {e}', 'at': cadence_now()})
     stop_reason = 'user_stopped'
+    _SIGNAL_STOP.clear()
+    _REFRESH_HALT.clear()
+    if not _ATEXIT_DATA_STOP:
+        import atexit
+        atexit.register(_stop_data_children, 3.0)
+        _ATEXIT_DATA_STOP.append(True)
     _hb(stage='cadence_start')
+    _beat_stop = _th.Event()
+    _state = {'stage': 'cadence_start'}
+
+    def _beat():                      # 2026-11-26: the heartbeat keeps ticking while a long tick runs
+        while not _beat_stop.wait(30):
+            _hb(stage=_state['stage'], guard=_beat_stop)
+    _beat_th = _th.Thread(target=_beat, name='line_bookie_heartbeat', daemon=True)
+    _beat_th.start()
     try:
         while not stop.is_set():
             sp = _cadence_stop_path()
@@ -13050,7 +13383,9 @@ def _serve(stop, echo=False, watch=False, menu=False):
                 stop.set()
                 break
             try:
+                _state['stage'] = 'cadence_tick'
                 m = r.tick()
+                _state['stage'] = 'cadence_idle'
                 _TICK.update(errors=0, last_ok=datetime.now().isoformat(timespec='seconds'))
                 if echo:
                     print(m, flush=True)
@@ -13069,13 +13404,19 @@ def _serve(stop, echo=False, watch=False, menu=False):
             while not stop.is_set() and time.time() < _t_end and not _cadence_stop_path().exists():
                 stop.wait(min(1.0, max(0.0, _t_end - time.time())))
     finally:
+        _beat_stop.set()
+        _REFRESH_HALT.set()
+        if _SIGNAL_STOP.get('reason'):
+            stop_reason = _SIGNAL_STOP['reason']
         try:
             if getattr(r, 'bg', None) and hasattr(r.bg, 'stop'):
                 r.bg.stop()
         except Exception as ex:
             lb_warn('updater stop', ex)
+        _weather_lane_stop()
+        _stop_data_children()
         _hb(stop=True, reason=stop_reason)
-        if stop_reason != 'reload':
+        if stop_reason != 'reload' and not _SIGNAL_STOP.get('reason'):   # a signal stop already logged it
             _scheduler_stopped_warning(stop_reason)
         try:
             lp = _cadence_lock_path()
@@ -13126,15 +13467,56 @@ def cadence_run():
     sup = os.environ.get('LB_SUPERVISED') == '1'
     global _RELOAD
     _RELOAD = False
+    w = stale_data_warning()
+    if w:
+        _DATA_WARNING['text'] = w
+        print(w, flush=True)
+        bookie_log(w)
+    _install_stop_signals(stop)
     try:
         _serve(stop, echo=True, watch=sup)
     except KeyboardInterrupt:
         stop.set()
+    except SystemExit:
+        stop.set()
+        if _SIGNAL_STOP.get('reason'):
+            return 0
+        raise
     if sup and _RELOAD:
         lb_reload_marker()
         return 75
     return 0
 _RELOAD = False
+_SIGNAL_STOP = {}
+
+
+def _install_stop_signals(stop):
+    """SIGTERM / SIGBREAK (and Ctrl+C) stop the loop cleanly: the heartbeat says scheduler=stopped right away."""
+    import signal
+
+    def _h(signum, frame):
+        _SIGNAL_STOP['reason'] = f'signal_{signal.Signals(signum).name}'
+        stop.set()
+        _hb(stop=True, reason=_SIGNAL_STOP['reason'])
+        _scheduler_stopped_warning(_SIGNAL_STOP['reason'])
+        _REFRESH_HALT.set()                         # nothing new starts, and the running data jobs end now
+        try:
+            _UP = sys.modules.get('updater')
+            if _UP is not None and hasattr(_UP, 'HALT'):
+                _UP.HALT.set()
+        except Exception:
+            pass
+        _weather_lane_stop()
+        _stop_data_children(grace=2.0)
+        raise SystemExit(0)
+    for name in ('SIGTERM', 'SIGBREAK', 'SIGHUP'):
+        sig = getattr(signal, name, None)
+        if sig is not None:
+            try:
+                signal.signal(sig, _h)
+            except (ValueError, OSError):
+                pass                                # not the main thread / not supported here
+
 
 def cadence_cli():
     ap = argparse.ArgumentParser()
@@ -13200,7 +13582,7 @@ def router_run_sector(name: str, args: list) -> int:
 
 def router_route(lane: str, packet: dict) -> None:
     """Unused stub. Live delivery is slate_build/send_to_agent -> owned P.inbox (comms/inbox).
-    Do not wire this to workspace/inbox. Kept as an explicit failure so accidental callers
+    Do not wire this anywhere else. Kept as an explicit failure so accidental callers
     cannot silently reroute packets onto the shared bus."""
     raise NotImplementedError('router_route is unused; live delivery is slate_build/send_to_agent -> P.inbox')
 
@@ -13219,7 +13601,7 @@ def router_soccer_sector(M) -> None:
         router_log(f'soccer menu error {type(e).__name__}: {e}')
 
 def router_menu() -> int:
-    """Sectors menu (rich, Meme Sniper look). Basketball runs in-process so its background
+    """Sectors menu (rich). Basketball runs in-process so its background
     updater lives exactly as long as this window."""
     sys.path.insert(0, str(P.sectors['basketball'].micro))
     import bb_menu as M
@@ -13268,7 +13650,7 @@ def router_cli():
 # =============================================================================
 # SECTION bookie  (from bookie.py)
 # =============================================================================
-"""bookie.py - Line Bookie, one entry point (Sniper/Perps-style console).
+"""bookie.py - Line Bookie, one entry point (rich console).
 
     python bookie.py            menu (first launch opens the favorite-teams picker)
     python bookie.py --smoke    headless render of every screen (read-only, orders locked)
@@ -13314,9 +13696,9 @@ TUN_HIST = ROOT / 'logs' / 'bookie_tunables_history.jsonl'
 bookie_LOG_FILE = Path(os.environ['LB_BOOKIE_LOG']) if os.environ.get('LB_BOOKIE_LOG') else ROOT / 'logs' / 'bookie.log'
 SMOKE = '--smoke' in sys.argv
 _smoke_keys = []
-ENV_ROWS = [('KALSHI_API_KEY_ID', 'Kalshi key id'), ('KALSHI_PRIVATE_KEY_PATH', 'Kalshi private key path'), ('XAI_API_KEY', 'Grok (xAI) key'), ('OLLAMA_URL', 'Ollama URL')]
+ENV_ROWS = [('KALSHI_API_KEY_ID', 'Kalshi key id'), ('KALSHI_PRIVATE_KEY_PATH', 'Kalshi private key path'), ('XAI_API_KEY', 'Grok (xAI) key'), ('OLLAMA_BASE_URL', 'Ollama URL')]
 SECRET_HINTS = ('KEY', 'TOKEN', 'SECRET', 'PATH')
-TUNABLE_DEFAULTS = {'agent_execution_enabled': {'value': True, 'type': 'bool', 'note': 'Public build: agent tickets are ALWAYS parked for your confirmation (python line_bookie.py confirm). This switch is a kill switch on top: true (default) lets a ticket you confirmed be sent; false refuses even confirmed agent tickets.'}, 'default_count': {'value': 1, 'min': 1, 'max': 100000, 'type': 'int', 'note': 'weather BET packets: contracts'}, 'max_qty_per_order': {'value': None, 'min': 1, 'max': 100000, 'type': 'int', 'note': 'blank = no cap (fat-finger guard only)'}, 'min_edge_c': {'value': None, 'min': 0, 'max': 50, 'type': 'int', 'note': 'weather/unknown min edge only; sports edge ranks and sizes, never rejects'}, 'price_lo_c': {'value': None, 'min': 1, 'max': 99, 'type': 'int', 'note': 'packets: ignore prices below'}, 'price_hi_c': {'value': None, 'min': 1, 'max': 99, 'type': 'int', 'note': 'packets: ignore prices above'}, 'packet_lead_min': {'value': 60, 'min': 0, 'max': 1440, 'type': 'int', 'note': 'cadence: packet lands this many minutes before start'}, 'cadence_enabled': {'value': True, 'type': 'bool', 'note': 'per-game scheduler fires (on by default; it only builds packets and parks agent tickets for your confirmation); off = it idles'}, 'cadence_warmup_min': {'value': 180, 'min': 30, 'max': 1440, 'type': 'int', 'note': 'cadence: injury/lineup warm-up this many min before start'}, 'cadence_recheck_min': {'value': 90, 'min': 15, 'max': 600, 'type': 'int', 'note': 'cadence: injury recheck + sims this many min before start'}, 'coach_provider': {'value': 'auto', 'choices': ['auto', 'grok', 'ollama', 'off'], 'type': 'choice', 'note': 'auto (default) = live coach when an xAI/Grok key or OLLAMA_URL is configured, offline heuristic coach otherwise. grok = Grok primary, Ollama fallback'}, 'slate_packet_lead_minutes': {'value': 120, 'min': 0, 'max': 600, 'type': 'int', 'note': 'slate packet lead before first game'}, 'leg_pool_min_edge_c': {'value': 8, 'min': 0, 'max': 50, 'type': 'int', 'note': 'legacy non-sports pool min edge; sports ranked without threshold'}, 'leg_pool_per_game': {'value': 12, 'min': 1, 'max': 50, 'type': 'int', 'note': 'leg pool max legs per game'}, 'max_tickets_per_idea': {'value': 3, 'min': 1, 'max': 10, 'type': 'int', 'note': 'max tickets sharing a leg per day'}, 'coach_mode_enabled': {'value': True, 'type': 'bool', 'note': 'coached game on/off (on by default). coach_provider auto = live Grok vs Gork when XAI_API_KEY (or OLLAMA_URL) is set, offline heuristic coach otherwise. off = packets show the sim only'}, 'married_coaches': {'value': True, 'type': 'bool', 'note': 'sports only (weather is coachless)'}, 'memory_games_kept': {'value': 20, 'min': 5, 'max': 200, 'type': 'int', 'note': 'married coach ledger window'}, 'lane_nba': {'value': True, 'type': 'bool', 'note': 'lane on/off'}, 'lane_soccer': {'value': True, 'type': 'bool', 'note': 'lane on/off'}, 'lane_weather': {'value': True, 'type': 'bool', 'note': 'weather lane on/off (no coaches). Ships ON as a labeled example lane: packets are tagged EXAMPLE LANE; every ticket still waits for your confirmation'}, 'lottery_lane': {'value': 'off', 'choices': ['off', 'bot_tiny', 'separate'], 'type': 'choice', 'note': 'Lottery lane. off (public default) = no lottery tickets. bot_tiny = tiny Kalshi lottery combos (10-15 legs), each still needs your confirmation. separate = lottery uses its own accounting lane.'}}
+TUNABLE_DEFAULTS = {'agent_execution_enabled': {'value': True, 'type': 'bool', 'note': 'Public build: agent tickets are ALWAYS parked until the owner says yes (python line_bookie.py confirm <id> --yes). This switch is a kill switch on top: true (default) lets an approved ticket be sent; false refuses even approved agent tickets.'}, 'pending_expiry_min': {'value': 60, 'min': 0, 'max': 1440, 'type': 'int', 'note': 'a parked ticket expires after this many minutes without a yes/no (0 = never)'}, 'default_count': {'value': 1, 'min': 1, 'max': 100000, 'type': 'int', 'note': 'weather BET packets: contracts'}, 'max_qty_per_order': {'value': None, 'min': 1, 'max': 100000, 'type': 'int', 'note': 'blank = no cap (fat-finger guard only)'}, 'min_edge_c': {'value': None, 'min': 0, 'max': 50, 'type': 'int', 'note': 'weather/unknown packets: min edge (c). Real sports tickers (NBA/soccer, dated) are ranked and sized by edge, never rejected for it, but need p_model; weather and other tickers must clear risk_limits min_edge'}, 'price_lo_c': {'value': None, 'min': 1, 'max': 99, 'type': 'int', 'note': 'packets: ignore prices below'}, 'price_hi_c': {'value': None, 'min': 1, 'max': 99, 'type': 'int', 'note': 'packets: ignore prices above'}, 'packet_lead_min': {'value': 60, 'min': 0, 'max': 1440, 'type': 'int', 'note': 'cadence: packet lands this many minutes before start'}, 'cadence_enabled': {'value': True, 'type': 'bool', 'note': 'per-game scheduler fires and the weather lane jobs (on by default; it only builds packets and parks agent tickets for your yes/no); off = it idles'}, 'cadence_warmup_min': {'value': 180, 'min': 30, 'max': 1440, 'type': 'int', 'note': 'cadence: injury/lineup warm-up this many min before start'}, 'cadence_recheck_min': {'value': 90, 'min': 15, 'max': 600, 'type': 'int', 'note': 'cadence: injury recheck + sims this many min before start'}, 'coach_provider': {'value': 'auto', 'choices': ['auto', 'grok', 'ollama', 'off'], 'type': 'choice', 'note': 'auto (default) = live coach when an xAI/Grok key or OLLAMA_BASE_URL is configured, offline heuristic coach otherwise. grok = Grok primary, Ollama fallback'}, 'slate_packet_lead_minutes': {'value': 120, 'min': 0, 'max': 600, 'type': 'int', 'note': 'slate packet lead before first game'}, 'leg_pool_min_edge_c': {'value': 8, 'min': 0, 'max': 50, 'type': 'int', 'note': 'legacy non-sports pool min edge; sports ranked without threshold'}, 'leg_pool_per_game': {'value': 12, 'min': 1, 'max': 50, 'type': 'int', 'note': 'leg pool max legs per game'}, 'max_tickets_per_idea': {'value': 3, 'min': 1, 'max': 10, 'type': 'int', 'note': 'max tickets sharing a leg per day'}, 'coach_mode_enabled': {'value': True, 'type': 'bool', 'note': 'coached game on/off (on by default). coach_provider auto = live Grok vs Gork when XAI_API_KEY (or OLLAMA_BASE_URL) is set, offline heuristic coach otherwise. off = packets show the sim only'}, 'married_coaches': {'value': True, 'type': 'bool', 'note': 'sports only (weather is coachless)'}, 'memory_games_kept': {'value': 20, 'min': 5, 'max': 200, 'type': 'int', 'note': 'married coach ledger window'}, 'lane_nba': {'value': True, 'type': 'bool', 'note': 'lane on/off'}, 'lane_soccer': {'value': True, 'type': 'bool', 'note': 'lane on/off'}, 'lane_weather': {'value': True, 'type': 'bool', 'note': 'weather lane on/off (no coaches). Ships ON as a labeled example lane, run by the loop (wx_updater live/paper/saver/daily): packets are tagged EXAMPLE LANE; every ticket still waits for your yes/no'}, 'lottery_lane': {'value': 'off', 'choices': ['off', 'bot_tiny', 'separate'], 'type': 'choice', 'note': 'Lottery lane. off (public default) = no lottery tickets. bot_tiny = tiny Kalshi lottery combos (10-15 legs), each still needs your confirmation. separate = lottery uses its own accounting lane.'}}
 
 class Back(Exception):
     pass
@@ -13380,7 +13762,7 @@ _LOGO_CACHE = {}
 _LOGO_SHOWN = False
 
 def logo_art(width=0):
-    """assets\\line_bookie_logo.png as half-block console art (same renderer as the Perps/Sniper splash). None when the
+    """assets\\line_bookie_logo.png as half-block console art . None when the
     console cannot show 24-bit colour/UTF-8 or the PNG/Pillow is missing, so the text header still prints."""
     if con.color_system in (None, 'standard', 'windows') or 'utf' not in (con.encoding or '').lower():
         return None
@@ -13521,7 +13903,6 @@ def favorites_picker(first=False):
         except Back:
             continue
 _HB_FILE = ROOT / "logs" / "line_bookie_heartbeat.json"
-_BM_PY = ROOT.parent.parent / "config" / "build_mode.py"
 
 def _hb_write(stage='menu', stop=False):
     """Menu-only heartbeat (scheduler running in another pid). Atomic since 2026-11-13."""
@@ -13542,13 +13923,6 @@ def _hb_start():
             _hb_write()
             time.sleep(60)
     threading.Thread(target=_beat, daemon=True).start()
-
-def _build_mode():
-    import importlib.util
-    spec = importlib.util.spec_from_file_location('build_mode', _BM_PY)
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    return m
 
 def bookie_tunables():
     t = jload(TUN_FILE, {})
@@ -13580,21 +13954,11 @@ def settings():
             tab.add_row(str(i + 1), k, '-' if s.get('value') in (None, '') else str(s['value']), rng, s.get('note', ''))
         for k, lbl in ENV_ROWS:
             tab.add_row('env', lbl, mask(k, env_value(k)), 'secret' if any((h in k for h in SECRET_HINTS)) else '', k)
-        con.print(Panel(tab, title=f'[bold {GREEN}]Settings[/]', subtitle=Text('type a number to edit  -  b = build mode (mutes warden)  -  env rows are edited in bots\\.env  -  q = back', style='dim'), border_style=GREEN, box=box.ROUNDED))
+        con.print(Panel(tab, title=f'[bold {GREEN}]Settings[/]', subtitle=Text('type a number to edit  -  env rows are edited in bots\\.env  -  q = back', style='dim'), border_style=GREEN, box=box.ROUNDED))
         try:
-            try:
-                con.print(f'[dim]{_build_mode().status()}[/]')
-            except Exception as e:
-                con.print(f'[red]build mode unreadable: {e}[/]')
             v = bookie_line('edit #')
         except Back:
             return
-        if v.strip().lower() == 'b':
-            try:
-                con.print(f'[bold]{_build_mode().toggle() and _build_mode().status()}[/]')
-            except Exception as e:
-                con.print(f'[red]build mode toggle failed: {e}[/]')
-            continue
         if not v.isdigit() or not 1 <= int(v) <= len(keys):
             continue
         k = keys[int(v) - 1]
@@ -13629,18 +13993,18 @@ def settings():
             fh.write(json.dumps({'ts': datetime.now().isoformat(timespec='seconds'), 'knob': k, 'old': old, 'new': val}) + '\n')
 
 def confirm_order(t):
-    """The ONLY menu confirm path. Shows ticker/side/price/qty; needs Y and then the typed confirm code."""
+    """The ONLY menu confirm path. Shows ticker/side/price/qty and asks "Place this bet?"; only Y approves it."""
     g = Table.grid(padding=(0, 2))
     for a, b in (('Ticker', str(t.get('ticker') or t.get('order_id') or '')), ('Action', str(t.get('action', 'buy')).upper()), ('Side', str(t.get('side', '')).upper()), ('Price', f"{t.get('price_cents', '-')}c"), ('Qty', str(t.get('count', '-'))), ('Cost', f"${float(t.get('cost_usd') or 0):.2f}")):
         g.add_row(Text(a, style='bold'), Text(b, style=f'bold {GOLD}'))
-    con.print(Panel(g, title='[bold red]LIVE KALSHI ORDER - CONFIRM[/]', subtitle=Text('Y = continue to the confirm code   any other key = cancel', style='dim'), border_style='red', box=box.HEAVY))
+    con.print(Panel(g, title='[bold red]LIVE KALSHI ORDER - CONFIRM[/]', subtitle=Text('Place this bet?  Y = yes   any other key = no', style='dim'), border_style='red', box=box.HEAVY))
     try:
-        if bookie_key('send?') != 'y':
+        if bookie_key('place this bet? (y/n)') != 'y':
             return False
     except Back:
         return False
     console_restore()
-    return _kc_confirm.human_confirm(t, out=con.print)   # public build: typed code, interactive terminal only
+    return _kc_confirm.owner_approve(t, 'menu_yes')   # public build: your yes approves THIS ticket once
 
 def place_order_screen(prefill=None):
     p = prefill or {}
@@ -13922,13 +14286,18 @@ def combos_screen():
         except Back:
             return
         try:
+            if k in ('c', 'r') and not confirm_order({'ticker': combo_tk or 'new combo', 'action': 'create combo' if k == 'c' else 'request quotes', 'side': 'yes', 'legs': [{'ticker': x['ticker']} for x in chosen], 'count': 1}):
+                con.print('  not approved: nothing sent')
+                continue
             if k == 'c':
                 r = KC.create([{'market_ticker': x['ticker'], 'event_ticker': x['event_ticker'], 'side': x['side']} for x in chosen])
+                _kc_confirm.revoke()
                 combo_tk = r.get('market_ticker')
                 m = r.get('market') or {}
                 con.print(f'  combo {combo_tk}  yes {markets.yes_bid(m)}/{markets.yes_ask(m)}c')
             elif k == 'r' and combo_tk:
                 rfq = KC.request_quote(combo_tk, int(bookie_line('contracts', '1')))
+                _kc_confirm.revoke()
                 con.print(f'  rfq {rfq or 'not sent (orders locked)'}')
             elif k == 'v' and rfq:
                 for q in KC.quotes(rfq):
@@ -13954,7 +14323,7 @@ def agent_desk():
     pass
     _intake_req_dir().mkdir(parents=True, exist_ok=True)
     reqs = sorted(_intake_req_dir().glob('*.json'))
-    bookie_menu('Agent desk', [('1', f'Validate waiting requests (dry run)  - {len(reqs)} waiting'), ('2', 'Process waiting requests (parks them for your confirmation)'), ('3', 'Grade parlay ledger'), ('4', f'Confirm tickets waiting for you  - {len(pending_tickets())} pending')], sub=f'inbox {_intake_req_dir()}  -  agent execution {('ON' if orders.agent_enabled() else 'off')}')
+    bookie_menu('Agent desk', [('1', f'Validate waiting requests (dry run)  - {len(reqs)} waiting'), ('2', 'Process waiting requests (parks them for your yes/no)'), ('3', 'Grade parlay ledger'), ('4', f'Place this bet? yes/no for each waiting ticket  - {len(pending_tickets())} pending')], sub=f'inbox {_intake_req_dir()}  -  agent execution {('ON' if orders.agent_enabled() else 'off')}')
     try:
         k = bookie_key('choice', ['1', '2', '3', '4'])
     except Back:
@@ -14124,7 +14493,7 @@ bookie = SimpleNamespace(Back=Back, CONFIG=CONFIG, ENV_ROWS=ENV_ROWS, FAV_FILE=F
 # =============================================================================
 # SECTION agent integration  (2026-11-13: envelope, ack and anomaly buses, restart report, control lane)
 # =============================================================================
-# Shared Envelope (skills\owner-ping v1.2): kind / severity / dedupe_key / source_skill / summary / detail /
+# Shared Envelope (v1.2): kind / severity / dedupe_key / source_skill / summary / detail /
 # auto_resume / ts on every Line Bookie packet. Ack bus bots\bot_logs\agent_acks.jsonl on every receipt; anomaly
 # bus bots\bot_logs\agent_anomalies.jsonl for tick-error streaks, stale feeds, kill-switch refusals, funding moves
 # and unconfirmed order outcomes. bot_restart packet to owner_inbox after a live reload, with a last-good snapshot.
@@ -14163,7 +14532,7 @@ def lb_warn(where, ex=None):
 
 
 def lb_envelope(d, kind=None, severity=None, summary=None, dedupe_key=None, source_skill=LB_SOURCE_SKILL, auto_resume=None, detail=None):
-    """Fill the owner-ping Shared Envelope on a packet dict in place (setdefault: never overwrites existing fields;
+    """Fill the Line Bookie Shared Envelope on a packet dict in place (setdefault: never overwrites existing fields;
     a non-string `summary` such as the autopsy scoreboard is kept and the text goes to `summary_text`)."""
     if not isinstance(d, dict):
         return d
@@ -14183,7 +14552,7 @@ def lb_envelope(d, kind=None, severity=None, summary=None, dedupe_key=None, sour
     d.setdefault('auto_resume', auto_resume)
     d.setdefault('ts', _lb_now())
     d.setdefault('from', 'line_bookie')
-    d.setdefault('envelope', 'owner-ping v1.2 shared envelope')
+    d.setdefault('envelope', 'line bookie v1.2 shared envelope')
     return d
 
 
@@ -14722,7 +15091,7 @@ def card_cli(argv=None):
 
 def _sub_bots_start():
     """Public build: boot bots\\sub-bots (security_warden, log_janitor, code_tuner; heartbeat_writer runs inside the
-    warden) as child processes, the way the Perps / Meme Sniper engines boot theirs. Outermost process only, never in
+    warden) as child processes. Outermost process only, never in
     tests or --smoke; LB_SUB_BOTS=off turns it off. They observe and report; none can place or confirm an order.
     Fault isolated: any error leaves Line Bookie running alone."""
     if os.environ.get('LB_SUPERVISED') or SMOKE or 'unittest' in sys.modules or str(os.environ.get('LB_SUB_BOTS', '')).strip().lower() in ('off', '0', 'false', 'no'):
@@ -14759,7 +15128,7 @@ def cli(argv=None):
         "packet-extras": packet_extras_cli, "parlay-ledger": parlay_ledger_cli,
         "player-tags": player_tags_cli, "slips": slips_cli, "tg-notify": tg_notify_cli,
         "card": card_cli,
-        "confirm": confirm_cli, "--confirm": confirm_cli,
+        "confirm": confirm_cli, "--confirm": confirm_cli, "deny": deny_cli,
     }
     if argv and argv[0] in _subs:
         return _dispatch_cli(_subs[argv[0]], argv[1:])

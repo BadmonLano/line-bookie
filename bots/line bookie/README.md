@@ -24,7 +24,7 @@
 - UI: `python line_bookie.py` or `Start Line Bookie.bat`
 - Headless loop: `python line_bookie.py --headless` or `Line Bookie Headless.bat`
 - No loop: `python line_bookie.py --help`, `--plan`, `--status`, `--stop`
-- Confirm tickets: `python line_bookie.py confirm` (`--list`, `--discard <id>`), or Menu -> 8 Agent desk -> 4 Confirm.
+- Yes/no on tickets: `python line_bookie.py confirm` lists them; after the owner's yes `confirm <id> --yes`, after a no `confirm <id> --no` (or `deny <id>`). At the keyboard: Menu -> 8 Agent desk -> 4.
 - Coach toggle: `python line_bookie.py coach on|off|status` or `Coach Mode.bat`.
 - Other former standalone tools are subcommands of `line_bookie.py` (see `python line_bookie.py --help` and AGENT_INTERFACE.md).
 

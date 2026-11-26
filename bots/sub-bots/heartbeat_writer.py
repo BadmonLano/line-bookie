@@ -80,23 +80,29 @@ def line_bookie_rotation_line(summary=None):
     n = summary.get("count")
     label = "UNKNOWN (read error)" if n is None else str(n)
     return ("LINE BOOKIE OWNED BUS: " + label + " sports packets waiting; read bots/line bookie/comms/inbox oldest first via "
-            "skills/betting-machine/SKILL.md. Never copy to workspace/inbox."
+            "skills/betting-machine/SKILL.md (read-only; never move or edit them)."
             + (" Invalid: " + str(summary.get("invalid")) + "." if summary.get("invalid") else "")
             + (" Oldest " + str(summary.get("oldest_age")) + "." if summary.get("oldest_age") else "")
             + (" All packets " + str(summary.get("total")) + " (" + ", ".join(f"{k} {v}" for k, v in sorted((summary.get("by_kind") or {}).items())) + ")." if summary.get("total") else ""))
 
 
+def _pending_names(folder=None):
+    folder = folder or LAY.LB_PENDING
+    return sorted(n for n in os.listdir(folder) if n.endswith(".json") and not n.startswith("."))
+
+
 def pending_line(folder=None):
     folder = folder or LAY.LB_PENDING
     try:
-        names = sorted(n for n in os.listdir(folder) if n.endswith(".json"))
+        names = _pending_names(folder)
     except OSError:
         return "CONFIRM QUEUE: unknown (comms/pending unreadable)"
     if not names:
         return "CONFIRM QUEUE: empty"
     oldest = min(os.path.getmtime(os.path.join(folder, n)) for n in names)
-    return (f"CONFIRM QUEUE: {len(names)} ticket(s) waiting for the owner's confirmation (oldest {_age_str(oldest)}). "
-            "Tell the owner what is waiting; only the owner confirms (python line_bookie.py confirm).")
+    return (f"CONFIRM QUEUE: {len(names)} ticket(s) waiting for the owner's yes/no (oldest {_age_str(oldest)}). "
+            "Show the owner each ticket and ask \"Place this bet? yes/no\"; on yes run python line_bookie.py confirm <id> --yes, "
+            "on no run python line_bookie.py confirm <id> --no.")
 
 
 def read_line_bookie_exec(window_h=24):
@@ -125,7 +131,12 @@ def read_line_bookie_exec(window_h=24):
         counts[o] = counts.get(o, 0) + 1
     if counts:
         landed = counts.get("sent", 0) + counts.get("accepted", 0) + counts.get("reconciled_landed", 0)
-        parts.append(f"kalshi {landed} confirmed orders 24h, {counts.get('awaiting_confirmation', 0)} parked for confirmation"
+        try:
+            queue = len(_pending_names())
+        except OSError:
+            queue = "?"
+        parts.append(f"kalshi {landed} approved orders sent 24h, {counts.get('awaiting_confirmation', 0)} tickets filed for a yes/no 24h"
+                     + f" ({queue} still waiting; see CONFIRM QUEUE)"
                      + (f", {counts.get('refused_kill_switch')} kill-switch refusals" if counts.get("refused_kill_switch") else "")
                      + (f", {counts.get('reconcile_failed')} UNCONFIRMED" if counts.get("reconcile_failed") else ""))
     return ", ".join(parts)
@@ -147,7 +158,7 @@ def assemble():
     L = []
     L.append(f"# LINE BOOKIE HEARTBEAT  -  written by heartbeat_writer  -  {now:%Y-%m-%d %H:%M} ET")
     L.append("")
-    L.append("RULE: you suggest tickets; the owner confirms each one with a typed code. You never confirm for them.")
+    L.append("RULE: you suggest tickets; the owner says yes or no to each one in chat. Never approve a ticket the owner did not say yes to.")
     L.append("BOOKIE: " + read_line_bookie_exec())
     L.append(line_bookie_rotation_line())
     L.append(pending_line())
@@ -155,7 +166,7 @@ def assemble():
     lane = LAY.tunable("lane_weather", True)
     L.append(f"LANES: nba={LAY.tunable('lane_nba', True)} soccer={LAY.tunable('lane_soccer', True)} "
              f"weather={lane} (example lane) agent_execution_enabled={LAY.tunable('agent_execution_enabled', False)}")
-    alerts = sorted(n for n in os.listdir(LAY.INBOX)) if os.path.isdir(LAY.INBOX) else []
+    alerts = sorted(n for n in os.listdir(LAY.INBOX) if not n.startswith(".")) if os.path.isdir(LAY.INBOX) else []
     if alerts:
         L.append(f"AGENT INBOX: {len(alerts)} packet(s) in inbox/ (sub-bot reports). Newest: {alerts[-1]}")
     text = "\n".join(L) + "\n"

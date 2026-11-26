@@ -39,6 +39,7 @@ import sys
 import threading
 import time
 import traceback
+HALT = threading.Event()   # set by Background.stop(): run_job starts nothing new after a stop
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -683,6 +684,8 @@ def _child(job, dry, teams):
 # ── parent side: run with retries, record status ───────────────────────────────────────
 def run_job(job, dry=False, teams=None, tries=None, backoff=BACKOFF, quiet=True):
     """Run one job in a child process with retries. Never raises. Returns (ok, message)."""
+    if HALT.is_set():
+        return False, "stopped"
     tries = tries or (len(backoff) + 1)
     timeout = JOBS.get(job, (0, 0, False, 30 * 60))[3]
     st = load_status()
@@ -690,6 +693,9 @@ def run_job(job, dry=False, teams=None, tries=None, backoff=BACKOFF, quiet=True)
     rec["running_since"] = _iso(); save_status(st)
     msg, ok = "", False
     for attempt in range(tries):
+        if HALT.is_set():
+            msg = "stopped"
+            break
         cmd = [sys.executable, str(Path(__file__).resolve()), "--child", job] + (["--dry"] if dry else []) \
             + (["--teams", teams] if teams else [])
         log(f"{job}{' DRY' if dry else ''}{' ' + teams if teams else ''} attempt {attempt + 1}/{tries}")
@@ -953,7 +959,7 @@ def _soccer_companion(bg):
     10 min (no overlap: one child at a time, and the soccer side holds a lock against its own menu thread).
     config.json updater.soccer_companion=false turns it off."""
     try:
-        if not load_config()["updater"].get("soccer_companion", True):
+        if HALT.is_set() or not load_config()["updater"].get("soccer_companion", True):
             return
         now = time.time()
         ch = getattr(bg, "_sc_child", None)
@@ -980,6 +986,7 @@ class Background:
         self.last_run, self.busy = [], False
 
     def start(self):
+        HALT.clear()
         if not load_config()["updater"].get("enabled", True):
             log("background updater disabled in config.json"); return self
         if self.thread and self.thread.is_alive():
@@ -1005,6 +1012,7 @@ class Background:
 
     def stop(self):
         self.stop_ev.set()
+        HALT.set()                               # 2026-11-26: no new updater job starts once the loop stopped
 
 
 def print_status():

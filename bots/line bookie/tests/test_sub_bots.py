@@ -47,7 +47,7 @@ class SubBotLayoutTests(unittest.TestCase):
     def test_no_sub_bot_writes_orders_or_pending(self):
         for b in BOTS:
             src = (SUB / f"{b}.py").read_text("utf-8")
-            for bad in ("comms\", \"orders", "place_agent", "confirm_pending", "human_confirm(", "grant("):
+            for bad in ("comms\", \"orders", "place_agent", "confirm_pending", "human_confirm(", "owner_approve(", "ask_yes_no(", "grant("):
                 self.assertNotIn(bad, src, (b, bad))
 
     def test_supervisor_runs_only_the_observers(self):
@@ -108,7 +108,8 @@ class WardenTests(unittest.TestCase):
             os.utime(p, (old, old))
             out = self.W.check_pending(td, remind_min=15)
             self.assertEqual(out[0][1], "tickets_waiting")
-            self.assertIn("only you can confirm", out[0][2])
+            self.assertIn("yes/no", out[0][2])
+            self.assertIn("confirm <id> --yes", out[0][2])
 
     def test_exec_alerts(self):
         with tempfile.TemporaryDirectory() as td:
@@ -160,8 +161,34 @@ class HeartbeatWriterTests(unittest.TestCase):
         import heartbeat_writer as H
         with tempfile.TemporaryDirectory() as td:
             self.assertEqual(H.pending_line(td), "CONFIRM QUEUE: empty")
+            (Path(td) / ".gitkeep").write_text("")
+            self.assertEqual(H.pending_line(td), "CONFIRM QUEUE: empty", ".gitkeep is not a ticket")
             (Path(td) / "t.json").write_text("{}")
-            self.assertIn("only the owner confirms", H.pending_line(td))
+            line = H.pending_line(td)
+            self.assertIn("1 ticket(s)", line)
+            self.assertIn("Place this bet? yes/no", line)
+            self.assertIn("confirm <id> --yes", line)
+
+    def test_inbox_count_skips_dotfiles_and_parked_count_matches_queue(self):
+        sys.path.insert(0, str(SUB))
+        import heartbeat_writer as H
+        with tempfile.TemporaryDirectory() as td:
+            inbox, pend = Path(td) / "inbox", Path(td) / "pending"
+            inbox.mkdir(); pend.mkdir()
+            (inbox / ".gitkeep").write_text("")
+            (pend / ".gitkeep").write_text("")
+            with patch.object(H.LAY, "INBOX", str(inbox)), patch.object(H.LAY, "LB_PENDING", str(pend)):
+                text = H.assemble()
+                self.assertNotIn("AGENT INBOX", text, ".gitkeep is not a packet")
+                self.assertIn("CONFIRM QUEUE: empty", text)
+                self.assertNotIn("still waiting; see CONFIRM QUEUE", text.replace("(0 still waiting; see CONFIRM QUEUE)", ""))
+
+
+class SkillRuleTests(unittest.TestCase):
+    def test_shipped_skills_state_the_yes_no_rule(self):
+        sys.path.insert(0, str(SUB))
+        import security_warden as W
+        self.assertEqual([f for f in W.check_skills() if f[1].startswith("skill_")], [])
 
 
 class CodeTunerStaticTests(unittest.TestCase):

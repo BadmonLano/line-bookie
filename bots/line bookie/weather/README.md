@@ -1,10 +1,11 @@
 # Line Bookie: weather (EXAMPLE LANE)
 
-> Public build: this lane ships **on** (`lane_weather` true) as a worked example to study and adapt. It runs
-> with the scheduler (`cadence_enabled`). Its packets carry `example_lane: true`, and any ticket your agent files
-> from them waits for your typed confirmation like every other lane. Turn it off in Menu -> 1 Lanes.
+> Public build: this lane ships **on** (`lane_weather` true) as a worked example to study and adapt. The loop
+> (`cadence_enabled`) runs its jobs on any OS. Its packets carry `example_lane: true`, and any ticket your agent
+> files from them waits for your yes like every other lane. Turn it off with `lane_weather` in Menu -> 5 Settings
+> (or `LB_WEATHER_LANE=off` in `bots/.env`).
 
-Kalshi daily high/low temperature markets (24 US cities). Free public data only. The lane itself places no orders: your agent may suggest tickets from its packets, and they wait for your confirmation.
+Kalshi daily high/low temperature markets (24 US cities). Free public data only. The lane itself places no orders: your agent may suggest tickets from its packets, and they wait for your yes.
 
 ## Layout
     micro\     scripts (wx_*.py)            config\   wx_live_config.json (tracker knobs)
@@ -22,14 +23,16 @@ Kalshi daily high/low temperature markets (24 US cities). Free public data only.
     python wx_paper.py log|grade|report          scheduled paper log at fixed decision times
     python wx_live.py once|run|grade|report      live game-day tracker (paper flags)
     python wx_live.py replay|study               walk-forward replay of the flag logic
-    python wx_updater.py saver|daily|paper|status   what Task Scheduler runs
+    python wx_updater.py saver|daily|paper|live|status   what the loop runs (or run one by hand)
     diag\mkt_line_stats.py                       Kalshi favorite hit-rate / miss stats (run inside diag\)
     python wx_mos.py [--st NYC] [--kind high]     per-station correction layers backtest (diag\wx_mos_layers_*.csv), see PLAN.md
 
-## Scheduled (Windows Task Scheduler, working dir micro\)
-    LineBookie Weather Ensemble  wx_updater.py saver   01:30 07:30 13:30 19:30
-    LineBookie Weather Daily     wx_updater.py daily   09:45
-    LineBookie Weather Paper     wx_updater.py paper   every 15 min
+## Scheduled by the loop (any OS; `python line_bookie.py --headless`, working dir micro\)
+    wx_updater.py live    every 15 min   (packets; gated by cadence_enabled + lane_weather)
+    wx_updater.py paper   every 15 min
+    wx_updater.py saver   01:30 07:30 13:30 19:30
+    wx_updater.py daily   09:45
+    Each job runs as a background process (logs\weather_lane.log), at most 20 min. No scheduled tasks needed.
     (wx_live.py is NOT scheduled.)
 
 ## Cities -> settlement station (NWS CLI, climate day = midnight-midnight local standard time)
@@ -39,7 +42,7 @@ Kalshi daily high/low temperature markets (24 US cities). Free public data only.
     SAN KSAN  SAT KSAT  SDF KSDF (series title says SATX)  SEA KSEA  SFO KSFO  TTN KTTN
 
 ## Parity packets (2026-10-28) - micro\wx_packets.py
-Same shape as sports packets so the chair reasons the same way. Run by the existing 'LineBookie Weather Live' task
+Same shape as sports packets so the chair reasons the same way. Run by the loop
 (wx_updater.py live, every 15 min) and gated by the ONE switch: config\bookie_tunables.json cadence_enabled + lane_weather.
     slate_package    07:00 ET today, 21:30 ET tomorrow preview
     game_package     LOW 08:00 local, HIGH 10:00 local   (sim per bracket, Kalshi bid/ask/size/vol/OI, edge after fees,

@@ -4,19 +4,19 @@
 
 *The sims set the line. You make the call.*
 
-Line Bookie is a Kalshi sports desk that an **SI agent runs with a human owner**. It syncs rosters, injuries and schedules, runs 1000-game Monte Carlo sims for every NBA and soccer game (plus a weather lane that ships on as a labeled example), lets two SI coaches play one real coached game against each other, and attaches live Kalshi prices and sim hit rates to every line. It writes one "packet" per game to an inbox. Your agent reads the packet with the skills in `skills/`, builds a ticket (box score, legs, combos, stake and price) and files it. **Line Bookie then waits for you.** Nothing goes to Kalshi until you confirm that exact ticket at your keyboard.
+Line Bookie is a Kalshi sports desk that an **SI agent runs with a human owner**. It syncs rosters, injuries and schedules, runs 1000-game Monte Carlo sims for every NBA and soccer game (plus a weather lane that ships on as a labeled example), lets two SI coaches play one real coached game against each other, and attaches live Kalshi prices and sim hit rates to every line. It writes one "packet" per game to an inbox. Your agent reads the packet with the skills in `skills/`, builds a ticket (box score, legs, combos, stake and price) and files it. **Line Bookie then waits for you.** Your agent shows you the ticket and asks "Place this bet? yes/no". Nothing goes to Kalshi until you say yes to that exact ticket.
 
 **Venue:** Kalshi (US, CFTC-regulated event contracts). Bring your own Kalshi account and API key.
 
 **Who it's for:** people who already run an SI agent that can read files and run Python, and who want sim-backed suggestions with the final say kept in their own hands.
 
 > [!WARNING]
-> **Every bet needs your confirmation. Read this before you add a Kalshi key.**
-> - **The agent suggests; you confirm.** Every order, sell, close, amend, decrease, cancel and combo accept is parked in `bots/line bookie/comms/pending/` until you run `python line_bookie.py confirm` (or Menu -> 8 Agent desk -> 4 Confirm), read the ticket and type the short code it shows. Only that sends it.
-> - **No autonomous path.** The scheduler, order intake, the chair gateway, retries and boot recovery cannot send. The check sits in the Kalshi client itself, it is hard-coded (`PUBLIC_BUILD = True` in `kalshi_client/confirm.py`), and no config flag, env var or tunable turns it off. Your agent cannot confirm for you, and neither can a script, a schedule or a pipe: the code is only accepted at an interactive terminal.
-> - **One yes, one ticket.** A confirmation covers that ticket only (ticker or legs, side, contracts, max price), is used once and expires after 180 seconds. A retry or a bigger order is a new ticket and needs a new yes.
-> - **Real money.** A confirmed ticket is a real Kalshi order. Start with a small stake zone (`stake_min_usd`, `stake_max_usd`). The scheduler and agent run on their own, but nothing is sent until you confirm it; set `agent_execution_enabled` to false if you want even confirmed agent tickets refused while you watch dry-runs.
-> - **Not financial advice.** Sims are models, not guarantees. This is experimental software provided as-is under the MIT license, with no warranty. You are responsible for every order you confirm and for following the laws where you live.
+> **Every bet needs your yes. Read this before you add a Kalshi key.**
+> - **The agent suggests; you say yes or no.** Every order, sell, close, amend, decrease, cancel, combo create, quote request and combo accept is parked in `bots/line bookie/comms/pending/`. Your agent shows you the ticket and asks "Place this bet? yes/no". On your yes it runs `python line_bookie.py confirm <ticket_id> --yes`, and that sends it. On a no it runs `python line_bookie.py confirm <ticket_id> --no`.
+> - **Nothing sends on its own.** The scheduler, order intake, the chair gateway, retries and boot recovery can only park tickets. The check sits in the Kalshi client itself, it is hard-coded (`PUBLIC_BUILD = True` in `kalshi_client/confirm.py`), and no config flag, env var or tunable turns it off.
+> - **One yes, one ticket.** A yes covers that ticket only (ticker or legs, side, contracts, max price) and is used once. A parked ticket expires after `pending_expiry_min` (60 min by default). A retry or a bigger order is a new ticket and needs a new yes.
+> - **Real money.** An approved ticket is a real Kalshi order. Start with a small stake zone (`stake_min_usd`, `stake_max_usd`). Risk limits still apply after your yes: a ticket that breaks one is refused. Set `agent_execution_enabled` to false if you want even approved agent tickets refused while you watch dry runs.
+> - **Not financial advice.** Sims are models, not guarantees. This is experimental software provided as-is under the MIT license, with no warranty. You are responsible for every order you approve and for following the laws where you live.
 
 ## Works with
 
@@ -30,7 +30,7 @@ Line Bookie can be run by Grok Bot, Muse, or an agent from any of the larger SI 
 - [Bundled data (works at boot)](#bundled-data-works-at-boot)
 - [Future updates](#future-updates)
 - [Keys: Kalshi and xAI](#keys-kalshi-and-xai)
-- [How confirmation works](#how-confirmation-works)
+- [How approval works (yes/no)](#how-approval-works-yesno)
 - [Defaults](#defaults)
 - [Always on: the loop](#always-on-the-loop)
 - [Sub-bots](#sub-bots)
@@ -49,12 +49,12 @@ Line Bookie can be run by Grok Bot, Muse, or an agent from any of the larger SI 
 - **SI agent:** your AI agent (hosted or local). It reads packets and suggests tickets. It never sends one.
 - **Packet:** a JSON file per game in `bots/line bookie/comms/inbox/`: the 1000-sim box, the coached game, Kalshi lines with prices and sim hit rates, injuries, lineups and a readiness card.
 - **Ticket:** the agent's suggestion, a JSON file in `comms/orders/`: a single, a sell/close, or a combo (several legs on real Kalshi tickers).
-- **Pending:** `comms/pending/`, where a valid ticket waits for your confirmation.
-- **Receipt:** the bookie's answer in `comms/relay/receipt_<id>.json` (`awaiting_confirmation`, `filled`, `resting`, `accepted`, `rejected`, `refused`, `error`).
+- **Pending:** `comms/pending/`, where a valid ticket waits for your yes or no.
+- **Receipt:** the bookie's answer in `comms/relay/receipt_<id>.json`. It always holds the latest status (`awaiting_confirmation`, then `filled`, `resting`, `accepted`, `rejected`, `refused`, `error`, `declined` or `expired`); earlier statuses are kept in its `history`.
 - **Coaches:** two SI models that run each side's timeouts and rotations in one real coached game. Default: Grok vs Gork on one xAI key.
 - **Lottery combo:** a long multi-game combo at a tiny stake, in its own lane (`lottery_lane`, off by default).
-- **Sub-bots:** small helper processes in `bots/sub-bots/` (warden, janitor, tuner, heartbeat writer) that watch and report. They never place or confirm anything.
-- **Kill switch:** `agent_execution_enabled` in `config/bookie_tunables.json`. False refuses every agent ticket, even a confirmed one.
+- **Sub-bots:** small helper processes in `bots/sub-bots/` (warden, janitor, tuner, heartbeat writer) that watch and report. They never place or approve anything.
+- **Kill switch:** `agent_execution_enabled` in `config/bookie_tunables.json`. False refuses every agent ticket, even an approved one.
 
 ## Features
 
@@ -65,9 +65,9 @@ Line Bookie can be run by Grok Bot, Muse, or an agent from any of the larger SI 
 - **Risk limits:** stake zone, Kelly cap, percent of bankroll, daily risk cap, max open positions, duplicate and dead-leg checks. A ticket that fails one is rejected with the reason, never resized.
 - **Box-score cards:** PNG sheets for the sim game, the coached game and the live proposal.
 - **Autopsies and learnings:** settled games are graded, and per-team `LEARNINGS.md` notebooks grow after every game.
-- **Weather lane (example):** coachless station sims for Kalshi high/low temperature markets. It ships on as a worked example to study and adapt; its packets are tagged `example_lane`, and its tickets need your confirmation like any other.
+- **Weather lane (example):** coachless station sims for Kalshi high/low temperature markets. It ships on as a worked example to study and adapt; its packets are tagged `example_lane`, and its tickets need your yes like any other. The loop runs its jobs (`wx_updater.py live|paper|saver|daily`) on any OS.
 - **Sub-bots:** a security warden (confirmation-gate integrity, heartbeat, secret-leak scan, tickets waiting), a log janitor, a code tuner (observer only) and a heartbeat writer for your agent.
-- **Console:** menu with Lanes, Favorite teams, Kalshi, Packets, Settings, Logs, Combos and Agent desk (including Confirm).
+- **Console:** menu with Lanes, Favorite teams, Kalshi, Packets, Settings, Logs, Combos and Agent desk (including the yes/no queue).
 
 ## Quick start
 
@@ -86,8 +86,11 @@ python line_bookie.py                     # the menu (also starts the sub-bots)
 The fetched sports data ships with the repo (see Bundled data below), so the sims work at boot with no first sync:
 
 ```
-cd "bots/line bookie/basketball" && python basketball.py sim celtics knicks
+cd "bots/line bookie/basketball" && python basketball.py sim celtics knicks   # the next scheduled Knicks @ Celtics game
 ```
+
+The bundled data is a snapshot (fetched through 2026-11-13), so it gets old. On first boot the loop prints a
+`DATA WARNING` with its age and refreshes it in the background; don't bet off a packet until that refresh has run.
 
 To refresh the data later, re-run the fetch (see [SETUP.md](SETUP.md)). NBA stats come from stats.nba.com, which
 blocks most cloud and VPN IPs: run the NBA refresh from a home connection.
@@ -142,38 +145,43 @@ Put keys in `bots/.env` (never committed; `.gitignore` covers it). Line Bookie r
 | `KALSHI_PRIVATE_KEY_PATH` | with the key id | path to your Kalshi RSA private key `.pem` (keep it outside the repo) |
 | `XAI_API_KEY` | for the coaches | one xAI key runs both default coaches (Grok vs Gork) |
 | `XAI_MODEL` | optional | xAI model override |
+| `OLLAMA_BASE_URL` | optional | local Ollama for the coach seat and news tagging (older names `OLLAMA_URL`, `OLLAMA_LOCAL_URL` still work) |
 | `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, `GEMINI_API_KEY`, ... | optional | other coach providers (the full list is in `bots/.env.example`) |
 | `THEODDSAPI_KEY` | optional | sportsbook cross-check |
 | `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID` | optional | a one-line ping when a ticket is waiting for you |
-| `LB_ORDERS_LOCK` | optional | `1` = every write refused, even a confirmed one |
+| `LB_ORDERS_LOCK` | optional | `1` = every write refused, even an approved one |
 | `LB_SUB_BOTS`, `SUB_BOTS_TELEGRAM` | optional | `off` = do not start the sub-bots / mute their Telegram pings |
 | `WORKSPACE_DIR` | optional | repo root, only if you moved `bots/` |
 
-Without a Kalshi key you can still sim, build packets and dry-run tickets. Without an xAI key the coach falls back to the offline heuristic coach on its own (`coach_provider` = `auto`); set it to `off` (Menu -> 5 Settings) for sim-only packets.
+Without a Kalshi key you can still sim, build packets and dry-run tickets (`python line_bookie.py order-intake --once --dry-run`). A dry run without a readable account skips the bankroll, daily and exposure rules and says so in the receipt; a real send checks them and refuses if the account can't be read. Without an xAI key the coach falls back to the offline heuristic coach on its own (`coach_provider` = `auto`); set it to `off` (Menu -> 5 Settings) for sim-only packets.
 
-## How confirmation works
+## How approval works (yes/no)
 
 1. Your agent files a ticket in `comms/orders/<id>.json`.
 2. Line Bookie validates it (prices, legs, risk limits, kill switch). A valid ticket moves to `comms/pending/` and the receipt says `awaiting_confirmation`. Nothing has been sent.
-3. You run `python line_bookie.py confirm` in `bots/line bookie` (or Menu -> 8 Agent desk -> 4 Confirm). It re-checks the ticket against live prices and shows it: legs, side, contracts, max price, max cost, stake and the agent's reason.
-4. You type the 4-character code it shows. Any other answer cancels and the ticket stays pending. `confirm --list` lists the queue; `confirm --discard <id>` drops one.
-5. The code issues a one-shot grant for that ticket only. The Kalshi client checks the grant again right before the write and refuses before any network call without it.
+3. Your agent shows you the ticket (legs, side, contracts, max price, max cost, stake and its reason) and asks: **"Place this bet? yes/no"**.
+4. You say yes: the agent runs `python line_bookie.py confirm <ticket_id> --yes` in `bots/line bookie`. Line Bookie re-checks the ticket (live prices, risk limits, kill switch, expiry) and sends it once. The receipt then shows the final status.
+5. You say no: the agent runs `python line_bookie.py confirm <ticket_id> --no` (or `python line_bookie.py deny <ticket_id>`). The ticket moves to `comms/done/orders/declined/` and the receipt says `declined`.
 
-Manual orders from the menu work the same way: the red Y screen, then the typed code.
+- `python line_bookie.py confirm` lists what is waiting.
+- One yes approves one ticket, once. A second `--yes` for the same id sends nothing; an unknown id sends nothing.
+- A ticket nobody answers expires after `pending_expiry_min` (60 min by default) and is never sent.
+- Combo creates and quote requests (RFQs) wait for the same yes as orders.
+- At the keyboard, Menu -> 8 Agent desk -> 4 asks "Place this bet? yes/no" for each waiting ticket. Manual menu orders show the red ticket screen and the same question.
 
 ## Defaults
 
-The public build ships automated, with one manual step: you confirm or deny each ticket.
+The public build ships automated, with one manual step: you say yes or no to each ticket.
 
 - `cadence_enabled`: **true** (the per-game scheduler runs sims, the coached game and packets on its own; it can only park tickets).
-- `agent_execution_enabled`: **true** (kill switch on top of the confirmation gate; set it to false to refuse even confirmed agent tickets).
-- Every ticket waits in `comms/pending/` for your typed code. You see the queue in the menu header, Menu -> 8 Agent desk, `HEARTBEAT.md`, an `owner_inbox/` note per ticket and (optional) a Telegram ping.
-- Manual menu sims (Menu -> 9 slate, Menu -> 1 Lanes) are isolated: by default their packets go to `diag/slate_test`, which the agent and the scheduler never read, and the test folder is thread-local so a manual run never redirects the scheduler's packets.
+- `agent_execution_enabled`: **true** (kill switch on top of the yes/no gate; set it to false to refuse even approved agent tickets).
+- Every ticket waits in `comms/pending/` for your yes/no (expires after `pending_expiry_min`, 60 min). You see the queue in the menu header, Menu -> 8 Agent desk, `HEARTBEAT.md`, an `owner_inbox/` note per ticket and (optional) a Telegram ping.
+- Manual menu sims (Menu -> 9 slate, and the sport screens under Menu -> 1 Lanes) are isolated: by default their packets go to `diag/slate_test`, which the agent and the scheduler never read, and the test folder is thread-local so a manual run never redirects the scheduler's packets.
 - Chair mode: `suggest_confirm` (hard-coded).
 - Regular combos: **2-6** legs. Lottery combos: **10-15** legs, and `lottery_lane` is **off**.
 - Favorite teams: none set, which means every team and every game is covered.
-- Coaches: `coach_mode_enabled` **true**, `coach_provider` **auto**: Grok vs Gork on one xAI key when it is set (or Ollama via `OLLAMA_URL`), the offline heuristic coach when no key is set.
-- Weather lane: **on**, as the labeled example lane (`lane_weather`). Its tickets wait for your confirmation like every other lane. Turn it off in Menu -> 1 Lanes.
+- Coaches: `coach_mode_enabled` **true**, `coach_provider` **auto**: Grok vs Gork on one xAI key when it is set (or Ollama via `OLLAMA_BASE_URL`), the offline heuristic coach when no key is set.
+- Weather lane: **on**, as the labeled example lane (`lane_weather`), run by the loop. Its tickets wait for your yes like every other lane. Turn it off with `lane_weather` in Menu -> 5 Settings.
 - Sub-bots: on (they observe only; `LB_SUB_BOTS=off` in `bots/.env` turns them off).
 - Stake zone: $0.50 to $10 per ticket.
 
@@ -181,11 +189,11 @@ Change any of these in Menu -> 5 Settings or `bots/line bookie/config/bookie_tun
 
 ## Always on: the loop
 
-Line Bookie can run continuously: `python line_bookie.py --headless` (or `Line Bookie Headless.bat`) ticks every 60 s, rescans the slate every 15 min and builds packets on a per-game schedule (sims at T-90, packet at T-60 for the NBA). With `cadence_enabled` true the loop keeps packets fresh for your agent, but it still never sends a ticket: everything waits in `comms/pending/` for you. `python line_bookie.py --status` is a read-only health check.
+Line Bookie can run continuously: `python line_bookie.py --headless` (or `Line Bookie Headless.bat`) ticks every 60 s, rescans the slate every 15 min and builds packets on a per-game schedule (sims at T-90, packet at T-60 for the NBA). With `cadence_enabled` true the loop keeps packets fresh for your agent and runs the weather lane jobs, but it still never sends a ticket: everything waits in `comms/pending/` for your yes. Data refreshes run in the background so the tick and the heartbeat keep going, and on exit (Ctrl+C or SIGTERM) the heartbeat says `scheduler: stopped`. `python line_bookie.py --status` is a read-only health check.
 
 ## Sub-bots
 
-Opening the menu or running `--headless` also starts the sub-bots in `bots/sub-bots/` as child processes, the same way the other launches do: they restart with a 5 s backoff growing to 60 s, log to `bots/bot_logs/<name>.console.log`, and stop when Line Bookie exits. `Start Sub-Bots.bat` (or `python bots/sub-bots/sub_bots_supervisor.py`) runs them on their own.
+Opening the menu or running `--headless` also starts the sub-bots in `bots/sub-bots/` as child processes: they restart with a 5 s backoff growing to 60 s, log to `bots/bot_logs/<name>.console.log`, and stop when Line Bookie exits. `Start Sub-Bots.bat` (or `python bots/sub-bots/sub_bots_supervisor.py`) runs them on their own.
 
 | sub-bot | job |
 |---|---|
@@ -194,7 +202,7 @@ Opening the menu or running `--headless` also starts the sub-bots in `bots/sub-b
 | `log_janitor` | Daily log trims, cache prunes and verified comms zips into `archive/`. Never touches ledgers. |
 | `code_tuner` | Observer: source changes, config drift and patch requests for your agent. Never writes or deploys code. |
 
-None of them imports the Kalshi client, places, confirms or cancels an order, or touches `comms/orders` or `comms/pending`. Findings land in `inbox/` as `security_warden - <finding>_<stamp>.md` packets. Details: [`bots/sub-bots/README.md`](bots/sub-bots/README.md).
+None of them imports the Kalshi client, places, approves or cancels an order, or touches `comms/orders` or `comms/pending`. Findings land in `inbox/` as `security_warden - <finding>_<stamp>.md` packets. Details: [`bots/sub-bots/README.md`](bots/sub-bots/README.md).
 
 ## Agent setup
 
@@ -207,11 +215,11 @@ Point your agent at:
 
 ## Automations
 
-[`automations/`](automations/) has four paste-ready recurring prompts for your agent: the Line Bookie lane (packets to suggested tickets), the warden lane, the misc lane (code tuner findings) and a morning brief, plus a nightly self-eval in [`learnings/`](learnings/). `bots/tools/lane_run.py` lists a lane, stamps and moves its packets and writes the audit line. No lane can confirm a ticket.
+[`automations/`](automations/) has four paste-ready recurring prompts for your agent: the Line Bookie lane (packets to suggested tickets), the warden lane, the misc lane (code tuner findings) and a morning brief, plus a nightly self-eval in [`learnings/`](learnings/). `bots/tools/lane_run.py` lists a lane, stamps and moves its packets and writes the audit line. No lane can approve a ticket; only your yes does.
 
 ## Install as a plugin
 
-The repo ships plugin manifests (`.cursor-plugin/plugin.json`, `.grok-plugin/plugin.json`) that list the three skills. Install it as a plugin in a host that reads them, or point your agent at `skills/` by hand.
+The repo ships plugin manifests (`.cursor-plugin/plugin.json`, `.grok-plugin/plugin.json`) that list the six skills (line-bookie, betting-machine, betting-dna and the warden, code-monitor and morning-brief sub-skills). Install it as a plugin in a host that reads them, or point your agent at `skills/` by hand.
 
 ## Repo layout
 
@@ -237,18 +245,18 @@ skills/               line-bookie, betting-machine, betting-dna (example), sub-s
 
 ## Windows, Mac, Linux
 
-Built and tested on Windows (the `.bat` launchers). Mac and Linux run the same Python: use `python line_bookie.py` and `python bots/sub-bots/sub_bots_supervisor.py` in place of the `.bat` files. The confirm code needs an interactive terminal on every platform.
+Built on Windows (the `.bat` launchers, which use the repo `.venv` when it exists). The test suite passes on Windows and Linux. On Mac and Linux use `python line_bookie.py`, `python line_bookie.py --headless` and `python bots/sub-bots/sub_bots_supervisor.py` in place of the `.bat` files. Cards use Windows fonts when present and the bundled Barlow Condensed (`assets/fonts/`) elsewhere. The weather lane runs from the loop on every OS; no scheduled tasks are needed. Mac is not tested.
 
 ## Tests
 
 ```
 cd "bots/line bookie"
 python tests/run_isolated_unittest_suite.py           # full offline suite in a sandbox (no network, no orders)
-python tests/test_public_confirmation_gate.py         # the confirmation gate on its own
+python tests/test_public_confirmation_gate.py         # the yes/no gate on its own
 python tests/test_sub_bots.py                         # the sub-bots can observe, never order
 ```
 
-The suite runs with network calls blocked and `LB_ORDERS_LOCK=1`. It runs against the bundled sport data; two tests skip because they need a sim packet from your own run (`basketball/packets/`, `soccer/packets/`), which never ships.
+The suite runs with network calls blocked and `LB_ORDERS_LOCK=1`. It runs against the bundled sport data. A few tests skip: two need a sim packet from your own run (`basketball/packets/`, `soccer/packets/`), which never ships, and the `.bat` run needs Windows.
 
 ## Contributing
 
@@ -256,7 +264,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Security issues: [SECURITY.md](SECURITY.
 
 ## Versions and releases
 
-- Versions look like `v1.0.1`. Each one is a **Release** with notes on what changed (history in [`CHANGELOG.md`](CHANGELOG.md)).
+- Versions look like `v1.0.2`. Each one is a **Release** with notes on what changed (history in [`CHANGELOG.md`](CHANGELOG.md)).
 - **Forks and downloads don't auto-update.** Git clone: `git pull`. ZIP: download the new release and copy your `bots/.env`, `rules/` and `learnings/` across. Fork: click **Sync fork**.
 - Your `bots/.env`, logs, state and comms are kept on update (git ignores them). A `git pull` also updates the bundled sport data; your own refreshes of it show as local changes (keep them, or `git checkout -- "bots/line bookie/*/data"` to take ours).
 - Version history at a glance: [`TIMELINE.md`](TIMELINE.md).

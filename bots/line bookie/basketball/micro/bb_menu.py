@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 r"""
-bb_menu.py - Basketball menu for line_bookie.py (rich, same look as the Meme Sniper console).
+bb_menu.py - Basketball menu for line_bookie.py (rich console).
 
   1  Sim a game        pick (today / upcoming / team / manual / random) -> options -> sim
                        -> results + card -> "Hand this sim to the coaches? (y/n)"

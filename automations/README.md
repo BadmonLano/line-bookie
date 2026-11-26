@@ -14,7 +14,8 @@ format. `bots/tools/lane_run.py` lists a lane, stamps `actions_taken` inside eac
 
 ## The one rule every lane keeps
 
-You suggest. The owner confirms. No lane confirms a ticket, edits `comms/pending`, flips
+You suggest. The owner says yes or no. No lane approves a ticket on its own (only the owner's explicit yes, then
+`confirm <id> --yes`), edits `comms/pending`, flips
 `agent_execution_enabled`, edits the confirmation gate, or starts, stops or restarts Line Bookie or its sub-bots.
 If something needs one of those, tell the owner.
 

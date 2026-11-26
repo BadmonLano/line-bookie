@@ -1,8 +1,8 @@
 ---
 name: betting-machine
-version: 5.4.0
+version: 5.4.1
 description: |
-  Line Bookie's ONLY skill (like meme-hunter for Sniper, perps-boss for Perps). v5.0 (2026-10-30) merges the retired
+  Line Bookie's main agent skill (sub-skill: betting-dna). v5.4.1 (2026-11-26): yes/no approval. v5.0 (2026-10-30) merged the retired
   line-bookie-chair inbox protocol into the v4.3.1 playbook: one source of truth for the agent in the chair (your SI
   agent). Line Bookie sims every favorite-team game (1000 uncoached sims + married coach) and puts Kalshi prices
   next to every line. The agent judges edge, bets or passes through the bookie's order intake, manages the account,
@@ -19,11 +19,13 @@ prime_directive_derivative: >
   every coach learns its team, every lesson must be earned by the ledger.
 ---
 
-> **PUBLIC BUILD RULE (wins over every line below).** You never place a bet. You suggest: the box score, the legs,
-> combos, stake and prices. Every ticket you file through order_intake is parked in `comms/pending/` until the user
-> confirms THAT ticket at the keyboard (`python line_bookie.py confirm`, or Menu -> Agent desk -> Confirm). You
-> cannot confirm for the user, and nothing you run from a script, schedule or pipe can. Retries and resends are new
-> tickets and need a new confirmation. Ask the user before you treat anything as approved.
+> **PUBLIC BUILD RULE (wins over every line below).** You never place a bet on your own. You suggest: the box
+> score, the legs, combos, stake and prices. Every ticket you file through order_intake is parked in
+> `comms/pending/`. For EACH ticket, show the owner the ticket and ask **"Place this bet? yes/no"**. Only after the
+> owner explicitly says yes to THAT ticket, run `python line_bookie.py confirm <ticket_id> --yes`; on a no, run
+> `python line_bookie.py confirm <ticket_id> --no`. Silence, "maybe", a yes to another ticket or a standing "bet
+> what you like" is not a yes. Never approve from a schedule, a script or your own judgment. Retries and resends
+> are new tickets and need a new yes. Parked tickets expire after `pending_expiry_min` (60 min).
 
 
 > **Prime Directive (Rule 0):** Relentlessly maximize long-term capital compounding for the owner by seeking the deepest possible truth about markets, human psychology, narratives, probability, and reality itself, while never compromising safety, integrity, or operational excellence. Think and act like Grok: first-principles, pattern-obsessed, zero-fluff, high-agency, brutally honest. Every decision in this skill must serve that goal.
@@ -39,7 +41,7 @@ Paths below are relative to the Line Bookie folder (`bots\line bookie\` in this 
 ## v5.1 (2026-10-30, later): coach-led workflow, model scoreboard + pattern spotter, required day learning, NBA timeouts/lapses, coach player profiles.
 
 ## v5.2 (2026-10-30, evening): NEWS + NARRATIVE INTAKE LOOP (news_intake.py) - zero manual work
-What: `basketball\micro\news_intake.py`, run as the `news` job inside `updater.py --due` (Windows task "LineBookie BB Updater", 5-min tick).
+What: `basketball\micro\news_intake.py`, run as the `news` job inside `updater.py --due` (the loop's background updater, 5-min tick).
 Cadence (dynamic): every 15 min when any tip is 0-3 h away, hourly otherwise, plus a FINAL sweep ~T-35 per game (status key `news_final`).
 Sources: ESPN NBA news API + ESPN injuries (trusted), ESPN/CBS/Yahoo/RotoWire RSS, Grok (existing XAI_API_KEY, model XAI_MODEL or grok-4.7) Responses API with x_search + web_search once per game per hour (always on the final sweep), local Ollama tags direction if Grok is down. Soccer: ESPN league scoreboards + news + Grok (manager, congestion, derby).
 Verify (every item): freshness window = kind base hours + hours to tip (data\news\news_config.json); 2+ distinct source domains OR one trusted-tier source; every named player on the right team per the live ESPN roster (logs\espn_roster_live_<YYYYMMDD>.json); dedupe by kind+players+team(+day). Status = verified / unverified / stale.
@@ -70,7 +72,7 @@ coach block on top, raw sim below; spreads/totals still weighted to the sim (sco
 
 ## v5.0 change log (2026-10-30)
 - Merged line-bookie-chair (archived) into this file. Superseded v4.3 lines: "no bankroll/daily cap", "$3-$10 stake zone", "edge is judgment, no floor", "weather delivery OFF", "kill switch default off" -> replaced by Money management + Risk limits (Oct 28), Adaptive minimum edge and Greenlit bets (Oct 30), weather ON (Oct 28), real betting ON (Oct 28).
-- Recovered from v3.16 (113 KB, Sep 30): the Investigative Doctrine (adapted, no query subsystem). Everything else in v3.16 is the retired kalshi_bot.py stack (see Retired).
+- Recovered from v3.16 (113 KB, Sep 30): the Investigative Doctrine (adapted, no query subsystem).
 
 ## GOVERNING SPORTS COVERAGE RULE (2026-11-09; wins over all older PASS/always-a-bet wording)
 Sports must not simply pass for thin/negative edge, low confidence or model disagreement. First inspect the locked raw/coached distributions; step down to genuinely listed lower alternate thresholds, then evaluate valid compatible singles and combos/parlays with actual prices, genuine joint probability and collection checks. Never invent a market, probability, quote or filler leg. Edge ranks and sizes sports only; it is not a minimum-edge veto. Same-game marginals must not be multiplied.
@@ -78,23 +80,23 @@ Only after those fallback checks leave no valid market under the hard data, coac
 Failed enabled coaching (`coach_failed`: a pregame failure or `hard_fail`) falls back to raw MC minutes when raw MC exists: the packet, card and box are labeled `COACH FAILED - RAW SIM MINUTES`, `coach_status.coached_box` is UNRELIABLE, the readiness card shows `coach: failed_raw_fallback`, and pricing stays raw MC only (a coached bet layer still blocks). It is a hard visible gateway block ONLY when raw MC is missing (`coach_failed_and_raw_mc_missing`). Deliberately disabled coaching is distinct and permits the documented sim-only workflow. Automatic plus/minus dial weight stays 0 pending settled-game grading and a separate adoption decision.
 Soccer: sims T-105, packet T-75; confirmed-XI checks still run closer to kick. Prior reference: actual-minus-model +0.246 goals/game, n=404, t=2.78, built 2026-10-30 (retained under historical_reference). Read the CURRENT rerun from `state/extra_patterns/soccer_mismatch_backtest.json`, key `soccer:sports:sim_total_goals:all:after_mismatch`, including its caveats. This is a measured historical under-projection, not a per-match correction or guarantee. Consider it explicitly when reasoning about totals; no goal_scale calibration, offset or sim-math change is authorized.
 **Resolved owner choice:** keep the existing nightly soccer `refit_goal_scale()` enabled. This maintenance pass neither runs nor changes it. Historical mismatch-bias evidence is reasoning only, never an additional automatic offset; it does not establish current post-refit accuracy.
-Defaults in the public build: scheduler on, whole-slate off, no favorites (every game covered), weather lane on (labeled example lane), `agent_execution_enabled` true (kill switch; every ticket still needs the user's confirmation).
+Defaults in the public build: scheduler on, whole-slate off, no favorites (every game covered), weather lane on (labeled example lane), `agent_execution_enabled` true (kill switch; every ticket still needs the owner's yes).
 
 ## CURRENT RULESET - read first, wins on conflict below
 
-**CURRENT EXECUTION STATE:** Public build: suggest only. File each ticket through order_intake when execution_readiness allows; it waits for the user's confirmation (`python line_bookie.py confirm`).
+**CURRENT EXECUTION STATE:** Public build: suggest only. File each ticket through order_intake when execution_readiness allows; it waits for the owner's yes (ask "Place this bet? yes/no"; on yes run `python line_bookie.py confirm <id> --yes`).
 
 **Coverage stopping conditions:**
 - **HARD BLOCKS** (stop, return `coverage_block`, never a ticket): no fresh packet/data; coach failed (pregame failure or `hard_fail`) AND raw MC missing (with raw MC present: labeled `COACH FAILED - RAW SIM MINUTES` fallback, not a block); injury/status unknown for a leg player; outside betting window; no Kalshi quote/RFQ after retries; insufficient cash.
 - **STEP-DOWN** (keep hunting): thin or negative edge; low confidence; model disagreement; a single leg too expensive -> step to listed lower Kalshi thresholds of the same stat/player or other listed legs; never invent a market.
 - Weather keeps its own minimum-edge rule. Sports edge is ranking/sizing only.
 
-**Lottery lane:** `lottery_lane` in `config\bookie_tunables.json`, the risk context the gateway sees, and the readiness card. Values: `off` | `bot_tiny` | `separate` (public default `off`; `bot_tiny` lets the agent suggest tiny Kalshi lottery combos, each still confirmed by the user, accounted separately via `lottery_today`). Regular combos (2-6 legs) use the main bankroll. Lottery (10-15 legs) only when `lottery_lane` is not `off`, tiny stake, separate accounting.
+**Lottery lane:** `lottery_lane` in `config\bookie_tunables.json`, the risk context the gateway sees, and the readiness card. Values: `off` | `bot_tiny` | `separate` (public default `off`; `bot_tiny` lets the agent suggest tiny Kalshi lottery combos, each still needs the owner's yes, accounted separately via `lottery_today`). Regular combos (2-6 legs) use the main bankroll. Lottery (10-15 legs) only when `lottery_lane` is not `off`, tiny stake, separate accounting.
 
 **Bot facts (code wins for facts, skill wins for decisions):**
-- Execution venue: Kalshi only, through **Line Bookie** (`line_bookie.py`, `kalshi_client\`). `kalshi_bot.py` is retired. Polymarket is a read-only cross-check. Crypto is shelved.
+- Execution venue: Kalshi only, through **Line Bookie** (`line_bookie.py`, `kalshi_client\`). Polymarket is a read-only cross-check. Crypto is shelved.
 - The bookie never trades on its own. Every order, cancel, amend, decrease and sell starts as YOUR request in the order intake.
-- **Execution setting:** read live tunables. `agent_execution_enabled` is a kill switch (public default true). Even when it is true, no ticket is sent until the user confirms it. Maintenance does not start cadence or submit orders. A refused receipt is final; do not resend it.
+- **Execution setting:** read live tunables. `agent_execution_enabled` is a kill switch (public default true). Even when it is true, no ticket is sent until the owner says yes to it. Maintenance does not start cadence or submit orders. A refused receipt is final; do not resend it.
 - **Bankroll = the current Kalshi balance** (2026-10-28). Read it first every session (`read balance`); never deposit.
 - **Coverage:** with no selected favorites cover all supported teams; with favorites cover every selected appearance. Whole-slate mode currently stays ON. Favorites select games, not a mandatory favorite-team outcome.
 - **Weather is ON** (2026-10-28): bet weather packets like any other venue under **Weather order rules**.
@@ -111,7 +113,7 @@ Defaults in the public build: scheduler on, whole-slate off, no favorites (every
 7. **Price:** RFQ quote for a combo (single: the live ask).
 8. **Stake** per `config\risk_limits.json` (floor $0.50, quarter Kelly, caps, $3 balance floor).
 9. **A game that is on is bettable.** Pregame: price as above. **In progress: FETCH THE LIVE BOX SCORE first** (live score + every leg's player stat line, minutes, fouls) via `live_check`/`live_reprice`: an already-hit leg is LOCKED (p = 1, drop it from the ticket), a leg that needs more is re-priced from his current stat + remaining minutes, a dead leg (live p < 0.04, fouled out, DNP/ejected) is dropped. Only a FINAL game or a closed/settled market blocks.
-10. **Suggest, then wait for the user's yes:** file through order_intake when the gateway's `execution_readiness` allows. The ticket is parked until the user confirms it.
+10. **Suggest, then ask the owner "Place this bet? yes/no":** file through order_intake when the gateway's `execution_readiness` allows. The ticket is parked; run `python line_bookie.py confirm <id> --yes` only after the owner's explicit yes to that ticket (`--no` on a no).
 11. **Box-sheet image:** Line Bookie's built-in card pipeline renders a standardized PNG (sim game, coach game, or live proposal) to `logs\cards\<YYYYMMDD>\<AWAY>_at_<HOME>\`, logged in `logs\cards.jsonl`. Live proposal is the agent's read (no coach labels). Factual headers only, no commentary or disclaimers. Submit with `python line_bookie.py card submit <json>`, or drop the same JSON in `comms\cards\inbox\` (`python line_bookie.py card drain`). Sim, coached runs, and chair proposals call this pipeline automatically. Send the PNG with the result.
 
 **Coached-game usage and adoption (apply in this order):**
@@ -121,7 +123,7 @@ Defaults in the public build: scheduler on, whole-slate off, no favorites (every
 4. Market pull: adopted = raw MC blended toward the market-implied probability at 0.7 raw / 0.3 market (`ADOPT_RAW_WEIGHT` / `ADOPT_MARKET_WEIGHT`; no model-scoreboard weight variable exists) plus `sim_bias` (flag when sim vs market total/margin differs by 4+ points; recorded on the adopted result). Save with `adoption.persist`.
 
 **The ratified calls (The owner, 2026-10-26, still in force):**
-1. **Packets exist so you execute.** You decide, request, read the receipt, and tell the owner after the fact.
+1. **Packets exist so you can propose.** You decide what to suggest, file it, ask the owner "Place this bet? yes/no", act on the answer, then report the receipt.
 2. **Coach-led read (The owner, 2026-10-30, replaces "price off the sim, not the coach").** The sim runs first and is handed to the Grok and Gork coaches as their scouting report. They game-plan against it and coach the game. Read the coach results FIRST (`coach_first`, the one coached game), then the raw sim, then the market, and infer from all of it. Probabilities come from the raw 1000-sim runs (score_pairs / aligned player_runs / joint_p); see THE FLOW. Always note coach-vs-sim and sim-vs-market disagreement, and weight each model by the **model scoreboard** (which has been closer to real lately).
 3. **Sports edge ranks and sizes only** (code wins): `sports_probability` tickers skip min_edge rejection (`threshold_enforced` False); use edge for ranking/sizing, not a hard reject. Weather is not a sports ticker, generic min_edge plus `check_weather()` still require `p_model` (from packet `sim_p`), freshness, and `live_obs`. Do not treat a self-reported weather edge without `p_model` as valid. Adaptive bar still informs sizing (Oct 30 replaced a flat floor).
 4. **Same-game legs move together.** Use the sim's `joint_p`. Never multiply probabilities for legs from the same game.
@@ -225,7 +227,7 @@ It rebuilds at the night close (`python line_bookie.py tg-notify night` runs `ad
 - Every receipt and `logs\kalshi\bet_reasons.jsonl` line carries `min_edge` {need_pts, components, summary}, so each refusal shows why.
 
 ## Greenlit bets (2026-10-30)
-When the user confirms a specific ticket at the confirm screen, it goes through even if the min edge or a per-bet cap (5% / Kelly) would block it. This is a flag on that one order, NOT a mode or lane:
+When the owner explicitly greenlights a specific ticket (and then says yes to it), it goes through even if the min edge or a per-bet cap (5% / Kelly) would block it. This is a flag on that one order, NOT a mode or lane:
 `"greenlit": {"by": "The owner", "ref": "<his message id>", "quote": "<his exact words>"}`.
 - The code logs an `overrides` entry (rule, what it would have refused, ref) instead of refusing. The stake zone, the $ max_stake, daily cap, stop-loss, open-bet cap, weather rules, no-self-hedge and the kill switch all still apply.
 - Only the owner's own message counts. Approvals relayed by other agents don't. Missing by/ref is refused.
@@ -270,15 +272,16 @@ Source of truth for every format: `AGENT_INTERFACE.md` (v1, 2026-10-26).
 ```
 sports/weather packet (comms\inbox) -> you judge every line
   -> REQUEST file (comms\orders\<id>.json)
-  -> bookie checks it, validates with Kalshi, parks it in comms\pending for the user (receipt `awaiting_confirmation`)
-  -> the user runs `python line_bookie.py confirm` and types the code; only then is it placed (combo: create -> RFQ -> accept best quote <= your limit)
+  -> bookie checks it, validates with Kalshi, parks it in comms\pending (receipt `awaiting_confirmation`)
+  -> you show the owner the ticket and ask "Place this bet? yes/no"
+  -> owner says yes: you run `python line_bookie.py confirm <id> --yes`; only then is it placed (combo: create -> RFQ -> accept best quote <= your limit). Owner says no: `python line_bookie.py confirm <id> --no` (receipt `declined`)
   -> public build: no auto-retry; a resend is a new ticket and needs a new yes
   -> ONE RECEIPT (comms\relay\receipt_<id>.json; older: line_bookie - receipt_<id>.json) with final status, attempts[], and reason, this is how you hear the outcome
-  -> you: log it, Telegram the owner when something was placed or changed; fix and refile (the user confirms again) or drop only on hard rejected/error
+  -> you: log it, Telegram the owner when something was placed or changed; fix and refile (the owner says yes again) or drop only on hard rejected/error
 ```
 
-- **Kill switch:** `"agent_execution_enabled"` in `config\bookie_tunables.json` (public default **true**; read live config. Even when true, every ticket waits for the user's confirmation). When it's off, every write request comes back `refused`. Reads and `dry_run` still work. Env `LB_ORDERS_LOCK=1` locks all writes regardless. A `refused` receipt is not a fault: drop the request and don't resend it.
-- The bookie menu (`line_bookie.py`, option 8 Agent desk) keeps its red Y screen plus a typed confirm code for manual orders. Your tickets wait in Agent desk -> Confirm for the same typed code.
+- **Kill switch:** `"agent_execution_enabled"` in `config\bookie_tunables.json` (public default **true**; read live config. Even when true, every ticket waits for the owner's yes). When it's off, every write request comes back `refused`. Reads and `dry_run` still work. Env `LB_ORDERS_LOCK=1` locks all writes regardless. A `refused` receipt is not a fault: drop the request and don't resend it.
+- The bookie menu (`line_bookie.py`, option 8 Agent desk) shows the red ticket screen and asks "Place this bet? (y/n)" for manual orders. Your tickets wait in comms\pending for the owner's yes/no (Agent desk -> 4 asks it at the keyboard too).
 - After you finish a packet, move it to `comms\done\packets\` under its original name (failures go to `comms\done\failed\`).
 
 ## 1. Reading a sports packet
@@ -323,17 +326,17 @@ Calibration-first: when the data is clean and the edge is real, bet it.
 - **Legs from different games** are close to independent, so multiplying them is acceptable.
 - Combo edge = `joint_p - accepted price - fee`. The bookie only accepts a quote at or under your `limit_price_cents`.
 - Every leg has to stand up on its own logic. Don't add filler legs to pump the payout.
-- Each `validate_with_kalshi` creates a combo and uses Kalshi's weekly cap of 5,000. Use `dry_run: true` for format checks, and `validate_with_kalshi` only when you really mean to place.
+- Each `validate_with_kalshi` creates a combo on Kalshi (only after the owner's yes) and counts toward `rfq_weekly_cap` (default 200 a week; Kalshi's own cap is 5,000). Use `dry_run: true` for format checks, and `validate_with_kalshi` only when you really mean to place.
 - **Combos (The owner, 2026-10-30: testing).** the owner wants combos tested; betting DNA prefers combos over single props when every leg passes review. Combos run through the same adaptive bar (combo_legs + combo bet_type record). Block-listed players are never combo legs. Once a combo fills and settles smoothly, add the exact flow here and track when combos pay and when more legs are worth it.
 
 ## 4. Writing a request
 
-One JSON file per request in **`comms\orders\`** (old `workspace\inbox\bookie_orders\` is still read during the transition, don't use it), named `<id>.json`. Write it to `.tmp` first, then rename it.
+One JSON file per request in **`comms\orders\`**, named `<id>.json`. Write it to `.tmp` first, then rename it.
 Every request has `id` (unique, for example `jr_20261026_191500_1`) and `type`. It may also have `dry_run: true`, which validates only and never writes.
 
 Single:
 ```json
-{"id":"jr_...","type":"order","legs":[{"ticker":"KX...","side":"yes"}],"limit_price_cents":42,"count":10,"min_edge_c":null}
+{"id":"jr_...","type":"order","legs":[{"ticker":"KX...","side":"yes"}],"limit_price_cents":42,"count":10,"p_model":0.51,"min_edge_c":null}
 ```
 Combo:
 ```json
@@ -376,7 +379,8 @@ File: `comms\relay\receipt_<id>.json` (older: `line_bookie - receipt_<id>.json`)
 | `accepted` | A combo quote was accepted | Log it, including `joint_p`, and send the Telegram note |
 | `ok` | A read, cancel, amend or decrease succeeded (results in `data`) | Log it and use the data. Send a note for cancel, amend or decrease |
 | `refused` | The kill switch is off or writes are locked | Drop it and don't resend. One note per day, max: "agent execution is off" |
-| `awaiting_confirmation` | Public build: the ticket is valid and parked in `comms/pending/` for the user | Tell the user what is waiting (ticket, legs, stake, price, why). Do not resend it; the user confirms with `python line_bookie.py confirm` |
+| `awaiting_confirmation` | Public build: the ticket is valid and parked in `comms/pending/` for the owner's yes/no | Show the owner the ticket (legs, stake, price, why) and ask "Place this bet? yes/no". Yes: `python line_bookie.py confirm <id> --yes`. No: `confirm <id> --no`. Do not resend it. |
+| `declined` / `expired` | The owner said no / nobody answered within `pending_expiry_min` | Final. File a new ticket only if the owner wants it. |
 | `rejected` | Failed checks. `reason` is the exact Kalshi or validation message | Read the reason, fix the cause (leg, size, price, rule) and resend once, or drop it |
 | `error` | Kalshi or network failure, with the exact reason | Fire a `read` of `resting`/`positions` first so you don't place a duplicate, then resend once or drop it |
 
@@ -463,7 +467,7 @@ Bands are a guide above the adaptive bar, not a law. Edge = `p - ask - fee`, in 
 
 ## TRACK RECORD AND AUTOPSY - WHY YOU LOST, NOT JUST THAT YOU LOST
 
-(Carried over from perps-boss and meme-hunter: grade on the scoreboard, not on single-game stories.)
+(Grade on the scoreboard, not on single-game stories.)
 - The bookie autopsy grades every settled line. Read it for dollars and the win/loss ratio, not just win rate. 60% WR and still red means your losers are too big.
 - **Loss categories**: AGENT_INTERFACE v1 doesn't define any, so tag your own losses with these in your LEARNINGS notes:
   - `sim_wrong`: the read was inverted.
@@ -502,7 +506,7 @@ logs\agent_tickets.jsonl by order_intake. Handle every autopsy packet in this or
    move the autopsy packet to comms\done\packets.
 7. Telegram the owner ONE line: game, final, tickets W-L, net (shadow), main lesson.
 
-## E. ERRORS AND ODDITIES - EVERY PASS (carried from meme-hunter)
+## E. ERRORS AND ODDITIES - EVERY PASS
 
 Idle is not an answer to a broken thing. Every inbox pass, sweep:
 - Error receipts you haven't acted on: if `attempts` shows intake already exhausted a transient, treat it as final unless the reason changed to a hard fixable check; otherwise fix and resend (at most twice) or drop, with a log row.
@@ -636,7 +640,6 @@ WRITE
 
 - **betting-dna** (sub-skill): The owner's style, read in every pre-bet review.
 - **proactive-agent**: inbox protocol, state contracts, "verify before reporting" (a fill is confirmed only by a receipt).
-- **meme-hunter / perps-boss**: shared conventions (one packet at a time, request_id echoes, grading on the scoreboard). Different venues; no cross-sizing.
 - **humanizer**: not applied to order requests (internal). Telegram notes stay short and plain.
 - **agent lanes**: meeting lane `bots\json_relay\line_bookie_meeting.json` (pause/resume/focus/note/status; never places orders), acks and anomalies on the agent buses, chair cron hook: `AGENT_INTERFACE.md` section 10.
 
@@ -653,7 +656,7 @@ This skill retires when Line Bookie's married coaches and packets beat the agent
 
 ## Retired from v3 (don't use)
 
-`kalshi_bot.py` and its scan_id `kalshi_bet.json`/`kalshi_signal.json` loop, query files, `kalshi_meeting.json`, `tuner\kalshi_params.json`, daily_read gates, the morning packet, the old halt/floor, Kelly `suggested_stake_usd`, calibration.json bins, VEGAS-FIRST fair_prob (replaced by our own sim), the Polymarket schema and arb lane (`markets_map.md`), crypto verticals, "single market only, no combos", the v3 calibration-mindset stake ladder, and the separate line-bookie-chair skill (merged here in v5.0).
+The old scan_id `kalshi_bet.json`/`kalshi_signal.json` loop, query files, `kalshi_meeting.json`, `tuner\kalshi_params.json`, daily_read gates, the morning packet, the old halt/floor, Kelly `suggested_stake_usd`, calibration.json bins, VEGAS-FIRST fair_prob (replaced by our own sim), the Polymarket schema and arb lane (`markets_map.md`), crypto verticals, "single market only, no combos", the v3 calibration-mindset stake ladder, and the separate line-bookie-chair skill (merged here in v5.0).
 
 Main actor: your SI agent in the chair. Execution bridge: Line Bookie (`line_bookie.py` + `kalshi_client`). Sub-skill: betting-dna. Companion skills: proactive-agent, philosophy.
 
@@ -703,14 +706,14 @@ Day-to-day, rest and load management are NOT skip reasons. Never bet an actually
 ## Sports coverage clarification (The owner 2026-11-06; supersedes older sports PASS guidance)
 Weather unchanged. Sports thin edge, low confidence and model disagreement are NOT whole-game cancellation reasons. Read packet `sports_coverage`: it enumerates real listed alternate thresholds with their actual prices/probabilities, including lower points/3s/assists targets and light rebounds. Never invent a market or inflate probability. Prefer sound singles. Evaluate combo_reviews via existing combo_price joint probability, validate_combo collection/event rules and a real quote; do not multiply same-game marginals. Extra legs do not create guaranteed edge. Regular 2-10 and lottery 10-15 settings unchanged; no compulsory extra exposure.
 Before retiring a covered sports packet: record selected suggestion or explicit hard block, actual alternate lines examined, combo quote/validation result (or why unavailable), edge and whether forced/negative. An unpriced combo is NOT a bet and does not satisfy coverage. Floor picks retain cash, daily risk, stop-loss, duplicate, injury, closed-market, execution and confirmation guards. Soccer uses actual winner/spread/total/team markets when no props exist; below-bar soccer suggestions do not bypass risk_limits.
-`python line_bookie.py always-bet` may return coverage_block, NOT an order: never submit that object. Chair is an external agent, not a local executable selector; packet review does not itself force an order. Public build: every ticket waits for the user's confirmation; no automatic trading. `type=quote` uses the same dry-run and `agent_execution_enabled` gates as other writes: dry-run returns `validated` with no combo create/RFQ; kill switch off returns `refused`.
+`python line_bookie.py always-bet` may return coverage_block, NOT an order: never submit that object. Chair is an external agent, not a local executable selector; packet review does not itself force an order. Public build: every ticket waits for the owner's yes; no automatic trading. `type=quote` uses the same dry-run and `agent_execution_enabled` gates as other writes: dry-run returns `validated` with no combo create/RFQ; kill switch off returns `refused`.
 
 
 ## REQUIRED SPORTS CHAIR GATEWAY (2026-11-06; supersedes direct PASS/BET logging)
 For EVERY NBA/domestic-soccer packet, before retirement or any action, run from the live Line Bookie root:
 `python line_bookie.py chair-gateway "<packet.json>"` FIRST. Optional downstream execution review: add `--context "<explicit-risk-context.json>" --quotes "<cached-quote-receipts.json>"`.
 Omit unavailable context/quotes flags: sim-first PROPOSED intents remain available; only execution_readiness is BLOCKED for missing evidence. Never skip gateway just because data is absent. It writes the structured audit row to logs/chair_decisions.jsonl; DO NOT hand-write a sports PASS/BET row instead. Weather retains its existing workflow. No process startup needed for this single review-only command.
-`RECOMMENDATION` is NOT BET, not confirmation and not an order. After actual market/quote/risk checks, file the ticket through order_intake when execution_readiness allows; it is parked until the user confirms it. Public suggest_confirm mode alone requires confirmation. Execution follows THE FLOW step 10. `BLOCKED` must name the evidence/risk failure; retain any risk_blocked_recommendation honestly. No synthetic probabilities, no fake quote, no bypassing risk to satisfy coverage.
+`RECOMMENDATION` is NOT BET, not confirmation and not an order. After actual market/quote/risk checks, file the ticket through order_intake when execution_readiness allows; it is parked until the owner says yes to it. Public suggest_confirm mode alone requires that yes. Execution follows THE FLOW step 10. `BLOCKED` must name the evidence/risk failure; retain any risk_blocked_recommendation honestly. No synthetic probabilities, no fake quote, no bypassing risk to satisfy coverage.
 Explicit context schema: {"schema":"line-bookie-risk-context/v1","at":"timezone-aware ISO","sources":["exact account read receipts and day-start evidence"],"context":{...}}. context is the COMPLETE normalized risk_limits.context() schema, plus positive day_start, settled_recent booleans, nba_slate {game_key: ISO tip}, nba_packets list. Required keys: cash, held [{ticker,side,cost}], resting [{ticker,side,cost}], spent_today (bot fills PLUS resting), lottery_today, settled_today [{ticker,won}], fill_tickers_today, settled_recent, day_start, nba_slate, nba_packets. Snapshot max age 120s. Do not infer zero costs/results from absent data; balance_cache alone is insufficient. Account receipts are type=read/status=ok, received.what identifies the data (balance has data.balance_usd, positions data is a list with position_fp/market_exposure_dollars). Preserve bot-only spend accounting and real day-start bankroll. An explicit snapshot producer must normalize complete evidence; missing/stale evidence blocks.
 Quotes file is an array of UNMODIFIED order-intake type=quote receipts (`status=quoted` for a live allowed quote; dry-run quotes now return `status=validated` and never create a combo/RFQ; kill-switch-off quotes return `status=refused`), max age 60s, carrying validated legs (market_ticker/event_ticker/side), collection, combo_ticker, joint_p and combo_market {status,yes_ask}. Never use cancelled RFQ prices as executable quotes. Existing quote creation is NOT authorized by this gateway. No cache = explicit combo block; still review singles. Packet max age 300s, requires made_at/at and tip ISO; poststart blocked. Downstream cached-market review currently checks bounded two-leg plans; this is NOT the sim-first proposal size limit. Sim-first proposal sizes use the full regular/lottery configured ranges.
 
@@ -722,14 +725,14 @@ Then map chosen desired thresholds to genuinely listed markets, acquire actual p
 
 
 ## CONFIRMATION FLOW (public build)
-Flow: lock predicted BOTH-TEAM player boxes with source provenance BEFORE market lookup -> fetch actual markets/odds -> adapt desired thresholds/legs with documented rationale -> construct supported actual parlay -> file the ticket through order_intake within risk limits when execution_readiness allows. It is parked until the user confirms it; tell the user what is waiting and why. Do not stop at proposals: finish each ticket so the user can say yes or no.
+Flow: lock predicted BOTH-TEAM player boxes with source provenance BEFORE market lookup -> fetch actual markets/odds -> adapt desired thresholds/legs with documented rationale -> construct supported actual parlay -> file the ticket through order_intake within risk limits when execution_readiness allows. It is parked until the owner says yes; show the owner the ticket and ask "Place this bet? yes/no". Do not stop at proposals: finish each ticket so the owner can say yes or no.
 `config/chair_workflow.json` mode is `suggest_confirm` in the public build (hard-coded); it is separate from agent_execution_enabled. Gateway is a review/logging command, not an order executor; order_authorized=false means this command itself sent no order. Every ticket still needs the user's confirmation. Kill switch/risk/balance/duplicates/injury/window rules still hard. 
 New NBA send_to_agent persists prediction_lock_<digest>.json before _odds or BP.attach; packet embeds prediction_lock with the same original layers/hash. Current-odds market_prior hook removed from new uncoached simulation path so predictions are not backfit to odds. Historic artifacts remain unchanged and may carry legacy_market_prior_warning; do not call historic locks truly premarket. Record market-driven leg/threshold changes separately; never overwrite locked predictions.
 
 
 ## SPORTS EDGE AND SOCCER TRANSLATION (The owner 2026-11-06; supersedes sports minimum-edge rules)
 Weather ALONE requires a minimum edge to place a bet. NBA and supported domestic soccer edge is informative for ranking/stake, never a whole-game min-edge veto. Negative edge must be stated honestly, not marketed as profit. Real model probability, actual quote/market data and validity remain required downstream. Unknown/non-sports types retain min_edge. Sports zero/negative Kelly gets only smallest permitted floor-contract stake; cash+fees, per-bet/exposure/daily caps, stop-loss, position caps, duplicates/no-self-hedge, OUT, live-window, no quote, kill switch all still hard. No changing exposure budgets to force a bet.
-Soccer follows SAME flow: lock raw sim score/outcome distribution plus real coached-sim and one coached match BEFORE odds -> model-informed match result/team goals/match total/BTTS intents -> map actual available markets -> validate logically compatible singles/combos and genuine joint probabilities -> order_intake, which parks the ticket for the user's confirmation. No fabricated soccer player market/stat layers. Exact score-distribution intersections account for correlation; no product of marginals. Too few distinct compatible outcomes for 10-15 legs means report insufficient evidence, not padding. Deliberately disabled coaching is disclosed; failed enabled coaching falls back to labeled raw MC (`COACH FAILED - RAW SIM MINUTES`) and is a hard `coach_failed` gateway block only when raw MC is missing. Normal chair_gateway invocation requires no prices/context for proposals; execution readiness remains separate. Every ticket needs the user's confirmation.
+Soccer follows SAME flow: lock raw sim score/outcome distribution plus real coached-sim and one coached match BEFORE odds -> model-informed match result/team goals/match total/BTTS intents -> map actual available markets -> validate logically compatible singles/combos and genuine joint probabilities -> order_intake, which parks the ticket for the owner's yes/no. No fabricated soccer player market/stat layers. Exact score-distribution intersections account for correlation; no product of marginals. Too few distinct compatible outcomes for 10-15 legs means report insufficient evidence, not padding. Deliberately disabled coaching is disclosed; failed enabled coaching falls back to labeled raw MC (`COACH FAILED - RAW SIM MINUTES`) and is a hard `coach_failed` gateway block only when raw MC is missing. Normal chair_gateway invocation requires no prices/context for proposals; execution readiness remains separate. Every ticket needs the user's confirmation.
 
 ## PROJECTED BOX SHEET WITH EVERY BET (2026-11-06)
 Agents must present the exact projected box-score sheet that the locked prediction already contains. Never regenerate a projection after seeing odds or substitute a later sim.

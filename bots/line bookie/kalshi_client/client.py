@@ -71,6 +71,14 @@ def _backoff(i, retry_after=0.0, rnd=random.random):
     return max(float(retry_after or 0), exp * (0.5 + 0.5 * rnd()))
 
 
+_PUBLIC_GET = ("/markets", "/events", "/series", "/exchange", "/multivariate_event_collections", "/historical")
+
+
+def _keys_ready():
+    st = auth.status()
+    return bool(st.get("key_id") and st.get("private_key"))
+
+
 def _req(method, path, params=None, body=None, tries=3, signed=True, write=False, _gated=False):
     """write=True (POST/PUT/DELETE): 429 is retried (Kalshi did not act on it); 5xx and network errors are NOT,
     because the order may have gone through - the caller reads resting/positions before resending.
@@ -78,6 +86,11 @@ def _req(method, path, params=None, body=None, tries=3, signed=True, write=False
     caller already ran it on the same write, e.g. _v2_order). The gate runs before any network call."""
     if str(method).upper() != "GET" and not _gated:
         _gate(method, path, body)
+    if signed and not _keys_ready():
+        if str(method).upper() == "GET" and str(path).startswith(_PUBLIC_GET):
+            signed = False           # public market data works without keys (read-only; no account data)
+        else:
+            raise KalshiError(f"{method} {path}: Kalshi keys missing (set KALSHI_API_KEY_ID and KALSHI_PRIVATE_KEY_PATH in bots/.env)")
     full = PREFIX + path
     data = json.dumps(body) if body is not None else None
     last = None

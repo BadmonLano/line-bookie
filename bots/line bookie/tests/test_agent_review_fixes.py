@@ -296,7 +296,7 @@ class BusAndContractTests(unittest.TestCase):
     def test_pointer_before_cap_and_not_shared_copy(self):
         source=(WS/'bots/sub-bots/heartbeat_writer.py').read_text('utf-8')
         self.assertLess(source.index('L.append(line_bookie_rotation_line())'),source.index('if len(text) > HEARTBEAT_HARD_CAP'))
-        ns=self.hbns();self.assertIn('Never copy to workspace/inbox',ns['line_bookie_rotation_line']({'count':1}))
+        ns=self.hbns();self.assertIn('read-only; never move or edit them',ns['line_bookie_rotation_line']({'count':1}))
 
     def test_all_heartbeat_readers_use_owned_path(self):
         self.assertEqual(LB._HB,ROOT/'logs/line_bookie_heartbeat.json');self.assertEqual(LB._HB_FILE,LB._HB)

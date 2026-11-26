@@ -396,7 +396,7 @@ def recommend(pk, f, C, sgn):
 
 
 def deliver(pk, C, test):
-    r"""Mirror Line Bookie basketball send_to_agent: workspace\inbox (kalshi_paths P.inbox / KALSHI_INBOX),
+    r"""Mirror Line Bookie basketball send_to_agent: bots\line bookie\comms\inbox (kalshi_paths P.inbox / KALSHI_INBOX),
     'line_bookie - weather_<ST>_<kind>_<YYYYMMDD_HHMMSS>.json', written .tmp then renamed. Always keeps a copy in weather\packets\."""
     stamp = datetime.now(ZoneInfo("America/New_York")).strftime("%Y%m%d_%H%M%S")
     # 2026-10-30 nowcast leak fix: paper lane NEVER writes the live chair inbox and never pre-fills a BET.

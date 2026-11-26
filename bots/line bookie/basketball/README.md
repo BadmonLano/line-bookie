@@ -34,7 +34,7 @@ CLI (no menu):
 
 Teams can be the folder name (`knicks`), any abbreviation (`NY`, `NYK`) or part of the name.
 Packets: `basketball\packets\games\<stamp>_<AWAY>_at_<HOME>\` (sim.json, sim_card.png, coached.json, coached_card.png).
-The agent package: `workspace\inbox\line_bookie - basketball_<AWAY>_at_<HOME>_<stamp>.json` (only when you say yes).
+The agent package: `bots\line bookie\comms\inbox\line_bookie - basketball_<AWAY>_at_<HOME>_<stamp>.json` (only when you say yes).
 Closing lines: a sim of a SCHEDULED game with live injuries appends `closing_lines.jsonl` (manual matchups never do).
 
 ## What updates by itself

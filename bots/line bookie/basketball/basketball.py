@@ -153,8 +153,17 @@ def game_cmd(cmd, rest):
     if not h or not a or h == a:
         print(f"  could not resolve teams {rest[0]!r} / {rest[1]!r}"); return 2
     date = _opt(rest, "--date")
-    pool = GF.games_on(date) if date else [x for x in UP.all_games() if x["tip"] and not x["completed"]]
+    if date:
+        pool = GF.games_on(date)
+    else:                                   # 2026-11-26: the NEXT scheduled meeting (in progress counts), not the first
+        from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+        cut = _dt.now(_tz.utc) - _td(hours=4)
+        pool = sorted((x for x in UP.all_games() if x["tip"] and not x["completed"] and x["tip"] >= cut), key=lambda x: x["tip"])
     g = next((x for x in pool if x["home"] == h and x["away"] == a), None)
+    if g is None and not date:
+        print(f"  no upcoming {a} @ {h} game in the schedule; simming a neutral-date game (use --date YYYY-MM-DD to pick one)")
+    elif g is not None and not date:
+        print(f"  next {a} @ {h}: {g['tip'].astimezone().strftime('%Y-%m-%d %H:%M')} (event {g['event_id']})")
     log = True if "--log-closing" in rest else (False if "--no-closing" in rest else None)
     p = GF.run_sim(h, a, sims=_opt(rest, "--sims", 1000, int), mode=_opt(rest, "--mode", "regular"),
                    rotation=_opt(rest, "--rotation", None, int), injuries=_opt(rest, "--injuries", "live"),

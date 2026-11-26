@@ -36,9 +36,9 @@ class HeartbeatAndBuildModeTests(unittest.TestCase):
         for node in ast.walk(tree):
             if isinstance(node, ast.Assign):
                 for target in node.targets:
-                    if isinstance(target, ast.Name) and target.id in {"_HB", "_HB_FILE", "_BM_PY"}:
+                    if isinstance(target, ast.Name) and target.id in {"_HB", "_HB_FILE"}:
                         found[target.id] = node.value
-        for name in ("_HB", "_HB_FILE", "_BM_PY"):
+        for name in ("_HB", "_HB_FILE"):
             self.assertIn(name, found)
             val = found[name]
             self.assertIsInstance(val, ast.BinOp, f"{name} must be path-join math, not Path('...')")
@@ -81,25 +81,11 @@ class HeartbeatAndBuildModeTests(unittest.TestCase):
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
 
-    def test_build_mode_path_and_sandbox_load(self):
-        expected = line_bookie.ROOT.parent.parent / "config" / "build_mode.py"
-        self.assertEqual(line_bookie._BM_PY, expected)
-        self.assertNotIn('"', str(line_bookie._BM_PY))
-        self.assertNotIn("ROOT.parent", str(line_bookie._BM_PY))
-        tmp = Path(tempfile.mkdtemp(prefix="std-bm-"))
-        try:
-            bm = tmp / "config" / "build_mode.py"
-            bm.parent.mkdir(parents=True, exist_ok=True)
-            bm.write_text("MARKER = 'sandbox-bm'\n", encoding="utf-8")
-            old = line_bookie._BM_PY
-            line_bookie._BM_PY = bm
-            try:
-                mod = line_bookie._build_mode()
-            finally:
-                line_bookie._BM_PY = old
-            self.assertEqual(mod.MARKER, "sandbox-bm")
-        finally:
-            shutil.rmtree(tmp, ignore_errors=True)
+    def test_build_mode_menu_item_is_gone(self):
+        src = (line_bookie.ROOT / "line_bookie.py").read_text(encoding="utf-8")
+        self.assertFalse(hasattr(line_bookie, "_build_mode"))
+        self.assertNotIn("build_mode.py", src)
+        self.assertNotIn("b = build mode", src)
 
 
 class QuoteGateTests(unittest.TestCase):

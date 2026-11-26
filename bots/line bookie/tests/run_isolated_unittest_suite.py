@@ -41,6 +41,7 @@ MODULES = [
     "test_standards_fixes",
     "test_code_tuner_never_auto_deploy",
     "test_sub_bots",
+    "test_v102_fixes",
 ]
 SITECUSTOMIZE = """import socket
 _Real = socket.socket

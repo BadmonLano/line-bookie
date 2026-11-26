@@ -158,7 +158,7 @@ REGISTRY = {
                      "region": "us-east-1", "model": "amazon.nova-pro-v1:0",
                      "hint": "needs Bedrock model access and quota in your AWS account (pip install boto3)"},
     "ollama_local": {"label": "Ollama (local, no key)", "short": "Ollama", "kind": "openai", "keys": [], "local": True,
-                     "base": "http://localhost:11434", "base_env": "OLLAMA_BASE_URL", "model": "llama3.1",
+                     "base": "http://localhost:11434", "base_env": "OLLAMA_BASE_URL", "base_env_aliases": ["OLLAMA_URL", "OLLAMA_LOCAL_URL"], "model": "llama3.1",
                      "model_env": "OLLAMA_MODEL", "hint": "needs Ollama running on this PC"},
     "custom":       {"label": "Custom OpenAI-compatible", "short": "Custom", "kind": "openai", "keys": [], "custom": True,
                      "base": None, "base_env": "CUSTOM_LLM_BASE_URL", "key_env": "CUSTOM_LLM_API_KEY", "model": None,
@@ -167,6 +167,11 @@ REGISTRY = {
 ORDER = list(REGISTRY)
 QUICK_DEFAULT = {"home": {"provider": "xai", "model": "grok-4.7", "persona": "grok"},
                  "away": {"provider": "xai", "model": "grok-4.7", "persona": "gork"}}
+
+
+def _base_names(e):
+    """base URL env name plus accepted old aliases (Ollama: OLLAMA_BASE_URL, then OLLAMA_URL / OLLAMA_LOCAL_URL)."""
+    return [e["base_env"], *e.get("base_env_aliases", [])] if e.get("base_env") else []
 
 
 def _lookup(names):
@@ -206,7 +211,7 @@ def base_url_ok(url, allow_local_http=False):
 
 
 def _ollama_base(seat=None):
-    b = str((seat or {}).get("base_url") or _lookup([REGISTRY["ollama_local"]["base_env"]]) or REGISTRY["ollama_local"]["base"]).rstrip("/")
+    b = str((seat or {}).get("base_url") or _lookup(_base_names(REGISTRY["ollama_local"])) or REGISTRY["ollama_local"]["base"]).rstrip("/")
     for suf in ("/api/chat", "/api", "/v1/chat/completions", "/v1"):
         if b.endswith(suf):
             b = b[: -len(suf)]
@@ -253,7 +258,7 @@ def status(pid, seat=None, probe=True):
         return False, f"unknown provider {pid!r}"
     seat = seat or {}
     if e.get("custom"):
-        base = seat.get("base_url") or _lookup([e["base_env"]])
+        base = seat.get("base_url") or _lookup(_base_names(e))
         kenv = str(seat.get("key_env") or e["key_env"])
         if not key_env_ok(kenv):
             return False, f"key_env {kenv!r} refused (must be NAME_API_KEY and never KALSHI*)"
@@ -397,7 +402,7 @@ def call(pid, system, user, model=None, temperature=0.2, timeout=None, seat=None
     if e["kind"] != "openai":
         raise RuntimeError(f"{pid}: kind {e['kind']} uses coach_brief.call_model")
     if e.get("custom"):
-        base = seat.get("base_url") or _lookup([e["base_env"]])
+        base = seat.get("base_url") or _lookup(_base_names(e))
         kenv = str(seat.get("key_env") or e["key_env"])
         if not key_env_ok(kenv):
             raise RuntimeError(f"{pid}: key_env {kenv!r} refused (must be NAME_API_KEY and never KALSHI*)")
@@ -405,7 +410,7 @@ def call(pid, system, user, model=None, temperature=0.2, timeout=None, seat=None
     elif e.get("local"):
         base, key = _ollama_base(seat) + "/v1", None
     else:
-        base = (_lookup([e["base_env"]]) if e.get("base_env") else None) or e["base"]
+        base = (_lookup(_base_names(e)) if e.get("base_env") else None) or e["base"]
         key = _lookup(e["keys"])
     if not base_url_ok(base, allow_local_http=bool(e.get("local"))):
         raise RuntimeError(f"{pid}: base URL refused (https:// only{', or http:// to localhost' if e.get('local') else ''})")

@@ -2,7 +2,14 @@
  "agent_execution_enabled": {
   "value": true,
   "type": "bool",
-  "note": "Public build: agent tickets are ALWAYS parked for your confirmation (python line_bookie.py confirm). This switch is a kill switch on top: true (default) lets a ticket you confirmed be sent; false refuses even confirmed agent tickets."
+  "note": "Public build: agent tickets are ALWAYS parked until the owner says yes (python line_bookie.py confirm <id> --yes). This switch is a kill switch on top: true (default) lets an approved ticket be sent; false refuses even approved agent tickets."
+ },
+ "pending_expiry_min": {
+  "value": 60,
+  "min": 0,
+  "max": 1440,
+  "type": "int",
+  "note": "a parked ticket expires after this many minutes without a yes/no (0 = never)"
  },
  "default_count": {
   "value": 1,
@@ -23,7 +30,7 @@
   "min": 0,
   "max": 50,
   "type": "int",
-  "note": "packets: min edge after fees, cents"
+  "note": "weather/unknown packets: min edge (c). Real sports tickers (NBA/soccer, dated) are ranked and sized by edge, never rejected for it, but need p_model; weather and other tickers must clear risk_limits min_edge"
  },
  "price_lo_c": {
   "value": null,
@@ -55,7 +62,7 @@
    "off"
   ],
   "type": "choice",
-  "note": "auto (default) = live coach when an xAI/Grok key or OLLAMA_URL is configured, offline heuristic coach otherwise. grok = Grok primary, Ollama fallback"
+  "note": "auto (default) = live coach when an xAI/Grok key or OLLAMA_BASE_URL is configured, offline heuristic coach otherwise. grok = Grok primary, Ollama fallback"
  },
  "married_coaches": {
   "value": true,
@@ -82,7 +89,7 @@
  "lane_weather": {
   "value": true,
   "type": "bool",
-  "note": "weather lane on/off (no coaches). Ships ON as a labeled example lane: packets are tagged EXAMPLE LANE; every ticket still waits for your confirmation"
+  "note": "weather lane on/off (no coaches). Ships ON as a labeled example lane, run by the loop (wx_updater live/paper/saver/daily): packets are tagged EXAMPLE LANE; every ticket still waits for your yes/no"
  },
  "comms_paths": {
   "value": "config\\comms.json",
@@ -95,7 +102,7 @@
  "cadence_enabled": {
   "value": true,
   "type": "bool",
-  "note": "per-game scheduler fires (on by default; it only builds packets and parks agent tickets for your confirmation); off = it idles"
+  "note": "per-game scheduler fires and the weather lane jobs (on by default; it only builds packets and parks agent tickets for your yes/no); off = it idles"
  },
  "cadence_whole_slate": {
   "value": false,
@@ -139,7 +146,7 @@
  "coach_mode_enabled": {
   "value": true,
   "type": "bool",
-  "note": "coached game on/off (on by default). coach_provider auto = live Grok vs Gork when XAI_API_KEY (or OLLAMA_URL) is set, offline heuristic coach otherwise. off = packets show the sim only"
+  "note": "coached game on/off (on by default). coach_provider auto = live Grok vs Gork when XAI_API_KEY (or OLLAMA_BASE_URL) is set, offline heuristic coach otherwise. off = packets show the sim only"
  },
  "slate_packet_lead_minutes": {
   "value": 120,

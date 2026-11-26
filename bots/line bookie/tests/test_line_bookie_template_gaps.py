@@ -112,6 +112,9 @@ class TemplateGaps(unittest.TestCase):
         self.assertNotIn(r"C:\Users\someone\AppData\Local\Programs\Python", raw)
         self.assertIn("line_bookie.py", raw)
         self.assertIn("%LocalAppData%", raw)
+        self.assertIn(".venv", raw, "launchers prefer the repo .venv when it exists")
+        if os.name != "nt":
+            self.skipTest("running a .bat needs Windows (static checks above still ran)")
         tmp = Path(tempfile.mkdtemp(prefix="lb install dir "))
         try:
             installer = tmp / "Install Autostart.bat"

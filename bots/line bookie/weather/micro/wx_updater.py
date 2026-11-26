@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 r"""wx_updater.py - the weather sector's own updater (separate from soccer/basketball updaters).
-Run by Windows Task Scheduler (tasks 'LineBookie Weather Ensemble' and 'LineBookie Weather Daily'), no bot restarts needed.
+Run by the Line Bookie loop (line_bookie.py _weather_lane_step, any OS) or by hand; no bot restarts needed.
     python wx_updater.py saver     # ensemble snapshot (scheduled 01:30, 07:30, 13:30, 19:30 local, after the 00/06/12/18z runs post)
     python wx_updater.py daily     # incremental collectors: CLI, forecasts, NBM, ASOS, Kalshi settled + candles (09:45 local)
     python wx_updater.py paper     # PAPER log (no orders): decisions due in the last 60 min + grade settled rows (every 15 min)

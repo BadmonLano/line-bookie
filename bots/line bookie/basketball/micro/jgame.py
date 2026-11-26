@@ -1051,8 +1051,13 @@ def load_playbook(folder: str, roster: str = "current") -> dict:
         for pl in players:
             why = narrative.floor_reason(pl)
             k = RA._nkey(pl["name"])
-            if k in o_out:
-                why = "override: out (overrides.json)"
+            if k in o_out:                          # 2026-11-26: name the real source of the Out
+                if k in {RA._nkey(n) for n in ((ovr.get("live_injuries") or {}).get("out") or [])}:
+                    why = "out (live injury report)"
+                elif k in {RA._nkey(n) for n in (ovr.get("pretip_out") or [])}:
+                    why = "out (pre-tip inactive list)"
+                else:
+                    why = "override: out (overrides.json)"
             elif k in o_av and why:
                 why = None
             if why:

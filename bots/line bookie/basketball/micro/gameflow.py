@@ -1179,7 +1179,7 @@ def _rules_alert():
 
 
 def owner_inbox():
-    """Reuse the bots' owner inbox (workspace/owner_inbox, see bots/perps_ui.py OWNER_INBOX_NAME);
+    """Use the repo's owner inbox (<repo>/owner_inbox);
     BB_OWNER_INBOX overrides (tests); else basketball/packets/owner_inbox."""
     if os.environ.get("BB_OWNER_INBOX"):
         return Path(os.environ["BB_OWNER_INBOX"])

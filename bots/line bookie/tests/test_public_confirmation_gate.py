@@ -1,7 +1,8 @@
-"""Public build hard gate: Line Bookie never sends an order without the user's confirmation for that ticket.
+"""Public build gate: Line Bookie never writes to Kalshi without the owner's yes for that ticket.
 
 Covers the transport gate, the agent path, the menu path, order intake, the scheduler's orders lane, the chair,
-the (disabled) auto-retry, boot recovery, and the confirm CLI. No network: httpx is replaced by a recorder that
+the (disabled) auto-retry, boot recovery, and the yes/no confirm CLI (confirm <id> --yes / --no, deny, expiry,
+single use, unknown ids, risk limits). No network: httpx is replaced by a recorder that
 fails the test on any write that reaches it. Run: python -m unittest tests.test_public_confirmation_gate -v
 """
 import os as _lbs_os, sys as _lbs_sys; _lbs_sys.path.insert(0, _lbs_os.path.dirname(_lbs_os.path.abspath(__file__))); import lb_test_sandbox  # noqa: E402,F401
@@ -95,6 +96,8 @@ class _Env(unittest.TestCase):
         self.p_http.start()
         self.p_auth = patch.object(client.auth, "headers", lambda *a, **k: {})
         self.p_auth.start()
+        self.p_keys = patch.object(client, "_keys_ready", lambda: True)
+        self.p_keys.start()
         self.p_on = patch.object(orders, "agent_enabled", lambda: True)   # kill switch ON: the gate still holds
         self.p_on.start()
         self.p_fund = patch.object(orders, "_fund", lambda *a, **k: {"ok": True})
@@ -104,14 +107,15 @@ class _Env(unittest.TestCase):
 
     def tearDown(self):
         confirm.revoke()
-        for p in (self.p_fund, self.p_on, self.p_auth, self.p_http, self.env, *self.p_lb):
+        for p in (self.p_fund, self.p_on, self.p_auth, self.p_keys, self.p_http, self.env, *self.p_lb):
             p.stop()
         os.environ["LB_ORDERS_LOCK"] = "1"
         self.td.cleanup()
 
 
-def _tty(v=True):
-    return patch.object(confirm, "_interactive", lambda: v)
+def _yes(t):
+    """The owner said yes to this ticket in chat (what `confirm <id> --yes` records)."""
+    return confirm.owner_approve(t)
 
 
 SINGLE = {"packet_id": "gate-s1", "decision": "BET", "ticker": "KXNBAGAME-26NOV13BOSNYK-BOS", "side": "yes",
@@ -144,32 +148,53 @@ class TransportGate(_Env):
         self.assertFalse(r["ok"])
         self.assertEqual(self.rec.writes, [])
 
-    def test_non_interactive_human_confirm_always_false(self):
-        with _tty(False):
-            self.assertFalse(confirm.human_confirm({"ticker": "X"}, input_fn=lambda _: "ABCD", out=lambda *_: None, code="ABCD"))
+    def test_no_pin_or_code_left(self):
+        src = (ROOT / "kalshi_client" / "confirm.py").read_text(encoding="utf-8")
+        for gone in ("human_confirm", "isatty", "secrets", "pin"):
+            self.assertNotIn(gone, src.lower() if gone == "pin" else src, gone)
+        self.assertFalse(hasattr(confirm, "human_confirm"))
+
+    def test_prompt_yes_approves_anything_else_is_a_no(self):
+        for ans, ok in (("yes", True), ("y", True), (" YES ", True), ("no", False), ("n", False), ("", False), ("sure", False)):
+            confirm.revoke()
+            self.assertIs(confirm.ask_yes_no({"ticker": "X", "count": 1}, input_fn=lambda _: ans, out=lambda *_: None), ok, ans)
+            self.assertEqual(confirm.active_grant() is not None, ok, ans)
+
+    def test_prompt_eof_is_a_no(self):
+        def eof(_):
+            raise EOFError
+        self.assertFalse(confirm.ask_yes_no({"ticker": "X"}, input_fn=eof, out=lambda *_: None))
         self.assertIsNone(confirm.active_grant())
 
-    def test_wrong_code_is_a_no(self):
-        with _tty():
-            self.assertFalse(confirm.human_confirm({"ticker": "X"}, input_fn=lambda _: "yes", out=lambda *_: None, code="ABCD"))
-        self.assertIsNone(confirm.active_grant())
+    def test_combo_and_rfq_writes_are_gated(self):
+        for m, path, body in (("POST", "/multivariate_event_collections/COL", {"selected_markets": []}),
+                              ("POST", "/communications/rfqs", {"market_ticker": "KXC"}),
+                              ("DELETE", "/communications/rfqs/r1", None)):
+            with self.assertRaises(client.ConfirmationRequired, msg=path):
+                client._req(m, path, body=body, write=True)
+        self.assertEqual(self.rec.writes, [])
+
+    def test_approved_quote_allows_create_and_rfq_without_spending_the_grant(self):
+        self.rec.write_resp = {"ok": True}
+        _yes({"kind": "quote", "action": "quote", "legs": [{"ticker": "A"}, {"ticker": "B"}], "count": 1})
+        client._req("POST", "/multivariate_event_collections/COL", body={}, write=True)
+        client._req("POST", "/communications/rfqs", body={}, write=True)
+        self.assertEqual(len(self.rec.writes), 2)
+        self.assertIsNotNone(confirm.active_grant())
 
     def test_grant_does_not_cover_a_bigger_or_different_order(self):
         for body in ({"ticker": "KXA", "side": "yes", "action": "buy", "count": 5, "yes_price": 40},
                      {"ticker": "KXB", "side": "yes", "action": "buy", "count": 1, "yes_price": 40},
                      {"ticker": "KXA", "side": "no", "action": "buy", "count": 1, "no_price": 40},
                      {"ticker": "KXA", "side": "yes", "action": "buy", "count": 1, "yes_price": 55}):
-            with _tty():
-                self.assertTrue(confirm.human_confirm({"ticker": "KXA", "side": "yes", "count": 1, "price_cents": 40},
-                                                      input_fn=lambda _: "ABCD", out=lambda *_: None, code="ABCD"))
+            self.assertTrue(_yes({"ticker": "KXA", "side": "yes", "count": 1, "price_cents": 40}))
             with self.assertRaises(client.ConfirmationRequired, msg=str(body)):
                 client.post("/portfolio/orders", body)
         self.assertEqual(self.rec.writes, [])
 
     def test_grant_is_one_shot(self):
         self.rec.write_resp = {"order_id": "o1", "remaining_count": 1, "fill_count": 0}
-        with _tty():
-            confirm.human_confirm({"ticker": "KXA", "side": "yes", "count": 1, "price_cents": 40}, input_fn=lambda _: "ABCD", out=lambda *_: None, code="ABCD")
+        _yes({"ticker": "KXA", "side": "yes", "count": 1, "price_cents": 40})
         body = {"ticker": "KXA", "side": "yes", "action": "buy", "count": 1, "type": "limit", "yes_price": 40}
         client.post("/portfolio/orders", body)
         with self.assertRaises(client.ConfirmationRequired):
@@ -189,24 +214,20 @@ class AgentAndMenuPaths(_Env):
         self.assertTrue(r.get("awaiting_confirmation"))
         self.assertEqual(self.rec.writes, [])
 
-    def test_agent_packet_noninteractive_human_confirm_is_parked(self):
-        with _tty(False):
-            r = orders.place_agent(dict(SINGLE), confirm=lambda t: confirm.human_confirm(t, input_fn=lambda _: "ABCD", out=lambda *_: None, code="ABCD"))
+    def test_agent_packet_prompt_no_is_parked(self):
+        r = orders.place_agent(dict(SINGLE), confirm=lambda t: confirm.ask_yes_no(t, input_fn=lambda _: "no", out=lambda *_: None))
         self.assertTrue(r.get("awaiting_confirmation"))
         self.assertEqual(self.rec.writes, [])
 
-    def test_agent_packet_sends_once_after_user_types_code(self):
+    def test_agent_packet_sends_once_after_owner_yes(self):
         self.rec.write_resp = {"order_id": "o1", "remaining_count": 2, "fill_count": 0}
-        ask = lambda t: confirm.human_confirm(t, input_fn=lambda _: "ABCD", out=lambda *_: None, code="ABCD")
-        with _tty():
-            r = orders.place_agent(dict(SINGLE), confirm=ask)
+        r = orders.place_agent(dict(SINGLE), confirm=_yes)
         self.assertTrue(r["ok"], r)
         self.assertEqual(len(self.rec.writes), 1)
         self.assertIsNone(confirm.active_grant(), "grant consumed")
 
     def test_grant_for_another_ticket_does_not_cover_this_one(self):
-        with _tty():
-            confirm.human_confirm(dict(SINGLE, packet_id="other", id="other"), input_fn=lambda _: "ABCD", out=lambda *_: None, code="ABCD")
+        _yes(dict(SINGLE, packet_id="other", id="other"))
         r = orders.place_agent(dict(SINGLE))
         self.assertTrue(r.get("awaiting_confirmation"))
         self.assertEqual(self.rec.writes, [])
@@ -309,33 +330,130 @@ class IntakeSchedulerChair(_Env):
         self.assertTrue((self.d / "pending" / "gate-cad.json").exists())
         self.assertEqual(self.rec.writes, [])
 
-    def test_confirm_cli_refuses_without_terminal(self):
-        self._drop()
+    def _park(self, rid="gate-i1", **kw):
+        self._drop(rid, **kw)
         LB.once(dry=False)
-        with _tty(False):
-            out = LB.confirm_pending(out=lambda *_: None)
-        self.assertEqual(out, [])
+        self.assertTrue((self.d / "pending" / f"{rid}.json").exists())
+
+    def _receipt(self, rid="gate-i1"):
+        return json.loads((self.d / "relay" / f"receipt_{rid}.json").read_text(encoding="utf-8"))
+
+    def test_confirm_list_sends_nothing(self):
+        self._park()
+        self.assertEqual(LB.confirm_cli([]), 0)
         self.assertTrue((self.d / "pending" / "gate-i1.json").exists())
         self.assertEqual(self.rec.writes, [])
 
-    def test_confirm_cli_declined_code_keeps_it_pending(self):
-        self._drop()
-        LB.once(dry=False)
-        with _tty(), patch.object(orders, "_fund", lambda *a, **k: {"ok": True}):
-            out = LB.confirm_pending(input_fn=lambda _: "no", out=lambda *_: None)
+    def test_confirm_yes_sends_exactly_one(self):
+        self._park()
+        self.rec.write_resp = {"order_id": "o9", "remaining_count": 2, "fill_count": 0}
+        with patch.object(LB, "record", lambda rc: None):
+            out = LB.confirm_pending(["gate-i1"], approve=True, out=lambda *_: None)
+        self.assertEqual(out[0]["status"], "resting", out)
+        self.assertEqual(len(self.rec.writes), 1)
+        self.assertFalse((self.d / "pending" / "gate-i1.json").exists())
+        self.assertIsNone(confirm.active_grant(), "no grant is left behind")
+        rc = self._receipt()
+        self.assertEqual(rc["status"], "resting", "the receipt holds the final status")
+        self.assertIn("awaiting_confirmation", [h.get("status") for h in rc.get("history", [])])
+
+    def test_confirm_yes_is_single_use(self):
+        self._park()
+        self.rec.write_resp = {"order_id": "o9", "remaining_count": 2, "fill_count": 0}
+        with patch.object(LB, "record", lambda rc: None):
+            LB.confirm_pending(["gate-i1"], approve=True, out=lambda *_: None)
+            again = LB.confirm_pending(["gate-i1"], approve=True, out=lambda *_: None)
+        self.assertEqual(again, [])
+        self.assertEqual(len(self.rec.writes), 1, "a second yes for the same id sends nothing")
+
+    def test_confirm_yes_needs_exactly_one_id(self):
+        self._park("gate-a")
+        self._park("gate-b")
+        self.assertEqual(LB.confirm_pending(None, approve=True, out=lambda *_: None), [])
+        self.assertEqual(LB.confirm_cli(["--yes"]), 2)
+        self.assertEqual(self.rec.writes, [])
+        self.assertTrue((self.d / "pending" / "gate-a.json").exists() and (self.d / "pending" / "gate-b.json").exists())
+
+    def test_confirm_no_declines_and_writes_receipt(self):
+        self._park()
+        self.assertEqual(LB.confirm_cli(["gate-i1", "--no"]), 0)
+        self.assertFalse((self.d / "pending" / "gate-i1.json").exists())
+        self.assertEqual(self._receipt()["status"], "declined")
+        self.assertTrue(LB._seen("gate-i1"))
+        self.assertEqual(self.rec.writes, [])
+
+    def test_deny_alias(self):
+        self._park()
+        self.assertEqual(LB.deny_cli(["gate-i1"]), 0)
+        self.assertEqual(self._receipt()["status"], "declined")
+        self.assertEqual(self.rec.writes, [])
+
+    def test_unknown_id_sends_nothing(self):
+        self._park()
+        msgs = []
+        self.assertEqual(LB.confirm_pending(["nope"], approve=True, out=msgs.append), [])
+        self.assertEqual(LB.confirm_cli(["nope", "--yes"]), 1)
+        self.assertTrue(any("unknown id" in m for m in msgs), msgs)
+        self.assertEqual(self.rec.writes, [])
+        self.assertTrue((self.d / "pending" / "gate-i1.json").exists())
+
+    def test_expired_ticket_is_never_sent(self):
+        self._park()
+        old = __import__("time").time() - 3 * 3600
+        os.utime(self.d / "pending" / "gate-i1.json", (old, old))
+        with patch.object(LB, "pending_expiry_min", lambda: 60.0):
+            out = LB.confirm_pending(["gate-i1"], approve=True, out=lambda *_: None)
+        self.assertEqual(out, [])
+        self.assertEqual(self.rec.writes, [])
+        self.assertFalse((self.d / "pending" / "gate-i1.json").exists())
+        self.assertEqual(self._receipt()["status"], "expired")
+
+    def test_risk_limits_still_block_an_approved_ticket(self):
+        self._park()
+        def blocked(*a, **k):
+            raise LB.RiskReject("max_open_exposure: over the cap")
+        with patch.object(LB, "check", blocked):
+            out = LB.confirm_pending(["gate-i1"], approve=True, out=lambda *_: None)
+        self.assertNotIn(out[0]["status"], ("resting", "filled"), out)
+        self.assertEqual(self.rec.writes, [])
+        self.assertTrue((self.d / "pending" / "gate-i1.json").exists(), "a blocked ticket stays parked")
+        self.assertIsNone(confirm.active_grant())
+
+    def test_kill_switch_blocks_an_approved_ticket(self):
+        self._park()
+        with patch.object(orders, "agent_enabled", lambda: False):
+            out = LB.confirm_pending(["gate-i1"], approve=True, out=lambda *_: None)
+        self.assertNotIn(out[0]["status"], ("resting", "filled"), out)
+        self.assertEqual(self.rec.writes, [])
+
+    def test_menu_prompt_no_keeps_it_pending(self):
+        self._park()
+        out = LB.confirm_pending(input_fn=lambda _: "no", out=lambda *_: None)
         self.assertEqual(out[0]["status"], "awaiting_confirmation")
         self.assertTrue((self.d / "pending" / "gate-i1.json").exists())
         self.assertEqual(self.rec.writes, [])
 
-    def test_confirm_cli_sends_exactly_one_after_typed_code(self):
-        self._drop()
-        LB.once(dry=False)
+    def test_menu_prompt_yes_sends_one(self):
+        self._park()
         self.rec.write_resp = {"order_id": "o9", "remaining_count": 2, "fill_count": 0}
-        with _tty(), patch.object(confirm.secrets, "choice", lambda alphabet: "Q"), patch.object(LB, "record", lambda rc: None):
-            out = LB.confirm_pending(input_fn=lambda _: "QQQQ", out=lambda *_: None)
+        with patch.object(LB, "record", lambda rc: None):
+            out = LB.confirm_pending(input_fn=lambda _: "yes", out=lambda *_: None)
         self.assertEqual(out[0]["status"], "resting", out)
         self.assertEqual(len(self.rec.writes), 1)
-        self.assertFalse((self.d / "pending" / "gate-i1.json").exists())
+
+    def test_dry_run_does_not_burn_the_id(self):
+        self._drop("gate-d1")
+        rcs = LB.once(dry=True)
+        self.assertEqual([r["status"] for r in rcs], ["validated"], rcs)
+        self.assertFalse(LB._seen("gate-d1"), "a dry run never burns the id")
+        self.assertEqual(self.rec.writes, [])
+
+    def test_quote_ticket_is_parked_and_sends_nothing(self):
+        with patch.object(LB, "validate_combo", lambda legs: ("KXCOL", [{"market_ticker": l["ticker"], "event_ticker": "E" + l["ticker"], "side": "yes"} for l in legs])), \
+                patch.object(LB, "_combo_size_check", lambda *a, **k: "regular", create=True):
+            rc = LB.handle({"id": "gate-q1", "type": "quote", "legs": [{"ticker": "KXA", "side": "yes"}, {"ticker": "KXB", "side": "yes"}], "contracts": 1}, dry=False)
+        self.assertEqual(rc["status"], "awaiting_confirmation", rc)
+        self.assertEqual(self.rec.writes, [], "no combo create and no RFQ before your yes")
 
     def test_chair_is_suggest_confirm_in_public_build(self):
         cfg = json.loads((ROOT / "config" / "chair_workflow.json").read_text(encoding="utf-8"))
@@ -364,10 +482,10 @@ class IntakeSchedulerChair(_Env):
 
     def test_coach_auto_live_only_with_a_key(self):
         with patch.object(LB, "slate_tunables", lambda: {"coach_provider": "auto"}), patch.object(LB, "_env", lambda: {}), \
-                patch.dict(os.environ, {"XAI_API_KEY": "", "GROK_API_KEY": "", "THEXAIAPI_KEY": "", "OLLAMA_URL": ""}):
+                patch.dict(os.environ, {"XAI_API_KEY": "", "GROK_API_KEY": "", "THEXAIAPI_KEY": "", "OLLAMA_URL": "", "OLLAMA_BASE_URL": "", "OLLAMA_LOCAL_URL": ""}):
             self.assertEqual(LB._coach_mode(None), "heuristic")
         with patch.object(LB, "slate_tunables", lambda: {"coach_provider": "auto"}), patch.object(LB, "_env", lambda: {"XAI_API_KEY": "x"}), \
-                patch.dict(os.environ, {"XAI_API_KEY": "", "GROK_API_KEY": "", "THEXAIAPI_KEY": "", "OLLAMA_URL": ""}):
+                patch.dict(os.environ, {"XAI_API_KEY": "", "GROK_API_KEY": "", "THEXAIAPI_KEY": "", "OLLAMA_URL": "", "OLLAMA_BASE_URL": "", "OLLAMA_LOCAL_URL": ""}):
             self.assertEqual(LB._coach_mode(None), "live")
         self.assertEqual(LB._coach_mode("off"), "heuristic")
 
@@ -397,6 +515,21 @@ class IntakeSchedulerChair(_Env):
             LB._surface_pending({"id": "t1"}, {"id": "t1", "limit_price_cents": 40, "count": 2})
         self.assertTrue(any(isinstance(c, tuple) and c[0] == "confirm_needed" for c in calls), calls)
         self.assertTrue(any(isinstance(c, str) and "t1" in c for c in calls), calls)
+
+
+class DryRunRisk(_Env):
+    def test_dry_run_without_a_readable_account_skips_account_rules(self):
+        def boom():
+            raise RuntimeError("no key")
+        with patch.object(LB, "risk_limits_context", boom):
+            LB._RISK_TLS.dry = True
+            try:
+                info = LB.check({"p_model": 0.9}, 40, 2, [{"ticker": "KXA"}])
+            finally:
+                LB._RISK_TLS.dry = False
+            self.assertIn("skipped_account_rules", info)
+            with self.assertRaises(LB.RiskReject):          # a real send still fails closed
+                LB.check({"p_model": 0.9}, 40, 2, [{"ticker": "KXA"}])
 
 
 if __name__ == "__main__":

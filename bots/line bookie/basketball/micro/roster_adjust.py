@@ -102,6 +102,7 @@ def merge_pretip(folder, o):
     ina = [n for n in p.get("inactive") or [] if _nkey(n) not in manual]
     if ina:
         o["out"] = sorted(set(o.get("out") or []) | set(ina)); used = True
+        o["pretip_out"] = [n for n in ina if _nkey(n) not in {_nkey(x) for x in (load_overrides().get(folder) or {}).get("out") or []}]
     caps = dict(p.get("minutes_cap") or {})
     if caps:
         cur = dict(o.get("minutes_cap") or {})

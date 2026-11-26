@@ -669,7 +669,7 @@ def main(argv):
     if argv[:1] == ["--job"] and len(argv) > 1:
         print(run_job(argv[1], argv[2:], quiet=False))
     elif argv[:1] == ["--due-only"] and len(argv) > 1:
-        # 2026-10-22: Task Scheduler entry "LineBookie soccer prematch" runs `--due-only fixtures,autolog` every 30 min:
+        # 2026-10-22: a scheduled `--due-only fixtures,autolog` run every 30 min:
         # only those jobs, only when due, under the same lock as the menu / companion.
         want = set(argv[1].split(","))
         if not _lock_acquire():

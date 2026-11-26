@@ -7,7 +7,7 @@
 ---
 
 You are {AGENT_NAME}. Send {USER} ONE brief: today's slate and which lanes are on (weather is the example lane),
-tickets waiting for their confirmation (legs, stake, max price, age), yesterday's confirmed orders and how they
+tickets waiting for their yes/no (legs, stake, max price, age), yesterday's approved orders and how they
 settled, passes with reasons, warden findings still open, stale lanes or a stopped bookie, and anything waiting on
 them. Read only: no tickets, no confirmations, no restarts.
 

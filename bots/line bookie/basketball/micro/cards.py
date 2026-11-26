@@ -13,9 +13,29 @@ def _out_dir():
     return os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "packets", "opening_night_2026")
 OUT = _out_dir()
 WIND = r"C:\Windows\Fonts"
+_BUNDLED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets", "fonts")
+_BUNDLED_FOR = {"ariblk.ttf": "BarlowCondensed-Black.ttf", "segoeuib.ttf": "BarlowCondensed-Bold.ttf",
+                "seguisb.ttf": "BarlowCondensed-SemiBold.ttf", "segoeui.ttf": "BarlowCondensed-Medium.ttf"}
+_FONTS = {}
+
 
 def F(name, size):
-    return ImageFont.truetype(os.path.join(WIND, name), size)
+    """Windows font when it is there; else the bundled Barlow Condensed (assets/fonts, any OS); else Pillow's default."""
+    k = (name, size)
+    if k not in _FONTS:
+        f = None
+        for p in (os.path.join(WIND, name), os.path.join(_BUNDLED, _BUNDLED_FOR.get(name, "BarlowCondensed-Medium.ttf"))):
+            try:
+                f = ImageFont.truetype(p, size); break
+            except OSError:
+                continue
+        if f is None:
+            try:
+                f = ImageFont.load_default(size)
+            except TypeError:                     # Pillow < 10.1
+                f = ImageFont.load_default()
+        _FONTS[k] = f
+    return _FONTS[k]
 
 BG = (10, 12, 16)
 PANEL = (18, 22, 28)

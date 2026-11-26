@@ -1,7 +1,7 @@
 {
   "name": "line-bookie",
-  "version": "1.0.1",
-  "description": "Open-source Kalshi sports and weather betting desk run by your SI agent. Simulates NBA and soccer games (plus a labeled weather example lane), prices Kalshi lines and combos, and hands your agent packets to suggest tickets. Nothing is sent to Kalshi until you type the confirm code for that ticket.",
+  "version": "1.0.2",
+  "description": "Open-source Kalshi sports and weather betting desk run by your SI agent. Simulates NBA and soccer games (plus a labeled weather example lane), prices Kalshi lines and combos, and hands your agent packets to suggest tickets. Nothing is sent to Kalshi until you say yes to that ticket.",
   "author": {
     "name": "Bentayga Empire LLC",
     "url": "https://github.com/BadmonLano"
@@ -16,7 +16,7 @@
     "soccer",
     "prediction markets",
     "monte carlo",
-    "human confirmation"
+    "owner approval"
   ],
   "logo": "assets/line_bookie_logo.png",
   "skills": [

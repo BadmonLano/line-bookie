@@ -3,7 +3,7 @@ r"""
 news_intake.py - always-on narrative + news intake for Line Bookie (2026-10-30, the owner greenlit).
 
 Pulls outside items that can move a game, VERIFIES each one, and files them into the existing structure.
-Runs as the 'news' job inside updater.py --due (LineBookie BB Updater task, every 5 min tick):
+Runs as the 'news' job inside updater.py --due (the loop's background updater, every 5 min tick):
   cadence  15 min when any tip is 0..3 h away, 60 min otherwise, plus a FINAL sweep at ~T-35 per game.
 
 Sources (all free / already paid):
@@ -385,7 +385,8 @@ def grok_game(home_name, away_name, tip_et, league="NBA", hours=48, soccer=False
 def ollama_classify(items):
     """Fallback when Grok is down: local Ollama tags direction/stat on headlines (no search, no new facts)."""
     import httpx
-    base = os.environ.get("OLLAMA_LOCAL_URL") or "http://localhost:11434"
+    base = (os.environ.get("OLLAMA_BASE_URL") or os.environ.get("OLLAMA_URL") or os.environ.get("OLLAMA_LOCAL_URL")
+            or "http://localhost:11434")                # OLLAMA_BASE_URL; the old names still work
     if not items:
         return 0
     try:
