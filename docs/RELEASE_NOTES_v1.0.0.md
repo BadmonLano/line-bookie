@@ -1,6 +1,6 @@
 # Line Bookie v1.0.0: first public release
 
-Line Bookie is a Kalshi sports desk for an SI agent and its owner: NBA and soccer sims, one real coached game per
+Line Bookie is a Kalshi sports desk for an agent and its owner: NBA and soccer sims, one real coached game per
 match, Kalshi lines with sim hit rates, and an agent desk that files tickets. **Every ticket waits for your
 confirmation.** Nothing is sent to Kalshi until you type the confirm code for that exact ticket.
 

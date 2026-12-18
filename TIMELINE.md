@@ -15,7 +15,7 @@ Version history, newest first. Details: [CHANGELOG.md](CHANGELOG.md).
 - Future updates list in the README (sports, leagues and Kalshi sectors not wired yet).
 
 ## v1.0.0: first public GitHub release
-- Kalshi sports desk for an SI agent and its owner: NBA and soccer sims, one real coached game per match, Kalshi
+- Kalshi sports desk for an agent and its owner: NBA and soccer sims, one real coached game per match, Kalshi
   lines with sim hit rates, combos via RFQ, risk limits, box-score cards, autopsies and per-team learnings.
 - Every ticket waits for the owner's confirmation (`kalshi_client/confirm.py`, hard-coded; a typed code in v1.0.0-v1.0.1). No setting,
   schedule, retry or sub-bot can send one.

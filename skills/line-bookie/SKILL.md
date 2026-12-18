@@ -2,7 +2,7 @@
 name: line-bookie
 description: Read Line Bookie packets, suggest tickets (box score, legs, combos, stake, prices), file them, and ask the owner "Place this bet? yes/no" for each one. Only the owner's explicit yes places a bet.
 ---
-# Line Bookie (SI agent quick start)
+# Line Bookie (agent quick start)
 
 Full playbook: `skills/betting-machine/SKILL.md`. Owner style: `skills/betting-dna/SKILL.md` (an example DNA; the
 owner should edit it to their own). Spec: `bots/line bookie/AGENT_INTERFACE.md`.

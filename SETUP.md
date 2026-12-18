@@ -25,7 +25,7 @@
      Knicks @ Celtics game; `--date YYYY-MM-DD` picks another).
    - **NBA needs a home internet connection.** stats.nba.com blocks cloud / datacenter / most VPN IPs, so the
      `--all` stats passes (and the NBA sim, which needs them) only work from a home PC.
-6. **Point your SI agent at the lanes.** Packets: `bots/line bookie/comms/inbox`. Tickets: `comms/orders`.
+6. **Point your agent at the lanes.** Packets: `bots/line bookie/comms/inbox`. Tickets: `comms/orders`.
    Waiting for you: `comms/pending`. Receipts: `comms/relay`. Spec: `bots/line bookie/AGENT_INTERFACE.md`.
    Skill: `skills/line-bookie/SKILL.md`.
 7. **Yes or no on each ticket.** Every ticket your agent files waits in `comms/pending`. Your agent shows it to you

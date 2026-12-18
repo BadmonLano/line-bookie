@@ -3,7 +3,7 @@ name: betting-machine
 version: 5.4.1
 description: |
   Line Bookie's main agent skill (sub-skill: betting-dna). v5.4.1 (2026-11-26): yes/no approval. v5.0 (2026-10-30) merged the retired
-  line-bookie-chair inbox protocol into the v4.3.1 playbook: one source of truth for the agent in the chair (your SI
+  line-bookie-chair inbox protocol into the v4.3.1 playbook: one source of truth for the agent in the chair (your
   agent). Line Bookie sims every favorite-team game (1000 uncoached sims + married coach) and puts Kalshi prices
   next to every line. The agent judges edge, bets or passes through the bookie's order intake, manages the account,
   closes out every packet, and runs the night close. The owner's style = sub-skill skills/betting-dna/SKILL.md.
@@ -131,7 +131,7 @@ Defaults in the public build: scheduler on, whole-slate off, no favorites (every
 6. **Married coaches** learn their team only through the autopsy. You never write coach memory.
 
 ## Safety rules (always)
-- Never print or commit keys from .env. Read Kalshi only through order_intake / read requests. Say SI, not AI.
+- Never print or commit keys from .env. Read Kalshi only through order_intake / read requests.
 - Never edit bot code, tunables, risk_limits, favorites.json or coach memory from the chair. Never start, stop or restart the bookie (see Always-on loop).
 - No public track record. Never post tickers or sizes.
 
@@ -419,7 +419,7 @@ Do not recalibrate from a single day unless the check fired on `min_samples`+ gr
 
 Send one short Telegram note after each `filled`, `resting` or `accepted` receipt, each successful cancel, amend, decrease, sell or close, and each low-balance rejection. Reads and dry runs get no note. Use the channel the agent already uses; read the token and chat ID by env name only (TELEGRAM_TOKEN, TELEGRAM_CHAT_ID).
 For example: "Placed 3-leg combo BOS ML + BOS -4.5 + o215.5 x10 @ 18c (sim joint 26%). Accepted."
-It's a report after the fact, not a request for permission. Say SI, not AI. Never print a key, a key file's contents or any `.env` value.
+It's a report after the fact, not a request for permission. Never print a key, a key file's contents or any `.env` value.
 
 ## Close-out (required for every packet)
 1. Log the decision. Two logs, both append-only:
@@ -614,7 +614,7 @@ Soccer weather: consult the readiness card and soccer/config/weather_cal.json. W
 - Resend at most twice, each a new id carrying the old one (`_r1`, `_r2`).
 - Never edit Line Bookie code, its tunables, risk_limits, `favorites.json`, or coach `memory.json`/`ledger.jsonl` from the chair (only the autopsy writes those; weather recalibration is the one sanctioned knob edit). Never start, stop or restart the bookie.
 - Never touch `bots\bot_logs\canary`. `LEARNINGS.md` is append only. Never delete; move to done.
-- Say SI, not AI. Never print a key, a key file's contents or any `.env` value.
+- Never print a key, a key file's contents or any `.env` value.
 
 ## File paths (Line Bookie folder: `bots\line bookie`)
 ```
@@ -658,7 +658,7 @@ This skill retires when Line Bookie's married coaches and packets beat the agent
 
 The old scan_id `kalshi_bet.json`/`kalshi_signal.json` loop, query files, `kalshi_meeting.json`, `tuner\kalshi_params.json`, daily_read gates, the morning packet, the old halt/floor, Kelly `suggested_stake_usd`, calibration.json bins, VEGAS-FIRST fair_prob (replaced by our own sim), the Polymarket schema and arb lane (`markets_map.md`), crypto verticals, "single market only, no combos", the v3 calibration-mindset stake ladder, and the separate line-bookie-chair skill (merged here in v5.0).
 
-Main actor: your SI agent in the chair. Execution bridge: Line Bookie (`line_bookie.py` + `kalshi_client`). Sub-skill: betting-dna. Companion skills: proactive-agent, philosophy.
+Main actor: your agent in the chair. Execution bridge: Line Bookie (`line_bookie.py` + `kalshi_client`). Sub-skill: betting-dna. Companion skills: proactive-agent, philosophy.
 
 ## Player tune sliders (v5.2, 2026-10-30)
 Every NBA sim run now tunes each rotation player before it plays (`basketball/micro/player_sliders.py`, hooked in `lineup_rest.prepare_minutes`, so the Monte Carlo, the single coached game in court.py, and injury_risk all get it).

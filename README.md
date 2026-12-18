@@ -4,11 +4,11 @@
 
 *The sims set the line. You make the call.*
 
-Line Bookie is a Kalshi sports desk that an **SI agent runs with a human owner**. It syncs rosters, injuries and schedules, runs 1000-game Monte Carlo sims for every NBA and soccer game (plus a weather lane that ships on as a labeled example), lets two SI coaches play one real coached game against each other, and attaches live Kalshi prices and sim hit rates to every line. It writes one "packet" per game to an inbox. Your agent reads the packet with the skills in `skills/`, builds a ticket (box score, legs, combos, stake and price) and files it. **Line Bookie then waits for you.** Your agent shows you the ticket and asks "Place this bet? yes/no". Nothing goes to Kalshi until you say yes to that exact ticket.
+Line Bookie is a Kalshi sports desk that an **agent runs with a human owner**. It syncs rosters, injuries and schedules, runs 1000-game Monte Carlo sims for every NBA and soccer game (plus a weather lane that ships on as a labeled example), lets two agent coaches play one real coached game against each other, and attaches live Kalshi prices and sim hit rates to every line. It writes one "packet" per game to an inbox. Your agent reads the packet with the skills in `skills/`, builds a ticket (box score, legs, combos, stake and price) and files it. **Line Bookie then waits for you.** Your agent shows you the ticket and asks "Place this bet? yes/no". Nothing goes to Kalshi until you say yes to that exact ticket.
 
 **Venue:** Kalshi (US, CFTC-regulated event contracts). Bring your own Kalshi account and API key.
 
-**Who it's for:** people who already run an SI agent that can read files and run Python, and who want sim-backed suggestions with the final say kept in their own hands.
+**Who it's for:** people who already run an agent that can read files and run Python, and who want sim-backed suggestions with the final say kept in their own hands.
 
 > [!WARNING]
 > **Every bet needs your yes. Read this before you add a Kalshi key.**
@@ -20,7 +20,7 @@ Line Bookie is a Kalshi sports desk that an **SI agent runs with a human owner**
 
 ## Works with
 
-Line Bookie can be run by Grok Bot, Muse, or an agent from any of the larger SI companies: any SI agent that can read and write files and run Python works. No official partnership or endorsement is implied.
+Line Bookie can be run by Grok Bot, Muse, or any other agent that can read and write files and run Python. No official partnership or endorsement is implied.
 
 ## Contents
 
@@ -46,12 +46,12 @@ Line Bookie can be run by Grok Bot, Muse, or an agent from any of the larger SI 
 
 ## Glossary
 
-- **SI agent:** your AI agent (hosted or local). It reads packets and suggests tickets. It never sends one.
+- **Agent:** hosted or local. It reads packets and suggests tickets. It never sends one.
 - **Packet:** a JSON file per game in `bots/line bookie/comms/inbox/`: the 1000-sim box, the coached game, Kalshi lines with prices and sim hit rates, injuries, lineups and a readiness card.
 - **Ticket:** the agent's suggestion, a JSON file in `comms/orders/`: a single, a sell/close, or a combo (several legs on real Kalshi tickers).
 - **Pending:** `comms/pending/`, where a valid ticket waits for your yes or no.
 - **Receipt:** the bookie's answer in `comms/relay/receipt_<id>.json`. It always holds the latest status (`awaiting_confirmation`, then `filled`, `resting`, `accepted`, `rejected`, `refused`, `error`, `declined` or `expired`); earlier statuses are kept in its `history`.
-- **Coaches:** two SI models that run each side's timeouts and rotations in one real coached game. Default: Grok vs Gork on one xAI key.
+- **Coaches:** two agent models that run each side's timeouts and rotations in one real coached game. Default: Grok vs Gork on one xAI key.
 - **Lottery combo:** a long multi-game combo at a tiny stake, in its own lane (`lottery_lane`, off by default).
 - **Sub-bots:** small helper processes in `bots/sub-bots/` (warden, janitor, tuner, heartbeat writer) that watch and report. They never place or approve anything.
 - **Kill switch:** `agent_execution_enabled` in `config/bookie_tunables.json`. False refuses every agent ticket, even an approved one.
@@ -59,7 +59,7 @@ Line Bookie can be run by Grok Bot, Muse, or an agent from any of the larger SI 
 ## Features
 
 - **NBA and soccer sims:** 1000-game Monte Carlo per game with player boxes, minutes, rotations, fatigue, injuries and lineup locks. Soccer covers the big five leagues, MLS and the European cups.
-- **Coached game:** two SI coaches play one real game (integer final) with a live call at every timeout. Grok vs Gork by default; Claude, OpenAI, Gemini, DeepSeek, Mistral, Groq, Together, OpenRouter, Ollama or any OpenAI-compatible endpoint are selectable per seat (`coach_matchup` in `bots/line bookie/basketball/config.json`), and each one names the key it needs (for example `add ANTHROPIC_API_KEY to bots/.env to enable`).
+- **Coached game:** two agent coaches play one real game (integer final) with a live call at every timeout. Grok vs Gork by default; Claude, OpenAI, Gemini, DeepSeek, Mistral, Groq, Together, OpenRouter, Ollama or any OpenAI-compatible endpoint are selectable per seat (`coach_matchup` in `bots/line bookie/basketball/config.json`), and each one names the key it needs (for example `add ANTHROPIC_API_KEY to bots/.env to enable`).
 - **Kalshi lines on every packet:** live bid/ask, sim hit rate and edge after fees, for game lines, totals and player props.
 - **Combos:** collection combos through Kalshi RFQ (create, request a quote, accept only at or under your limit), with a joint probability from aligned sim runs.
 - **Risk limits:** stake zone, Kelly cap, percent of bankroll, daily risk cap, max open positions, duplicate and dead-leg checks. A ticket that fails one is rejected with the reason, never resized.

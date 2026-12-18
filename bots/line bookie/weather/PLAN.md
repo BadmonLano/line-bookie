@@ -10,7 +10,7 @@ Dropped: the tolerance idea, ensemble-then-NYC-layer stack, cloud/dewpoint/wind/
    b. sky/sun (cloud cover, solar), e.g. Central Park canopy runs cool on sunny afternoons
    c. marine layer / fog: SFO, SAN, SEA, LAX
    d. wind off the water: BOS highs; Gulf lows MSY, HOU
-   e. SI read of the NWS Area Forecast Discussion (Grok, local Ollama fallback), cached; tested only where
+   e. agent read of the NWS Area Forecast Discussion (Grok, local Ollama fallback), cached; tested only where
       archived AFDs exist (Iowa State AFD archive)
 3. A layer stays only if it lowers miss (F) vs base AND earns cents/contract after fees on held-out data.
 4. Paper-trade only where an edge holds. No real orders without the owner's OK.
